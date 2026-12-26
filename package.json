@@ -23,6 +23,7 @@
     "d3-interpolate": "^3.0.2"
   },
   "devDependencies": {
+    "@iconify-json/game-icons": "^1.2.4",
     "@resvg/resvg-js": "^2.6.2",
     "sharp": "^0.35.6",
     "wrangler": "^4.158.0"

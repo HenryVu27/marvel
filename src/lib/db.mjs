@@ -1,6 +1,6 @@
 import raw from '../data/db.json'; import art from '../data/art.json'; import { TIERS, tierOf } from './scale.mjs';
 export const db = raw; export { TIERS, tierOf }; export const V = art.v;
-const by = (a) => new Map(a.map((o) => [o.id, o])); export const C = by(db.characters), S = by(db.screen), G = by(db.groups), PL = by(db.places), U = by(db.universes), T = by(db.titles), R = by(db.relics);
+const by = (a) => new Map(a.map((o) => [o.id, o])); export const C = by(db.characters), S = by(db.screen), G = by(db.groups), PL = by(db.places), U = by(db.universes), T = by(db.titles), R = by(db.relics), K = by(db.powers);
 export const who = (id) => C.get(id) || S.get(id); export const world = (id) => PL.get(id) || U.get(id);
 export const href = (o) => S.has(o.id) ? `/mcu/${o.id.slice(4)}` : C.has(o.id) ? `/c/${o.id}` : G.has(o.id) ? `/g/${o.id}` : `/w/${o.id}`;
 export const tint = (n) => TIERS[tierOf(n)].color; export const cast = db.screen.filter((s) => !s.spoiler);

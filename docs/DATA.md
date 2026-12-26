@@ -111,3 +111,8 @@ If you believe an anchor is wrong, keep it and say so in your final report with 
 ## screen characters (separate score)
 `{ "id":"mcu-thor","comic":"thor" or null,"name","actor":"Chris Hemsworth","base","peak","peakForm","why","whyPeak","world": universe id,"titles":[title ids],"fate":"alive|dead|unknown|varies","fateSpoiler":true if the fate comes from a 2026 film,"look":{...as above, film costume, hair and skin colour of the character on screen} }`
 Never describe or name an actor beyond the `actor` field.
+
+## Powers and their icons
+`data/powers.txt` sorts every power name into one of 92 kinds, each with a label, one plain line and an icon from game-icons.net
+(CC BY 3.0, credited on `/credits`). A new power name must be added there or `npm run data` stops. `data/screen-powers.txt` holds
+the powers of film and series versions where they differ from the comics version; anyone not listed takes the comics powers.

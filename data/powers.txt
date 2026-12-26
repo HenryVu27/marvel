@@ -1,0 +1,93 @@
+# kind | label | one plain line | icon (game-icons.net) | every power name that belongs to it
+telepathy | Telepathy | Reads minds and speaks into them. | telepathy | Telepathy; Mind reading; Hive telepathy; Psychic link; Mind link; Mind sense; Hive mind; Mind powers; Mind eating; Mind armor; Psychic armor; Mind theft
+mind | Mind control | Makes other people obey. | puppet | Mind control; Hypnosis; Hypnotic voice; Suggestion; Mind influence; Mind invasion; Mind drugs; Persuasion; Manipulation; Enslaving gods; Charm; Pheromones; Media control
+telekinesis | Telekinesis | Moves things without touching them. | psychic-waves | Telekinesis; Psychic weapons; Psychic blade; Psionic webs; Mind blasts; Levitation
+reality | Reality warping | Changes what is real. | vortex | Reality warping; Reality control; Reality shaping; Reality weaving; Reality magic; Fate steering; Omnipotence; Magic trickery; Cartoon physics; Fourth wall; Story knowledge; Gem power
+magic | Magic | Casts spells. | magic-swirl | Sorcery; Spells; Chaos magic; Hex power; Magic; Dark magic; Shaman magic; Earth magic; Dance magic; Demon magic; Raw magic; Spell casting; Spell granting; Magic lore; Magic drain; Enchantment; Wards; Odinforce; Pixie dust; Alchemy; Divine power
+portals | Portals | Opens doors to somewhere else. | magic-portal | Portals; Teleport portals; Dimension travel; World travel; Pocket space; Space control
+teleport | Teleporting | Is here, then over there. | teleport | Teleportation; Teleporting; Teleport; Teleport discs; Teleport spell
+time | Time power | Travels through time or bends it. | hourglass | Time travel; Time control; Time; Time bubbles; Time reach; Time sense; Time editing; Time ship; Possible futures; Hyperspace energy
+foresight | Foresight | Sees what is coming. | crystal-ball | Precognition; Foresight; Prophecy; Prediction; Clairvoyance; Death sight
+awareness | Cosmic sight | Sees across worlds. | all-seeing-eye | Cosmic awareness; Cosmic senses; All seeing; Omniscience; Celestial contact
+illusion | Illusions | Shows you things that are not there. | magic-hat | Illusions; Misdirection; Trickery; Hallucinogens; Special effects; Matter tricks
+shape | Shapeshifting | Turns into other people or things. | double-face-mask | Shapeshifting; Shapechange; Material shifting; Wolf form; Skin shedding
+size | Size changing | Shrinks or grows. | resize | Shrinking; Growing; Size changing; Giant size; Vast size; Planet body
+stretch | Stretching | Bends and reaches like rubber. | contortionist | Stretching; Extending limbs; Extending legs; Bouncing
+phase | Phasing | Walks through walls. | ghost | Intangibility; Phasing; Density control; Smoke; Nonexistence
+astral | Spirit form | Leaves the body behind. | soul | Astral form; Spirit control; Dreamwalking; Dream control; Reads dreams
+invisible | Invisibility | Cannot be seen. | invisible | Invisibility; Camouflage
+clones | Copies | Makes more of itself. | two-shadows | Duplication; Cloning; Spawning demons; Infestation
+strength | Strength | Hits and lifts far past human limits. | biceps | Strength; Super strength; Vast strength; Huge strength; Raw strength; Enhanced strength; Cyborg strength; Vampire strength; Amulet strength; Night strength; Strength boost; Solar strength; Exospex powers; Dense muscle; Peak body; Unstoppable force; Charging; Rage; Seismic punches; Gamma source; Athletics
+tough | Toughness | Very hard to hurt. | abdominal-armor | Toughness; Durability; Invulnerability; Endurance; Godly toughness; Immovable; Tough skin; Thick skin; Unbreakable skin; Tough scales; Pain tolerance; Steel skin; Metal skin; Diamond form; Diamond skin; Rock skin; Rock hide; Rock body; Steel skull; Laced bones; Stone power; Padded suit; Ionic body; Armor shell; Tough hide
+heal | Healing | Wounds close on their own. | regeneration | Healing; Regeneration; Fast healing; Healing factor; Regrowth; Self repair; Reforming
+care | Healing others | Fixes other people. | healing | Healing touch; Healing blood; Healing light; Medicine; Surgery; Symbiote cure; Psychiatry
+immortal | Immortality | Outlives everyone. | infinity | Immortality; Eternal life; Long life; Longevity; Slow aging; Eternal body; Undead; Revival; Rebirth; Reincarnation; Resurrection
+speed | Super speed | Moves too fast to follow. | sprint | Super speed; Speed; Light speed; Fast reflexes
+agile | Agility | Flips, dodges and leaps. | acrobatic | Agility; Acrobatics; Gymnastics; Leaping; Giant leaps; Climbing
+flight | Flight | Flies. | feathered-wing | Flight; Winged flight; Flight wings; Blast flight; Gliding; Glider; Winged horse; Anti-gravity; Flight armor
+wall | Wall crawling | Sticks to any wall. | hanging-spider | Wall crawling; Wall climbing
+webs | Webs | Swings on webs and ties people up. | spider-web | Webs; Organic webs; Impact webbing; Adhesives; Glue guns; Ribbons
+danger | Spider-sense | Feels danger before it lands. | radar-sweep | Spider-sense
+senses | Sharp senses | Sees, hears and smells everything. | wolf-head | Keen senses; Senses; Heightened senses; Enhanced senses; Sharp senses; Radar sense; Keen sight; Insect senses; Sharp instincts
+claws | Claws | Cuts through almost anything. | wolverine-claws | Claws; Talons; Metal talons; Blade hands; Blade limbs; Bone blades; Fangs; Jaws; Bite; Stinger; Stingers; Stings
+blades | Blades | Deadly with a sword or knife. | crossed-swords | Swordplay; Swordsmanship; Swords; Blades; Katana; Knife fighting; Knife throwing; Throwing knives; Dagger; Sai blades; Ebony Blade; Twilight sword; Energy blade; Light daggers; Scythe; Charged blades; Blade wings; Endless blades; Living sword; Pounders
+fight | Hand to hand | Trained to win a fist fight. | high-kick | Combat; Martial arts; Brawling; Boxing; Street fighting; Wrestling; Savate; Kung fu; Combat skill; Combat training; Assassin training; Military training; Battle mastery; Ninja skills; Discipline; Bodyguard; Quack Fu; Police training
+chi | Chi | Turns inner energy into a punch. | fire-punch | Chi; Chi fist; Chi focus; Chi strikes
+guns | Sharpshooting | Does not miss. | crosshair | Marksmanship; Marksman; Guns; Perfect aim; Aim; Gunnery; Pistol; Blasters; Heavy weapons; Mounted guns; Ray gun; Element gun; Stun gun; Thrown weapons; Mercenary work
+archery | Archery | Hits anything with an arrow. | bow-arrow | Archery; Trick arrows; Whistle arrow; Javelins
+shield | Shield | Throws it, blocks with it, catches it. | american-shield | Shield; Throwing disc
+weapon | Signature weapon | Carries a weapon to fear. | thor-hammer | Weapons; All weapons; Staff fighting; Staves; Staff; Spear combat; Star spear; Glaive fighting; Axe fighting; Mace combat; Magic axe; Cosmic axe; Magic crowbar; Ball chain; Chains; Energy whips; Trident; Enchanted mace; Universal Weapon; Energy hammer; Billy club; Crescent darts; Trick boomerangs; Cosmic rod; Shape weapon; Ten rings; Quantum bands; Energy weapons; Future weapons; Pumpkin bombs; Satan Claw; Weapon forging; Rope dart; Giant wheel
+armor | Powered armor | Wears a suit that does the heavy lifting. | robot-helmet | Armor; Armour; Flying armor; Vibranium suit; Exoskeleton; Mech suit; Enchanted armor; Cold suit; Pot helmet
+machine | Machine body | Built, not born. | cyborg-face | Android body; Adamantium body; Vibranium body; Robot body; Machine body; Cyborg body; Cybernetics; Metal arm; Bionic arm
+tech | Gadgets | Builds the right tool for the job. | gears | Gadgets; Engineering; Inventor; Invention; Inventions; Inventing; Tech genius; Alien technology; Robotics; Robot factory; Traps; Trap design; Drone partner; Sculpting; City building; Hover chair
+hack | Machine control | Gets inside any computer. | circuitry | Hacking; Computers; Computer mind; Machine mind; Machine control; Machine merging; Technology control; Supercomputer; Codebreaking; Radio skills; Mind transfer
+genius | Genius | Out-thinks the room. | brain | Genius; Super genius; Science; Science student; Intellect; Vast intellect; Sharp mind; Chemistry; Genetics; Languages; Any language; Analysis; Finding weakness; Gene crafting; Knowledge
+strategy | Strategy | Three moves ahead. | chess-knight | Strategy; Tactics; Military tactics; Planning; Scheming; Cunning; Game mastery; Ambush; Deception; Lying
+lead | Leadership | People follow. | rally-the-troops | Leadership; Command; Courage under fire; Royalty; Diplomacy
+army | Army | Never fights alone. | dark-squad | Armies; Monster army; Robot army; Symbiote army; Squirrel army; Trained apes; Living ships; World killers
+spy | Spycraft | Gets in and out unseen. | spy | Spycraft; Espionage; Stealth; Disguise; Impersonation; Discretion; Theft; Safecracking
+track | Tracking | Finds whoever is hiding. | magnifying-glass | Tracking; Detective work; Investigation; Hunting; Survival; Mutant tracking
+pilot | Piloting | Drives or flies anything. | steering-wheel | Piloting; Driving; Haunted car
+money | Money and influence | Rich enough to get anything. | money-stack | Money; Business; Management; Vast collection
+heart | Heart | Shows up when it counts. | heart-shield | Loyalty; Kindness; Courage; Grit; Wisdom; Nerve; Quick wit; Befriending foes; Household skill; Fearlessness; Sarcasm
+show | Showmanship | Works a crowd. | drama-masks | Acting; Singing; Dance; Loud voice; Speech; Media power
+luck | Luck | Things just go their way. | clover | Luck; Dumb luck
+badluck | Bad luck | Things go wrong around them. | broken-skull | Bad luck
+blast | Energy blasts | Fires raw power. | laser-precision | Energy blasts; Blasts; Repulsors; Plasma blasts; Laser blasts; Energy beams; Solar beam; Energy bolts; Force blasts; Light blasts; Light bursts; Kinetic charge; Widow's bite; Fireworks; Disintegrator beam; Future blasts; Antimatter energy; Explosive blasts; Venom blast
+eyes | Eye beams | Looks that kill. | bolt-eye | Eye beams; Optic blasts; Eye blasts; Laser eyes; Atomic vision; Heat vision; Stone gaze; Penance stare
+energy | Energy control | Runs on pure energy and bends it. | unstable-orb | Energy; Energy control; Energy form; Energy absorption; Power suppression; Light powers; Star energy; Nova Force; Microwaves; Quantum energy; Magic energy
+absorb | Absorbing power | Takes what you throw and keeps it. | extraction-orb | Power absorption; Kinetic absorption; Force absorption; Matter absorption; Kinetic field; Fear absorption; Sin absorption; Energy drain; Energy draining; Matter eating
+copy | Copying | Sees it once, then does it too. | shadow-follower | Power copying; Power mimicry; Mimicry; Activation
+cosmic | Cosmic power | Draws on the universe itself. | galaxy | Cosmic energy; Cosmic power; Power Cosmic; Cosmic fire; Life force; Grants power
+fire | Fire | Burns things and does not burn. | flame | Fire; Fire control; Fire breath; Fire hands; Fire starting; Flame; Flames; Flame gauntlets; Flammable body; Plasma fire; Heat; Heat control; Heat blasts; Burning touch; Lava control; Solar fire
+hellfire | Hellfire | Fire that burns the soul. | burning-skull | Hellfire; Soulfire; Fear burn
+ice | Ice | Freezes everything. | snowflake-2 | Ice; Ice control; Ice form; Ice blasts; Cold blasts
+lightning | Lightning | Throws lightning. | heavy-lightning | Lightning; Lightning blasts; Electricity; Electric form; Electric sting
+storm | Weather | Calls up storms. | tornado | Storms; Weather control; Weather; Elements
+water | Water | At home in the deep. | big-wave | Water breathing; Underwater breathing; Swimming; Sea command; Water body; Water blasts
+earth | Earth and sand | Moves rock, sand and soil. | rock-golem | Earth control; Sand form; Sand body; Terraforming; Amber prison
+quake | Shockwaves | Shakes the ground apart. | earth-crack | Seismic waves; Earthquakes; Quake blasts; Quake stomp; Vibration blasts
+plants | Plants | Makes things grow and obey. | vine-leaf | Plant control; Plant growth; Plant link
+magnet | Magnetism | Bends any metal. | magnet-blast | Magnetism
+gravity | Gravity | Makes things heavy or weightless. | orbital | Gravity; Gravity control
+light | Light | Shapes light into solid things. | sunbeams | Light constructs; Constructs; Hard light; Light energy; Light form
+dark | Darkness | Fights with living shadow. | shadow-grasp | Darkness; Living darkness; Living shadow; Darkforce; Void power
+sonic | Sonic power | Turns sound into a weapon. | sonic-shout | Sonic scream; Sonic screams; Sonic blasts; Sonic voice; Sonic guitar; Sound conversion; Sound body
+field | Force fields | Walls you cannot see or break. | energy-shield | Force fields; Force field
+matter | Matter control | Turns one thing into another. | atom | Matter control; Matter change; Evolution control; Chemical control; Entropy; Decay
+drain | Life draining | Takes your life to feed its own. | chewed-heart | Life draining; Blood drinking; God eating
+corrupt | Corrupting touch | One touch changes you. | grasping-claws | Corrupting touch
+death | Death | Ends lives with a touch. | death-skull | Death touch; Death powers; Death energy; Ends life; Death dust; Raises dead; Necromancy
+feeling | Emotion control | Decides how you feel. | heart-beats | Empathy; Pleasure control; Fear control; Fear feeding; Despair; Cruelty; Brutality; Sleep touch
+possess | Possession | Takes over a body. | tentacles-skull | Possession; Mind swap
+souls | Souls | Deals in souls. | bottled-shadow | Soul deals; Soul eating; Soul stealing; Soul judging; Soul magic
+poison | Poison | Deadly mixes. | poison-bottle | Poisons; Potions; Venom; Slime
+animals | Animals | Creatures answer the call. | paw-print | Ant control; Animal bond; Animal speech; Animal skills; Bird link; Beast bond; Dinosaur link; Bee swarm; Reptile control
+limbs | Extra limbs | More arms than you can block. | spiked-tentacle | Metal tentacles; Tentacles; Living hair; Tail; Long tongue; Weapon limbs
+create | Creation | Makes life and worlds. | sunrise | Creation; World creation; Creates life; Creates gods; Creates champions
+destroy | World ending | Whole worlds do not survive it. | exploding-planet | Destruction; World eating; Universe killing; Multiverse killing; Reality destruction; Planet cleansing; Cosmic chaos
+judge | Cosmic law | Judges worlds and gods. | scales | Cosmic law; Cosmic judgment; Planet judgment; Balance
+crime | Crime boss | Runs the streets. | robber-mask | Crime boss; Crime empire; Intimidation; Theft ring
+law | Law | Wins it in court. | gavel | Law; Lawyer
+adapt | Adapting | Changes to survive anything. | dna2 | Adaptation; Many powers
+symbiote | Symbiote | Bonded to a living alien suit. | goo-skull | Symbiote armor; Bonding; Symbiote control; Living weapons

@@ -1,0 +1,5 @@
+---
+// What someone can do: icon, name, one plain line. Each tile opens everyone with the same power.
+import { K } from '../lib/db.mjs'; const { o, film = false } = Astro.props;
+---
+{o.kinds.length > 0 && <ul class="powers">{o.kinds.map(([k, name]) => <li><a href={`${film ? '/power/movies' : '/'}?power=${k}`}><svg aria-hidden="true"><use href={`/powers.svg#pw-${k}`} /></svg><div><h3>{name}</h3><p>{K.get(k).line}</p></div></a></li>)}</ul>}

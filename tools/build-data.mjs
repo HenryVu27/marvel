@@ -18,6 +18,14 @@ for (const g of groups) g.members = characters.filter((c) => c.groups.includes(g
 for (const p of [...places, ...universes]) p.people = characters.filter((c) => c.home === p.id).sort((a, b) => b.fame - a.fame || b.base - a.base).map((c) => c.id);
 for (const c of characters) c.screen = screen.filter((s) => s.comic === c.id).map((s) => s.id);
 
+// ---- powers: every power name belongs to one kind, which has an icon and a plain line (data/powers.txt)
+const rows = (f) => fs.readFileSync(path.join(root, 'data', f), 'utf8').split('\n').filter((l) => l.trim() && l[0] !== '#');
+const powers = rows('powers.txt').map((l) => l.split('|').map((x) => x.trim())).map(([id, name, line, icon, all]) => ({ id, name, line, icon, all: all.split(';').map((x) => x.trim()) })); const kindOf = new Map(powers.flatMap((k) => k.all.map((p) => [p, k.id])));
+const film = new Map(rows('screen-powers.txt').map((l) => { const i = l.indexOf(':'); return ['mcu-' + l.slice(0, i).trim(), l.slice(i + 1).split(',').map((x) => x.trim())]; })); for (const id of film.keys()) if (!S.has(id)) throw new Error('screen-powers.txt: no such character ' + id);
+const sort = (list) => { const m = new Map(); for (const p of list) { const k = kindOf.get(p); if (!k) throw new Error(`data/powers.txt: "${p}" has no kind`); m.set(k, m.has(k) ? `${m.get(k)}, ${p[0].toLowerCase()}${p.slice(1)}` : p); } return [...m]; };
+for (const c of characters) c.kinds = sort(c.powers); for (const s of screen) s.kinds = sort(film.get(s.id) || C.get(s.comic)?.powers || []);
+{ const set = read(path.join(root, 'node_modules/@iconify-json/game-icons/icons.json')).icons; fs.writeFileSync(path.join(root, 'public/powers.svg'), `<svg xmlns="http://www.w3.org/2000/svg">${powers.map((k) => { if (!set[k.icon]) throw new Error('no icon ' + k.icon); return `<symbol id="pw-${k.id}" viewBox="0 0 512 512">${set[k.icon].body}</symbol>`; }).join('')}</svg>`); }
+
 // ---- layout
 const kids = new Map(); const add = (p, n) => kids.set(p, [...(kids.get(p) || []), n]);
 for (const p of places) add(p.parent === 'root' || (!PL.has(p.parent) && !U.has(p.parent)) ? 'root' : p.parent, p.id);
@@ -64,14 +72,14 @@ function everything(tall) {
   return { put, box: [(x1 - x0) / M / 2, (y1 - y0) / M / 2] }; }
 const wide = everything(false), tall = everything(true); for (const o of wide.put) emit(o.k, 0, o.x, o.y, o.r);
 
-const db = { characters, places, universes, groups, relics, events, titles, screen };
+const db = { characters, places, universes, groups, relics, events, titles, screen, powers: powers.map(({ all, icon, ...k }) => k) };
 const sid = (o) => ({ id: o.id, n: o.name });
 const seen = new Set(nodes.map((n) => n[0]));
 const slim = { nodes, box: wide.box, tall: Object.fromEntries(tall.put.map((o) => [o.k, [+o.x.toFixed(2), +o.y.toFixed(2), +o.r.toFixed(2)]])), tallBox: tall.box, face: Object.fromEntries(universes.filter((u) => !u.spoiler).map((u) => [u.id, u.face])),
-  c: Object.fromEntries(characters.map((c) => [c.id, [c.name, c.base, c.peak, c.side[0] === 'a' ? 'x' : c.side[0], c.line, c.why, c.real || '', c.peakForm || '', c.whyPeak || '', c.look.suit, c.origin, c.world]])),
-  s: Object.fromEntries(screen.filter((s) => !s.spoiler).map((s) => [s.id, [s.name, s.base, s.spoilerPeak ? s.base : s.peak, s.fateSpoiler ? '' : s.fate, s.why, s.spoilerPeak ? '' : s.peakForm || '', s.spoilerPeak ? '' : s.whyPeak || '', s.comic || '', s.actor, s.world]])),
+  c: Object.fromEntries(characters.map((c) => [c.id, [c.name, c.base, c.peak, c.side[0] === 'a' ? 'x' : c.side[0], c.line, c.why, c.real || '', c.peakForm || '', c.whyPeak || '', c.look.suit, c.origin, c.world, c.kinds]])),
+  s: Object.fromEntries(screen.filter((s) => !s.spoiler).map((s) => [s.id, [s.name, s.base, s.spoilerPeak ? s.base : s.peak, s.fateSpoiler ? '' : s.fate, s.why, s.spoilerPeak ? '' : s.peakForm || '', s.spoilerPeak ? '' : s.whyPeak || '', s.comic || '', s.actor, s.world, s.kinds]])),
   p: Object.fromEntries([...places, ...universes].filter((p) => !p.spoiler).map((p) => [p.id, [p.name, p.kind || 'universe', p.color, p.accent, p.motif || '', p.line, p.number || '']])),
-  g: groups.map((g) => [g.id, g.name]), t: titles.map((t) => [t.id, t.title]) };
+  g: groups.map((g) => [g.id, g.name]), t: titles.map((t) => [t.id, t.title]), k: Object.fromEntries(powers.map((k) => [k.id, k.name])) };
 fs.mkdirSync(path.join(root, 'src/data'), { recursive: true }); fs.writeFileSync(path.join(root, 'src/data/db.json'), JSON.stringify(db));
 fs.writeFileSync(path.join(root, 'public/atlas.json'), JSON.stringify(slim));
 console.log(Object.entries(db).map(([k, v]) => `${k} ${v.length}`).join(', '), '| map nodes', nodes.length, '| atlas.json', (JSON.stringify(slim).length / 1024).toFixed(0) + ' KB');

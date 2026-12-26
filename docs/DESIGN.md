@@ -19,8 +19,8 @@ Five things, linked to each other. Every page is made of these and nothing else.
 5. Screen: every film and series, with the world it happens in.
 
 ## Pages
-- `/` the map. One zoomable drawing, from everything that exists down to a street in New York.
-- `/power` the ladder. Every character by score, filter by group, side and origin. Comics or MCU.
+- `/` the ladder (front page, Henry 2026-12-26). Every character by score, filter by side, group, origin and power. Comics here, films at `/power/movies`.
+- `/map` the map. One zoomable drawing, from everything that exists down to a street in New York.
 - `/versus` pick two, see who wins and by how much. The share image is the marketing.
 - `/mcu` its own page: films and series on a timeline, MCU scores kept separate from the comics.
 - `/doomsday` who is in it and how strong. Spoilers hidden until asked for.

@@ -10,6 +10,10 @@ Design style: four-colour-comic (own style, spec in docs/DESIGN.md). Do not mix 
 - `npm run og` share images, with the real pictures
 - `npm run dev` on port 4410; `npm run build` does everything
 
+## Pages
+- `/` is the power ranking (Henry, 2026-12-26: it must be the first page). The map is `/map`. `/power` redirects to `/`.
+- Every character shows power icons: `data/powers.txt` (kinds, icons, lines), `data/screen-powers.txt` (film versions). See docs/DATA.md.
+
 ## Rules
 - Correct data in `data/overrides.json`, not in `data/parts`. Every `why` must be a deed that really happened. docs/DATA.md has limits.
 - Doomsday spoilers stay behind a click: `spoiler`, `spoilerPeak`, `fateSpoiler` on people and worlds, `hidden` on titles. Share images, titles, descriptions and the sitemap never carry one.
