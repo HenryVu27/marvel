@@ -13,6 +13,7 @@ Design style: four-colour-comic (own style, spec in docs/DESIGN.md). Do not mix 
 ## Pages
 - `/` is the power ranking (Henry, 2026-12-26: it must be the first page). The map is `/map`. `/power` redirects to `/`.
 - Every character shows power icons: `data/powers.txt` (kinds, icons, lines), `data/screen-powers.txt` (film versions). See docs/DATA.md.
+- `/doomsday` has a who-is-this line and a film under each face (`WHO` in `src/pages/doomsday.astro`). The build stops if someone shown there has no line. No Doomsday plot in these lines.
 
 ## Search
 - Live at kapowatlas.com since 2026-12-26. Search setup and commands: docs/SEARCH.md. Run `npm run check` before any deploy; deploy with `npm run deploy`.

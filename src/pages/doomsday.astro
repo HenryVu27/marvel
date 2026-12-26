@@ -5,11 +5,45 @@ const SIDES = [['earth-199999', 'The Avengers and friends'], ['earth-828', 'The 
 const dead = [['Thor', 'Doom kills him after the mask comes off and Thor sees Tony Stark\'s face.'], ['Loki', 'Doom kills him off screen and takes the World Heart.'], ['Ant-Man', 'Scott Lang dies destroying one of the cannons.'], ['Beast', 'Killed by Doom.'], ['Nightcrawler', 'Wounded in the Sentinel attack.'], ['Tobey Maguire\'s Spider-Man', 'Dies with his world.']];
 const open = ['Cyclops', 'Mystique', 'Professor X', 'Gambit', 'Magneto', 'Shang-Chi', 'Namor', 'Sentry', 'Yelena Belova', 'Mobius'];
 const strong = ['Doom is the strongest person in the film. He beats Thor, Loki and Steve Rogers and rebuilds reality.', 'Thor with his father\'s power nearly wins. He loses because he hesitates.', 'Sue Storm comes close too. She cuts off Doom\'s air until his witches stop her.', 'Sentry, Shang-Chi, Namor and Magneto hold two worlds apart for a while.', 'Steve Rogers can no longer lift Thor\'s hammer.'];
+// Who each person is and the film to know them from. No Doomsday plot here: this part of the page is open to everyone.
+const WHO = {
+  'mcu-doctor-doom': ['Masked king of Latveria, both a scientist and a sorcerer. He is the villain here.', 'the-fantastic-four-first-steps'],
+  'mcu-thor': ['God of thunder from Asgard, with a lightning axe', 'thor'],
+  'mcu-captain-america': ['Steve Rogers, a 1940s soldier made superhuman by a serum', 'captain-america-the-first-avenger'],
+  'mcu-falcon': ['The new Captain America, with wings and the shield', 'captain-america-the-winter-soldier'],
+  'mcu-mister-fantastic': ['Genius who leads the Fantastic Four. His body stretches', 'the-fantastic-four-first-steps'],
+  'mcu-invisible-woman': ['Sue Storm, Reed\'s wife. Turns invisible and makes force fields', 'the-fantastic-four-first-steps'],
+  'mcu-human-torch': ['Johnny Storm, Sue\'s brother. Sets himself on fire and flies', 'the-fantastic-four-first-steps'],
+  'mcu-thing': ['Ben Grimm, Reed\'s best friend, turned to rock by space radiation', 'the-fantastic-four-first-steps'],
+  'mcu-ant-man': ['Scott Lang, an ex-thief whose suit makes him tiny or huge', 'ant-man'],
+  'mcu-yelena-belova': ['Black Widow\'s little sister, raised as an assassin', 'black-widow'],
+  'mcu-shang-chi': ['Kung fu master who fights with ten magic rings', 'shang-chi-and-the-legend-of-the-ten-rings'],
+  'mcu-sentry': ['Bob, a test subject with godlike power and a dark side', 'thunderbolts'],
+  'mcu-loki': ['Thor\'s brother, the god of mischief, who now holds time together', 'loki'],
+  'mcu-mobius': ['Time police agent and Loki\'s friend. No powers', 'loki'],
+  'mcu-shuri': ['Wakanda\'s top scientist, who took over as Black Panther', 'black-panther-wakanda-forever'],
+  'mcu-man-ape': ['Chief of Wakanda\'s mountain tribe', 'black-panther'],
+  'mcu-namor': ['King of an undersea nation. Flies with wings on his ankles', 'black-panther-wakanda-forever'],
+  'mcu-winter-soldier': ['Bucky, Steve\'s best friend, once a brainwashed assassin', 'captain-america-the-winter-soldier'],
+  'mcu-u-s-agent': ['John Walker, who was briefly the next Captain America', 'the-falcon-and-the-winter-soldier'],
+  'mcu-ghost': ['Ava Starr, who walks through walls after a lab accident', 'ant-man-and-the-wasp'],
+  'mcu-joaquin-torres': ['Air Force officer who took over Sam\'s old wings', 'captain-america-brave-new-world'],
+  'mcu-professor-x-fox': ['Runs the X-Men\'s school. Reads and controls minds', 'x-men'],
+  'mcu-magneto-fox': ['Controls metal. Professor X\'s old friend and enemy', 'x-men'],
+  'mcu-cyclops-fox': ['Leads the X-Men. Fires red beams from his eyes', 'x-men'],
+  'mcu-gambit-fox': ['Cajun fighter who throws exploding playing cards', 'deadpool-and-wolverine'],
+  'mcu-beast-fox': ['X-Man with blue fur, both a scientist and a brawler', 'x-men-the-last-stand'],
+  'mcu-mystique-fox': ['Shapeshifter who can look like anyone. Often on Magneto\'s side', 'x-men'],
+  'mcu-nightcrawler-fox': ['X-Man with a tail who teleports in a puff of smoke', 'x2'],
+};
+for (const s of [doom, ...all]) if (!WHO[s.id] || !T.has(WHO[s.id][1])) throw new Error(`doomsday.astro: no who line or film for ${s.id}`);
+const from = (id) => { const m = T.get(WHO[id][1]); return `${m.title} (${m.release.slice(0, 4)})`; };
 ---
 <Base title="Avengers: Doomsday characters, ranked by power level" desc="Every hero and villain in Avengers: Doomsday with a power score, led by Doctor Doom. Spoilers stay hidden until you ask." image="/og/doomsday.jpg"><main><div class="hero"><div class="wrap"><h1>Avengers: Doomsday</h1><p class="go"><a class="btn" href="/versus/mcu-doctor-doom-vs-mcu-thor">Doom vs Thor</a><button class="btn" type="button" id="share">Share</button></p></div></div>
-<div class="band"><div class="wrap doom"><Face o={shown(doom)} size={220} lazy={false} /><p>{doom.why}</p></div></div>
-{[...SIDES.map(([w, n]) => [n, all.filter((s) => s.world === w && s.id !== 'mcu-doctor-doom')]), ['Also here', all.filter((s) => !known.includes(s.world))]].filter(([, l]) => l.length).map(([n, l]) => <div class="band"><div class="wrap"><h2>{n}</h2><div class="facesrow">{l.map((s) => <Face o={s} size={92} />)}</div></div></div>)}
+<div class="band"><div class="wrap doom"><Face o={shown(doom)} size={220} lazy={false} /><div><p>{WHO[doom.id][0]}</p><p class="from">From {from(doom.id)}</p></div></div></div>
+{[...SIDES.map(([w, n]) => [n, all.filter((s) => s.world === w && s.id !== 'mcu-doctor-doom')]), ['Also here', all.filter((s) => !known.includes(s.world))]].filter(([, l]) => l.length).map(([n, l]) => <div class="band"><div class="wrap"><h2>{n}</h2><div class="facesrow whos">{l.map((s) => <Face o={s} size={112}><span>{WHO[s.id][0]}</span><span class="from">From {from(s.id)}</span></Face>)}</div></div></div>)}
 <div class="band"><div class="wrap spoil" data-nosnippet><h2>Spoilers</h2><details><summary>Who else shows up</summary><div class="facesrow">{extra.map((s) => <Face o={s} size={84} />)}</div></details><details><summary>How it ends</summary><p>Doom wins. He merges the last two worlds into a planet called Battleworld, gives everyone new memories and rules it as a god. The Fantastic Four serve him and Steve Rogers fights in his arena. Then a Tony Stark from another Earth crash-lands there.</p></details><details><summary>Who dies</summary><ul>{dead.map(([n, x]) => <li><b>{n}</b> {x}</li>)}</ul></details><details><summary>Whose fate is unclear</summary><p>Reports disagree about {open.slice(0, -1).join(', ')} and {open.at(-1)}.</p></details><details><summary>What it says about who is stronger</summary><ul>{strong.map((x) => <li>{x}</li>)}</ul></details>{doom.whyPeak && <details><summary>Doom's highest score</summary><p><b>{doom.peak}</b> as {doom.peakForm}. {doom.whyPeak}</p></details>}<p class="src">Pieced together from published reviews and recaps on 25 December 2026: <a href="https://en.wikipedia.org/wiki/Avengers:_Doomsday">Wikipedia</a>, <a href="https://www.inverse.com/entertainment/avengers-doomsday-ending-explained-secret-wars">Inverse</a>, <a href="https://www.looper.com/2349370/avengers-doomsday-deaths-explained/">Looper</a>, <a href="https://kotaku.com/heres-the-status-of-50-mcu-characters-after-avengers-doomsday-2001012381">Kotaku</a>.</p></div></div></main></Base>
-<style is:global>.doom { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; font-size: 1.2rem; } .doom p { flex: 1 1 260px; } .spoil { display: grid; gap: 0; } .spoil details { border: var(--line); margin-top: -3px; background: var(--paper); } .spoil summary { cursor: pointer; padding: 14px 18px; font: 400 1.25rem/1.2 var(--display); letter-spacing: .01em; min-height: 50px; } .spoil summary:active { background: var(--yellow); } .spoil details > :not(summary) { padding: 0 18px 18px; } .spoil li { padding: 4px 0; max-width: 70ch; } .spoil .src { padding-top: 18px; font-size: .92rem; color: var(--soft); } @media (hover: hover) and (pointer: fine) { .spoil summary:hover { background: var(--yellow); } }</style>
+<style is:global>.doom { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; font-size: 1.2rem; } .doom > div { flex: 1 1 260px; display: grid; gap: 6px; } .from { color: var(--soft); } .doom .from { font-size: 1rem; }
+.whos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 50% - 9px), 1fr)); gap: 28px 18px; } .whos .face { width: auto; text-align: left; font-size: .95rem; line-height: 1.3; text-wrap: pretty; } .whos .nm { font-size: 1.05rem; line-height: 1.15; margin-top: 3px; } .spoil { display: grid; gap: 0; } .spoil details { border: var(--line); margin-top: -3px; background: var(--paper); } .spoil summary { cursor: pointer; padding: 14px 18px; font: 400 1.25rem/1.2 var(--display); letter-spacing: .01em; min-height: 50px; } .spoil summary:active { background: var(--yellow); } .spoil details > :not(summary) { padding: 0 18px 18px; } .spoil li { padding: 4px 0; max-width: 70ch; } .spoil .src { padding-top: 18px; font-size: .92rem; color: var(--soft); } @media (hover: hover) and (pointer: fine) { .spoil summary:hover { background: var(--yellow); } }</style>
 
 <script>import '../scripts/share.js';</script>

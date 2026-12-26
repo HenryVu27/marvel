@@ -1,4 +1,4 @@
 ---
 import { tint, href, V } from '../lib/db.mjs'; const { o, size = 84, name = true, score = true, link = true, lazy = true, showScore } = Astro.props; const n = showScore ?? o.base; const Tag = link ? 'a' : 'span';
 ---
-<Tag class="face" href={link ? href(o) : undefined} style={`--t:${tint(n)};--s:${size}px`} title={name ? undefined : `${o.name}, ${n}`}><span class="pic"><img src={`/p/${o.id}.webp?v=${V}`} alt={name || !link ? '' : o.name} width={size} height={size} loading={lazy ? 'lazy' : 'eager'} decoding="async" />{score && <b>{n}</b>}</span>{name && <span class="nm">{o.name}</span>}</Tag>
+<Tag class="face" href={link ? href(o) : undefined} style={`--t:${tint(n)};--s:${size}px`} title={name ? undefined : `${o.name}, ${n}`}><span class="pic"><img src={`/p/${o.id}.webp?v=${V}`} alt={name || !link ? '' : o.name} width={size} height={size} loading={lazy ? 'lazy' : 'eager'} decoding="async" />{score && <b>{n}</b>}</span>{name && <span class="nm">{o.name}</span>}<slot /></Tag>
