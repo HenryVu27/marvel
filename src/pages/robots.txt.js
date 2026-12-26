@@ -1,1 +1,4 @@
-import { SITE } from '../site.mjs'; export const GET = () => new Response(`User-agent: *\nAllow: /\nSitemap: ${SITE.url}/sitemap.xml\n`);
+import { SITE } from '../site.mjs';
+// Search engines and AI assistants may read and cite every page. Named one by one so a later blanket rule cannot shut them out.
+const BOTS = ['Googlebot', 'Bingbot', 'Applebot', 'DuckDuckBot', 'OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'Claude-SearchBot', 'Claude-User', 'ClaudeBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Meta-ExternalAgent', 'MistralAI-User'];
+export const GET = () => new Response(`# ${SITE.name}: search engines and AI assistants are welcome to read and cite every page.\n# Content signals: https://contentsignals.org\n\nUser-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\n${BOTS.map((b) => `User-agent: ${b}`).join('\n')}\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\nSitemap: ${SITE.url}/sitemap.xml\n`);

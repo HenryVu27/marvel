@@ -1,2 +1,3 @@
 // Name and address in one place.
-export const SITE = { name: 'Kapow Atlas', url: 'https://kapowatlas.com', desc: 'Marvel characters ranked by power, from the comics and the movies, with a map of the multiverse.' };
+// google and bing hold the ownership codes from Search Console and Bing Webmaster Tools. Removing one loses access there.
+export const SITE = { google: 'dSKx8mjqBFCtOUobZDvc4b_ADRt1L5hxIx91Ptmc2Mk', bing: '', name: 'Kapow Atlas', url: 'https://kapowatlas.com', desc: 'Marvel characters ranked by power, from the comics and the movies, with a map of the multiverse.' };

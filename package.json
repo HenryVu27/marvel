@@ -10,8 +10,9 @@
     "art": "node tools/build-art.mjs",
     "og": "node tools/build-og.mjs",
     "dev": "astro dev --port 4410",
-    "build": "node tools/build-data.mjs && node tools/build-art.mjs && node tools/build-og.mjs && astro build",
-    "deploy": "npm run build && wrangler deploy"
+    "build": "node tools/build-data.mjs && node tools/build-art.mjs && node tools/build-og.mjs && astro build && node tools/finish.mjs",
+    "deploy": "npm run build && npm run check && node tools/indexnow.mjs before && wrangler deploy && node tools/indexnow.mjs after",
+    "check": "node tools/check-links.mjs && node tools/check-seo.mjs"
   },
   "dependencies": {
     "@fontsource-variable/anybody": "^6.0.0",

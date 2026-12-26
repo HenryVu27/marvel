@@ -1,0 +1,5 @@
+---
+import Base from '../../layouts/Base.astro'; import { db, cast } from '../../lib/db.mjs';
+const count = (id) => [...db.characters, ...cast].filter((c) => c.kinds.some((k) => k[0] === id)).length; const l = db.powers.map((p) => [p, count(p.id)]).sort((a, b) => b[1] - a[1]);
+---
+<Base title="Every Marvel power, and who has it" crumb="Powers" desc={`${l.length} Marvel powers and skills, from telepathy to reality warping. Pick one to see everyone who has it, strongest first.`} image="/og/power.jpg"><main><div class="hero"><div class="wrap"><h1>Every power</h1></div></div><h2 class="sr">All powers</h2><div class="band"><div class="wrap"><ul class="powers">{l.map(([p, n]) => <li><a href={`/powers/${p.id}`}><svg aria-hidden="true"><use href={`/powers.svg#pw-${p.id}`} /></svg><div><h3>{p.name}, {n}</h3><p>{p.line}</p></div></a></li>)}</ul></div></div></main></Base>

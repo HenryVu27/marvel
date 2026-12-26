@@ -1,6 +1,22 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 /p/*
   Cache-Control: public, max-age=604800
 /tokens.webp
   Cache-Control: public, max-age=604800
+/favicon.ico
+  Cache-Control: public, max-age=604800
+/atlas.json
+  X-Robots-Tag: noindex
+/c/:id.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://kapowatlas.com/c/:id>; rel="canonical"
+/mcu/:id.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+  Link: <https://kapowatlas.com/mcu/:id>; rel="canonical"

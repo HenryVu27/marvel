@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro'; import Face from '../../components/Face.astro'; import { db, cast, shown } from '../../lib/db.mjs'; import { list, fit, and } from '../../lib/seo.mjs';
+export const getStaticPaths = () => db.powers.map((o) => ({ params: { id: o.id }, props: { o } }));
+const { o } = Astro.props; const has = (c) => c.kinds.some((k) => k[0] === o.id); const order = (a, b) => b.base - a.base || (b.fame || 0) - (a.fame || 0); const comics = db.characters.filter(has).sort(order), films = cast.filter(has).map(shown).sort(order); const top = comics[0] || films[0];
+const title = `Marvel characters with ${o.name.toLowerCase()}, ranked`;
+---
+<Base title={title} crumb={o.name} desc={fit([o.line, `${comics.length} in the comics${films.length ? ` and ${films.length} on screen` : ''}, strongest first.`, `Led by ${and((comics.length > 2 ? comics : [...comics, ...films]).slice(0, 3).map((c) => c.name))}.`])} image={`/og/${top.id}.jpg`} noindex={comics.length + films.length < 5} ld={[list(title, comics.slice(0, 50))]}><main><div class="hero"><div class="wrap mark"><svg aria-hidden="true"><use href={`/powers.svg#pw-${o.id}`} /></svg><div><h1 class="chip">{o.name}</h1><p class="chip">{o.line}</p></div></div></div>
+{[['In the comics', comics], ['On screen', films]].filter((x) => x[1].length).map(([n, l]) => <div class="band"><div class="wrap"><h2>{n}, {l.length}</h2><div class="facesrow">{l.map((c) => <Face o={c} size={104} />)}</div></div></div>)}
+<div class="band"><div class="wrap"><a class="btn" href="/powers">Every power</a></div></div></main></Base>
+<style>.mark { display: flex; gap: 22px; align-items: center; } .mark svg { flex: none; width: 104px; height: 104px; padding: 12px; background: var(--yellow, #ffd21f); color: var(--ink); border: var(--line); } @media (max-width: 820px) { .mark svg { width: 76px; height: 76px; padding: 9px; } }</style>
