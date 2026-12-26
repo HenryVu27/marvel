@@ -1,4 +1,4 @@
-# Kapow Atlas (working name)
+# Kapow Atlas
 
 An unofficial, comic-style map of the Marvel multiverse, with a power score from 1 to 100 for everyone in it.
 

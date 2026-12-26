@@ -1,4 +1,4 @@
-# Multiverse atlas (site name Kapow Atlas until Henry decides)
+# Kapow Atlas (name chosen by Henry, 2026-12-25; address kapowatlas.com)
 
 Marvel multiverse map with power scores. Astro static site, Cloudflare Workers assets. Public repo: github.com/HenryVu27/marvel.
 
