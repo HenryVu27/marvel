@@ -1,0 +1,59 @@
+sin-eater
+big-wheel
+stilt-man
+daredevil
+elektra
+punisher
+bullseye
+foggy-nelson
+karen-page
+stick
+typhoid-mary
+purple-man
+jessica-jones
+luke-cage
+iron-fist
+misty-knight
+colleen-wing
+shang-chi
+moon-knight
+khonshu
+werewolf-by-night
+white-tiger
+cloak
+dagger
+night-nurse  # Claire Temple / Linda Carter, use Linda Carter
+owl
+jigsaw
+microchip
+barracuda
+cottonmouth
+diamondback  # Willis Stryker
+shades
+mariah-dillard  # Black Mariah
+zheng-zu
+razor-fist
+steel-serpent
+squirrel-girl
+howard-the-duck
+moon-girl
+devil-dinosaur
+gwenpool
+forbush-man
+hit-monkey
+solo
+paladin
+ka-zar
+shanna
+zabu
+runaways-nico-minoru  # Nico Minoru
+karolina-dean
+molly-hayes
+chase-stein
+gertrude-yorkes
+old-lace
+victor-mancha
+bushman
+the-hood  # Parker Robbins
+venom-sleeper  # Sleeper
+dylan-brock

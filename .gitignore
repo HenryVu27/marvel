@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+marketing/
+data/raw/
+.design-check/
+.wrangler/
+tools/out/
+public/p/
+public/tokens.webp
+public/atlas.json
+public/og/
+src/data/
+docs/doomsday.md

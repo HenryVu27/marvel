@@ -1,0 +1,1984 @@
+[
+ {
+  "id": "outside-everything",
+  "name": "The House of Ideas",
+  "kind": "realm",
+  "parent": "root",
+  "line": "Home of the One Above All, the creator sitting over every reality.",
+  "power": 100,
+  "groups": [],
+  "color": "#fff3b0",
+  "accent": "#ff9f1c",
+  "motif": "library",
+  "wiki": "One-Above-All"
+ },
+ {
+  "id": "the-beyond",
+  "name": "The Beyond",
+  "kind": "realm",
+  "parent": "root",
+  "line": "Realm outside all universes where the reality-shaping Beyonders come from.",
+  "power": 99,
+  "groups": [
+   "beyonders-race"
+  ],
+  "color": "#f2f2f7",
+  "accent": "#ff2e88",
+  "motif": "void",
+  "wiki": "Beyonder"
+ },
+ {
+  "id": "superflow",
+  "name": "The Superflow",
+  "kind": "region",
+  "parent": "root",
+  "line": "The strange space between universes that travellers cross to get from one to another.",
+  "power": 90,
+  "groups": [],
+  "color": "#00c2d1",
+  "accent": "#7b2ff7",
+  "motif": "void"
+ },
+ {
+  "id": "the-white-hot-room",
+  "name": "The White Hot Room",
+  "kind": "realm",
+  "parent": "root",
+  "line": "The Phoenix Force's blazing white haven, outside normal time and space.",
+  "power": 92,
+  "groups": [],
+  "color": "#fff8e7",
+  "accent": "#ff4d00",
+  "motif": "fire",
+  "wiki": "Phoenix Force (comics)"
+ },
+ {
+  "id": "living-tribunal-court",
+  "name": "The Tribunal's Court",
+  "kind": "realm",
+  "parent": "root",
+  "line": "Where the three-faced judge of all universes weighs the fate of realities.",
+  "power": 97,
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "color": "#c9a227",
+  "accent": "#2d1457",
+  "motif": "throne",
+  "wiki": "Living Tribunal",
+  "unsure": [
+   "name"
+  ]
+ },
+ {
+  "id": "the-far-shore",
+  "name": "The Far Shore",
+  "kind": "region",
+  "parent": "root",
+  "line": "The very edge of creation, where leftovers of erased realities wash up.",
+  "power": 95,
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "color": "#3c1a78",
+  "accent": "#7df9ff",
+  "motif": "ocean"
+ },
+ {
+  "id": "below-place",
+  "name": "The Below-Place",
+  "kind": "realm",
+  "parent": "root",
+  "line": "Pit under all the hells, lair of the One Below All, the Hulk's darkest nightmare.",
+  "power": 98,
+  "groups": [],
+  "color": "#0b3d0b",
+  "accent": "#39ff14",
+  "motif": "void",
+  "wiki": "The Immortal Hulk"
+ },
+ {
+  "id": "limbo-otherplace",
+  "name": "Limbo",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Demon dimension ruled by the X-Men's sorceress Magik.",
+  "power": 72,
+  "groups": [],
+  "color": "#8b0045",
+  "accent": "#ffb000",
+  "motif": "ruins",
+  "wiki": "Limbo (Marvel Comics)"
+ },
+ {
+  "id": "limbo-temporal",
+  "name": "Kang's Limbo",
+  "kind": "realm",
+  "parent": "root",
+  "line": "Timeless zone holding Chronopolis, the city Kang built from many eras.",
+  "power": 80,
+  "groups": [
+   "council-of-kangs"
+  ],
+  "color": "#4a6fa5",
+  "accent": "#e0b0ff",
+  "motif": "fortress",
+  "wiki": "Limbo (Marvel Comics)"
+ },
+ {
+  "id": "nexus-of-all-realities",
+  "name": "Nexus of All Realities",
+  "kind": "site",
+  "parent": "manthing-swamp",
+  "line": "A doorway to every reality, hidden in a Florida swamp and guarded by Man-Thing.",
+  "power": 70,
+  "groups": [],
+  "color": "#00a878",
+  "accent": "#d4ff00",
+  "motif": "swamp",
+  "wiki": "Man-Thing"
+ },
+ {
+  "id": "otherworld",
+  "name": "Otherworld",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Magical land of Arthurian legend where the Captain Britain Corps keep watch.",
+  "power": 68,
+  "groups": [
+   "captain-britain-corps"
+  ],
+  "color": "#2e8b57",
+  "accent": "#e63946",
+  "motif": "forest",
+  "wiki": "Otherworld (comics)"
+ },
+ {
+  "id": "tva-hq",
+  "name": "Time Variance Authority",
+  "kind": "station",
+  "parent": "root",
+  "line": "Office outside time where clerks police the timelines.",
+  "power": 65,
+  "groups": [
+   "tva"
+  ],
+  "color": "#e07a1f",
+  "accent": "#5a3a22",
+  "motif": "machine",
+  "wiki": "Time Variance Authority"
+ },
+ {
+  "id": "the-void-end-of-time",
+  "name": "The Void",
+  "kind": "region",
+  "parent": "root",
+  "line": "Junkyard at the end of time where pruned heroes and villains get dumped.",
+  "power": 82,
+  "groups": [],
+  "color": "#8d7b9f",
+  "accent": "#d6c3a1",
+  "motif": "desert"
+ },
+ {
+  "id": "yggdrasil",
+  "name": "Yggdrasil",
+  "kind": "region",
+  "parent": "earth-616",
+  "line": "The World Tree whose branches hold the realms of Norse myth together.",
+  "power": 70,
+  "groups": [
+   "asgardians"
+  ],
+  "color": "#2b9348",
+  "accent": "#ffd60a",
+  "motif": "forest",
+  "wiki": "Yggdrasil"
+ },
+ {
+  "id": "ten-realms",
+  "name": "The Ten Realms",
+  "kind": "region",
+  "parent": "yggdrasil",
+  "line": "The family of Norse worlds that Asgard watches over, Earth among them.",
+  "power": 65,
+  "groups": [
+   "asgardians"
+  ],
+  "color": "#3a86ff",
+  "accent": "#ffd166",
+  "motif": "forest",
+  "wiki": "Asgard (comics)"
+ },
+ {
+  "id": "asgard",
+  "name": "Asgard",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Golden city of the Norse gods, ruled by Odin, Thor and their kin.",
+  "power": 60,
+  "groups": [
+   "asgardians"
+  ],
+  "color": "#ffc300",
+  "accent": "#1d4ed8",
+  "motif": "throne",
+  "wiki": "Asgard (comics)"
+ },
+ {
+  "id": "jotunheim",
+  "name": "Jotunheim",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Frozen homeland of the frost giants, Loki's birthplace.",
+  "power": 72,
+  "groups": [
+   "frost-giants"
+  ],
+  "color": "#90e0ef",
+  "accent": "#023e8a",
+  "motif": "ice",
+  "wiki": "Frost giant (Marvel Comics)"
+ },
+ {
+  "id": "svartalfheim",
+  "name": "Svartalfheim",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Shadowy realm of the dark elves and their war chief Malekith.",
+  "power": 70,
+  "groups": [
+   "dark-elves"
+  ],
+  "color": "#3c096c",
+  "accent": "#80ffdb",
+  "motif": "ruins",
+  "wiki": "Malekith the Accursed"
+ },
+ {
+  "id": "alfheim",
+  "name": "Alfheim",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Bright woodland realm of the light elves and their magic.",
+  "power": 45,
+  "groups": [
+   "light-elves"
+  ],
+  "color": "#b5e48c",
+  "accent": "#ff70a6",
+  "motif": "forest"
+ },
+ {
+  "id": "nidavellir",
+  "name": "Nidavellir",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Underground forges where dwarves craft weapons for the gods.",
+  "power": 55,
+  "groups": [
+   "dwarves"
+  ],
+  "color": "#9c4a1a",
+  "accent": "#ffb703",
+  "motif": "machine"
+ },
+ {
+  "id": "vanaheim",
+  "name": "Vanaheim",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Green, wild home of the Vanir, sister gods to the Asgardians.",
+  "power": 50,
+  "groups": [
+   "vanir"
+  ],
+  "color": "#40916c",
+  "accent": "#f4a261",
+  "motif": "jungle",
+  "wiki": "Vanir (comics)"
+ },
+ {
+  "id": "muspelheim",
+  "name": "Muspelheim",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "World of endless fire where the demon Surtur waits to burn Asgard.",
+  "power": 85,
+  "groups": [
+   "fire-giants"
+  ],
+  "color": "#e63900",
+  "accent": "#ffe600",
+  "motif": "fire",
+  "wiki": "Surtur"
+ },
+ {
+  "id": "niflheim",
+  "name": "Niflheim",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Primordial land of mist and ice on the border of the dead.",
+  "power": 70,
+  "groups": [],
+  "color": "#8ea8c3",
+  "accent": "#406e8e",
+  "motif": "gas"
+ },
+ {
+  "id": "hel",
+  "name": "Hel",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Cold underworld of the Norse dead, ruled by Hela.",
+  "power": 80,
+  "groups": [],
+  "color": "#1b4332",
+  "accent": "#95d5b2",
+  "motif": "ruins",
+  "wiki": "Hela (Marvel Comics)"
+ },
+ {
+  "id": "heven",
+  "name": "Heven",
+  "kind": "realm",
+  "parent": "ten-realms",
+  "line": "Hidden tenth realm of fierce angels who trade everything and give nothing free.",
+  "power": 68,
+  "groups": [],
+  "color": "#ffafcc",
+  "accent": "#c9184a",
+  "motif": "fortress",
+  "wiki": "Angela (character)"
+ },
+ {
+  "id": "bifrost",
+  "name": "Bifrost",
+  "kind": "site",
+  "parent": "ten-realms",
+  "line": "Rainbow bridge that carries Asgardians between worlds.",
+  "power": 30,
+  "groups": [
+   "asgardians"
+  ],
+  "color": "#ff006e",
+  "accent": "#00f5d4",
+  "motif": "bridge",
+  "wiki": "Bifröst"
+ },
+ {
+  "id": "valhalla",
+  "name": "Valhalla",
+  "kind": "realm",
+  "parent": "asgard",
+  "line": "Feasting hall where warriors who die bravely spend eternity.",
+  "power": 40,
+  "groups": [
+   "asgardians"
+  ],
+  "color": "#d4a017",
+  "accent": "#9d0208",
+  "motif": "throne",
+  "wiki": "Valkyrie (Marvel Comics)"
+ },
+ {
+  "id": "olympus",
+  "name": "Olympus",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Mountain home of the Greek gods, where Zeus rules and Hercules grew up.",
+  "power": 62,
+  "groups": [
+   "olympians"
+  ],
+  "color": "#f8f9fa",
+  "accent": "#0077b6",
+  "motif": "mountain",
+  "wiki": "Olympians (Marvel Comics)"
+ },
+ {
+  "id": "heliopolis",
+  "name": "Heliopolis",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Celestial city of the ancient Egyptian gods.",
+  "power": 60,
+  "groups": [],
+  "color": "#f4a900",
+  "accent": "#006d77",
+  "motif": "desert"
+ },
+ {
+  "id": "dark-dimension",
+  "name": "Dark Dimension",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Warped magical realm of Dormammu, Doctor Strange's fiery-headed enemy.",
+  "power": 90,
+  "groups": [],
+  "color": "#6a00f4",
+  "accent": "#ff5400",
+  "motif": "void",
+  "wiki": "Dormammu"
+ },
+ {
+  "id": "mirror-dimension",
+  "name": "Mirror Dimension",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Folded copy of reality where sorcerers can fight without wrecking the real city.",
+  "power": 40,
+  "groups": [
+   "sorcerers-supreme"
+  ],
+  "color": "#48cae4",
+  "accent": "#e0aaff",
+  "motif": "crystal"
+ },
+ {
+  "id": "astral-plane",
+  "name": "Astral Plane",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Landscape of pure mind where telepaths duel and spirits wander.",
+  "power": 58,
+  "groups": [],
+  "color": "#b298dc",
+  "accent": "#4cc9f0",
+  "motif": "gas",
+  "wiki": "Astral plane"
+ },
+ {
+  "id": "dream-dimension",
+  "name": "Dream Dimension",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "The world sleepers visit, haunted by the demon Nightmare.",
+  "power": 65,
+  "groups": [],
+  "color": "#5e60ce",
+  "accent": "#ff99c8",
+  "motif": "gas",
+  "wiki": "Nightmare (Marvel Comics)"
+ },
+ {
+  "id": "negative-zone",
+  "name": "Negative Zone",
+  "kind": "region",
+  "parent": "earth-616",
+  "line": "Antimatter universe ruled by the bug-like conqueror Annihilus.",
+  "power": 82,
+  "groups": [],
+  "color": "#14213d",
+  "accent": "#f72585",
+  "motif": "void",
+  "wiki": "Negative Zone"
+ },
+ {
+  "id": "microverse",
+  "name": "The Microverse",
+  "kind": "region",
+  "parent": "earth-616",
+  "line": "Tiny worlds reached by shrinking. The films call it the Quantum Realm.",
+  "power": 55,
+  "groups": [],
+  "color": "#9b5de5",
+  "accent": "#00f5d4",
+  "motif": "mushroom",
+  "wiki": "Microverse (comics)"
+ },
+ {
+  "id": "hell-mephisto",
+  "name": "Mephisto's Hell",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Fiery domain of Mephisto, the devil who bargains for souls.",
+  "power": 85,
+  "groups": [
+   "hell-lords"
+  ],
+  "color": "#9d0208",
+  "accent": "#ff8800",
+  "motif": "fire",
+  "wiki": "Mephisto (Marvel Comics)"
+ },
+ {
+  "id": "cyttorak-cosmos",
+  "name": "Crimson Cosmos",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Red realm of the demon god whose gem powers the unstoppable Juggernaut.",
+  "power": 78,
+  "groups": [],
+  "color": "#d00000",
+  "accent": "#5a189a",
+  "motif": "crystal",
+  "wiki": "Cyttorak"
+ },
+ {
+  "id": "soul-world",
+  "name": "Soul World",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Strange pocket world inside the Soul Gem, home to captured spirits.",
+  "power": 60,
+  "groups": [],
+  "color": "#ff9500",
+  "accent": "#6a994e",
+  "motif": "farm",
+  "wiki": "Soul Gem"
+ },
+ {
+  "id": "darkforce-dimension",
+  "name": "Darkforce Dimension",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Endless living darkness that Cloak and others tap for their powers.",
+  "power": 75,
+  "groups": [],
+  "color": "#10002b",
+  "accent": "#7b2cbf",
+  "motif": "void",
+  "wiki": "Darkforce"
+ },
+ {
+  "id": "mojoworld",
+  "name": "Mojoworld",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "A dimension run like a TV network by Mojo, who films captives for ratings.",
+  "power": 60,
+  "groups": [],
+  "color": "#ff0a54",
+  "accent": "#00ff9f",
+  "motif": "machine",
+  "wiki": "Mojoverse"
+ },
+ {
+  "id": "ta-lo",
+  "name": "Ta-Lo",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Hidden realm of Chinese gods and legends.",
+  "power": 48,
+  "groups": [],
+  "color": "#d62828",
+  "accent": "#80b918",
+  "motif": "forest"
+ },
+ {
+  "id": "kun-lun",
+  "name": "K'un-Lun",
+  "kind": "realm",
+  "parent": "earth-616",
+  "line": "Mystic city that touches Earth only now and then, where Iron Fist trained.",
+  "power": 50,
+  "groups": [],
+  "color": "#2a9d8f",
+  "accent": "#e9c46a",
+  "motif": "mountain",
+  "wiki": "K'un-Lun"
+ },
+ {
+  "id": "milky-way",
+  "name": "Milky Way",
+  "kind": "galaxy",
+  "parent": "earth-616",
+  "line": "Our home galaxy, and a surprisingly popular target for invaders.",
+  "power": 45,
+  "groups": [],
+  "color": "#240046",
+  "accent": "#ffd6ff",
+  "motif": "void"
+ },
+ {
+  "id": "andromeda",
+  "name": "Andromeda Galaxy",
+  "kind": "galaxy",
+  "parent": "earth-616",
+  "line": "Neighbouring galaxy where the Skrulls arose and the Nova Corps patrols.",
+  "power": 60,
+  "groups": [
+   "skrulls"
+  ],
+  "color": "#4a0d67",
+  "accent": "#80ed99",
+  "motif": "void"
+ },
+ {
+  "id": "large-magellanic-cloud",
+  "name": "Greater Magellanic Cloud",
+  "kind": "galaxy",
+  "parent": "earth-616",
+  "line": "Home galaxy of the Kree, a warlike empire that keeps meddling with Earth.",
+  "power": 65,
+  "groups": [
+   "kree"
+  ],
+  "color": "#03045e",
+  "accent": "#00b4d8",
+  "motif": "void",
+  "wiki": "Kree"
+ },
+ {
+  "id": "shiar-galaxy",
+  "name": "Shi'ar Galaxy",
+  "kind": "galaxy",
+  "parent": "earth-616",
+  "line": "Far-off territory of the bird-descended Shi'ar Empire.",
+  "power": 62,
+  "groups": [
+   "shiar",
+   "imperial-guard"
+  ],
+  "color": "#590d22",
+  "accent": "#ffd500",
+  "motif": "void",
+  "wiki": "Shi'ar"
+ },
+ {
+  "id": "sol-system",
+  "name": "Solar System",
+  "kind": "system",
+  "parent": "milky-way",
+  "line": "Our sun and its planets, the busiest address in Marvel.",
+  "power": 45,
+  "groups": [],
+  "color": "#001d3d",
+  "accent": "#ffc300",
+  "motif": "ring"
+ },
+ {
+  "id": "earth",
+  "name": "Earth",
+  "kind": "planet",
+  "parent": "sol-system",
+  "line": "The small blue planet where most of the heroes live and most invasions land.",
+  "power": 50,
+  "groups": [
+   "avengers"
+  ],
+  "color": "#0096c7",
+  "accent": "#70e000",
+  "motif": "ocean",
+  "wiki": "Earth (Marvel Comics)"
+ },
+ {
+  "id": "moon",
+  "name": "The Moon",
+  "kind": "moon",
+  "parent": "sol-system",
+  "line": "Earth's Moon, with hidden ruins, secret bases and a very nosy Watcher.",
+  "power": 40,
+  "groups": [],
+  "color": "#adb5bd",
+  "accent": "#495057",
+  "motif": "desert"
+ },
+ {
+  "id": "blue-area",
+  "name": "Blue Area of the Moon",
+  "kind": "region",
+  "parent": "moon",
+  "line": "Ancient city ruins with breathable air, long home to Uatu the Watcher.",
+  "power": 45,
+  "groups": [
+   "watchers"
+  ],
+  "color": "#4361ee",
+  "accent": "#ced4da",
+  "motif": "ruins",
+  "wiki": "Blue Area of the Moon"
+ },
+ {
+  "id": "titan",
+  "name": "Titan",
+  "kind": "moon",
+  "parent": "sol-system",
+  "line": "Saturn's moon, where Thanos was born among the Eternals.",
+  "power": 55,
+  "groups": [
+   "titans-eternals"
+  ],
+  "color": "#cc7722",
+  "accent": "#3d405b",
+  "motif": "ruins",
+  "wiki": "Titan (Marvel Comics location)"
+ },
+ {
+  "id": "mars-arakko",
+  "name": "Arakko (Mars)",
+  "kind": "planet",
+  "parent": "sol-system",
+  "line": "Mars made livable by mutants and settled by hardened mutant warriors.",
+  "power": 68,
+  "groups": [
+   "x-men"
+  ],
+  "color": "#c1440e",
+  "accent": "#38b000",
+  "motif": "desert",
+  "wiki": "Arakko"
+ },
+ {
+  "id": "asteroid-m",
+  "name": "Asteroid M",
+  "kind": "station",
+  "parent": "sol-system",
+  "line": "Magneto's orbiting rock fortress, rebuilt and blasted more than once.",
+  "power": 55,
+  "groups": [
+   "acolytes",
+   "brotherhood-of-mutants"
+  ],
+  "color": "#7f5539",
+  "accent": "#9d4edd",
+  "motif": "fortress",
+  "wiki": "Asteroid M"
+ },
+ {
+  "id": "peak-station",
+  "name": "The Peak",
+  "kind": "station",
+  "parent": "sol-system",
+  "line": "Orbital headquarters of S.W.O.R.D., the agency that watches for alien threats.",
+  "power": 30,
+  "groups": [
+   "sword"
+  ],
+  "color": "#577590",
+  "accent": "#f9c74f",
+  "motif": "machine",
+  "wiki": "S.W.O.R.D. (comics)"
+ },
+ {
+  "id": "hala",
+  "name": "Hala",
+  "kind": "planet",
+  "parent": "large-magellanic-cloud",
+  "line": "Capital world of the Kree, bombed and rebuilt through many space wars.",
+  "power": 68,
+  "groups": [
+   "kree"
+  ],
+  "color": "#006466",
+  "accent": "#ff6b6b",
+  "motif": "fortress",
+  "wiki": "Kree"
+ },
+ {
+  "id": "skrullos",
+  "name": "Skrullos",
+  "kind": "planet",
+  "parent": "andromeda",
+  "line": "The first home world of the shape-shifting Skrulls.",
+  "power": 60,
+  "groups": [
+   "skrulls"
+  ],
+  "color": "#55a630",
+  "accent": "#7209b7",
+  "motif": "jungle",
+  "wiki": "Skrull"
+ },
+ {
+  "id": "throneworld-ii",
+  "name": "Throneworld II",
+  "kind": "planet",
+  "parent": "large-magellanic-cloud",
+  "line": "Capital raised from Hala's ruins when Hulkling united the Kree and Skrulls.",
+  "power": 55,
+  "groups": [
+   "kree",
+   "skrulls"
+  ],
+  "color": "#8338ec",
+  "accent": "#80ed99",
+  "motif": "throne",
+  "wiki": "Empyre"
+ },
+ {
+  "id": "tarnax-iv",
+  "name": "Tarnax IV",
+  "kind": "planet",
+  "parent": "andromeda",
+  "line": "The old Skrull throne world, until Galactus ate it.",
+  "power": 20,
+  "groups": [
+   "skrulls"
+  ],
+  "color": "#386641",
+  "accent": "#bc4749",
+  "motif": "ruins",
+  "wiki": "Skrull"
+ },
+ {
+  "id": "chandilar",
+  "name": "Chandilar",
+  "kind": "planet",
+  "parent": "shiar-galaxy",
+  "line": "Throne world of the Shi'ar, guarded by their super-powered Imperial Guard.",
+  "power": 65,
+  "groups": [
+   "shiar",
+   "imperial-guard"
+  ],
+  "color": "#e85d04",
+  "accent": "#6a040f",
+  "motif": "throne",
+  "wiki": "Shi'ar"
+ },
+ {
+  "id": "xandar",
+  "name": "Xandar",
+  "kind": "planet",
+  "parent": "andromeda",
+  "line": "Home of the Nova Corps, the galaxy's space police.",
+  "power": 50,
+  "groups": [
+   "nova-corps",
+   "xandarians"
+  ],
+  "color": "#ffba08",
+  "accent": "#1d3557",
+  "motif": "city",
+  "wiki": "Xandar"
+ },
+ {
+  "id": "knowhere",
+  "name": "Knowhere",
+  "kind": "station",
+  "parent": "earth-616",
+  "line": "Mining town and port inside the severed head of a dead space god.",
+  "power": 60,
+  "groups": [],
+  "color": "#457b9d",
+  "accent": "#fb8500",
+  "motif": "machine",
+  "wiki": "Knowhere"
+ },
+ {
+  "id": "ego-planet",
+  "name": "Ego the Living Planet",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "A planet with a face, a mind and a very high opinion of himself.",
+  "power": 78,
+  "groups": [],
+  "color": "#bc6c25",
+  "accent": "#ff5d8f",
+  "motif": "mountain",
+  "wiki": "Ego the Living Planet"
+ },
+ {
+  "id": "battleworld",
+  "name": "Battleworld (1984)",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Patchwork planet the Beyonder built so heroes and villains would fight.",
+  "power": 80,
+  "groups": [],
+  "color": "#a4133c",
+  "accent": "#4cc9f0",
+  "motif": "ruins",
+  "wiki": "Battleworld"
+ },
+ {
+  "id": "zenn-la",
+  "name": "Zenn-La",
+  "kind": "planet",
+  "parent": "milky-way",
+  "line": "Peaceful, advanced home world of the Silver Surfer.",
+  "power": 15,
+  "groups": [],
+  "color": "#caf0f8",
+  "accent": "#ffafcc",
+  "motif": "crystal",
+  "wiki": "Silver Surfer"
+ },
+ {
+  "id": "sakaar",
+  "name": "Sakaar",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Savage gladiator world where the exiled Hulk fought his way to the throne.",
+  "power": 72,
+  "groups": [],
+  "color": "#d4a373",
+  "accent": "#9b2226",
+  "motif": "desert",
+  "wiki": "Planet Hulk"
+ },
+ {
+  "id": "korbin",
+  "name": "Korbin",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Home world of the Korbinites, the people of Beta Ray Bill.",
+  "power": 45,
+  "groups": [],
+  "color": "#ae2012",
+  "accent": "#94d2bd",
+  "motif": "desert",
+  "wiki": "Beta Ray Bill"
+ },
+ {
+  "id": "spartax",
+  "name": "Spartax",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Royal world of the Spartoi, ruled for years by Star-Lord's father.",
+  "power": 40,
+  "groups": [
+   "spartoi"
+  ],
+  "color": "#1e6091",
+  "accent": "#e9d8a6",
+  "motif": "city",
+  "wiki": "Star-Lord"
+ },
+ {
+  "id": "planet-x",
+  "name": "Planet X",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Home of the tree people, including the family of Groot.",
+  "power": 40,
+  "groups": [
+   "flora-colossi"
+  ],
+  "color": "#31572c",
+  "accent": "#ecf39e",
+  "motif": "forest",
+  "wiki": "Groot"
+ },
+ {
+  "id": "halfworld",
+  "name": "Halfworld",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Odd planet of talking animals where Rocket comes from.",
+  "power": 42,
+  "groups": [],
+  "color": "#ff7b00",
+  "accent": "#5f0f40",
+  "motif": "machine",
+  "wiki": "Rocket Raccoon"
+ },
+ {
+  "id": "taa-ii",
+  "name": "Taa II",
+  "kind": "station",
+  "parent": "earth-616",
+  "line": "Galactus's world-sized ship, a maze of machines few people ever leave.",
+  "power": 90,
+  "groups": [
+   "heralds-of-galactus"
+  ],
+  "color": "#5a189a",
+  "accent": "#00bbf9",
+  "motif": "machine",
+  "wiki": "Galactus"
+ },
+ {
+  "id": "klyntar",
+  "name": "Klyntar",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "The living prison world of the symbiotes, Venom's species.",
+  "power": 75,
+  "groups": [
+   "symbiotes"
+  ],
+  "color": "#0d0d0d",
+  "accent": "#e5383b",
+  "motif": "void",
+  "wiki": "Symbiote (comics)"
+ },
+ {
+  "id": "contraxia",
+  "name": "Contraxia",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Frozen world of Jack of Hearts' mother, a neon party stop in the films.",
+  "power": 35,
+  "groups": [],
+  "color": "#a2d2ff",
+  "accent": "#ff206e",
+  "motif": "ice",
+  "wiki": "Jack of Hearts (Marvel Comics)"
+ },
+ {
+  "id": "vormir",
+  "name": "Vormir",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Lonely alien world, known from the films as the Soul Stone's deadly hiding place.",
+  "power": 75,
+  "groups": [],
+  "color": "#7b2d8e",
+  "accent": "#ff9e00",
+  "motif": "mountain"
+ },
+ {
+  "id": "morag",
+  "name": "Morag",
+  "kind": "planet",
+  "parent": "earth-199999",
+  "line": "Drowned, ruined planet in the films where Star-Lord finds the Power Stone.",
+  "power": 45,
+  "groups": [],
+  "color": "#588157",
+  "accent": "#a8dadc",
+  "motif": "ruins"
+ },
+ {
+  "id": "monster-isle",
+  "name": "Monster Isle",
+  "kind": "site",
+  "parent": "earth",
+  "line": "Pacific island crawling with giant monsters, an old Mole Man haunt.",
+  "power": 62,
+  "groups": [
+   "mole-people"
+  ],
+  "color": "#4f772d",
+  "accent": "#ff4800",
+  "motif": "island",
+  "wiki": "Monster Isle"
+ },
+ {
+  "id": "counter-earth-planet",
+  "name": "Counter-Earth",
+  "kind": "planet",
+  "parent": "sol-system",
+  "line": "A twin of Earth built by the High Evolutionary on the far side of the sun.",
+  "power": 45,
+  "groups": [],
+  "color": "#00b4a0",
+  "accent": "#ffb4a2",
+  "motif": "city",
+  "wiki": "Counter-Earth"
+ },
+ {
+  "id": "brood-world",
+  "name": "Brood World",
+  "kind": "planet",
+  "parent": "earth-616",
+  "line": "Hive planet of the egg-laying Brood, the last place you want to nap.",
+  "power": 80,
+  "groups": [
+   "brood"
+  ],
+  "color": "#606c38",
+  "accent": "#dda15e",
+  "motif": "swamp",
+  "wiki": "Brood (comics)"
+ },
+ {
+  "id": "sanctuary-ii",
+  "name": "Sanctuary II",
+  "kind": "station",
+  "parent": "earth-616",
+  "line": "Thanos's giant warship and travelling headquarters.",
+  "power": 82,
+  "groups": [
+   "black-order"
+  ],
+  "color": "#2b2d42",
+  "accent": "#9d4edd",
+  "motif": "fortress",
+  "wiki": "Thanos"
+ },
+ {
+  "id": "usa",
+  "name": "United States",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Where an unusual share of the world's heroes, villains and lab accidents happen.",
+  "power": 35,
+  "groups": [
+   "avengers"
+  ],
+  "color": "#1d4e89",
+  "accent": "#e63946",
+  "motif": "city"
+ },
+ {
+  "id": "new-york-city",
+  "name": "New York City",
+  "kind": "city",
+  "parent": "usa",
+  "line": "Marvel's capital, where heroes swing past your window.",
+  "power": 45,
+  "groups": [
+   "avengers"
+  ],
+  "color": "#ffbe0b",
+  "accent": "#3a0ca3",
+  "motif": "city",
+  "wiki": "New York City in Marvel Comics"
+ },
+ {
+  "id": "manhattan",
+  "name": "Manhattan",
+  "kind": "district",
+  "parent": "new-york-city",
+  "line": "Island of skyscrapers, hero headquarters and frequent alien attacks.",
+  "power": 50,
+  "groups": [
+   "avengers",
+   "fantastic-four"
+  ],
+  "color": "#4895ef",
+  "accent": "#f9c80e",
+  "motif": "tower"
+ },
+ {
+  "id": "hells-kitchen",
+  "name": "Hell's Kitchen",
+  "kind": "district",
+  "parent": "manhattan",
+  "line": "Rough neighbourhood that Daredevil protects at night.",
+  "power": 35,
+  "groups": [],
+  "color": "#a4161a",
+  "accent": "#161a1d",
+  "motif": "city",
+  "wiki": "Daredevil (Marvel Comics character)"
+ },
+ {
+  "id": "harlem",
+  "name": "Harlem",
+  "kind": "district",
+  "parent": "manhattan",
+  "line": "Luke Cage's neighbourhood, and he takes its safety personally.",
+  "power": 30,
+  "groups": [
+   "heroes-for-hire"
+  ],
+  "color": "#f77f00",
+  "accent": "#003049",
+  "motif": "city",
+  "wiki": "Luke Cage"
+ },
+ {
+  "id": "queens",
+  "name": "Queens",
+  "kind": "district",
+  "parent": "new-york-city",
+  "line": "Borough where Peter Parker grew up with Aunt May.",
+  "power": 20,
+  "groups": [],
+  "color": "#d90429",
+  "accent": "#2b59c3",
+  "motif": "city",
+  "wiki": "Spider-Man"
+ },
+ {
+  "id": "brooklyn",
+  "name": "Brooklyn",
+  "kind": "district",
+  "parent": "new-york-city",
+  "line": "Working-class borough that raised a skinny kid named Steve Rogers.",
+  "power": 18,
+  "groups": [],
+  "color": "#bc4b32",
+  "accent": "#5b8e7d",
+  "motif": "bridge",
+  "wiki": "Captain America"
+ },
+ {
+  "id": "greenwich-village",
+  "name": "Greenwich Village",
+  "kind": "district",
+  "parent": "manhattan",
+  "line": "Artsy downtown blocks hiding a sorcerer's house.",
+  "power": 25,
+  "groups": [],
+  "color": "#8ac926",
+  "accent": "#6a4c93",
+  "motif": "city",
+  "wiki": "Sanctum Sanctorum"
+ },
+ {
+  "id": "sanctum-sanctorum",
+  "name": "Sanctum Sanctorum",
+  "kind": "site",
+  "parent": "greenwich-village",
+  "line": "Doctor Strange's townhouse, stuffed with spells and things best not touched.",
+  "power": 55,
+  "groups": [
+   "sorcerers-supreme"
+  ],
+  "color": "#7209b7",
+  "accent": "#ff9f1c",
+  "motif": "library",
+  "wiki": "Sanctum Sanctorum"
+ },
+ {
+  "id": "avengers-mansion",
+  "name": "Avengers Mansion",
+  "kind": "site",
+  "parent": "manhattan",
+  "line": "The classic Fifth Avenue home of the Avengers, run by the butler Jarvis.",
+  "power": 30,
+  "groups": [
+   "avengers"
+  ],
+  "color": "#9c6644",
+  "accent": "#ffd166",
+  "motif": "fortress",
+  "wiki": "Avengers Mansion"
+ },
+ {
+  "id": "avengers-tower",
+  "name": "Avengers Tower",
+  "kind": "site",
+  "parent": "manhattan",
+  "line": "Tony Stark's skyscraper turned team headquarters.",
+  "power": 35,
+  "groups": [
+   "avengers",
+   "stark-industries"
+  ],
+  "color": "#4cc9f0",
+  "accent": "#c1121f",
+  "motif": "tower",
+  "wiki": "Avengers Tower"
+ },
+ {
+  "id": "baxter-building",
+  "name": "Baxter Building",
+  "kind": "site",
+  "parent": "manhattan",
+  "line": "The Fantastic Four's high-rise home and laboratory.",
+  "power": 45,
+  "groups": [
+   "fantastic-four"
+  ],
+  "color": "#0a85d1",
+  "accent": "#ffffff",
+  "motif": "tower",
+  "wiki": "Baxter Building"
+ },
+ {
+  "id": "daily-bugle",
+  "name": "Daily Bugle",
+  "kind": "site",
+  "parent": "manhattan",
+  "line": "Newspaper where J. Jonah Jameson has shouted about Spider-Man for decades.",
+  "power": 10,
+  "groups": [],
+  "color": "#e9d8a6",
+  "accent": "#d00000",
+  "motif": "tower",
+  "wiki": "Daily Bugle"
+ },
+ {
+  "id": "the-raft",
+  "name": "The Raft",
+  "kind": "site",
+  "parent": "new-york-city",
+  "line": "Island maximum-security prison for super-powered criminals.",
+  "power": 70,
+  "groups": [
+   "shield"
+  ],
+  "color": "#495867",
+  "accent": "#fe5f55",
+  "motif": "prison",
+  "wiki": "Raft (comics)"
+ },
+ {
+  "id": "ryker-s-island",
+  "name": "Ryker's Island",
+  "kind": "site",
+  "parent": "new-york-city",
+  "line": "New York's jail, where street-level villains go until the next breakout.",
+  "power": 40,
+  "groups": [],
+  "color": "#e76f51",
+  "accent": "#264653",
+  "motif": "prison",
+  "wiki": "Rikers Island"
+ },
+ {
+  "id": "oscorp-tower",
+  "name": "Oscorp Tower",
+  "kind": "site",
+  "parent": "manhattan",
+  "line": "Headquarters of Norman Osborn's company, birthplace of bad experiments.",
+  "power": 50,
+  "groups": [],
+  "color": "#38b000",
+  "accent": "#3c096c",
+  "motif": "tower",
+  "wiki": "Oscorp"
+ },
+ {
+  "id": "empire-state-university",
+  "name": "Empire State University",
+  "kind": "site",
+  "parent": "manhattan",
+  "line": "College where Peter Parker studied, with accident-prone science labs.",
+  "power": 20,
+  "groups": [],
+  "color": "#800f2f",
+  "accent": "#f4d35e",
+  "motif": "school",
+  "wiki": "Empire State University"
+ },
+ {
+  "id": "morlock-tunnels",
+  "name": "Morlock Tunnels",
+  "kind": "site",
+  "parent": "manhattan",
+  "line": "Sewers and shelters where outcast mutants called Morlocks hid from the world.",
+  "power": 55,
+  "groups": [
+   "morlocks"
+  ],
+  "color": "#4b5320",
+  "accent": "#b5179e",
+  "motif": "ruins",
+  "wiki": "Morlocks"
+ },
+ {
+  "id": "westchester",
+  "name": "Westchester",
+  "kind": "region",
+  "parent": "usa",
+  "line": "Leafy suburbs north of the city, home of the X-Men's school.",
+  "power": 30,
+  "groups": [
+   "x-men"
+  ],
+  "color": "#74c69d",
+  "accent": "#bb3e03",
+  "motif": "farm"
+ },
+ {
+  "id": "xavier-school",
+  "name": "Xavier's School",
+  "kind": "site",
+  "parent": "westchester",
+  "line": "Mansion school for mutants and base of the X-Men, rebuilt many times.",
+  "power": 55,
+  "groups": [
+   "x-men",
+   "new-mutants"
+  ],
+  "color": "#ffd000",
+  "accent": "#14418b",
+  "motif": "school",
+  "wiki": "X-Mansion"
+ },
+ {
+  "id": "jersey-city",
+  "name": "Jersey City",
+  "kind": "city",
+  "parent": "usa",
+  "line": "Across the river from Manhattan, protected by Kamala Khan, Ms. Marvel.",
+  "power": 22,
+  "groups": [],
+  "color": "#e5254d",
+  "accent": "#ffca3a",
+  "motif": "bridge",
+  "wiki": "Ms. Marvel (Kamala Khan)"
+ },
+ {
+  "id": "washington-dc",
+  "name": "Washington, D.C.",
+  "kind": "city",
+  "parent": "usa",
+  "line": "The capital, where governments argue about who gets to wear a mask.",
+  "power": 30,
+  "groups": [
+   "shield"
+  ],
+  "color": "#dee2e6",
+  "accent": "#2a6f97",
+  "motif": "city"
+ },
+ {
+  "id": "triskelion",
+  "name": "The Triskelion",
+  "kind": "site",
+  "parent": "new-york-city",
+  "line": "Island fortress of S.H.I.E.L.D. and the Ultimates. The films put it in Washington.",
+  "power": 40,
+  "groups": [
+   "shield",
+   "ultimates-616"
+  ],
+  "color": "#22577a",
+  "accent": "#c7f9cc",
+  "motif": "fortress",
+  "wiki": "Triskelion (comics)"
+ },
+ {
+  "id": "los-angeles",
+  "name": "Los Angeles",
+  "kind": "city",
+  "parent": "usa",
+  "line": "West Coast base of the Runaways and the West Coast Avengers.",
+  "power": 30,
+  "groups": [
+   "runaways",
+   "west-coast-avengers"
+  ],
+  "color": "#ff6392",
+  "accent": "#ffba08",
+  "motif": "city"
+ },
+ {
+  "id": "san-francisco",
+  "name": "San Francisco",
+  "kind": "city",
+  "parent": "usa",
+  "line": "Foggy city that once welcomed the X-Men as residents.",
+  "power": 28,
+  "groups": [],
+  "color": "#f25c54",
+  "accent": "#5fa8d3",
+  "motif": "bridge"
+ },
+ {
+  "id": "utopia-island",
+  "name": "Utopia",
+  "kind": "site",
+  "parent": "san-francisco",
+  "line": "Island refuge off San Francisco that the X-Men raised from Magneto's asteroid.",
+  "power": 40,
+  "groups": [
+   "x-men"
+  ],
+  "color": "#06d6a0",
+  "accent": "#ef476f",
+  "motif": "island",
+  "wiki": "Utopia (Marvel Comics)"
+ },
+ {
+  "id": "nevada-gamma-base",
+  "name": "Gamma Base",
+  "kind": "site",
+  "parent": "usa",
+  "line": "Desert military lab tied to the Hulk, where gamma experiments go wrong.",
+  "power": 65,
+  "groups": [],
+  "color": "#c2a83e",
+  "accent": "#52b788",
+  "motif": "desert"
+ },
+ {
+  "id": "westview",
+  "name": "Westview",
+  "kind": "city",
+  "parent": "earth-199999",
+  "line": "New Jersey town that Wanda turned into a sitcom in the WandaVision series.",
+  "power": 60,
+  "groups": [],
+  "color": "#ef233c",
+  "accent": "#8ecae6",
+  "motif": "city",
+  "wiki": "WandaVision"
+ },
+ {
+  "id": "broxton-asgardia",
+  "name": "Broxton, Oklahoma",
+  "kind": "city",
+  "parent": "usa",
+  "line": "Small prairie town where Thor set Asgard floating just above the ground.",
+  "power": 30,
+  "groups": [
+   "asgardians"
+  ],
+  "color": "#e9c46a",
+  "accent": "#4361ee",
+  "motif": "farm",
+  "wiki": "Asgard (comics)"
+ },
+ {
+  "id": "manthing-swamp",
+  "name": "Man-Thing's Swamp",
+  "kind": "site",
+  "parent": "usa",
+  "line": "Florida marsh near Citrusville. Whatever knows fear burns at Man-Thing's touch.",
+  "power": 55,
+  "groups": [],
+  "color": "#3a5a40",
+  "accent": "#aacc00",
+  "motif": "swamp",
+  "wiki": "Man-Thing"
+ },
+ {
+  "id": "canada",
+  "name": "Canada",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Wolverine's homeland and the territory of Alpha Flight.",
+  "power": 28,
+  "groups": [
+   "alpha-flight"
+  ],
+  "color": "#d80032",
+  "accent": "#f1faee",
+  "motif": "forest"
+ },
+ {
+  "id": "department-h",
+  "name": "Department H",
+  "kind": "site",
+  "parent": "canada",
+  "line": "Secret government program linked to Weapon X and the founding of Alpha Flight.",
+  "power": 55,
+  "groups": [
+   "weapon-x",
+   "alpha-flight"
+  ],
+  "color": "#778da9",
+  "accent": "#d00000",
+  "motif": "machine",
+  "wiki": "Department H"
+ },
+ {
+  "id": "savage-land",
+  "name": "Savage Land",
+  "kind": "region",
+  "parent": "earth",
+  "line": "Hidden jungle in Antarctica where dinosaurs never died out.",
+  "power": 65,
+  "groups": [
+   "savage-land-mutates"
+  ],
+  "color": "#007f5f",
+  "accent": "#ffd23f",
+  "motif": "jungle",
+  "wiki": "Savage Land"
+ },
+ {
+  "id": "wakanda",
+  "name": "Wakanda",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Hidden African nation, among the most advanced on Earth, ruled by Black Panther.",
+  "power": 35,
+  "groups": [
+   "wakandans",
+   "dora-milaje"
+  ],
+  "color": "#5b21b6",
+  "accent": "#c0c0c0",
+  "motif": "jungle",
+  "wiki": "Wakanda"
+ },
+ {
+  "id": "birnin-zana",
+  "name": "Birnin Zana",
+  "kind": "city",
+  "parent": "wakanda",
+  "line": "Wakanda's gleaming capital, the Golden City.",
+  "power": 30,
+  "groups": [
+   "wakandans",
+   "dora-milaje"
+  ],
+  "color": "#ff9e00",
+  "accent": "#3c096c",
+  "motif": "city",
+  "wiki": "Wakanda"
+ },
+ {
+  "id": "mount-bashenga",
+  "name": "Mount Bashenga",
+  "kind": "site",
+  "parent": "wakanda",
+  "line": "The great mound of Vibranium, the metal that makes Wakanda rich.",
+  "power": 45,
+  "groups": [
+   "wakandans"
+  ],
+  "color": "#6c63ff",
+  "accent": "#2d2a32",
+  "motif": "mountain",
+  "wiki": "Vibranium"
+ },
+ {
+  "id": "latveria",
+  "name": "Latveria",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Small European kingdom ruled with an iron glove by Doctor Doom.",
+  "power": 60,
+  "groups": [],
+  "color": "#2d6a4f",
+  "accent": "#adb5bd",
+  "motif": "mountain",
+  "wiki": "Latveria"
+ },
+ {
+  "id": "doomstadt",
+  "name": "Doomstadt",
+  "kind": "city",
+  "parent": "latveria",
+  "line": "Latveria's old-world capital, watched over by Doom's robots.",
+  "power": 60,
+  "groups": [],
+  "color": "#6b705c",
+  "accent": "#80b918",
+  "motif": "city",
+  "wiki": "Latveria"
+ },
+ {
+  "id": "castle-doom",
+  "name": "Castle Doom",
+  "kind": "site",
+  "parent": "doomstadt",
+  "line": "Doom's castle of traps, robot doubles and a time machine.",
+  "power": 80,
+  "groups": [],
+  "color": "#3f4a3c",
+  "accent": "#00ff85",
+  "motif": "fortress",
+  "wiki": "Latveria"
+ },
+ {
+  "id": "sokovia",
+  "name": "Sokovia",
+  "kind": "country",
+  "parent": "earth-199999",
+  "line": "Film-made European nation that Ultron tried to drop from the sky.",
+  "power": 50,
+  "groups": [],
+  "color": "#8a5a44",
+  "accent": "#94a3b8",
+  "motif": "ruins",
+  "wiki": "Sokovia"
+ },
+ {
+  "id": "symkaria",
+  "name": "Symkaria",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Latveria's neighbour, funded in part by the mercenary Silver Sable.",
+  "power": 30,
+  "groups": [],
+  "color": "#bfc0c0",
+  "accent": "#7400b8",
+  "motif": "mountain",
+  "wiki": "Silver Sable"
+ },
+ {
+  "id": "genosha",
+  "name": "Genosha",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Island nation that enslaved mutants, then became theirs, then was massacred.",
+  "power": 70,
+  "groups": [],
+  "color": "#9a031e",
+  "accent": "#5f6b6d",
+  "motif": "ruins",
+  "wiki": "Genosha"
+ },
+ {
+  "id": "krakoa-island",
+  "name": "Krakoa",
+  "kind": "site",
+  "parent": "earth",
+  "line": "Living island that became a mutant nation, later moved to the White Hot Room.",
+  "power": 55,
+  "groups": [
+   "x-men"
+  ],
+  "color": "#80b918",
+  "accent": "#ff006e",
+  "motif": "island",
+  "wiki": "Krakoa"
+ },
+ {
+  "id": "madripoor",
+  "name": "Madripoor",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Lawless Asian island city where Wolverine drinks under the name Patch.",
+  "power": 48,
+  "groups": [],
+  "color": "#f72585",
+  "accent": "#4cc9f0",
+  "motif": "island",
+  "wiki": "Madripoor"
+ },
+ {
+  "id": "atlantis",
+  "name": "Atlantis",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Undersea kingdom of Namor, who rarely forgives the surface.",
+  "power": 50,
+  "groups": [
+   "atlanteans"
+  ],
+  "color": "#0077b6",
+  "accent": "#48bfe3",
+  "motif": "ocean",
+  "wiki": "Atlantis (Marvel Comics)"
+ },
+ {
+  "id": "castle-dracula",
+  "name": "Castle Dracula",
+  "kind": "site",
+  "parent": "earth",
+  "line": "Transylvanian stronghold of Marvel's lord of the vampires.",
+  "power": 75,
+  "groups": [
+   "vampires"
+  ],
+  "color": "#370617",
+  "accent": "#dc2f02",
+  "motif": "fortress",
+  "wiki": "Dracula (Marvel Comics)"
+ },
+ {
+  "id": "wundagore-mountain",
+  "name": "Wundagore Mountain",
+  "kind": "site",
+  "parent": "earth",
+  "line": "Cursed peak where the High Evolutionary made beast-men and Wanda was born.",
+  "power": 65,
+  "groups": [
+   "knights-of-wundagore"
+  ],
+  "color": "#5e548e",
+  "accent": "#e0b1cb",
+  "motif": "mountain",
+  "wiki": "Wundagore"
+ },
+ {
+  "id": "kamar-taj",
+  "name": "Kamar-Taj",
+  "kind": "site",
+  "parent": "earth",
+  "line": "Himalayan retreat where Stephen Strange learned magic.",
+  "power": 30,
+  "groups": [
+   "sorcerers-supreme"
+  ],
+  "color": "#f4845f",
+  "accent": "#1a535c",
+  "motif": "mountain"
+ },
+ {
+  "id": "attilan",
+  "name": "Attilan",
+  "kind": "city",
+  "parent": "earth",
+  "line": "Roving city of the Inhumans, once hidden in the Himalayas, later on the Moon.",
+  "power": 45,
+  "groups": [
+   "inhumans"
+  ],
+  "color": "#3f88c5",
+  "accent": "#e6e6ea",
+  "motif": "fortress",
+  "wiki": "Attilan"
+ },
+ {
+  "id": "london",
+  "name": "London",
+  "kind": "city",
+  "parent": "earth",
+  "line": "British capital and a regular stop for Excalibur and MI13.",
+  "power": 28,
+  "groups": [
+   "excalibur"
+  ],
+  "color": "#9b2335",
+  "accent": "#8d99ae",
+  "motif": "bridge"
+ },
+ {
+  "id": "muir-island",
+  "name": "Muir Island",
+  "kind": "site",
+  "parent": "earth",
+  "line": "Scottish island lab where Moira MacTaggert studied mutants.",
+  "power": 40,
+  "groups": [
+   "excalibur",
+   "x-men"
+  ],
+  "color": "#52796f",
+  "accent": "#cad2c5",
+  "motif": "island",
+  "wiki": "Muir Island"
+ },
+ {
+  "id": "japan",
+  "name": "Japan",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Home of Sunfire, and the setting of many Wolverine sword fights.",
+  "power": 32,
+  "groups": [
+   "hand"
+  ],
+  "color": "#ffb3c1",
+  "accent": "#c9184a",
+  "motif": "mountain"
+ },
+ {
+  "id": "tokyo",
+  "name": "Tokyo",
+  "kind": "city",
+  "parent": "japan",
+  "line": "Neon capital where Big Hero 6 first operated and ninja clans lurk.",
+  "power": 32,
+  "groups": [
+   "hand"
+  ],
+  "color": "#ff4d6d",
+  "accent": "#00bbf9",
+  "motif": "city"
+ },
+ {
+  "id": "russia",
+  "name": "Russia",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Home of the Winter Guard and a long line of spies and super-soldiers.",
+  "power": 35,
+  "groups": [
+   "winter-guard"
+  ],
+  "color": "#b7094c",
+  "accent": "#dbe9ee",
+  "motif": "ice"
+ },
+ {
+  "id": "red-room-academy",
+  "name": "The Red Room",
+  "kind": "site",
+  "parent": "russia",
+  "line": "Secret spy school that turned girls into Black Widows.",
+  "power": 55,
+  "groups": [
+   "red-room"
+  ],
+  "color": "#7f1d1d",
+  "accent": "#f1c0c0",
+  "motif": "school",
+  "wiki": "Red Room (comics)"
+ },
+ {
+  "id": "china",
+  "name": "China",
+  "kind": "country",
+  "parent": "earth",
+  "line": "Home of Shang-Chi's family and of the Mandarin in classic Iron Man tales.",
+  "power": 32,
+  "groups": [],
+  "color": "#e5383b",
+  "accent": "#ffd60a",
+  "motif": "mountain"
+ },
+ {
+  "id": "hydra-island",
+  "name": "Hydra Island",
+  "kind": "site",
+  "parent": "earth",
+  "line": "Island base from which Baron Strucker ran Hydra, stormed by Nick Fury.",
+  "power": 62,
+  "groups": [
+   "hydra"
+  ],
+  "color": "#1a7431",
+  "accent": "#e01e37",
+  "motif": "island",
+  "wiki": "Hydra (comics)"
+ },
+ {
+  "id": "subterranea",
+  "name": "Subterranea",
+  "kind": "region",
+  "parent": "earth",
+  "line": "Vast caverns under our feet, ruled by the Mole Man and home to the Moloids.",
+  "power": 55,
+  "groups": [
+   "mole-people"
+  ],
+  "color": "#6f4518",
+  "accent": "#ff7b54",
+  "motif": "mushroom",
+  "wiki": "Subterranea (comics)"
+ },
+ {
+  "id": "olympia",
+  "name": "Olympia",
+  "kind": "city",
+  "parent": "earth",
+  "line": "Hidden mountain city of the Eternals, immortals made by the Celestials.",
+  "power": 35,
+  "groups": [
+   "eternals"
+  ],
+  "color": "#ffe66d",
+  "accent": "#4ecdc4",
+  "motif": "mountain",
+  "wiki": "Eternals (comics)"
+ },
+ {
+  "id": "lemuria",
+  "name": "Lemuria",
+  "kind": "city",
+  "parent": "earth",
+  "line": "Sunken city under the Pacific, long held by the monstrous Deviants.",
+  "power": 60,
+  "groups": [
+   "deviants"
+  ],
+  "color": "#005f73",
+  "accent": "#ee9b00",
+  "motif": "ocean",
+  "wiki": "Deviant (comics)"
+ },
+ {
+  "id": "murderworld",
+  "name": "Murderworld",
+  "kind": "site",
+  "parent": "earth",
+  "line": "Deadly theme park built by the assassin Arcade to toy with heroes.",
+  "power": 60,
+  "groups": [],
+  "color": "#ff5ca8",
+  "accent": "#ffee32",
+  "motif": "machine",
+  "wiki": "Arcade (comics)"
+ },
+ {
+  "id": "ravencroft",
+  "name": "Ravencroft Institute",
+  "kind": "site",
+  "parent": "usa",
+  "line": "Asylum for the most dangerous villains, famous for failing to hold Carnage.",
+  "power": 55,
+  "groups": [],
+  "color": "#84a59d",
+  "accent": "#6d1a36",
+  "motif": "prison",
+  "wiki": "Ravencroft"
+ },
+ {
+  "id": "bar-with-no-name",
+  "name": "Bar With No Name",
+  "kind": "site",
+  "parent": "usa",
+  "line": "Grimy hangout where small-time villains drink and complain.",
+  "power": 32,
+  "groups": [],
+  "color": "#b56576",
+  "accent": "#355070",
+  "motif": "city"
+ }
+]

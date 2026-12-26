@@ -1,0 +1,52 @@
+baldr
+heimdall
+hela
+surtur
+ymir
+malekith
+laufey
+fenris  # Fenris Wolf
+midgard-serpent  # Jormungand
+angela
+gorr
+karnilla
+volstagg
+fandral
+hogun
+tyr
+bor
+cul-borson  # The Serpent
+ulik
+kurse
+mangog
+throg
+zeus
+athena
+pluto  # Hades
+bast
+seth  # Egyptian Death God
+the-dweller-in-darkness
+d-spayre
+margali-szardos
+ikaris
+thena
+makkari
+ajak
+kingo
+phastos
+sprite  # Eternal
+druig
+zuras
+kro
+ghaur
+black-bolt
+medusa
+karnak
+gorgon
+triton
+maximus
+lockjaw
+high-evolutionary
+wendigo
+giganto
+orrgo

@@ -1,0 +1,35 @@
+{
+  "name": "multiverse-atlas",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "data": "node tools/build-data.mjs",
+    "art": "node tools/build-art.mjs",
+    "dev": "astro dev --port 4410",
+    "build": "node tools/build-data.mjs && node tools/build-art.mjs && astro build",
+    "preview": "astro preview --port 4410"
+  },
+  "dependencies": {
+    "@fontsource-variable/anybody": "^6.0.0",
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
+    "@fontsource/balsamiq-sans": "^6.0.0",
+    "@fontsource/barlow": "^6.0.0",
+    "@fontsource/bowlby-one": "^6.0.0",
+    "@fontsource/comic-neue": "^6.0.0",
+    "@fontsource/dela-gothic-one": "^6.0.0",
+    "@fontsource/lilita-one": "^6.0.0",
+    "@fontsource/titan-one": "^6.0.0",
+    "astro": "^7.4.7",
+    "d3-hierarchy": "^3.1.3",
+    "d3-interpolate": "^3.0.2"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "sharp": "^0.35.6",
+    "wrangler": "^4.158.0"
+  }
+}

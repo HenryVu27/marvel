@@ -1,0 +1,83 @@
+captain-america
+iron-man
+thor
+hulk
+black-widow
+hawkeye
+ant-man  # Scott Lang
+hank-pym
+wasp  # Janet van Dyne
+nadia-van-dyne  # The Unstoppable Wasp
+vision
+war-machine
+falcon  # Sam Wilson
+winter-soldier
+captain-marvel  # Carol Danvers
+monica-rambeau  # Spectrum
+ms-marvel  # Kamala Khan
+she-hulk
+black-panther
+shuri
+wonder-man
+hercules
+tigra
+mockingbird
+quasar  # Wendell Vaughn
+sersi
+black-knight  # Dane Whitman
+swordsman
+mantis
+jocasta
+moondragon
+starfox
+crystal
+doctor-druid
+firebird
+living-lightning
+rage
+justice  # Vance Astrovik
+firestar
+speedball
+nova  # Richard Rider
+sam-alexander
+namorita
+night-thrasher
+sentry
+ares
+echo  # Maya Lopez
+kate-bishop
+america-chavez
+wiccan
+hulkling
+patriot
+stature  # Cassie Lang
+speed  # Tommy Shepherd
+ironheart
+jarvis
+pepper-potts
+happy-hogan
+maria-hill
+nick-fury
+phil-coulson
+sharon-carter
+peggy-carter
+howard-stark
+jane-foster  # Mighty Thor and Valkyrie
+valkyrie  # Brunnhilde
+beta-ray-bill
+sif
+u-s-agent
+isaiah-bradley
+union-jack
+spitfire
+human-torch-android  # Jim Hammond
+namor
+red-guardian
+yelena-belova
+quake  # Daisy Johnson
+jimmy-woo
+mister-fantastic
+invisible-woman
+human-torch
+thing
+franklin-richards

@@ -1,0 +1,83 @@
+valeria-richards
+alicia-masters
+she-thing
+agatha-harkness
+doctor-doom
+puppet-master
+mole-man
+super-skrull
+annihilus
+blastaar
+mad-thinker
+awesome-android
+wizard
+trapster
+klaw
+diablo
+molecule-man
+terrax
+red-ghost
+impossible-man
+red-skull
+baron-zemo  # Helmut Zemo
+baron-strucker
+arnim-zola
+crossbones
+madame-hydra  # Viper
+m-o-d-o-k
+ultron
+kang
+immortus
+grim-reaper
+enchantress
+executioner
+absorbing-man
+titania
+wrecker
+mandarin
+crimson-dynamo
+titanium-man
+whiplash
+iron-monger
+fin-fang-foom
+madame-masque
+ghost  # Iron Man foe
+blizzard
+living-laser
+justin-hammer
+killmonger
+man-ape
+taskmaster
+count-nefaria
+graviton
+korvac
+abomination
+the-leader
+red-hulk  # Thunderbolt Ross
+rick-jones
+betty-ross
+skaar
+amadeus-cho
+doc-samson
+maestro
+tyrannus
+attuma
+tiger-shark
+okoye
+squadron-supreme-hyperion  # Hyperion
+nighthawk
+power-princess
+doctor-spectrum
+songbird
+moonstone
+mach-x
+flag-smasher
+batroc
+sin
+super-adaptoid
+zemo-heinrich  # Heinrich Zemo
+stingray
+machine-man
+deathlok
+gorgon-hydra  # Tomi Shishido
+destroyer-armor  # The Destroyer

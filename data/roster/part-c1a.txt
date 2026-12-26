@@ -1,0 +1,65 @@
+professor-x
+cyclops
+jean-grey
+beast
+iceman
+angel  # Archangel
+wolverine
+storm
+colossus
+nightcrawler
+banshee
+havok
+polaris
+rogue
+gambit
+kitty-pryde
+psylocke  # Betsy Braddock
+kwannon  # Psylocke
+jubilee
+bishop
+cable
+forge
+dazzler
+longshot
+emma-frost
+magneto
+quicksilver
+scarlet-witch
+mystique
+sabretooth
+juggernaut
+apocalypse
+mister-sinister
+magik
+cannonball
+sunspot
+mirage  # Dani Moonstar
+wolfsbane
+magma
+karma
+cypher
+warlock-technarch  # Warlock of the New Mutants
+x-23  # Laura Kinney
+daken
+multiple-man
+strong-guy
+siryn
+rictor
+shatterstar
+domino
+deadpool
+negasonic-teenage-warhead
+legion
+proteus
+exodus
+sebastian-shaw
+selene
+pyro
+avalanche
+blob
+toad
+destiny
+rachel-summers
+hope-summers
+nate-grey  # X-Man

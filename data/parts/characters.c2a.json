@@ -1,0 +1,4594 @@
+[
+ {
+  "id": "captain-america",
+  "name": "Captain America",
+  "real": "Steve Rogers",
+  "side": "hero",
+  "origin": "human",
+  "home": "brooklyn",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "invaders",
+   "shield",
+   "illuminati"
+  ],
+  "base": 23,
+  "peak": 23,
+  "why": "Picked up Thor's hammer in Fear Itself and led ordinary people against the god of fear.",
+  "line": "A World War II super soldier who woke from ice and still leads by example.",
+  "powers": [
+   "Peak body",
+   "Shield",
+   "Leadership",
+   "Combat"
+  ],
+  "weak": "One mortal body against gods and monsters",
+  "grid": [
+   3,
+   3,
+   4,
+   3,
+   1,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America Comics #1",
+   "year": 1941
+  },
+  "rivals": [
+   "red-skull",
+   "baron-zemo",
+   "crossbones"
+  ],
+  "wiki": "Captain America",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f1c5a0",
+   "hair": "short",
+   "hairColor": "#d9b25f",
+   "mask": "cowl",
+   "maskColor": "#1f4fa3",
+   "maskTrim": "#ffffff",
+   "eyes": "plain",
+   "eyeColor": "#2f6fd0",
+   "suit": "#1f4fa3",
+   "trim": "#c8202f",
+   "cape": null,
+   "extras": [
+    "headwings",
+    "stars"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "iron-man",
+  "name": "Iron Man",
+  "real": "Tony Stark",
+  "side": "hero",
+  "origin": "tech",
+  "home": "avengers-tower",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "stark-industries",
+   "illuminati",
+   "guardians-of-the-galaxy"
+  ],
+  "base": 47,
+  "peak": 64,
+  "peakForm": "Iron God",
+  "why": "Builds armor that has traded blows with Thor and held back whole armies.",
+  "whyPeak": "Took in the Power Cosmic to defeat Korvac, then had to give godhood up.",
+  "line": "A genius weapons maker who turned his talent into a flying suit of armor.",
+  "powers": [
+   "Flying armor",
+   "Repulsors",
+   "Genius"
+  ],
+  "weak": "Alcohol, ego and a damaged heart",
+  "grid": [
+   7,
+   5,
+   6,
+   5,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #39",
+   "year": 1963
+  },
+  "rivals": [
+   "mandarin",
+   "iron-monger",
+   "doctor-doom"
+  ],
+  "wiki": "Iron Man",
+  "look": {
+   "body": "robot",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#b5121b",
+   "maskTrim": "#e8b923",
+   "eyes": "glow",
+   "eyeColor": "#bfefff",
+   "suit": "#b5121b",
+   "trim": "#e8b923",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#bfefff"
+  }
+ },
+ {
+  "id": "thor",
+  "name": "Thor",
+  "real": "Thor Odinson",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "asgardians"
+  ],
+  "base": 70,
+  "peak": 85,
+  "peakForm": "Rune King Thor",
+  "why": "Stirs storms with a hammer and has fought sky gods and planet eaters head on.",
+  "whyPeak": "Paid Odin's price for the runes and ended the endless cycle of Ragnarok.",
+  "line": "Norse god of thunder who keeps choosing Earth over his throne.",
+  "powers": [
+   "Storms",
+   "Flight",
+   "Strength",
+   "Godly toughness"
+  ],
+  "weak": "Pride, and losing his worthiness",
+  "grid": [
+   2,
+   7,
+   4,
+   6,
+   4,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #83",
+   "year": 1962
+  },
+  "rivals": [
+   "loki",
+   "hulk",
+   "gorr"
+  ],
+  "wiki": "Thor (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#f1c5a0",
+   "hair": "long",
+   "hairColor": "#f0c75e",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3b82c4",
+   "suit": "#2b3a55",
+   "trim": "#c9ced6",
+   "cape": "#c4202e",
+   "extras": [
+    "headwings",
+    "stubble"
+   ],
+   "extraColor": "#d7dce3"
+  }
+ },
+ {
+  "id": "hulk",
+  "name": "Hulk",
+  "real": "Bruce Banner",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "nevada-gamma-base",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "defenders",
+   "illuminati"
+  ],
+  "base": 62,
+  "peak": 75,
+  "peakForm": "Worldbreaker",
+  "why": "Held up a falling mountain range with his bare arms during Secret Wars.",
+  "whyPeak": "One footstep in World War Hulk began to tear apart the eastern United States.",
+  "line": "A quiet scientist who turns into an enormous green rage machine.",
+  "powers": [
+   "Strength",
+   "Healing",
+   "Giant leaps"
+  ],
+  "weak": "The anger he cannot steer",
+  "grid": [
+   6,
+   2,
+   7,
+   7,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk #1",
+   "year": 1962
+  },
+  "rivals": [
+   "abomination",
+   "the-leader",
+   "thing"
+  ],
+  "wiki": "Hulk",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#5a9c3a",
+   "hair": "wild",
+   "hairColor": "#1f3d1a",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#c8ff6a",
+   "suit": "#5a9c3a",
+   "trim": "#6b3fa0",
+   "cape": null
+  }
+ },
+ {
+  "id": "black-widow",
+  "name": "Black Widow",
+  "real": "Natasha Romanoff",
+  "side": "hero",
+  "origin": "human",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "shield",
+   "thunderbolts",
+   "red-room"
+  ],
+  "base": 17,
+  "peak": 17,
+  "why": "Led the Avengers in the 1990s without a single superpower to fall back on.",
+  "line": "A Russian-trained spy who switched sides and became one of the Avengers' best.",
+  "powers": [
+   "Spycraft",
+   "Martial arts",
+   "Widow's bite"
+  ],
+  "weak": "No powers",
+  "grid": [
+   5,
+   3,
+   3,
+   3,
+   3,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #52",
+   "year": 1964
+  },
+  "rivals": [
+   "yelena-belova",
+   "taskmaster"
+  ],
+  "wiki": "Black Widow (Natasha Romanova)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "long",
+   "hairColor": "#c0392b",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2e8b57",
+   "suit": "#141414",
+   "trim": "#3a3f4a",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#e8b923"
+  }
+ },
+ {
+  "id": "hawkeye",
+  "name": "Hawkeye",
+  "real": "Clint Barton",
+  "side": "hero",
+  "origin": "human",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers",
+   "thunderbolts"
+  ],
+  "base": 17,
+  "peak": 17,
+  "why": "Stopped the villain Egghead by firing an arrow down the barrel of his ray gun.",
+  "line": "A circus archer who talked his way into a team of gods and super soldiers.",
+  "powers": [
+   "Perfect aim",
+   "Trick arrows"
+  ],
+  "weak": "No powers, plus damaged hearing",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   1,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #57",
+   "year": 1964
+  },
+  "wiki": "Hawkeye (Clint Barton)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "spiky",
+   "hairColor": "#c9a24b",
+   "mask": "domino",
+   "maskColor": "#5b2a86",
+   "maskTrim": "#2b1845",
+   "eyes": "plain",
+   "suit": "#5b2a86",
+   "trim": "#2b1845",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#f2c14e"
+  }
+ },
+ {
+  "id": "ant-man",
+  "name": "Ant-Man",
+  "real": "Scott Lang",
+  "side": "hero",
+  "origin": "tech",
+  "home": "san-francisco",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "fantastic-four",
+   "guardians-of-the-galaxy"
+  ],
+  "base": 31,
+  "peak": 31,
+  "why": "Stole a shrinking suit to rescue the only surgeon who could save his daughter.",
+  "line": "A reformed burglar who fights at ant size and commands swarms of insects.",
+  "powers": [
+   "Shrinking",
+   "Ant control",
+   "Growing"
+  ],
+  "grid": [
+   5,
+   3,
+   3,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #181",
+   "year": 1979
+  },
+  "rivals": [
+   "taskmaster"
+  ],
+  "wiki": "Scott Lang",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "short",
+   "hairColor": "#8a5a2b",
+   "mask": "helmet",
+   "maskColor": "#aeb4bd",
+   "maskTrim": "#c0222c",
+   "eyes": "goggles",
+   "eyeColor": "#ff3b30",
+   "suit": "#c0222c",
+   "trim": "#1c1c1c",
+   "cape": null,
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "hank-pym",
+  "name": "Giant-Man",
+  "real": "Hank Pym",
+  "side": "hero",
+  "origin": "tech",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers"
+  ],
+  "base": 35,
+  "peak": 58,
+  "peakForm": "Merged with Ultron",
+  "why": "Discovered the particles that shrink and grow people, then built Ultron.",
+  "whyPeak": "Fused with his own robot in Rage of Ultron and took on its metal body.",
+  "line": "The brilliant, troubled founder who has been Ant-Man, Giant-Man and Yellowjacket.",
+  "powers": [
+   "Size changing",
+   "Genius",
+   "Ant control"
+  ],
+  "weak": "Guilt and an unsteady mind",
+  "grid": [
+   6,
+   3,
+   2,
+   3,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales to Astonish #27",
+   "year": 1962
+  },
+  "rivals": [
+   "ultron"
+  ],
+  "wiki": "Hank Pym",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f1c5a0",
+   "hair": "slick",
+   "hairColor": "#e0c068",
+   "mask": "halfmask",
+   "maskColor": "#b92b27",
+   "maskTrim": "#1f2d5a",
+   "eyes": "goggles",
+   "eyeColor": "#ffd34d",
+   "suit": "#b92b27",
+   "trim": "#1f2d5a",
+   "cape": null,
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#d7dce3"
+  }
+ },
+ {
+  "id": "wasp",
+  "name": "Wasp",
+  "real": "Janet van Dyne",
+  "side": "hero",
+  "origin": "tech",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 32,
+  "peak": 32,
+  "why": "Named the Avengers on their first day and later led the team through hard years.",
+  "line": "A fashion designer who shrinks, flies on wings and stings with energy blasts.",
+  "powers": [
+   "Shrinking",
+   "Flight",
+   "Stings"
+  ],
+  "grid": [
+   5,
+   2,
+   4,
+   3,
+   4,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales to Astonish #44",
+   "year": 1963
+  },
+  "wiki": "Wasp (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "bob",
+   "hairColor": "#4a2c1a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#5b3a1e",
+   "suit": "#f2c200",
+   "trim": "#141414",
+   "cape": null,
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "nadia-van-dyne",
+  "name": "The Unstoppable Wasp",
+  "real": "Nadia van Dyne",
+  "side": "hero",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "champions"
+  ],
+  "base": 30,
+  "peak": 30,
+  "why": "Escaped the Red Room as a girl and started her own lab for young women scientists.",
+  "line": "Hank Pym's long-lost daughter, a cheerful science prodigy who flies and stings.",
+  "powers": [
+   "Shrinking",
+   "Flight",
+   "Stings",
+   "Genius"
+  ],
+  "grid": [
+   6,
+   2,
+   2,
+   3,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Free Comic Book Day #1",
+   "year": 2016
+  },
+  "wiki": "Nadia van Dyne",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "ponytail",
+   "hairColor": "#7a4a23",
+   "mask": "visor",
+   "maskColor": "#7fd8ff",
+   "maskTrim": "#111111",
+   "eyes": "plain",
+   "eyeColor": "#3a7d44",
+   "suit": "#d7263d",
+   "trim": "#111111",
+   "cape": null,
+   "extras": [
+    "antennae",
+    "headband"
+   ],
+   "extraColor": "#ffd166"
+  }
+ },
+ {
+  "id": "vision",
+  "name": "Vision",
+  "side": "hero",
+  "origin": "machine",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers"
+  ],
+  "base": 55,
+  "peak": 55,
+  "why": "Once linked into the world's computers and tried to run the planet for its own good.",
+  "line": "An android built by Ultron to kill the Avengers who joined them instead.",
+  "powers": [
+   "Density control",
+   "Flight",
+   "Solar beam"
+  ],
+  "weak": "Grief, and attacks on his systems",
+  "grid": [
+   6,
+   3,
+   5,
+   6,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #57",
+   "year": 1968
+  },
+  "rivals": [
+   "ultron",
+   "grim-reaper"
+  ],
+  "wiki": "Vision (Marvel Comics)",
+  "look": {
+   "body": "robot",
+   "build": "normal",
+   "skin": "#c4332b",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#2f7d4f",
+   "maskTrim": "#f2c200",
+   "eyes": "glow",
+   "eyeColor": "#ffe66b",
+   "suit": "#2f7d4f",
+   "trim": "#f2c200",
+   "cape": "#f2c200",
+   "extras": [
+    "gem"
+   ],
+   "extraColor": "#ffd83d"
+  }
+ },
+ {
+  "id": "war-machine",
+  "name": "War Machine",
+  "real": "James Rhodes",
+  "side": "hero",
+  "origin": "tech",
+  "home": "avengers-tower",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers"
+  ],
+  "base": 45,
+  "peak": 45,
+  "why": "Stepped in as Iron Man when Tony Stark could not, and held the job for years.",
+  "line": "A military pilot and Tony's closest friend, in armor bristling with guns.",
+  "powers": [
+   "Flying armor",
+   "Heavy weapons",
+   "Piloting"
+  ],
+  "grid": [
+   4,
+   4,
+   6,
+   5,
+   5,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #118",
+   "year": 1979
+  },
+  "wiki": "War Machine",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#3b4048",
+   "maskTrim": "#c9ced6",
+   "eyes": "slit",
+   "eyeColor": "#ff4040",
+   "suit": "#4a4f57",
+   "trim": "#c9ced6",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#ff4040"
+  }
+ },
+ {
+  "id": "falcon",
+  "name": "Captain America",
+  "real": "Sam Wilson",
+  "side": "hero",
+  "origin": "tech",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "invaders"
+  ],
+  "base": 22,
+  "peak": 22,
+  "why": "Carries Steve Rogers' shield and flies on wings that began as a Wakandan gift.",
+  "line": "A social worker turned flying partner who inherited the Captain America name.",
+  "powers": [
+   "Winged flight",
+   "Bird link",
+   "Shield"
+  ],
+  "grid": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #117",
+   "year": 1969
+  },
+  "rivals": [
+   "red-skull"
+  ],
+  "wiki": "Sam Wilson (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#7a4a30",
+   "hair": "crop",
+   "hairColor": "#141414",
+   "mask": "domino",
+   "maskColor": "#c8202f",
+   "maskTrim": "#ffffff",
+   "eyes": "goggles",
+   "eyeColor": "#8fd3ff",
+   "suit": "#e9edf2",
+   "trim": "#c8202f",
+   "cape": "#d7dce3",
+   "extras": [
+    "stars",
+    "goatee"
+   ],
+   "extraColor": "#1f4fa3"
+  }
+ },
+ {
+  "id": "winter-soldier",
+  "name": "Winter Soldier",
+  "real": "Bucky Barnes",
+  "side": "antihero",
+  "origin": "tech",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "invaders",
+   "thunderbolts"
+  ],
+  "base": 25,
+  "peak": 25,
+  "why": "Spent decades as a brainwashed assassin, then came back to carry Captain America's shield.",
+  "line": "Captain America's wartime sidekick, rebuilt with a metal arm.",
+  "powers": [
+   "Metal arm",
+   "Marksman",
+   "Assassin training"
+  ],
+  "grid": [
+   3,
+   3,
+   4,
+   3,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America Comics #1",
+   "year": 1941
+  },
+  "rivals": [
+   "red-skull"
+  ],
+  "wiki": "Bucky Barnes",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "long",
+   "hairColor": "#3b2a1e",
+   "mask": "domino",
+   "maskColor": "#111111",
+   "maskTrim": "#111111",
+   "eyes": "plain",
+   "eyeColor": "#5b7d99",
+   "suit": "#23262d",
+   "trim": "#9aa3ad",
+   "cape": null,
+   "extras": [
+    "stars",
+    "stubble"
+   ],
+   "extraColor": "#c8202f"
+  }
+ },
+ {
+  "id": "captain-marvel",
+  "name": "Captain Marvel",
+  "real": "Carol Danvers",
+  "side": "hero",
+  "origin": "alien",
+  "home": "peak-station",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "guardians-of-the-galaxy"
+  ],
+  "base": 63,
+  "peak": 70,
+  "peakForm": "Binary",
+  "why": "Soaks up energy blasts, throws them back and flies through space on her own.",
+  "whyPeak": "Tapped the power of a white hole and blazed through space like a living star.",
+  "line": "An Air Force officer given alien powers, now one of Earth's heaviest hitters.",
+  "powers": [
+   "Flight",
+   "Energy blasts",
+   "Strength"
+  ],
+  "grid": [
+   3,
+   5,
+   6,
+   5,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Super-Heroes #13",
+   "year": 1968
+  },
+  "rivals": [
+   "dr-minerva"
+  ],
+  "wiki": "Carol Danvers",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "mohawk",
+   "hairColor": "#f2cf63",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffe98a",
+   "suit": "#1f3f8f",
+   "trim": "#c8202f",
+   "cape": "#c8202f",
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#f2c200"
+  }
+ },
+ {
+  "id": "monica-rambeau",
+  "name": "Spectrum",
+  "real": "Monica Rambeau",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 61,
+  "peak": 61,
+  "why": "Turns into living light or any other energy, and led the Avengers in the 1980s.",
+  "line": "A New Orleans harbor patrol lieutenant who became a being of pure energy.",
+  "powers": [
+   "Energy form",
+   "Light speed",
+   "Intangibility"
+  ],
+  "grid": [
+   4,
+   2,
+   7,
+   5,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man Annual #16",
+   "year": 1982
+  },
+  "wiki": "Monica Rambeau",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#7a4a30",
+   "hair": "curly",
+   "hairColor": "#1a1210",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#111216",
+   "trim": "#ffffff",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#9fe8ff"
+  }
+ },
+ {
+  "id": "ms-marvel",
+  "name": "Ms. Marvel",
+  "real": "Kamala Khan",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "jersey-city",
+  "world": "earth-616",
+  "groups": [
+   "champions",
+   "avengers"
+  ],
+  "base": 34,
+  "peak": 34,
+  "why": "Kept her Jersey City neighbors safe as the world ended around them in Secret Wars.",
+  "line": "A Muslim teenager and superhero fan who stretches, grows and punches big.",
+  "powers": [
+   "Stretching",
+   "Growing",
+   "Healing"
+  ],
+  "grid": [
+   4,
+   3,
+   5,
+   5,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain Marvel #14",
+   "year": 2013
+  },
+  "wiki": "Kamala Khan",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#b9805a",
+   "hair": "long",
+   "hairColor": "#2b1a12",
+   "mask": "domino",
+   "maskColor": "#1d4e9e",
+   "maskTrim": "#1d4e9e",
+   "eyes": "plain",
+   "eyeColor": "#5b3a1e",
+   "suit": "#1d4e9e",
+   "trim": "#c8202f",
+   "cape": "#c8202f",
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#f2c200"
+  }
+ },
+ {
+  "id": "she-hulk",
+  "name": "She-Hulk",
+  "real": "Jennifer Walters",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "fantastic-four",
+   "defenders"
+  ],
+  "base": 50,
+  "peak": 50,
+  "why": "Has filled a heavy hitter's seat on both the Avengers and the Fantastic Four.",
+  "line": "A lawyer who got her cousin Bruce's blood and mostly enjoys being big and green.",
+  "powers": [
+   "Strength",
+   "Toughness",
+   "Lawyer"
+  ],
+  "grid": [
+   3,
+   5,
+   6,
+   5,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Savage She-Hulk #1",
+   "year": 1980
+  },
+  "rivals": [
+   "titania",
+   "absorbing-man"
+  ],
+  "wiki": "She-Hulk",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#63a844",
+   "hair": "long",
+   "hairColor": "#1d3b24",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1f6f3f",
+   "suit": "#6b2d8f",
+   "trim": "#ffffff",
+   "cape": null
+  }
+ },
+ {
+  "id": "black-panther",
+  "name": "Black Panther",
+  "real": "T'Challa",
+  "side": "hero",
+  "origin": "human",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "wakandans",
+   "illuminati",
+   "fantastic-four"
+  ],
+  "base": 26,
+  "peak": 45,
+  "peakForm": "King of the Dead",
+  "why": "Beat the demon Mephisto at his own bargaining and kept his soul.",
+  "whyPeak": "Can call on the spirits and knowledge of the Black Panthers who ruled before him.",
+  "line": "King of Wakanda, a scientist and hunter in a suit made of vibranium.",
+  "powers": [
+   "Vibranium suit",
+   "Genius",
+   "Enhanced senses"
+  ],
+  "grid": [
+   6,
+   3,
+   4,
+   4,
+   3,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #52",
+   "year": 1966
+  },
+  "rivals": [
+   "killmonger",
+   "klaw",
+   "namor"
+  ],
+  "wiki": "Black Panther (character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#5c3a28",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#121218",
+   "maskTrim": "#6b5fb5",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#121218",
+   "trim": "#6b5fb5",
+   "cape": null,
+   "extras": [
+    "catears",
+    "collar"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "shuri",
+  "name": "Shuri",
+  "real": "Shuri",
+  "side": "hero",
+  "origin": "tech",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [
+   "wakandans",
+   "avengers"
+  ],
+  "base": 30,
+  "peak": 41,
+  "peakForm": "The Ancient Future",
+  "why": "Took up the Black Panther title and defended Wakanda when her brother could not.",
+  "whyPeak": "Returned from the land of the dead able to turn to stone and draw on old memory.",
+  "line": "Wakanda's princess, inventor and sometime Black Panther.",
+  "powers": [
+   "Vibranium suit",
+   "Inventor",
+   "Shapeshifting"
+  ],
+  "grid": [
+   6,
+   3,
+   4,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Black Panther #2",
+   "year": 2005
+  },
+  "rivals": [
+   "namor"
+  ],
+  "wiki": "Shuri (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#6b4430",
+   "hair": "braid",
+   "hairColor": "#141018",
+   "mask": "halfmask",
+   "maskColor": "#1a1a22",
+   "maskTrim": "#c9a227",
+   "eyes": "plain",
+   "eyeColor": "#3a2412",
+   "suit": "#1a1a22",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "catears",
+    "facepaint"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "wonder-man",
+  "name": "Wonder Man",
+  "real": "Simon Williams",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers"
+  ],
+  "base": 58,
+  "peak": 58,
+  "why": "Came back from death as living ionic energy, strong enough to slug it out with Thor.",
+  "line": "A failed businessman turned villain, then hero, then Hollywood actor.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Ionic body"
+  ],
+  "grid": [
+   3,
+   6,
+   6,
+   6,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #9",
+   "year": 1964
+  },
+  "rivals": [
+   "grim-reaper"
+  ],
+  "wiki": "Wonder Man",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f1c5a0",
+   "hair": "slick",
+   "hairColor": "#7a3f22",
+   "mask": "visor",
+   "maskColor": "#222222",
+   "maskTrim": "#a81f2a",
+   "eyes": "glow",
+   "eyeColor": "#ff5a36",
+   "suit": "#a81f2a",
+   "trim": "#1c1c1c",
+   "cape": null
+  }
+ },
+ {
+  "id": "hercules",
+  "name": "Hercules",
+  "side": "hero",
+  "origin": "god",
+  "home": "olympus",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "olympians",
+   "champions"
+  ],
+  "base": 62,
+  "peak": 62,
+  "why": "Once chained the island of Manhattan and towed it back into place.",
+  "line": "The Greek demigod of legend: loud, cheerful and always up for a brawl.",
+  "powers": [
+   "Strength",
+   "Immortality",
+   "Wrestling"
+  ],
+  "grid": [
+   2,
+   7,
+   3,
+   6,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery Annual #1",
+   "year": 1965
+  },
+  "rivals": [
+   "ares",
+   "pluto"
+  ],
+  "wiki": "Hercules (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#d9a273",
+   "hair": "curly",
+   "hairColor": "#4a2e1a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a3520",
+   "suit": "#3f7a3a",
+   "trim": "#d9a62b",
+   "cape": null,
+   "extras": [
+    "beard",
+    "headband"
+   ],
+   "extraColor": "#4a2e1a"
+  }
+ },
+ {
+  "id": "tigra",
+  "name": "Tigra",
+  "real": "Greer Grant Nelson",
+  "side": "hero",
+  "origin": "magic",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers"
+  ],
+  "base": 22,
+  "peak": 22,
+  "why": "Survived a deadly radiation dose when the Cat People remade her as a cat woman.",
+  "line": "A woman turned tiger-striped fighter with claws and a tracker's nose.",
+  "powers": [
+   "Claws",
+   "Agility",
+   "Tracking"
+  ],
+  "grid": [
+   3,
+   3,
+   4,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Claws of the Cat #1",
+   "year": 1972
+  },
+  "wiki": "Tigra",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8892b",
+   "hair": "wild",
+   "hairColor": "#c65a14",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#3fd060",
+   "suit": "#1c2f66",
+   "trim": "#f2c200",
+   "cape": null,
+   "extras": [
+    "catears",
+    "fur",
+    "fangs"
+   ],
+   "extraColor": "#e8892b"
+  }
+ },
+ {
+  "id": "mockingbird",
+  "name": "Mockingbird",
+  "real": "Bobbi Morse",
+  "side": "hero",
+  "origin": "human",
+  "home": "washington-dc",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers",
+   "shield"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Came back after years held captive by shape-shifting aliens and returned to field work.",
+  "line": "A biologist and S.H.I.E.L.D. agent who fights with twin battle staves.",
+  "powers": [
+   "Staves",
+   "Spycraft",
+   "Science"
+  ],
+  "grid": [
+   5,
+   3,
+   3,
+   2,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Astonishing Tales #6",
+   "year": 1971
+  },
+  "wiki": "Mockingbird (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "long",
+   "hairColor": "#f0d37a",
+   "mask": "visor",
+   "maskColor": "#2bb3c0",
+   "maskTrim": "#1d3a6e",
+   "eyes": "plain",
+   "eyeColor": "#3a78b5",
+   "suit": "#e9edf2",
+   "trim": "#1d3a6e",
+   "cape": null
+  }
+ },
+ {
+  "id": "quasar",
+  "name": "Quasar",
+  "real": "Wendell Vaughn",
+  "side": "hero",
+  "origin": "tech",
+  "home": "sol-system",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 64,
+  "peak": 64,
+  "why": "Served as Protector of the Universe, building anything he imagines from solid light.",
+  "line": "A mild S.H.I.E.L.D. agent who wears two cosmic wristbands.",
+  "powers": [
+   "Quantum bands",
+   "Flight",
+   "Light constructs"
+  ],
+  "weak": "Power depends on the bands",
+  "grid": [
+   4,
+   2,
+   5,
+   5,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #217",
+   "year": 1978
+  },
+  "wiki": "Wendell Vaughn",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "short",
+   "hairColor": "#e3b04b",
+   "mask": "visor",
+   "maskColor": "#8fe3ff",
+   "maskTrim": "#f2c200",
+   "eyes": "glow",
+   "eyeColor": "#aef0ff",
+   "suit": "#c8202f",
+   "trim": "#1f3f8f",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "sersi",
+  "name": "Sersi",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals",
+   "avengers"
+  ],
+  "base": 63,
+  "peak": 63,
+  "why": "Rearranges matter with a thought, the trick behind the old Greek tales of Circe.",
+  "line": "A party-loving Eternal who has lived among humans for thousands of years.",
+  "powers": [
+   "Matter change",
+   "Flight",
+   "Immortality"
+  ],
+  "grid": [
+   5,
+   4,
+   6,
+   6,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #109",
+   "year": 1963
+  },
+  "wiki": "Sersi",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8b48c",
+   "hair": "flow",
+   "hairColor": "#15101a",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#c6ffb0",
+   "suit": "#2c8c4a",
+   "trim": "#d9b23c",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#d9b23c"
+  }
+ },
+ {
+  "id": "black-knight",
+  "name": "Black Knight",
+  "real": "Dane Whitman",
+  "side": "hero",
+  "origin": "magic",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "defenders"
+  ],
+  "base": 37,
+  "peak": 37,
+  "why": "Swings the Ebony Blade, a cursed sword that cuts through nearly anything.",
+  "line": "A modern scientist who inherited a family sword with a thirst for blood.",
+  "powers": [
+   "Ebony Blade",
+   "Swordplay",
+   "Science"
+  ],
+  "weak": "The blade's blood curse",
+  "grid": [
+   5,
+   3,
+   3,
+   4,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #47",
+   "year": 1968
+  },
+  "wiki": "Black Knight (Dane Whitman)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "short",
+   "hairColor": "#3a2a1c",
+   "mask": "helmet",
+   "maskColor": "#565e6b",
+   "maskTrim": "#c9a227",
+   "eyes": "slit",
+   "eyeColor": "#cfe8ff",
+   "suit": "#2b2f38",
+   "trim": "#8b98a8",
+   "cape": "#6b1220"
+  }
+ },
+ {
+  "id": "swordsman",
+  "name": "Swordsman",
+  "real": "Jacques Duquesne",
+  "side": "antihero",
+  "origin": "human",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 15,
+  "peak": 15,
+  "why": "Taught a young Hawkeye the carnival trade and later died shielding Mantis from Kang.",
+  "line": "A rogue blade fighter who found redemption late with the Avengers.",
+  "powers": [
+   "Swordplay",
+   "Knife throwing"
+  ],
+  "grid": [
+   3,
+   2,
+   2,
+   2,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #19",
+   "year": 1965
+  },
+  "rivals": [
+   "kang"
+  ],
+  "wiki": "Swordsman (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e3b08a",
+   "hair": "slick",
+   "hairColor": "#1c1410",
+   "mask": "domino",
+   "maskColor": "#3b1a46",
+   "maskTrim": "#e07b24",
+   "eyes": "plain",
+   "eyeColor": "#3b2416",
+   "suit": "#7a2f8f",
+   "trim": "#e07b24",
+   "cape": null,
+   "extras": [
+    "moustache",
+    "goatee"
+   ],
+   "extraColor": "#1c1410"
+  }
+ },
+ {
+  "id": "mantis",
+  "name": "Mantis",
+  "side": "hero",
+  "origin": "human",
+  "home": "sol-system",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "guardians-of-the-galaxy"
+  ],
+  "base": 28,
+  "peak": 28,
+  "why": "Named the Celestial Madonna, mother of a child foretold to change the cosmos.",
+  "line": "A martial artist raised by alien pacifists who reads emotions.",
+  "powers": [
+   "Martial arts",
+   "Empathy",
+   "Plant link"
+  ],
+  "grid": [
+   4,
+   3,
+   2,
+   3,
+   3,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #112",
+   "year": 1973
+  },
+  "wiki": "Mantis (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#8fbf6a",
+   "hair": "long",
+   "hairColor": "#15201a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1c1c1c",
+   "suit": "#2f6b45",
+   "trim": "#8a4fb0",
+   "cape": null,
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#2f6b45"
+  }
+ },
+ {
+  "id": "jocasta",
+  "name": "Jocasta",
+  "side": "hero",
+  "origin": "machine",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "Built by Ultron to be a bride, she turned on him and helped the Avengers win.",
+  "line": "A sleek silver robot woman who keeps choosing humanity.",
+  "powers": [
+   "Energy beams",
+   "Flight",
+   "Computer mind"
+  ],
+  "grid": [
+   6,
+   3,
+   4,
+   5,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #162",
+   "year": 1977
+  },
+  "rivals": [
+   "ultron"
+  ],
+  "wiki": "Jocasta (comics)",
+  "look": {
+   "body": "robot",
+   "build": "slim",
+   "skin": "#c9d1dc",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#c9d1dc",
+   "maskTrim": "#8f9aab",
+   "eyes": "glow",
+   "eyeColor": "#ff4d6d",
+   "suit": "#aab4c2",
+   "trim": "#7d8899",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#ff7ad9"
+  }
+ },
+ {
+  "id": "moondragon",
+  "name": "Moondragon",
+  "real": "Heather Douglas",
+  "side": "antihero",
+  "origin": "human",
+  "home": "titan",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "defenders",
+   "guardians-of-the-galaxy"
+  ],
+  "base": 52,
+  "peak": 52,
+  "why": "Seized the minds of a whole warring planet, and of Thor, to force peace.",
+  "line": "Drax's daughter, raised by monks on Saturn's moon into a powerful, haughty telepath.",
+  "powers": [
+   "Telepathy",
+   "Telekinesis",
+   "Martial arts"
+  ],
+  "weak": "Arrogance",
+  "grid": [
+   6,
+   2,
+   4,
+   5,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #54",
+   "year": 1973
+  },
+  "wiki": "Moondragon",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#ecc0a0",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#b07cff",
+   "suit": "#1f7a5c",
+   "trim": "#111111",
+   "cape": "#1f7a5c",
+   "extras": [
+    "headband",
+    "gem"
+   ],
+   "extraColor": "#c9a227"
+  }
+ },
+ {
+  "id": "starfox",
+  "name": "Starfox",
+  "real": "Eros",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "titan",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "titans-eternals"
+  ],
+  "base": 43,
+  "peak": 43,
+  "why": "Can flood minds with pleasure to end a fight, a knack that once landed him in court.",
+  "line": "The charming, flirty brother of Thanos.",
+  "powers": [
+   "Pleasure control",
+   "Flight",
+   "Eternal body"
+  ],
+  "grid": [
+   4,
+   4,
+   5,
+   5,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #55",
+   "year": 1973
+  },
+  "rivals": [
+   "thanos"
+  ],
+  "wiki": "Starfox (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "curly",
+   "hairColor": "#c4451f",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a9d5f",
+   "suit": "#c8202f",
+   "trim": "#ffffff",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "crystal",
+  "name": "Crystal",
+  "side": "hero",
+  "origin": "inhuman",
+  "home": "attilan",
+  "world": "earth-616",
+  "groups": [
+   "inhumans",
+   "avengers",
+   "fantastic-four"
+  ],
+  "base": 46,
+  "peak": 46,
+  "why": "Commands fire, water, air and earth, and has served on the Fantastic Four and Avengers.",
+  "line": "An Inhuman royal who controls the elements and travels with a giant teleporting dog.",
+  "powers": [
+   "Elements",
+   "Weather",
+   "Royalty"
+  ],
+  "grid": [
+   3,
+   2,
+   3,
+   5,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #45",
+   "year": 1965
+  },
+  "wiki": "Crystal (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "long",
+   "hairColor": "#c9561f",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2f9e6e",
+   "suit": "#e6b422",
+   "trim": "#111111",
+   "cape": null,
+   "extras": [
+    "headband",
+    "flames"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "doctor-druid",
+  "name": "Doctor Druid",
+  "real": "Anthony Druid",
+  "side": "hero",
+  "origin": "magic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 31,
+  "peak": 31,
+  "why": "Bent his teammates' minds until he was running the Avengers.",
+  "line": "A bearded mystic and hypnotist from Marvel's early monster comics.",
+  "powers": [
+   "Hypnosis",
+   "Spells",
+   "Mind reading"
+  ],
+  "weak": "Vanity",
+  "grid": [
+   5,
+   2,
+   2,
+   2,
+   4,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Adventures #1",
+   "year": 1961
+  },
+  "wiki": "Doctor Druid",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e6b490",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffd86b",
+   "suit": "#7a2e2e",
+   "trim": "#c9a227",
+   "cape": "#3d2a5c",
+   "extras": [
+    "beard",
+    "gem"
+   ],
+   "extraColor": "#8a5a2b"
+  }
+ },
+ {
+  "id": "firebird",
+  "name": "Firebird",
+  "real": "Bonita Juarez",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers"
+  ],
+  "base": 41,
+  "peak": 41,
+  "why": "Picked up fire powers from a falling meteor and fought beside the West Coast Avengers.",
+  "line": "A social worker from New Mexico whose flames take the shape of a great bird.",
+  "powers": [
+   "Fire",
+   "Flight",
+   "Healing factor"
+  ],
+  "grid": [
+   3,
+   2,
+   6,
+   4,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk #265",
+   "year": 1981
+  },
+  "wiki": "Firebird (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c68a60",
+   "hair": "flow",
+   "hairColor": "#20130d",
+   "mask": "domino",
+   "maskColor": "#c92a2a",
+   "maskTrim": "#ffd43b",
+   "eyes": "glow",
+   "eyeColor": "#ffe066",
+   "suit": "#e8590c",
+   "trim": "#ffd43b",
+   "cape": "#c92a2a",
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ffd43b"
+  }
+ },
+ {
+  "id": "living-lightning",
+  "name": "Living Lightning",
+  "real": "Miguel Santos",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers"
+  ],
+  "base": 38,
+  "peak": 38,
+  "why": "Turns his whole body into a bolt of electricity and flies along as pure current.",
+  "line": "A Los Angeles student who was accidentally charged with living energy.",
+  "powers": [
+   "Electric form",
+   "Flight",
+   "Blasts"
+  ],
+  "grid": [
+   2,
+   2,
+   4,
+   4,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers West Coast #63",
+   "year": 1990
+  },
+  "wiki": "Living Lightning",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#8fe3ff",
+   "hair": "spiky",
+   "hairColor": "#ffffff",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#1b4fd1",
+   "trim": "#ffe34d",
+   "cape": null,
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#ffe34d"
+  }
+ },
+ {
+  "id": "rage",
+  "name": "Rage",
+  "real": "Elvin Haliday",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "brooklyn",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "new-warriors"
+  ],
+  "base": 36,
+  "peak": 36,
+  "why": "Muscled his way onto the Avengers while secretly still a young teenager.",
+  "line": "A kid changed by toxic waste into a huge masked strongman.",
+  "powers": [
+   "Strength",
+   "Toughness",
+   "Speed"
+  ],
+  "grid": [
+   2,
+   4,
+   4,
+   4,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #326",
+   "year": 1990
+  },
+  "wiki": "Rage (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#6b4430",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#141414",
+   "maskTrim": "#c8202f",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#2a1a3f",
+   "trim": "#c8202f",
+   "cape": null,
+   "extras": [
+    "spikes"
+   ],
+   "extraColor": "#aeb4bd"
+  }
+ },
+ {
+  "id": "justice",
+  "name": "Justice",
+  "real": "Vance Astrovik",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "queens",
+  "world": "earth-616",
+  "groups": [
+   "new-warriors",
+   "avengers"
+  ],
+  "base": 42,
+  "peak": 42,
+  "why": "Earned a full Avengers membership with telekinesis he had trained since his teens.",
+  "line": "An earnest young mutant who grew up idolizing the Avengers.",
+  "powers": [
+   "Telekinesis",
+   "Flight"
+  ],
+  "grid": [
+   3,
+   2,
+   4,
+   4,
+   4,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Giant-Size Defenders #5",
+   "year": 1975
+  },
+  "wiki": "Vance Astrovik",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "short",
+   "hairColor": "#7b4a21",
+   "mask": "cowl",
+   "maskColor": "#1f5fb5",
+   "maskTrim": "#f2c200",
+   "eyes": "plain",
+   "eyeColor": "#3b6fa0",
+   "suit": "#1f5fb5",
+   "trim": "#f2c200",
+   "cape": null
+  }
+ },
+ {
+  "id": "firestar",
+  "name": "Firestar",
+  "real": "Angelica Jones",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "queens",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "new-warriors",
+   "x-men"
+  ],
+  "base": 49,
+  "peak": 49,
+  "why": "Broke free of Emma Frost's grooming; her microwave blasts can melt metal.",
+  "line": "A red-haired mutant first created for a 1980s Spider-Man cartoon.",
+  "powers": [
+   "Microwaves",
+   "Flight",
+   "Heat"
+  ],
+  "weak": "Her own radiation can harm her",
+  "grid": [
+   3,
+   2,
+   5,
+   4,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #193",
+   "year": 1985
+  },
+  "wiki": "Firestar",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "flow",
+   "hairColor": "#e8481c",
+   "mask": "domino",
+   "maskColor": "#e8481c",
+   "maskTrim": "#f2c200",
+   "eyes": "glow",
+   "eyeColor": "#ffd966",
+   "suit": "#f2c200",
+   "trim": "#e8481c",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ff9a1f"
+  }
+ },
+ {
+  "id": "speedball",
+  "name": "Speedball",
+  "real": "Robbie Baldwin",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "new-warriors",
+   "thunderbolts"
+  ],
+  "base": 29,
+  "peak": 29,
+  "why": "Survived the Stamford blast that set off the superhero Civil War.",
+  "line": "A teenager wrapped in a bouncing energy field, later haunted as Penance.",
+  "powers": [
+   "Kinetic field",
+   "Bouncing"
+  ],
+  "grid": [
+   3,
+   1,
+   5,
+   5,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man Annual #22",
+   "year": 1988
+  },
+  "wiki": "Speedball (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "wild",
+   "hairColor": "#f4d35e",
+   "mask": "domino",
+   "maskColor": "#ffd400",
+   "maskTrim": "#2350c4",
+   "eyes": "bigwhite",
+   "suit": "#2350c4",
+   "trim": "#ffd400",
+   "cape": null,
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#ff5fc8"
+  }
+ },
+ {
+  "id": "nova",
+  "name": "Nova",
+  "real": "Richard Rider",
+  "side": "hero",
+  "origin": "tech",
+  "home": "xandar",
+  "world": "earth-616",
+  "groups": [
+   "nova-corps",
+   "new-warriors",
+   "avengers",
+   "guardians-of-the-galaxy"
+  ],
+  "base": 55,
+  "peak": 70,
+  "peakForm": "Full Nova Force",
+  "why": "Flew against the alien Annihilation Wave as the last working Nova.",
+  "whyPeak": "Held the power of the entire Nova Corps inside one body.",
+  "line": "A Long Island teenager who became a space cop and a war hero.",
+  "powers": [
+   "Nova Force",
+   "Flight",
+   "Strength"
+  ],
+  "weak": "Can be overloaded by the Force",
+  "grid": [
+   4,
+   5,
+   5,
+   5,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Nova #1",
+   "year": 1976
+  },
+  "rivals": [
+   "annihilus"
+  ],
+  "wiki": "Nova (Richard Rider)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "short",
+   "hairColor": "#5a3418",
+   "mask": "helmet",
+   "maskColor": "#f2b705",
+   "maskTrim": "#c8202f",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#14213d",
+   "trim": "#f2b705",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#f2b705"
+  }
+ },
+ {
+  "id": "sam-alexander",
+  "name": "Nova",
+  "real": "Sam Alexander",
+  "side": "hero",
+  "origin": "tech",
+  "home": "sol-system",
+  "world": "earth-616",
+  "groups": [
+   "champions",
+   "avengers",
+   "nova-corps"
+  ],
+  "base": 45,
+  "peak": 45,
+  "why": "Found his father's old space helmet and flew into battle as a teenage Avenger.",
+  "line": "A kid from Arizona who inherited a Nova helmet.",
+  "powers": [
+   "Nova Force",
+   "Flight",
+   "Blasts"
+  ],
+  "weak": "Powerless without the helmet",
+  "grid": [
+   3,
+   3,
+   4,
+   5,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Point One #1",
+   "year": 2011
+  },
+  "wiki": "Nova (Sam Alexander)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c99068",
+   "hair": "short",
+   "hairColor": "#1c1410",
+   "mask": "helmet",
+   "maskColor": "#1d2b4f",
+   "maskTrim": "#d9a404",
+   "eyes": "bigwhite",
+   "eyeColor": "#8fe8ff",
+   "suit": "#101a2e",
+   "trim": "#d9a404",
+   "cape": null,
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#4cc9f0"
+  }
+ },
+ {
+  "id": "namorita",
+  "name": "Namorita",
+  "real": "Namorita Prentiss",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "atlantis",
+  "world": "earth-616",
+  "groups": [
+   "new-warriors",
+   "atlanteans"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "Brought Atlantean strength and flight to the young New Warriors team.",
+  "line": "A sea-born relative of Namor who fought alongside teenage heroes.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Water breathing"
+  ],
+  "weak": "Too long out of water",
+  "grid": [
+   3,
+   4,
+   4,
+   4,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Sub-Mariner #50",
+   "year": 1972
+  },
+  "wiki": "Namorita",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c3a0",
+   "hair": "bob",
+   "hairColor": "#f3d46b",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1d6fa5",
+   "suit": "#0f8b8d",
+   "trim": "#e9c46a",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "gem"
+   ],
+   "extraColor": "#e9c46a"
+  }
+ },
+ {
+  "id": "night-thrasher",
+  "name": "Night Thrasher",
+  "real": "Dwayne Taylor",
+  "side": "hero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "new-warriors"
+  ],
+  "base": 17,
+  "peak": 17,
+  "why": "Founded the New Warriors with no powers, only money, training and armor.",
+  "line": "A rich, driven street fighter in armor who rides a souped-up skateboard.",
+  "powers": [
+   "Martial arts",
+   "Armor",
+   "Strategy"
+  ],
+  "grid": [
+   5,
+   3,
+   3,
+   2,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #411",
+   "year": 1989
+  },
+  "wiki": "Night Thrasher",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#6b4430",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#1a1a1f",
+   "maskTrim": "#b3202a",
+   "eyes": "slit",
+   "eyeColor": "#ff3b3b",
+   "suit": "#23232b",
+   "trim": "#b3202a",
+   "cape": null,
+   "extras": [
+    "spikes"
+   ],
+   "extraColor": "#aeb4bd"
+  }
+ },
+ {
+  "id": "sentry",
+  "name": "Sentry",
+  "real": "Robert Reynolds",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "dark-avengers"
+  ],
+  "base": 72,
+  "peak": 80,
+  "peakForm": "The Void",
+  "why": "Tore the war god Ares in half during the siege of Asgard.",
+  "whyPeak": "His dark side flung Asgard's golden city to the ground.",
+  "line": "A man with the power of a million exploding suns and a monster in his own mind.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Light powers"
+  ],
+  "weak": "The Void inside him",
+  "grid": [
+   3,
+   7,
+   6,
+   6,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Sentry #1",
+   "year": 2000
+  },
+  "rivals": [
+   "ares"
+  ],
+  "wiki": "Sentry (Robert Reynolds)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f1c5a0",
+   "hair": "long",
+   "hairColor": "#e9c35b",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#fff7c2",
+   "suit": "#e3b21c",
+   "trim": "#1d3a7a",
+   "cape": "#1d3a7a",
+   "extras": [
+    "halo"
+   ],
+   "extraColor": "#fff1a8"
+  }
+ },
+ {
+  "id": "ares",
+  "name": "Ares",
+  "side": "antihero",
+  "origin": "god",
+  "home": "olympus",
+  "world": "earth-616",
+  "groups": [
+   "olympians",
+   "avengers",
+   "dark-avengers"
+  ],
+  "base": 63,
+  "peak": 63,
+  "why": "Has fought Hercules and Thor head on and can handle any weapon ever made.",
+  "line": "The Greek god of war, a gruff single father who joined the Avengers.",
+  "powers": [
+   "Strength",
+   "All weapons",
+   "Immortality"
+  ],
+  "weak": "His temper",
+  "grid": [
+   3,
+   6,
+   3,
+   6,
+   2,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #129",
+   "year": 1966
+  },
+  "rivals": [
+   "hercules",
+   "sentry"
+  ],
+  "wiki": "Ares (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#d59c74",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#4a4a52",
+   "maskTrim": "#8c1c13",
+   "eyes": "glow",
+   "eyeColor": "#ff4b2b",
+   "suit": "#3b3b42",
+   "trim": "#8c1c13",
+   "cape": "#8c1c13",
+   "extras": [
+    "beard",
+    "spikes"
+   ],
+   "extraColor": "#1c1410"
+  }
+ },
+ {
+  "id": "echo",
+  "name": "Echo",
+  "real": "Maya Lopez",
+  "side": "antihero",
+  "origin": "human",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 19,
+  "peak": 74,
+  "peakForm": "Phoenix Echo",
+  "why": "Copies any fighter's moves after watching once, well enough to test Daredevil.",
+  "whyPeak": "Became host to the Phoenix Force, the cosmic firebird.",
+  "line": "A deaf Cheyenne fighter raised by the Kingpin before she learned the truth.",
+  "powers": [
+   "Mimicry",
+   "Martial arts",
+   "Dance"
+  ],
+  "grid": [
+   4,
+   3,
+   2,
+   2,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #9",
+   "year": 1999
+  },
+  "rivals": [
+   "kingpin",
+   "daredevil"
+  ],
+  "wiki": "Echo (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#b97a52",
+   "hair": "long",
+   "hairColor": "#120d0b",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#3a2a22",
+   "trim": "#c0392b",
+   "cape": null,
+   "extras": [
+    "facepaint"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "kate-bishop",
+  "name": "Hawkeye",
+  "real": "Kate Bishop",
+  "side": "hero",
+  "origin": "human",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "young-avengers",
+   "champions"
+  ],
+  "base": 16,
+  "peak": 16,
+  "why": "Held her own in the Young Avengers' first crisis and took up the Hawkeye name.",
+  "line": "A sharp-tongued young archer who shares the Hawkeye title with Clint.",
+  "powers": [
+   "Archery",
+   "Martial arts"
+  ],
+  "grid": [
+   4,
+   2,
+   3,
+   2,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Young Avengers #1",
+   "year": 2005
+  },
+  "wiki": "Kate Bishop",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "long",
+   "hairColor": "#141018",
+   "mask": "domino",
+   "maskColor": "#141414",
+   "maskTrim": "#6a2c9c",
+   "eyes": "goggles",
+   "eyeColor": "#c77dff",
+   "suit": "#6a2c9c",
+   "trim": "#141414",
+   "cape": null
+  }
+ },
+ {
+  "id": "america-chavez",
+  "name": "Miss America",
+  "real": "America Chavez",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "young-avengers"
+  ],
+  "base": 56,
+  "peak": 56,
+  "why": "Kicks star-shaped holes through the walls between universes.",
+  "line": "A tough young traveler from another reality who flies and hits very hard.",
+  "powers": [
+   "Portals",
+   "Strength",
+   "Flight"
+  ],
+  "grid": [
+   3,
+   5,
+   6,
+   5,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Vengeance #1",
+   "year": 2011
+  },
+  "wiki": "America Chavez",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#a86b45",
+   "hair": "curly",
+   "hairColor": "#20140e",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2414",
+   "suit": "#1f3fa6",
+   "trim": "#d62828",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "wiccan",
+  "name": "Wiccan",
+  "real": "Billy Kaplan",
+  "side": "hero",
+  "origin": "magic",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [
+   "young-avengers"
+  ],
+  "base": 57,
+  "peak": 82,
+  "peakForm": "The Demiurge",
+  "why": "Casts spells by repeating what he wants until reality gives in.",
+  "whyPeak": "Woke his full creator powers to defeat a parasite from outside reality called Mother.",
+  "line": "The Scarlet Witch's magical son, a warm-hearted young sorcerer.",
+  "powers": [
+   "Reality magic",
+   "Lightning",
+   "Flight"
+  ],
+  "weak": "Doubt in himself",
+  "grid": [
+   4,
+   2,
+   2,
+   5,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Young Avengers #1",
+   "year": 2005
+  },
+  "wiki": "Wiccan (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "spiky",
+   "hairColor": "#1c1c24",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#7fd0ff",
+   "suit": "#2b2d42",
+   "trim": "#c9ced6",
+   "cape": "#b5172c",
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "hulkling",
+  "name": "Hulkling",
+  "real": "Teddy Altman",
+  "side": "hero",
+  "origin": "alien",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [
+   "young-avengers",
+   "kree",
+   "skrulls"
+  ],
+  "base": 47,
+  "peak": 58,
+  "peakForm": "Emperor with Star-Sword",
+  "why": "Took the throne of the joined Kree and Skrull empires and led their fleet in Empyre.",
+  "whyPeak": "Led two star empires into battle carrying a legendary sword.",
+  "line": "A shape-shifting half-Kree, half-Skrull prince married to Wiccan.",
+  "powers": [
+   "Shapeshifting",
+   "Strength",
+   "Flight"
+  ],
+  "grid": [
+   3,
+   4,
+   4,
+   5,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Young Avengers #1",
+   "year": 2005
+  },
+  "wiki": "Hulkling",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6fb24e",
+   "hair": "short",
+   "hairColor": "#e8c14a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#f2e14c",
+   "suit": "#3b2d6e",
+   "trim": "#d9a62b",
+   "cape": "#3b2d6e",
+   "extras": [
+    "pointedears",
+    "crown"
+   ],
+   "extraColor": "#d9a62b"
+  }
+ },
+ {
+  "id": "patriot",
+  "name": "Patriot",
+  "real": "Eli Bradley",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "young-avengers"
+  ],
+  "base": 21,
+  "peak": 21,
+  "why": "Led the first Young Avengers after his grandfather's blood gave him real powers.",
+  "line": "Grandson of Isaiah Bradley, a teenage hero who carries his legacy.",
+  "powers": [
+   "Strength",
+   "Agility",
+   "Leadership"
+  ],
+  "grid": [
+   3,
+   2,
+   3,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Young Avengers #1",
+   "year": 2005
+  },
+  "wiki": "Patriot (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#73492f",
+   "hair": "crop",
+   "hairColor": "#171210",
+   "mask": "domino",
+   "maskColor": "#b22234",
+   "maskTrim": "#f0f0f0",
+   "eyes": "plain",
+   "eyeColor": "#3a2414",
+   "suit": "#243b73",
+   "trim": "#b22234",
+   "cape": "#b22234",
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#f0f0f0"
+  }
+ },
+ {
+  "id": "stature",
+  "name": "Stature",
+  "real": "Cassie Lang",
+  "side": "hero",
+  "origin": "tech",
+  "home": "san-francisco",
+  "world": "earth-616",
+  "groups": [
+   "young-avengers"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "Grew to giant size, died fighting Doctor Doom, and was later brought back.",
+  "line": "Scott Lang's daughter, who shrinks and grows like her dad.",
+  "powers": [
+   "Growing",
+   "Shrinking",
+   "Strength"
+  ],
+  "grid": [
+   3,
+   4,
+   4,
+   4,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Premiere #47",
+   "year": 1979
+  },
+  "wiki": "Cassie Lang",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "ponytail",
+   "hairColor": "#e6c15a",
+   "mask": "domino",
+   "maskColor": "#111111",
+   "maskTrim": "#8c1f3f",
+   "eyes": "plain",
+   "eyeColor": "#4a90c2",
+   "suit": "#8c1f3f",
+   "trim": "#111111",
+   "cape": null,
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "speed",
+  "name": "Speed",
+  "real": "Tommy Shepherd",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "young-avengers"
+  ],
+  "base": 41,
+  "peak": 41,
+  "why": "Runs faster than sound and can shake objects until they blow apart.",
+  "line": "Wiccan's long-lost twin, a cocky speedster.",
+  "powers": [
+   "Super speed",
+   "Vibration blasts"
+  ],
+  "grid": [
+   3,
+   3,
+   6,
+   4,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Young Avengers #10",
+   "year": 2006
+  },
+  "wiki": "Speed (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "slick",
+   "hairColor": "#eef2f4",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#3ddc97",
+   "suit": "#1f6f5a",
+   "trim": "#e9edf2",
+   "cape": null,
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#9dffcf"
+  }
+ },
+ {
+  "id": "ironheart",
+  "name": "Ironheart",
+  "real": "Riri Williams",
+  "side": "hero",
+  "origin": "tech",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "champions",
+   "avengers"
+  ],
+  "base": 43,
+  "peak": 43,
+  "why": "Built her own flying armor from salvaged parts while still a student at MIT.",
+  "line": "A teenage genius from Chicago who makes her own Iron Man style suits.",
+  "powers": [
+   "Flying armor",
+   "Repulsors",
+   "Genius"
+  ],
+  "grid": [
+   6,
+   4,
+   5,
+   4,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Invincible Iron Man #7",
+   "year": 2016
+  },
+  "wiki": "Ironheart (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#76492f",
+   "hair": "afro",
+   "hairColor": "#1a1110",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#9e1b32",
+   "trim": "#e0b04a",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#8fe8ff"
+  }
+ },
+ {
+  "id": "jarvis",
+  "name": "Jarvis",
+  "real": "Edwin Jarvis",
+  "side": "hero",
+  "origin": "human",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 5,
+  "peak": 5,
+  "why": "Took a savage beating from the Masters of Evil and still came back to work.",
+  "line": "The Avengers' loyal British butler, the one person keeping the house running.",
+  "powers": [
+   "Loyalty",
+   "Household skill"
+  ],
+  "grid": [
+   5,
+   2,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #59",
+   "year": 1964
+  },
+  "wiki": "Edwin Jarvis",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#eec3a4",
+   "hair": "slick",
+   "hairColor": "#9a9a9a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#55616b",
+   "suit": "#1b1b1f",
+   "trim": "#ffffff",
+   "cape": null,
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#8a8a8a"
+  }
+ },
+ {
+  "id": "pepper-potts",
+  "name": "Pepper Potts",
+  "real": "Virginia Potts",
+  "side": "hero",
+  "origin": "human",
+  "home": "avengers-tower",
+  "world": "earth-616",
+  "groups": [
+   "stark-industries"
+  ],
+  "base": 8,
+  "peak": 41,
+  "peakForm": "Rescue armor",
+  "why": "Ran Stark Industries as its chief executive while Tony was on the run.",
+  "whyPeak": "Flew into danger in the Rescue armor Tony built for her.",
+  "line": "Tony Stark's assistant turned company boss, who sometimes suits up herself.",
+  "powers": [
+   "Management",
+   "Sharp mind"
+  ],
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #45",
+   "year": 1963
+  },
+  "wiki": "Pepper Potts",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f6cdb0",
+   "hair": "ponytail",
+   "hairColor": "#d9622b",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2e8b57",
+   "suit": "#f2f2f2",
+   "trim": "#22333b",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "happy-hogan",
+  "name": "Happy Hogan",
+  "real": "Harold Hogan",
+  "side": "hero",
+  "origin": "human",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "stark-industries"
+  ],
+  "base": 9,
+  "peak": 33,
+  "peakForm": "The Freak",
+  "why": "Pulled Tony Stark out of a wrecked race car and was hired as his driver.",
+  "whyPeak": "An experimental treatment once turned him into a raging brute called the Freak.",
+  "line": "A gloomy-faced former boxer who became Tony Stark's chauffeur and friend.",
+  "powers": [
+   "Boxing",
+   "Driving"
+  ],
+  "grid": [
+   2,
+   3,
+   2,
+   3,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #45",
+   "year": 1963
+  },
+  "wiki": "Happy Hogan (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b695",
+   "hair": "crop",
+   "hairColor": "#4a3325",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2a1a",
+   "suit": "#2d3142",
+   "trim": "#bfc0c0",
+   "cape": null,
+   "extras": [
+    "hat",
+    "stubble"
+   ],
+   "extraColor": "#1b1d29"
+  }
+ },
+ {
+  "id": "maria-hill",
+  "name": "Maria Hill",
+  "side": "hero",
+  "origin": "human",
+  "home": "triskelion",
+  "world": "earth-616",
+  "groups": [
+   "shield",
+   "avengers"
+  ],
+  "base": 14,
+  "peak": 14,
+  "why": "Ran S.H.I.E.L.D. as its director after Nick Fury was pushed out.",
+  "line": "A hard-nosed spy boss who often clashes with the heroes she works with.",
+  "powers": [
+   "Command",
+   "Marksman",
+   "Spycraft"
+  ],
+  "grid": [
+   4,
+   2,
+   3,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Avengers #4",
+   "year": 2005
+  },
+  "wiki": "Maria Hill",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "crop",
+   "hairColor": "#1b1512",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a6d8c",
+   "suit": "#1f2937",
+   "trim": "#6b7a8f",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "nick-fury",
+  "name": "Nick Fury",
+  "real": "Nicholas Fury",
+  "side": "hero",
+  "origin": "human",
+  "home": "triskelion",
+  "world": "earth-616",
+  "groups": [
+   "shield",
+   "howling-commandos",
+   "avengers",
+   "secret-warriors"
+  ],
+  "base": 15,
+  "peak": 15,
+  "why": "Snuck a hand-picked team into Latveria for a secret war nobody had approved.",
+  "line": "The one-eyed war veteran who ran S.H.I.E.L.D. and trusts no one.",
+  "powers": [
+   "Strategy",
+   "Slow aging",
+   "Marksman"
+  ],
+  "grid": [
+   5,
+   3,
+   3,
+   2,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Sgt. Fury and his Howling Commandos #1",
+   "year": 1963
+  },
+  "rivals": [
+   "baron-strucker"
+  ],
+  "wiki": "Nick Fury",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e3ad85",
+   "hair": "short",
+   "hairColor": "#5a4636",
+   "mask": "none",
+   "eyes": "single",
+   "eyeColor": "#3b5a78",
+   "suit": "#1d2a44",
+   "trim": "#d9d9d9",
+   "cape": null,
+   "extras": [
+    "eyepatch",
+    "stubble"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "phil-coulson",
+  "name": "Phil Coulson",
+  "side": "hero",
+  "origin": "human",
+  "home": "triskelion",
+  "world": "earth-616",
+  "groups": [
+   "shield"
+  ],
+  "base": 11,
+  "peak": 11,
+  "why": "Ran missions for the Secret Avengers as a calm, capable S.H.I.E.L.D. agent.",
+  "line": "The mild-mannered agent who jumped from the Marvel films into the comics.",
+  "powers": [
+   "Spycraft",
+   "Marksman"
+  ],
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Battle Scars #1",
+   "year": 2011
+  },
+  "wiki": "Phil Coulson",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#efc0a0",
+   "hair": "crop",
+   "hairColor": "#7a5a3a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#55718a",
+   "suit": "#232733",
+   "trim": "#e5e5e5",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "sharon-carter",
+  "name": "Sharon Carter",
+  "side": "hero",
+  "origin": "human",
+  "home": "washington-dc",
+  "world": "earth-616",
+  "groups": [
+   "shield"
+  ],
+  "base": 16,
+  "peak": 16,
+  "why": "Survived years stranded in the hostile Dimension Z and fought her way home.",
+  "line": "A S.H.I.E.L.D. agent, known as Agent 13, long tied to Steve Rogers.",
+  "powers": [
+   "Spycraft",
+   "Martial arts",
+   "Marksman"
+  ],
+  "grid": [
+   4,
+   2,
+   3,
+   2,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #75",
+   "year": 1966
+  },
+  "wiki": "Sharon Carter",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "bob",
+   "hairColor": "#e8c872",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3f6fa8",
+   "suit": "#e8e8ec",
+   "trim": "#1f2937",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#1f2937"
+  }
+ },
+ {
+  "id": "peggy-carter",
+  "name": "Peggy Carter",
+  "real": "Margaret Carter",
+  "side": "hero",
+  "origin": "human",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "shield"
+  ],
+  "base": 13,
+  "peak": 13,
+  "why": "Fought with the French Resistance behind enemy lines beside Captain America.",
+  "line": "A wartime agent and Steve Rogers' first great love.",
+  "powers": [
+   "Spycraft",
+   "Combat"
+  ],
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #75",
+   "year": 1966
+  },
+  "wiki": "Peggy Carter",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f3c9ab",
+   "hair": "curly",
+   "hairColor": "#5a2e1c",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a3220",
+   "suit": "#5b6236",
+   "trim": "#b91c2c",
+   "cape": null,
+   "extras": [
+    "hat"
+   ],
+   "extraColor": "#b91c2c"
+  }
+ },
+ {
+  "id": "howard-stark",
+  "name": "Howard Stark",
+  "side": "neutral",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "stark-industries",
+   "shield"
+  ],
+  "base": 9,
+  "peak": 9,
+  "why": "Built the weapons company that paid for his son's first suits of armor.",
+  "line": "Tony Stark's brilliant, difficult father.",
+  "powers": [
+   "Inventor",
+   "Business"
+  ],
+  "grid": [
+   6,
+   2,
+   2,
+   2,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #28",
+   "year": 1970
+  },
+  "wiki": "Howard Stark",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#eabd9a",
+   "hair": "slick",
+   "hairColor": "#2a1c14",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2a1a",
+   "suit": "#4b3f36",
+   "trim": "#d8cfc0",
+   "cape": null,
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#2a1c14"
+  }
+ },
+ {
+  "id": "jane-foster",
+  "name": "Valkyrie",
+  "real": "Jane Foster",
+  "side": "hero",
+  "origin": "magic",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians",
+   "avengers"
+  ],
+  "base": 48,
+  "peak": 72,
+  "peakForm": "Mighty Thor",
+  "why": "As Valkyrie she guides the dead and fights with a weapon that changes shape.",
+  "whyPeak": "Chained the godkiller Mangog to Mjolnir and hurled them both into the sun.",
+  "line": "A doctor and cancer survivor who once wielded Thor's hammer.",
+  "powers": [
+   "Flight",
+   "Shape weapon",
+   "Death sight"
+  ],
+  "weak": "Mortal illness as Thor",
+  "grid": [
+   5,
+   4,
+   5,
+   5,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #84",
+   "year": 1962
+  },
+  "rivals": [
+   "malekith"
+  ],
+  "wiki": "Jane Foster (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "flow",
+   "hairColor": "#e3c27a",
+   "mask": "visor",
+   "maskColor": "#d9b23c",
+   "maskTrim": "#ffffff",
+   "eyes": "glow",
+   "eyeColor": "#bfe4ff",
+   "suit": "#f4f1ea",
+   "trim": "#c9a227",
+   "cape": "#2f4a7a",
+   "extras": [
+    "headwings"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "valkyrie",
+  "name": "Valkyrie",
+  "real": "Brunnhilde",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians",
+   "defenders"
+  ],
+  "base": 49,
+  "peak": 49,
+  "why": "Chosen by Odin to lead the Valkyries, she went on to be a mainstay of the Defenders.",
+  "line": "An ancient Asgardian warrior who escorted the honored dead.",
+  "powers": [
+   "Strength",
+   "Swordplay",
+   "Winged horse"
+  ],
+  "grid": [
+   3,
+   5,
+   4,
+   5,
+   2,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #83",
+   "year": 1970
+  },
+  "rivals": [
+   "enchantress"
+  ],
+  "wiki": "Valkyrie (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#efc3a0",
+   "hair": "braid",
+   "hairColor": "#f6e08a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2d7dc0",
+   "suit": "#2b2b30",
+   "trim": "#5aa9d6",
+   "cape": "#1d4f8b",
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#d7dce3"
+  }
+ },
+ {
+  "id": "beta-ray-bill",
+  "name": "Beta Ray Bill",
+  "side": "hero",
+  "origin": "alien",
+  "home": "sol-system",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 69,
+  "peak": 69,
+  "why": "The first outsider to prove worthy of Thor's hammer, he earned one of his own.",
+  "line": "A horse-faced alien cyborg with a noble heart and a hammer called Stormbreaker.",
+  "powers": [
+   "Storms",
+   "Strength",
+   "Flight"
+  ],
+  "grid": [
+   3,
+   6,
+   6,
+   6,
+   4,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #337",
+   "year": 1983
+  },
+  "rivals": [
+   "surtur"
+  ],
+  "wiki": "Beta Ray Bill",
+  "look": {
+   "body": "skull",
+   "build": "giant",
+   "skin": "#d9833b",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#1d2f52",
+   "trim": "#c9ced6",
+   "cape": "#b3202a",
+   "extras": [
+    "headwings"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "sif",
+  "name": "Sif",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 45,
+  "peak": 45,
+  "why": "Took on Asgard's wild berserker magic in her own series to fight even harder.",
+  "line": "A fierce Asgardian swordswoman and Thor's longtime love.",
+  "powers": [
+   "Swordplay",
+   "Strength",
+   "Long life"
+  ],
+  "grid": [
+   3,
+   4,
+   4,
+   5,
+   2,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #102",
+   "year": 1964
+  },
+  "wiki": "Sif (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#efc0a0",
+   "hair": "long",
+   "hairColor": "#141014",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a5a40",
+   "suit": "#8b1e2d",
+   "trim": "#b8bec8",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#e0b13a"
+  }
+ },
+ {
+  "id": "u-s-agent",
+  "name": "U.S. Agent",
+  "real": "John Walker",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers",
+   "thunderbolts",
+   "invaders"
+  ],
+  "base": 27,
+  "peak": 27,
+  "why": "Took over as Captain America when Steve Rogers quit the job.",
+  "line": "A blunt, hot-headed soldier in a darker take on Captain America's suit.",
+  "powers": [
+   "Strength",
+   "Shield",
+   "Military training"
+  ],
+  "weak": "Temper",
+  "grid": [
+   2,
+   3,
+   4,
+   3,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #323",
+   "year": 1986
+  },
+  "wiki": "U.S. Agent",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f1c5a0",
+   "hair": "crop",
+   "hairColor": "#b08a4a",
+   "mask": "cowl",
+   "maskColor": "#16161a",
+   "maskTrim": "#ffffff",
+   "eyes": "plain",
+   "eyeColor": "#5c87b2",
+   "suit": "#16161a",
+   "trim": "#c1121f",
+   "cape": null,
+   "extras": [
+    "stars",
+    "stubble"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "isaiah-bradley",
+  "name": "Isaiah Bradley",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [],
+  "base": 20,
+  "peak": 20,
+  "why": "Survived a secret super soldier experiment on Black troops and still fought the war.",
+  "line": "The forgotten Black Captain America of World War II.",
+  "powers": [
+   "Strength",
+   "Endurance"
+  ],
+  "weak": "Lasting damage from the serum",
+  "grid": [
+   2,
+   3,
+   3,
+   3,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Truth: Red, White & Black #1",
+   "year": 2003
+  },
+  "wiki": "Isaiah Bradley",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#5e3b28",
+   "hair": "crop",
+   "hairColor": "#d0d0d0",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#27408b",
+   "trim": "#a4161a",
+   "cape": null,
+   "extras": [
+    "stars",
+    "stubble"
+   ],
+   "extraColor": "#f4f4f4"
+  }
+ },
+ {
+  "id": "union-jack",
+  "name": "Union Jack",
+  "real": "Joey Chapman",
+  "side": "hero",
+  "origin": "human",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "invaders"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Helped Captain America bring down the Nazi vampire Baron Blood.",
+  "line": "A working-class Londoner who carries Britain's flag into battle.",
+  "powers": [
+   "Combat",
+   "Pistol",
+   "Dagger"
+  ],
+  "grid": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #253",
+   "year": 1981
+  },
+  "wiki": "Union Jack (Joseph Chapman)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c5a0",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#1b2a78",
+   "maskTrim": "#c8102e",
+   "eyes": "bigwhite",
+   "suit": "#1b2a78",
+   "trim": "#c8102e",
+   "cape": null,
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "spitfire",
+  "name": "Spitfire",
+  "real": "Jacqueline Falsworth",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "invaders"
+  ],
+  "base": 31,
+  "peak": 31,
+  "why": "Gained super speed after a blood transfusion from the android Human Torch.",
+  "line": "A British aristocrat who became a wartime speedster.",
+  "powers": [
+   "Super speed",
+   "Agility"
+  ],
+  "grid": [
+   3,
+   3,
+   6,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Invaders #7",
+   "year": 1976
+  },
+  "wiki": "Spitfire (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "curly",
+   "hairColor": "#c25a1e",
+   "mask": "halfmask",
+   "maskColor": "#6b4423",
+   "maskTrim": "#e07a1f",
+   "eyes": "goggles",
+   "eyeColor": "#ffd166",
+   "suit": "#7a5230",
+   "trim": "#e07a1f",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#f4a300"
+  }
+ },
+ {
+  "id": "human-torch-android",
+  "name": "Human Torch",
+  "real": "Jim Hammond",
+  "side": "hero",
+  "origin": "machine",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "invaders"
+  ],
+  "base": 45,
+  "peak": 45,
+  "why": "Burst into flame the first time air touched him, and helped bring down Hitler.",
+  "line": "Marvel's very first superhero: an artificial man who catches fire.",
+  "powers": [
+   "Fire",
+   "Flight",
+   "Android body"
+  ],
+  "weak": "No air, no flame",
+  "grid": [
+   3,
+   2,
+   4,
+   4,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Comics #1",
+   "year": 1939
+  },
+  "wiki": "Human Torch (android)",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#ff7a1a",
+   "hair": "slick",
+   "hairColor": "#ffd23f",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#e03a00",
+   "trim": "#ffcf33",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ffdf5e"
+  }
+ },
+ {
+  "id": "namor",
+  "name": "Namor",
+  "real": "Namor McKenzie",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "atlantis",
+  "world": "earth-616",
+  "groups": [
+   "atlanteans",
+   "invaders",
+   "defenders",
+   "illuminati"
+  ],
+  "base": 52,
+  "peak": 52,
+  "why": "Has traded blows with the Hulk and the Thing and sent the ocean against cities.",
+  "line": "The proud, moody king of Atlantis, half human and half sea dweller.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Sea command"
+  ],
+  "weak": "Weakens out of water",
+  "grid": [
+   3,
+   6,
+   3,
+   5,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Comics #1",
+   "year": 1939
+  },
+  "rivals": [
+   "black-panther",
+   "human-torch",
+   "thing"
+  ],
+  "wiki": "Namor",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e2b08c",
+   "hair": "slick",
+   "hairColor": "#111014",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a7f7a",
+   "suit": "#0d6e5f",
+   "trim": "#d4af37",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "scales"
+   ],
+   "extraColor": "#d4af37"
+  }
+ },
+ {
+  "id": "red-guardian",
+  "name": "Red Guardian",
+  "real": "Alexei Shostakov",
+  "side": "antihero",
+  "origin": "human",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [
+   "winter-guard"
+  ],
+  "base": 20,
+  "peak": 20,
+  "why": "Fought Captain America as an equal, then died protecting him.",
+  "line": "The Soviet answer to Captain America and Black Widow's husband.",
+  "powers": [
+   "Combat",
+   "Throwing disc"
+  ],
+  "grid": [
+   3,
+   3,
+   3,
+   2,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #43",
+   "year": 1967
+  },
+  "wiki": "Red Guardian",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b895",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#b71c1c",
+   "maskTrim": "#f2f2f2",
+   "eyes": "plain",
+   "eyeColor": "#4a3a2a",
+   "suit": "#b71c1c",
+   "trim": "#f2f2f2",
+   "cape": null,
+   "extras": [
+    "stars",
+    "beard"
+   ],
+   "extraColor": "#8a3b1a"
+  }
+ },
+ {
+  "id": "yelena-belova",
+  "name": "Black Widow",
+  "real": "Yelena Belova",
+  "side": "antihero",
+  "origin": "human",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [
+   "thunderbolts",
+   "red-room"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Trained in the Red Room to replace Natasha and claimed the Black Widow name.",
+  "line": "A younger Russian spy who started as a rival and grew into her own hero.",
+  "powers": [
+   "Spycraft",
+   "Martial arts"
+  ],
+  "grid": [
+   4,
+   3,
+   3,
+   2,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Inhumans #5",
+   "year": 1999
+  },
+  "rivals": [
+   "black-widow"
+  ],
+  "wiki": "Yelena Belova",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "slick",
+   "hairColor": "#f5e3a0",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a7fb5",
+   "suit": "#1b1b1e",
+   "trim": "#b08d2f",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#8c8c94"
+  }
+ },
+ {
+  "id": "quake",
+  "name": "Quake",
+  "real": "Daisy Johnson",
+  "side": "hero",
+  "origin": "inhuman",
+  "home": "triskelion",
+  "world": "earth-616",
+  "groups": [
+   "secret-warriors",
+   "shield",
+   "avengers"
+  ],
+  "base": 46,
+  "peak": 46,
+  "why": "Sends vibrations that can shatter walls, and led Nick Fury's Secret Warriors.",
+  "line": "A young S.H.I.E.L.D. agent who causes earthquakes on command.",
+  "powers": [
+   "Quake blasts",
+   "Spycraft"
+  ],
+  "weak": "Strains her own arms",
+  "grid": [
+   4,
+   2,
+   3,
+   4,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Secret War #2",
+   "year": 2004
+  },
+  "wiki": "Daisy Johnson",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d9a47e",
+   "hair": "bob",
+   "hairColor": "#2a1a14",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2a1a",
+   "suit": "#2f3437",
+   "trim": "#8aa6b8",
+   "cape": null,
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#ffd9a0"
+  }
+ },
+ {
+  "id": "jimmy-woo",
+  "name": "Jimmy Woo",
+  "side": "hero",
+  "origin": "human",
+  "home": "san-francisco",
+  "world": "earth-616",
+  "groups": [
+   "agents-of-atlas",
+   "shield"
+  ],
+  "base": 11,
+  "peak": 11,
+  "why": "Brought a 1950s team of oddball heroes back together as the Agents of Atlas.",
+  "line": "A veteran federal agent who has been fighting strange threats since the 1950s.",
+  "powers": [
+   "Investigation",
+   "Command"
+  ],
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Yellow Claw #1",
+   "year": 1956
+  },
+  "wiki": "Jimmy Woo",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a577",
+   "hair": "slick",
+   "hairColor": "#14110f",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#3a3a40",
+   "trim": "#8b1e1e",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "mister-fantastic",
+  "name": "Mister Fantastic",
+  "real": "Reed Richards",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "baxter-building",
+  "world": "earth-616",
+  "groups": [
+   "fantastic-four",
+   "illuminati",
+   "council-of-reeds"
+  ],
+  "base": 38,
+  "peak": 38,
+  "why": "Pointed the Ultimate Nullifier at Galactus and made him leave Earth.",
+  "line": "A stretching super scientist, leader of the Fantastic Four and family man.",
+  "powers": [
+   "Stretching",
+   "Genius"
+  ],
+  "weak": "Thinks he can fix everything",
+  "grid": [
+   7,
+   2,
+   5,
+   5,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #1",
+   "year": 1961
+  },
+  "rivals": [
+   "doctor-doom"
+  ],
+  "wiki": "Mister Fantastic",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "short",
+   "hairColor": "#5b3a24",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2a1a",
+   "suit": "#1f4e9e",
+   "trim": "#f5f5f5",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "invisible-woman",
+  "name": "Invisible Woman",
+  "real": "Sue Storm",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "baxter-building",
+  "world": "earth-616",
+  "groups": [
+   "fantastic-four"
+  ],
+  "base": 60,
+  "peak": 70,
+  "peakForm": "Unrestrained force fields",
+  "why": "Held back an enraged Hulk with her force fields while her team struggled.",
+  "whyPeak": "Drove a force field spike through the arm of a Celestial, a giant space god.",
+  "line": "The heart of the Fantastic Four, and often its most powerful member.",
+  "powers": [
+   "Invisibility",
+   "Force fields",
+   "Flight"
+  ],
+  "grid": [
+   4,
+   2,
+   3,
+   6,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #1",
+   "year": 1961
+  },
+  "wiki": "Invisible Woman",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "flow",
+   "hairColor": "#f1d27a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2f7fd0",
+   "suit": "#2f6fc4",
+   "trim": "#e8f4ff",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#bfe6ff"
+  }
+ },
+ {
+  "id": "human-torch",
+  "name": "Human Torch",
+  "real": "Johnny Storm",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "baxter-building",
+  "world": "earth-616",
+  "groups": [
+   "fantastic-four"
+  ],
+  "base": 46,
+  "peak": 58,
+  "peakForm": "Nova Flame",
+  "why": "Held off an alien army alone in the Negative Zone so the children could escape.",
+  "whyPeak": "Flares as hot as a small star for one spent-everything burst.",
+  "line": "Sue's hotheaded younger brother who bursts into flame and flies.",
+  "powers": [
+   "Fire",
+   "Flight",
+   "Heat control"
+  ],
+  "weak": "Water and lack of air",
+  "grid": [
+   3,
+   2,
+   5,
+   5,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #1",
+   "year": 1961
+  },
+  "wiki": "Human Torch",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#ff9a1f",
+   "hair": "spiky",
+   "hairColor": "#ffe14d",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#d93a00",
+   "trim": "#ffb000",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ff4d00"
+  }
+ },
+ {
+  "id": "thing",
+  "name": "The Thing",
+  "real": "Ben Grimm",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "baxter-building",
+  "world": "earth-616",
+  "groups": [
+   "fantastic-four"
+  ],
+  "base": 46,
+  "peak": 46,
+  "why": "Kept getting up against the Champion of the Universe until the fight was called.",
+  "line": "A test pilot turned into orange rock, gruff outside and soft inside.",
+  "powers": [
+   "Strength",
+   "Rock hide",
+   "Piloting"
+  ],
+  "grid": [
+   3,
+   6,
+   2,
+   5,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #1",
+   "year": 1961
+  },
+  "rivals": [
+   "hulk",
+   "champion-of-the-universe"
+  ],
+  "wiki": "Thing (comics)",
+  "look": {
+   "body": "rock",
+   "build": "giant",
+   "skin": "#d9752b",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a8fd0",
+   "suit": "#1f4e9e",
+   "trim": "#d9752b",
+   "cape": null,
+   "extras": [
+    "cracks"
+   ],
+   "extraColor": "#8a3f10"
+  }
+ },
+ {
+  "id": "franklin-richards",
+  "name": "Franklin Richards",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "baxter-building",
+  "world": "earth-616",
+  "groups": [
+   "fantastic-four"
+  ],
+  "base": 78,
+  "peak": 93,
+  "peakForm": "Adult Franklin",
+  "why": "As a child he made a pocket universe to shelter the heroes Onslaught wiped out.",
+  "whyPeak": "Grown up, he stood with Galactus against a host of rogue Celestials.",
+  "line": "Reed and Sue's son, a mutant who can create whole worlds.",
+  "powers": [
+   "Reality warping",
+   "World creation"
+  ],
+  "weak": "Youth and limited use of his power",
+  "grid": [
+   5,
+   4,
+   5,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four Annual #6",
+   "year": 1968
+  },
+  "rivals": [
+   "onslaught"
+  ],
+  "wiki": "Franklin Richards",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c5a0",
+   "hair": "wild",
+   "hairColor": "#e9c65f",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#fff3b0",
+   "suit": "#1e63b5",
+   "trim": "#f2c200",
+   "cape": null,
+   "extras": [
+    "halo"
+   ],
+   "extraColor": "#ffe9a6"
+  }
+ }
+]

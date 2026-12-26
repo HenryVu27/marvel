@@ -1,0 +1,3524 @@
+[
+ {
+  "id": "spider-man",
+  "name": "Spider-Man",
+  "real": "Peter Parker",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "queens",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "fantastic-four",
+   "spider-society"
+  ],
+  "base": 33,
+  "peak": 58,
+  "peakForm": "Captain Universe",
+  "why": "Trapped under tons of fallen machinery, he heaved it off to get Aunt May her medicine.",
+  "whyPeak": "Filled with the Captain Universe cosmic power, he punched the gray Hulk into orbit.",
+  "line": "A broke, wisecracking New Yorker bitten by a radioactive spider who cannot stop helping.",
+  "powers": [
+   "Wall crawling",
+   "Strength",
+   "Spider-sense",
+   "Webs"
+  ],
+  "weak": "Guilt and the people he loves",
+  "grid": [
+   4,
+   4,
+   3,
+   3,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Fantasy #15",
+   "year": 1962
+  },
+  "rivals": [
+   "green-goblin",
+   "doctor-octopus",
+   "venom"
+  ],
+  "wiki": "Spider-Man",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c27d",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#d61f26",
+   "maskTrim": "#141414",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#d61f26",
+   "trim": "#1b4fb5",
+   "cape": null
+  }
+ },
+ {
+  "id": "miles-morales",
+  "name": "Spider-Man (Miles)",
+  "real": "Miles Morales",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "brooklyn",
+  "world": "earth-616",
+  "groups": [
+   "champions",
+   "avengers",
+   "spider-society"
+  ],
+  "base": 32,
+  "peak": 40,
+  "peakForm": "Vampire Spider-Man",
+  "why": "Dropped the demon Blackheart with his venom blast after it had beaten the Avengers.",
+  "whyPeak": "Turned vampire during Blood Hunt, he became fast and savage enough to hunt fellow heroes.",
+  "line": "A Brooklyn teenager who took up the mask, with tricks Peter Parker never had.",
+  "powers": [
+   "Venom blast",
+   "Invisibility",
+   "Spider-sense",
+   "Wall crawling"
+  ],
+  "weak": "Still learning on the job",
+  "grid": [
+   4,
+   4,
+   3,
+   3,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Ultimate Fallout #4",
+   "year": 2011
+  },
+  "rivals": [
+   "green-goblin",
+   "kingpin",
+   "prowler"
+  ],
+  "wiki": "Miles Morales",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#8d5524",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#111114",
+   "maskTrim": "#e01b2f",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#111114",
+   "trim": "#e01b2f",
+   "cape": null
+  }
+ },
+ {
+  "id": "spider-gwen",
+  "name": "Ghost-Spider",
+  "real": "Gwen Stacy",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-65",
+  "groups": [
+   "spider-society"
+  ],
+  "base": 29,
+  "peak": 40,
+  "peakForm": "Symbiote Ghost-Spider",
+  "why": "Held her own against the Lizard, gangsters and her world's police with no one covering her.",
+  "whyPeak": "Took her world's Venom symbiote as her own and used it to restore and boost her lost powers.",
+  "line": "In her world Gwen got the spider bite, and it was Peter Parker who died.",
+  "powers": [
+   "Wall crawling",
+   "Agility",
+   "Spider-sense",
+   "Webs"
+  ],
+  "weak": "A police captain for a father",
+  "grid": [
+   4,
+   4,
+   3,
+   3,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Edge of Spider-Verse #2",
+   "year": 2014
+  },
+  "rivals": [
+   "kingpin",
+   "daredevil",
+   "green-goblin"
+  ],
+  "wiki": "Spider-Gwen",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f7d7b5",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#f4f4f6",
+   "maskTrim": "#e8338a",
+   "eyes": "bigwhite",
+   "eyeColor": "#ff5fa8",
+   "suit": "#17171c",
+   "trim": "#f4f4f6",
+   "cape": null,
+   "extras": [
+    "hoodup"
+   ],
+   "extraColor": "#f4f4f6"
+  }
+ },
+ {
+  "id": "spider-woman",
+  "name": "Spider-Woman",
+  "real": "Jessica Drew",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 34,
+  "peak": 34,
+  "why": "Trained by Hydra to kill Nick Fury, she saw through the lie and walked away.",
+  "line": "A former Hydra agent turned detective and Avenger who flies and fires venom blasts.",
+  "powers": [
+   "Venom blast",
+   "Flight",
+   "Strength",
+   "Spycraft"
+  ],
+  "weak": "A past others keep using",
+  "grid": [
+   3,
+   4,
+   3,
+   3,
+   4,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Spotlight #32",
+   "year": 1977
+  },
+  "rivals": [
+   "madame-hydra",
+   "veranke",
+   "morgan-le-fay"
+  ],
+  "wiki": "Spider-Woman (Jessica Drew)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f7d7b5",
+   "hair": "long",
+   "hairColor": "#1a1210",
+   "mask": "domino",
+   "maskColor": "#c8102e",
+   "maskTrim": "#f7c600",
+   "eyes": "plain",
+   "eyeColor": "#3a7a3a",
+   "suit": "#c8102e",
+   "trim": "#f7c600",
+   "cape": null
+  }
+ },
+ {
+  "id": "silk",
+  "name": "Silk",
+  "real": "Cindy Moon",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "spider-society",
+   "agents-of-atlas"
+  ],
+  "base": 30,
+  "peak": 30,
+  "why": "Survived over a decade locked in a bunker, then came out faster than Spider-Man.",
+  "line": "Bitten by the same spider as Peter, then hidden away from the hunter who wanted her.",
+  "powers": [
+   "Organic webs",
+   "Speed",
+   "Spider-sense",
+   "Wall crawling"
+  ],
+  "weak": "Lost years and family",
+  "grid": [
+   4,
+   3,
+   4,
+   3,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #1",
+   "year": 2014
+  },
+  "rivals": [
+   "morlun",
+   "black-cat",
+   "jackal"
+  ],
+  "wiki": "Silk (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c27d",
+   "hair": "long",
+   "hairColor": "#111111",
+   "mask": "halfmask",
+   "maskColor": "#f2f2f2",
+   "maskTrim": "#d61f26",
+   "eyes": "plain",
+   "eyeColor": "#3b2a1e",
+   "suit": "#20242c",
+   "trim": "#f2f2f2",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#d61f26"
+  }
+ },
+ {
+  "id": "scarlet-spider",
+  "name": "Scarlet Spider",
+  "real": "Ben Reilly",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "spider-society",
+   "new-warriors"
+  ],
+  "base": 33,
+  "peak": 44,
+  "peakForm": "Chasm",
+  "why": "Fought as Spider-Man in Peter's place and matched him move for move.",
+  "whyPeak": "As Chasm he used demonic power to turn New York into a living nightmare for Peter.",
+  "line": "A clone of Peter Parker who keeps trying to have a life of his own, with bad results.",
+  "powers": [
+   "Wall crawling",
+   "Strength",
+   "Spider-sense",
+   "Impact webbing"
+  ],
+  "weak": "Is not sure who he is",
+  "grid": [
+   4,
+   4,
+   3,
+   3,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #149",
+   "year": 1975
+  },
+  "rivals": [
+   "jackal",
+   "kaine",
+   "spider-man"
+  ],
+  "wiki": "Ben Reilly",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c27d",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#b3121d",
+   "maskTrim": "#2b2b33",
+   "eyes": "bigwhite",
+   "eyeColor": "#e6f2ff",
+   "suit": "#b3121d",
+   "trim": "#2457c5",
+   "cape": null,
+   "extras": [
+    "hoodup"
+   ],
+   "extraColor": "#2457c5"
+  }
+ },
+ {
+  "id": "kaine",
+  "name": "Kaine",
+  "real": "Kaine Parker",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "spider-society",
+   "new-warriors"
+  ],
+  "base": 35,
+  "peak": 42,
+  "peakForm": "Host of the Other",
+  "why": "His burning touch left a handprint scar on the faces of the enemies he killed.",
+  "whyPeak": "Reborn through the spider force called the Other, he gained stingers and night vision.",
+  "line": "The first, flawed clone of Peter: rougher, angrier and trying to do some good.",
+  "powers": [
+   "Burning touch",
+   "Strength",
+   "Organic webs",
+   "Precognition"
+  ],
+  "weak": "Unstable clone body, temper",
+  "grid": [
+   3,
+   4,
+   3,
+   4,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Web of Spider-Man #119",
+   "year": 1994
+  },
+  "rivals": [
+   "scarlet-spider",
+   "kraven-the-hunter",
+   "jackal"
+  ],
+  "wiki": "Kaine",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f1c27d",
+   "hair": "long",
+   "hairColor": "#3a2412",
+   "mask": "full",
+   "maskColor": "#8f0f18",
+   "maskTrim": "#111111",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#8f0f18",
+   "trim": "#121216",
+   "cape": null,
+   "extras": [
+    "stubble",
+    "spikes"
+   ],
+   "extraColor": "#1b1b1b"
+  }
+ },
+ {
+  "id": "spider-man-2099",
+  "name": "Spider-Man 2099",
+  "real": "Miguel O'Hara",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-928",
+  "groups": [
+   "spider-society"
+  ],
+  "base": 34,
+  "peak": 34,
+  "why": "Beat Venture, a heavily armed cyborg bounty hunter his own employer sent after him.",
+  "line": "A geneticist in a corporate future who spliced spider DNA into himself by sabotage.",
+  "powers": [
+   "Talons",
+   "Gliding",
+   "Keen sight",
+   "Organic webs"
+  ],
+  "weak": "Light-sensitive eyes",
+  "grid": [
+   5,
+   4,
+   3,
+   3,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #365",
+   "year": 1992
+  },
+  "rivals": [
+   "spider-man",
+   "doctor-octopus",
+   "vulture"
+  ],
+  "wiki": "Spider-Man 2099",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#c68642",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#0d1a4a",
+   "maskTrim": "#e0222e",
+   "eyes": "bigwhite",
+   "eyeColor": "#ff3b30",
+   "suit": "#0d1a4a",
+   "trim": "#e0222e",
+   "cape": "#b81420"
+  }
+ },
+ {
+  "id": "spider-ham",
+  "name": "Spider-Ham",
+  "real": "Peter Porker",
+  "side": "hero",
+  "origin": "animal",
+  "home": "new-york-city",
+  "world": "earth-8311",
+  "groups": [
+   "spider-society"
+  ],
+  "base": 29,
+  "peak": 29,
+  "why": "Fought the Inheritors, hunters who eat spiders, alongside every other Spider in Spider-Verse.",
+  "line": "A cartoon spider bitten by a radioactive pig, so now he is a pig Spider-Man.",
+  "powers": [
+   "Cartoon physics",
+   "Wall crawling",
+   "Webs",
+   "Spider-sense"
+  ],
+  "weak": "Never takes anything seriously",
+  "grid": [
+   3,
+   3,
+   3,
+   6,
+   2,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Tails #1",
+   "year": 1983
+  },
+  "rivals": [
+   "morlun"
+  ],
+  "wiki": "Spider-Ham",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#f4a6b0",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#d61f26",
+   "maskTrim": "#141414",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#d61f26",
+   "trim": "#1b4fb5",
+   "cape": null,
+   "extras": [
+    "pointedears"
+   ],
+   "extraColor": "#f4a6b0"
+  }
+ },
+ {
+  "id": "spider-man-noir",
+  "name": "Spider-Man Noir",
+  "real": "Peter Parker",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "new-york-city",
+  "world": "earth-90214",
+  "groups": [
+   "spider-society"
+  ],
+  "base": 22,
+  "peak": 22,
+  "why": "Took on the crime boss called the Goblin and his gang in Depression-era New York.",
+  "line": "A 1930s Peter Parker who got his powers from a spider god and carries a gun.",
+  "powers": [
+   "Wall crawling",
+   "Organic webs",
+   "Stealth",
+   "Marksmanship"
+  ],
+  "weak": "Bullets and a grim temper",
+  "grid": [
+   4,
+   3,
+   3,
+   3,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Spider-Man: Noir #1",
+   "year": 2009
+  },
+  "rivals": [
+   "green-goblin",
+   "vulture"
+  ],
+  "wiki": "Spider-Man Noir",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c27d",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#17171a",
+   "maskTrim": "#3a3a42",
+   "eyes": "goggles",
+   "eyeColor": "#e8e8ea",
+   "suit": "#1e1e23",
+   "trim": "#55555f",
+   "cape": "#101013",
+   "extras": [
+    "hat",
+    "collar"
+   ],
+   "extraColor": "#0d0d10"
+  }
+ },
+ {
+  "id": "spider-punk",
+  "name": "Spider-Punk",
+  "real": "Hobie Brown",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-138",
+  "groups": [
+   "spider-society"
+  ],
+  "base": 28,
+  "peak": 28,
+  "why": "Brought down the tyrant President Osborn by smashing him with his electric guitar.",
+  "line": "An anarchist Spider-Man who fronts a band and leads a revolt in a police state.",
+  "powers": [
+   "Wall crawling",
+   "Agility",
+   "Sonic guitar",
+   "Spider-sense"
+  ],
+  "weak": "Trusts no authority",
+  "grid": [
+   3,
+   4,
+   3,
+   3,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #10",
+   "year": 2015
+  },
+  "rivals": [
+   "green-goblin"
+  ],
+  "wiki": "Spider-Punk",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#5c3a21",
+   "hair": "mohawk",
+   "hairColor": "#e01b2f",
+   "mask": "full",
+   "maskColor": "#c21b26",
+   "maskTrim": "#111111",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#2350b8",
+   "trim": "#111114",
+   "cape": null,
+   "extras": [
+    "spikes",
+    "collar"
+   ],
+   "extraColor": "#d9d9de"
+  }
+ },
+ {
+  "id": "peni-parker",
+  "name": "Peni Parker",
+  "real": "Peni Parker",
+  "side": "hero",
+  "origin": "tech",
+  "home": "tokyo",
+  "world": "earth-14512",
+  "groups": [
+   "spider-society"
+  ],
+  "base": 36,
+  "peak": 36,
+  "why": "Piloted the SP//dr war suit into battle against the Inheritors with the other spiders.",
+  "line": "A girl from the far future who shares a mind with a radioactive spider to pilot a mech.",
+  "powers": [
+   "Mech suit",
+   "Psychic link",
+   "Tech genius"
+  ],
+  "weak": "Small and exposed without the suit",
+  "grid": [
+   5,
+   4,
+   3,
+   5,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Edge of Spider-Verse #5",
+   "year": 2014
+  },
+  "rivals": [
+   "morlun"
+  ],
+  "wiki": "Peni Parker",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f7d7b5",
+   "hair": "bob",
+   "hairColor": "#1d1a2b",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a2f8f",
+   "suit": "#f1f1f4",
+   "trim": "#d6263a",
+   "cape": null,
+   "extras": [
+    "earpiece",
+    "circuit"
+   ],
+   "extraColor": "#3aa0e8"
+  }
+ },
+ {
+  "id": "arana",
+  "name": "Arana",
+  "real": "Anya Corazon",
+  "side": "hero",
+  "origin": "magic",
+  "home": "brooklyn",
+  "world": "earth-616",
+  "groups": [
+   "spider-society"
+  ],
+  "base": 22,
+  "peak": 30,
+  "peakForm": "Spider Society carapace",
+  "why": "Fought as the Spider Society's chosen hunter against the Sisterhood of the Wasp.",
+  "whyPeak": "Grew a hard blue exoskeleton that took blows a normal teenager never could.",
+  "line": "A Brooklyn teen pulled into an ancient war between spider and wasp cults.",
+  "powers": [
+   "Agility",
+   "Wall crawling",
+   "Armor shell"
+  ],
+  "weak": "Young and lightly powered",
+  "grid": [
+   3,
+   3,
+   3,
+   3,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Fantasy #1",
+   "year": 2004
+  },
+  "rivals": [
+   "madame-web"
+  ],
+  "wiki": "Anya Corazon",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c68642",
+   "hair": "ponytail",
+   "hairColor": "#2a150d",
+   "mask": "domino",
+   "maskColor": "#111111",
+   "maskTrim": "#e8e8ec",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#16161a",
+   "trim": "#f2f2f4",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#c8102e"
+  }
+ },
+ {
+  "id": "madame-web",
+  "name": "Madame Web",
+  "real": "Cassandra Webb",
+  "side": "neutral",
+  "origin": "mutant",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 26,
+  "peak": 26,
+  "why": "Saw her own death coming and passed her second sight to Julia Carpenter as she died.",
+  "line": "A blind, elderly psychic on life support who sees what is coming for the spiders.",
+  "powers": [
+   "Precognition",
+   "Telepathy",
+   "Clairvoyance"
+  ],
+  "weak": "Blind and too frail to fight",
+  "grid": [
+   5,
+   1,
+   1,
+   1,
+   5,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #210",
+   "year": 1980
+  },
+  "rivals": [
+   "kraven-the-hunter"
+  ],
+  "wiki": "Madame Web",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#ead2c0",
+   "hair": "short",
+   "hairColor": "#c9c9d1",
+   "mask": "visor",
+   "maskColor": "#b31b28",
+   "maskTrim": "#f0d060",
+   "eyes": "none",
+   "eyeColor": "#ffffff",
+   "suit": "#8a1220",
+   "trim": "#d8d2c4",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#c9a227"
+  }
+ },
+ {
+  "id": "julia-carpenter",
+  "name": "Julia Carpenter",
+  "real": "Julia Carpenter",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "west-coast-avengers"
+  ],
+  "base": 31,
+  "peak": 31,
+  "why": "Took over Madame Web's sight, losing her own eyes, and kept guiding the spiders.",
+  "line": "A single mother who was Spider-Woman, then Arachne, and now sees the future.",
+  "powers": [
+   "Psionic webs",
+   "Precognition",
+   "Strength",
+   "Wall crawling"
+  ],
+  "weak": "Now blind",
+  "grid": [
+   3,
+   4,
+   3,
+   3,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Super Heroes Secret Wars #6",
+   "year": 1984
+  },
+  "rivals": [
+   "kraven-the-hunter"
+  ],
+  "wiki": "Julia Carpenter",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f7d7b5",
+   "hair": "long",
+   "hairColor": "#b5521f",
+   "mask": "domino",
+   "maskColor": "#101014",
+   "maskTrim": "#f2f2f4",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#101014",
+   "trim": "#f2f2f4",
+   "cape": null
+  }
+ },
+ {
+  "id": "black-cat",
+  "name": "Black Cat",
+  "real": "Felicia Hardy",
+  "side": "antihero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 19,
+  "peak": 19,
+  "why": "Robbed Doctor Strange's Sanctum, one of the best guarded houses on Earth.",
+  "line": "A master thief with bad luck on her side and an on-off romance with Spider-Man.",
+  "powers": [
+   "Bad luck",
+   "Acrobatics",
+   "Stealth",
+   "Claws"
+  ],
+  "weak": "Cannot resist a heist",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #194",
+   "year": 1979
+  },
+  "rivals": [
+   "kingpin",
+   "spider-man",
+   "hammerhead"
+  ],
+  "wiki": "Black Cat (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f7d7b5",
+   "hair": "long",
+   "hairColor": "#f4f4f8",
+   "mask": "domino",
+   "maskColor": "#0e0e12",
+   "maskTrim": "#0e0e12",
+   "eyes": "slit",
+   "eyeColor": "#5ad06a",
+   "suit": "#121218",
+   "trim": "#f4f4f8",
+   "cape": null,
+   "extras": [
+    "collar",
+    "catears"
+   ],
+   "extraColor": "#f4f4f8"
+  }
+ },
+ {
+  "id": "mary-jane",
+  "name": "Mary Jane Watson",
+  "real": "Mary Jane Watson",
+  "side": "hero",
+  "origin": "human",
+  "home": "queens",
+  "world": "earth-616",
+  "groups": [],
+  "base": 6,
+  "peak": 6,
+  "why": "Worked out that Peter was Spider-Man long before he told her, and kept the secret.",
+  "line": "Actress, the great love of Peter Parker's life, and for a while the newest host of Venom.",
+  "powers": [
+   "Acting",
+   "Nerve",
+   "Sharp instincts"
+  ],
+  "weak": "Enemies target her to reach Peter",
+  "grid": [
+   3,
+   2,
+   2,
+   2,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #25",
+   "year": 1965
+  },
+  "rivals": [
+   "green-goblin",
+   "venom",
+   "carnage"
+  ],
+  "wiki": "Mary Jane Watson",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f7d7b5",
+   "hair": "flow",
+   "hairColor": "#d9481c",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2f8f4e",
+   "suit": "#2f9c8f",
+   "trim": "#f4d35e",
+   "cape": null
+  }
+ },
+ {
+  "id": "aunt-may",
+  "name": "Aunt May",
+  "real": "May Parker",
+  "side": "neutral",
+  "origin": "human",
+  "home": "queens",
+  "world": "earth-616",
+  "groups": [],
+  "base": 3,
+  "peak": 3,
+  "why": "Came within a few words of marrying Doctor Octopus.",
+  "line": "The aunt who raised Peter, and the reason he worries about getting home.",
+  "powers": [
+   "Kindness",
+   "Grit"
+  ],
+  "weak": "Frail health",
+  "grid": [
+   2,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Fantasy #15",
+   "year": 1962
+  },
+  "rivals": [
+   "doctor-octopus"
+  ],
+  "wiki": "Aunt May",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0d3bd",
+   "hair": "bun",
+   "hairColor": "#e6e6ea",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a6fa5",
+   "suit": "#8e6fae",
+   "trim": "#f3efe6",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#8a7a5c"
+  }
+ },
+ {
+  "id": "uncle-ben",
+  "name": "Uncle Ben",
+  "real": "Ben Parker",
+  "side": "neutral",
+  "origin": "human",
+  "home": "queens",
+  "world": "earth-616",
+  "groups": [],
+  "base": 4,
+  "peak": 4,
+  "why": "His death at the hands of a burglar Peter had let go turned Peter into a hero.",
+  "line": "Peter Parker's uncle, whose lesson about power and responsibility started everything.",
+  "powers": [
+   "Wisdom"
+  ],
+  "weak": "An ordinary man",
+  "grid": [
+   2,
+   2,
+   2,
+   2,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Fantasy #15",
+   "year": 1962
+  },
+  "rivals": [],
+  "wiki": "Uncle Ben",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c27d",
+   "hair": "short",
+   "hairColor": "#d5d5da",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#5a4632",
+   "suit": "#7a5c3a",
+   "trim": "#e8e0cf",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#3a3a3a"
+  }
+ },
+ {
+  "id": "gwen-stacy",
+  "name": "Gwen Stacy",
+  "real": "Gwen Stacy",
+  "side": "neutral",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 4,
+  "peak": 4,
+  "why": "Her fall from a bridge in 1973 showed comics that the hero can fail to save someone.",
+  "line": "Peter's college sweetheart, whose death at the Goblin's hands still haunts him.",
+  "powers": [
+   "Science student"
+  ],
+  "weak": "Caught between Spider-Man and Goblin",
+  "grid": [
+   3,
+   2,
+   2,
+   2,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #31",
+   "year": 1965
+  },
+  "rivals": [
+   "green-goblin",
+   "jackal"
+  ],
+  "wiki": "Gwen Stacy",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f7d7b5",
+   "hair": "long",
+   "hairColor": "#f3d266",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3f7fc4",
+   "suit": "#6a3d8f",
+   "trim": "#111111",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "j-jonah-jameson",
+  "name": "J. Jonah Jameson",
+  "real": "J. Jonah Jameson",
+  "side": "neutral",
+  "origin": "human",
+  "home": "daily-bugle",
+  "world": "earth-616",
+  "groups": [],
+  "base": 5,
+  "peak": 5,
+  "why": "Paid a scientist to build the Scorpion just to take Spider-Man down.",
+  "line": "The loud newspaper boss who spent years calling Spider-Man a menace.",
+  "powers": [
+   "Loud voice",
+   "Media power"
+  ],
+  "weak": "Obsession with Spider-Man",
+  "grid": [
+   3,
+   2,
+   2,
+   2,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #1",
+   "year": 1963
+  },
+  "rivals": [
+   "spider-man",
+   "scorpion"
+  ],
+  "wiki": "J. Jonah Jameson",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c27d",
+   "hair": "crop",
+   "hairColor": "#5b5b60",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#333333",
+   "suit": "#f2f2ee",
+   "trim": "#2e5d3a",
+   "cape": null,
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#3a3a3e"
+  }
+ },
+ {
+  "id": "flash-thompson",
+  "name": "Agent Venom",
+  "real": "Flash Thompson",
+  "side": "hero",
+  "origin": "symbiote",
+  "home": "queens",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes",
+   "thunderbolts",
+   "guardians-of-the-galaxy"
+  ],
+  "base": 34,
+  "peak": 40,
+  "peakForm": "Agent Anti-Venom",
+  "why": "A soldier who lost his legs, he kept the Venom symbiote in check on black ops missions.",
+  "whyPeak": "Bonded to Anti-Venom he got a white armor that burns other symbiotes and heals the sick.",
+  "line": "Peter's high school bully who grew up to be a war veteran and a living-suit hero.",
+  "powers": [
+   "Symbiote armor",
+   "Marksmanship",
+   "Shapeshifting",
+   "Webs"
+  ],
+  "weak": "Losing control of the suit",
+  "grid": [
+   2,
+   5,
+   3,
+   4,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Fantasy #15",
+   "year": 1962
+  },
+  "rivals": [
+   "carnage",
+   "venom"
+  ],
+  "wiki": "Flash Thompson",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f1c27d",
+   "hair": "crop",
+   "hairColor": "#c98a3a",
+   "mask": "halfmask",
+   "maskColor": "#111216",
+   "maskTrim": "#e8e8ee",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#15171c",
+   "trim": "#3d4a36",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#e8e8ee"
+  }
+ },
+ {
+  "id": "harry-osborn",
+  "name": "Harry Osborn",
+  "real": "Harry Osborn",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 28,
+  "peak": 32,
+  "peakForm": "American Son",
+  "why": "Turned back mid-battle to carry Peter and his own family out of a building set to blow.",
+  "whyPeak": "Suited up in the American Son armor and turned it against his father.",
+  "line": "Peter's best friend, who inherited his father's Goblin mask and madness.",
+  "powers": [
+   "Glider",
+   "Pumpkin bombs",
+   "Strength"
+  ],
+  "weak": "His father's shadow",
+  "grid": [
+   4,
+   4,
+   3,
+   3,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #31",
+   "year": 1965
+  },
+  "rivals": [
+   "spider-man",
+   "green-goblin"
+  ],
+  "wiki": "Harry Osborn",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c27d",
+   "hair": "wild",
+   "hairColor": "#8a3f1c",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3b6b4a",
+   "suit": "#4f8a3c",
+   "trim": "#5a2d82",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#5a2d82"
+  }
+ },
+ {
+  "id": "venom",
+  "name": "Venom",
+  "real": "Eddie Brock",
+  "side": "antihero",
+  "origin": "symbiote",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 37,
+  "peak": 72,
+  "peakForm": "King in Black",
+  "why": "Stalked Spider-Man without ever setting off his spider-sense, and knew where he lived.",
+  "whyPeak": "Beat Knull, the god of the symbiotes, and became king of the whole hive.",
+  "line": "A disgraced reporter fused with an alien suit that Spider-Man threw away.",
+  "powers": [
+   "Shapeshifting",
+   "Strength",
+   "Webs",
+   "Healing"
+  ],
+  "weak": "Fire and loud sound",
+  "grid": [
+   3,
+   5,
+   3,
+   6,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #300",
+   "year": 1988
+  },
+  "rivals": [
+   "spider-man",
+   "carnage",
+   "knull"
+  ],
+  "wiki": "Venom (character)",
+  "look": {
+   "body": "slime",
+   "build": "broad",
+   "skin": "#0e0f14",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#0e0f14",
+   "maskTrim": "#f4f4f8",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#0e0f14",
+   "trim": "#f4f4f8",
+   "cape": null,
+   "extras": [
+    "fangs"
+   ],
+   "extraColor": "#f4f4f8"
+  }
+ },
+ {
+  "id": "carnage",
+  "name": "Carnage",
+  "real": "Cletus Kasady",
+  "side": "villain",
+  "origin": "symbiote",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 40,
+  "peak": 60,
+  "peakForm": "Dark Carnage",
+  "why": "It took Spider-Man and Venom teaming up to stop his first killing spree.",
+  "whyPeak": "Ate the leftover traces of old symbiote hosts until he could try to free their god.",
+  "line": "Venom's red offspring, bonded to a serial killer who does it for fun.",
+  "powers": [
+   "Shapeshifting",
+   "Blade limbs",
+   "Strength",
+   "Healing"
+  ],
+  "weak": "Fire and loud sound",
+  "grid": [
+   2,
+   5,
+   3,
+   6,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #361",
+   "year": 1992
+  },
+  "rivals": [
+   "venom",
+   "spider-man",
+   "toxin"
+  ],
+  "wiki": "Carnage (character)",
+  "look": {
+   "body": "slime",
+   "build": "normal",
+   "skin": "#c4121f",
+   "hair": "wild",
+   "hairColor": "#8a0a12",
+   "mask": "full",
+   "maskColor": "#c4121f",
+   "maskTrim": "#111111",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#c4121f",
+   "trim": "#141414",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "spikes"
+   ],
+   "extraColor": "#c4121f"
+  }
+ },
+ {
+  "id": "toxin",
+  "name": "Toxin",
+  "real": "Patrick Mulligan",
+  "side": "hero",
+  "origin": "symbiote",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 42,
+  "peak": 42,
+  "why": "Born so strong that Venom and Carnage, lifelong enemies, joined up to destroy him.",
+  "line": "Carnage's child, bonded to a police officer who fights to keep it good.",
+  "powers": [
+   "Shapeshifting",
+   "Strength",
+   "Tracking",
+   "Healing"
+  ],
+  "weak": "Fire, sound, a childlike symbiote",
+  "grid": [
+   2,
+   5,
+   4,
+   6,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Venom vs. Carnage #2",
+   "year": 2004
+  },
+  "rivals": [
+   "carnage",
+   "venom"
+  ],
+  "wiki": "Toxin (Marvel Comics)",
+  "look": {
+   "body": "slime",
+   "build": "broad",
+   "skin": "#7a1420",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#8c1826",
+   "maskTrim": "#14141a",
+   "eyes": "bigwhite",
+   "eyeColor": "#fff3a0",
+   "suit": "#1b2a55",
+   "trim": "#a81d2c",
+   "cape": null,
+   "extras": [
+    "horns",
+    "fangs"
+   ],
+   "extraColor": "#e8d9b0"
+  }
+ },
+ {
+  "id": "anti-venom",
+  "name": "Anti-Venom",
+  "real": "Eddie Brock",
+  "side": "antihero",
+  "origin": "symbiote",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "His healing touch started burning the spider powers right out of Peter's body.",
+  "line": "A white symbiote born when Eddie Brock's leftover traces of Venom were healed.",
+  "powers": [
+   "Healing touch",
+   "Strength",
+   "Symbiote cure"
+  ],
+  "weak": "Can be used up by curing",
+  "grid": [
+   3,
+   5,
+   3,
+   6,
+   4,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #569",
+   "year": 2008
+  },
+  "rivals": [
+   "venom",
+   "green-goblin",
+   "mister-negative"
+  ],
+  "wiki": "Anti-Venom",
+  "look": {
+   "body": "slime",
+   "build": "broad",
+   "skin": "#f2f2f6",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#f4f4f8",
+   "maskTrim": "#15151c",
+   "eyes": "bigwhite",
+   "eyeColor": "#15151c",
+   "suit": "#f4f4f8",
+   "trim": "#15151c",
+   "cape": null,
+   "extras": [
+    "tentacles"
+   ],
+   "extraColor": "#f4f4f8"
+  }
+ },
+ {
+  "id": "scream",
+  "name": "Scream",
+  "real": "Donna Diego",
+  "side": "antihero",
+  "origin": "symbiote",
+  "home": "san-francisco",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 32,
+  "peak": 32,
+  "why": "Survived a brutal forced bonding and fought Venom with living hair that cuts and grabs.",
+  "line": "A guard made to host one of Venom's offspring in a lab experiment.",
+  "powers": [
+   "Living hair",
+   "Shapeshifting",
+   "Strength"
+  ],
+  "weak": "Sound, fire and a fragile mind",
+  "grid": [
+   2,
+   4,
+   3,
+   5,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Venom: Lethal Protector #4",
+   "year": 1993
+  },
+  "rivals": [
+   "venom"
+  ],
+  "wiki": "Scream (comics)",
+  "look": {
+   "body": "slime",
+   "build": "slim",
+   "skin": "#e9b81e",
+   "hair": "flow",
+   "hairColor": "#d62b1f",
+   "mask": "full",
+   "maskColor": "#e9b81e",
+   "maskTrim": "#d62b1f",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#e9b81e",
+   "trim": "#d62b1f",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "tentacles"
+   ],
+   "extraColor": "#d62b1f"
+  }
+ },
+ {
+  "id": "riot",
+  "name": "Riot",
+  "real": "Trevor Cole",
+  "side": "villain",
+  "origin": "symbiote",
+  "home": "san-francisco",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 33,
+  "peak": 33,
+  "why": "Turned his arms into hammers and blades to fight Venom for the Life Foundation.",
+  "line": "A hired guard bonded to a grey symbiote that likes turning into weapons.",
+  "powers": [
+   "Weapon limbs",
+   "Shapeshifting",
+   "Strength"
+  ],
+  "weak": "Sound and fire",
+  "grid": [
+   2,
+   5,
+   2,
+   5,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Venom: Lethal Protector #4",
+   "year": 1993
+  },
+  "rivals": [
+   "venom",
+   "scream"
+  ],
+  "wiki": "Riot (comics)",
+  "look": {
+   "body": "slime",
+   "build": "giant",
+   "skin": "#7d828c",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#80858f",
+   "maskTrim": "#3b3e46",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#80858f",
+   "trim": "#4a4e57",
+   "cape": null,
+   "extras": [
+    "spikes",
+    "fangs"
+   ],
+   "extraColor": "#c5c9d1"
+  }
+ },
+ {
+  "id": "green-goblin",
+  "name": "Green Goblin",
+  "real": "Norman Osborn",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "oscorp-tower",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six",
+   "dark-avengers",
+   "thunderbolts",
+   "cabal"
+  ],
+  "base": 35,
+  "peak": 52,
+  "peakForm": "Red Goblin",
+  "why": "Threw Gwen Stacy off a bridge, the worst day of Spider-Man's life.",
+  "whyPeak": "Merged with Carnage and grew so deadly that Peter offered to quit being Spider-Man.",
+  "line": "A ruthless businessman driven mad by his own strength formula, who knows Peter's secret.",
+  "powers": [
+   "Glider",
+   "Pumpkin bombs",
+   "Strength",
+   "Genius"
+  ],
+  "weak": "His own unstable mind",
+  "grid": [
+   5,
+   4,
+   3,
+   4,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #14",
+   "year": 1964
+  },
+  "rivals": [
+   "spider-man",
+   "harry-osborn",
+   "kingpin"
+  ],
+  "wiki": "Green Goblin",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#6fae3a",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#6a2c91",
+   "maskTrim": "#4a1d69",
+   "eyes": "slit",
+   "eyeColor": "#ffd21f",
+   "suit": "#5fa336",
+   "trim": "#6a2c91",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "hoodup",
+    "fangs"
+   ],
+   "extraColor": "#6fae3a"
+  }
+ },
+ {
+  "id": "hobgoblin",
+  "name": "Hobgoblin",
+  "real": "Roderick Kingsley",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 30,
+  "peak": 30,
+  "why": "Stole the Goblin's gear and framed another man to keep his identity secret for years.",
+  "line": "A fashion tycoon who took the Goblin's weapons without the Goblin's madness.",
+  "powers": [
+   "Glider",
+   "Pumpkin bombs",
+   "Strength",
+   "Scheming"
+  ],
+  "weak": "Greed",
+  "grid": [
+   4,
+   4,
+   3,
+   3,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #238",
+   "year": 1983
+  },
+  "rivals": [
+   "spider-man",
+   "green-goblin"
+  ],
+  "wiki": "Hobgoblin (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e39a3b",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#2b3f8c",
+   "maskTrim": "#e07b1a",
+   "eyes": "glow",
+   "eyeColor": "#ff3b1f",
+   "suit": "#e07b1a",
+   "trim": "#2b3f8c",
+   "cape": "#24367a",
+   "extras": [
+    "hoodup",
+    "fangs"
+   ],
+   "extraColor": "#f2c14e"
+  }
+ },
+ {
+  "id": "doctor-octopus",
+  "name": "Doctor Octopus",
+  "real": "Otto Octavius",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 31,
+  "peak": 42,
+  "peakForm": "Adamantium arms",
+  "why": "Thrashed Spider-Man in their first fight so badly that Peter nearly gave up.",
+  "whyPeak": "Armed with unbreakable adamantium tentacles, he battered the Hulk.",
+  "line": "A brilliant scientist whose four metal arms fused to him in a lab accident.",
+  "powers": [
+   "Metal tentacles",
+   "Genius",
+   "Mind control"
+  ],
+  "weak": "Soft body and a huge ego",
+  "grid": [
+   6,
+   4,
+   3,
+   3,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #3",
+   "year": 1963
+  },
+  "rivals": [
+   "spider-man",
+   "mister-negative",
+   "aunt-may"
+  ],
+  "wiki": "Doctor Octopus",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eec39a",
+   "hair": "bob",
+   "hairColor": "#5a3418",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#f2a93b",
+   "suit": "#2f7d3f",
+   "trim": "#e8a317",
+   "cape": null,
+   "extras": [
+    "tentacles"
+   ],
+   "extraColor": "#9aa3ad"
+  }
+ },
+ {
+  "id": "sandman",
+  "name": "Sandman",
+  "real": "Flint Marko",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six",
+   "frightful-four",
+   "avengers"
+  ],
+  "base": 40,
+  "peak": 47,
+  "peakForm": "Giant sand form",
+  "why": "Punches sank into him until Spider-Man sucked him up with an industrial vacuum cleaner.",
+  "whyPeak": "Swells into a building-sized man of sand that can bury whole city streets.",
+  "line": "A small-time crook turned into living sand who sometimes tries to go straight.",
+  "powers": [
+   "Sand body",
+   "Shapeshifting",
+   "Strength"
+  ],
+  "weak": "Water, and vacuum cleaners",
+  "grid": [
+   2,
+   5,
+   2,
+   6,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #4",
+   "year": 1963
+  },
+  "rivals": [
+   "spider-man",
+   "thing",
+   "hydro-man"
+  ],
+  "wiki": "Sandman (Marvel Comics)",
+  "look": {
+   "body": "rock",
+   "build": "broad",
+   "skin": "#d2ad6c",
+   "hair": "crop",
+   "hairColor": "#6b4a22",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a3520",
+   "suit": "#2f6b3a",
+   "trim": "#1f4a27",
+   "cape": null,
+   "extras": [
+    "cracks"
+   ],
+   "extraColor": "#a98548"
+  }
+ },
+ {
+  "id": "lizard",
+  "name": "Lizard",
+  "real": "Curt Connors",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 32,
+  "peak": 40,
+  "peakForm": "Shed",
+  "why": "Regrew his lost arm with reptile serum and became a monster strong enough to rip up cars.",
+  "whyPeak": "Reached into people's primitive brains and turned a crowd savage around him.",
+  "line": "A kind one-armed scientist who turns into a savage reptile.",
+  "powers": [
+   "Regeneration",
+   "Strength",
+   "Claws",
+   "Reptile control"
+  ],
+  "weak": "Cold, and his buried human side",
+  "grid": [
+   4,
+   4,
+   3,
+   4,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #6",
+   "year": 1963
+  },
+  "rivals": [
+   "spider-man",
+   "morbius",
+   "kraven-the-hunter"
+  ],
+  "wiki": "Lizard (character)",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#4f9a45",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffcf2a",
+   "suit": "#f1f0ea",
+   "trim": "#6b3fa0",
+   "cape": null,
+   "extras": [
+    "scales",
+    "fangs"
+   ],
+   "extraColor": "#3d7a36"
+  }
+ },
+ {
+  "id": "electro",
+  "name": "Electro",
+  "real": "Max Dillon",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 39,
+  "peak": 48,
+  "peakForm": "Living electricity",
+  "why": "Knocked out the power at the Raft prison and set off a mass breakout of super villains.",
+  "whyPeak": "Overloaded into pure electricity, hard to touch and able to drain a city grid.",
+  "line": "A lineman struck by lightning who became a walking power plant.",
+  "powers": [
+   "Electricity",
+   "Lightning blasts",
+   "Power absorption"
+  ],
+  "weak": "Water and short circuits",
+  "grid": [
+   2,
+   2,
+   3,
+   3,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #9",
+   "year": 1964
+  },
+  "rivals": [
+   "spider-man",
+   "daredevil"
+  ],
+  "wiki": "Electro (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c27d",
+   "hair": "crop",
+   "hairColor": "#8a5a2a",
+   "mask": "domino",
+   "maskColor": "#f5d11f",
+   "maskTrim": "#f5d11f",
+   "eyes": "glow",
+   "eyeColor": "#bfefff",
+   "suit": "#1f7a3d",
+   "trim": "#f5d11f",
+   "cape": null,
+   "extras": [
+    "lightning",
+    "collar"
+   ],
+   "extraColor": "#f5d11f"
+  }
+ },
+ {
+  "id": "mysterio",
+  "name": "Mysterio",
+  "real": "Quentin Beck",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 21,
+  "peak": 21,
+  "why": "Posed as Spider-Man to frame him and had Peter doubting his own mind.",
+  "line": "A movie effects man who uses illusions and gas to make people see anything.",
+  "powers": [
+   "Illusions",
+   "Hallucinogens",
+   "Special effects"
+  ],
+  "weak": "Plain fighting once unmasked",
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #13",
+   "year": 1964
+  },
+  "rivals": [
+   "spider-man",
+   "daredevil"
+  ],
+  "wiki": "Mysterio",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#bfeee6",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#cfeef2",
+   "maskTrim": "#d9b23c",
+   "eyes": "none",
+   "eyeColor": "#ffffff",
+   "suit": "#1f8f6a",
+   "trim": "#d9b23c",
+   "cape": "#6b2f8f",
+   "extras": [
+    "smoke"
+   ],
+   "extraColor": "#9fe6c9"
+  }
+ },
+ {
+  "id": "vulture",
+  "name": "Vulture",
+  "real": "Adrian Toomes",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 23,
+  "peak": 23,
+  "why": "Outflew Spider-Man in their first meeting and left him trapped in a rooftop water tank.",
+  "line": "A cheated old inventor who built wings and turned to robbery.",
+  "powers": [
+   "Flight",
+   "Engineering",
+   "Strength"
+  ],
+  "weak": "Old body; useless without the wings",
+  "grid": [
+   5,
+   3,
+   4,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #2",
+   "year": 1963
+  },
+  "rivals": [
+   "spider-man",
+   "kingpin"
+  ],
+  "wiki": "Vulture (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e6c3a5",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a5a2a",
+   "suit": "#1f6b3c",
+   "trim": "#e8e2d0",
+   "cape": "#2c8a4a",
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#f0ece0"
+  }
+ },
+ {
+  "id": "kraven-the-hunter",
+  "name": "Kraven the Hunter",
+  "real": "Sergei Kravinoff",
+  "side": "villain",
+  "origin": "human",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 25,
+  "peak": 25,
+  "why": "Shot Spider-Man, buried him alive and wore his costume for two weeks to prove he was better.",
+  "line": "A big-game hunter who decided Spider-Man was the only prey worth his time.",
+  "powers": [
+   "Tracking",
+   "Potions",
+   "Combat",
+   "Traps"
+  ],
+  "weak": "His pride",
+  "grid": [
+   4,
+   3,
+   3,
+   3,
+   1,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #15",
+   "year": 1964
+  },
+  "rivals": [
+   "spider-man",
+   "kaine",
+   "black-panther"
+  ],
+  "wiki": "Kraven the Hunter",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#c68642",
+   "hair": "slick",
+   "hairColor": "#141010",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2a1a",
+   "suit": "#b9772a",
+   "trim": "#3d2414",
+   "cape": null,
+   "extras": [
+    "moustache",
+    "goatee",
+    "fur"
+   ],
+   "extraColor": "#d9a441"
+  }
+ },
+ {
+  "id": "rhino",
+  "name": "Rhino",
+  "real": "Aleksei Sytsevich",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 36,
+  "peak": 36,
+  "why": "Has gone head to head with the Hulk and kept charging.",
+  "line": "A hired thug sealed into a super-strong hide who mostly solves things by running at them.",
+  "powers": [
+   "Strength",
+   "Charging",
+   "Tough hide"
+  ],
+  "weak": "Easy to trick",
+  "grid": [
+   1,
+   5,
+   3,
+   6,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #41",
+   "year": 1966
+  },
+  "rivals": [
+   "spider-man",
+   "hulk"
+  ],
+  "wiki": "Rhino (character)",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#d8a87a",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#8a8d92",
+   "maskTrim": "#5e6166",
+   "eyes": "plain",
+   "eyeColor": "#2a2a2a",
+   "suit": "#8a8d92",
+   "trim": "#6a6d73",
+   "cape": null,
+   "extras": [
+    "horns"
+   ],
+   "extraColor": "#e8e4da"
+  }
+ },
+ {
+  "id": "scorpion",
+  "name": "Scorpion",
+  "real": "Mac Gargan",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six",
+   "dark-avengers",
+   "thunderbolts"
+  ],
+  "base": 32,
+  "peak": 41,
+  "peakForm": "Venom (Dark Avengers)",
+  "why": "Given powers to beat Spider-Man, he then hunted the man who paid for them.",
+  "whyPeak": "Took over the Venom symbiote and served as Norman Osborn's fake Spider-Man.",
+  "line": "A private detective turned into a tailed brute with a grudge against Jameson.",
+  "powers": [
+   "Tail",
+   "Strength",
+   "Wall climbing"
+  ],
+  "weak": "Rage clouds his judgement",
+  "grid": [
+   2,
+   5,
+   3,
+   4,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #20",
+   "year": 1965
+  },
+  "rivals": [
+   "spider-man",
+   "j-jonah-jameson"
+  ],
+  "wiki": "Scorpion (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f1c27d",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#2e8b3e",
+   "maskTrim": "#1d5a28",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#2e8b3e",
+   "trim": "#1d5a28",
+   "cape": null,
+   "extras": [
+    "antennae",
+    "tentacles"
+   ],
+   "extraColor": "#3aa84e"
+  }
+ },
+ {
+  "id": "shocker",
+  "name": "Shocker",
+  "real": "Herman Schultz",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 21,
+  "peak": 21,
+  "why": "Beat an injured Spider-Man the first time they met, using vibrating gauntlets.",
+  "line": "A safecracker in a quilted suit who built gauntlets that shake things apart.",
+  "powers": [
+   "Vibration blasts",
+   "Padded suit",
+   "Safecracking"
+  ],
+  "weak": "Nervous and often outclassed",
+  "grid": [
+   3,
+   3,
+   2,
+   3,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #46",
+   "year": 1967
+  },
+  "rivals": [
+   "spider-man",
+   "boomerang"
+  ],
+  "wiki": "Shocker (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c27d",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#e8c11c",
+   "maskTrim": "#7a3d1a",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#e8c11c",
+   "trim": "#8a4a20",
+   "cape": null,
+   "extras": [
+    "cracks"
+   ],
+   "extraColor": "#a36a1a"
+  }
+ },
+ {
+  "id": "chameleon",
+  "name": "Chameleon",
+  "real": "Dmitri Smerdyakov",
+  "side": "villain",
+  "origin": "human",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [],
+  "base": 13,
+  "peak": 13,
+  "why": "Disguised himself as Spider-Man to frame him, in the very first issue of Spider-Man's book.",
+  "line": "A master of disguise, Kraven's half-brother and Spider-Man's first costumed foe.",
+  "powers": [
+   "Disguise",
+   "Impersonation",
+   "Spycraft"
+  ],
+  "weak": "Weak in a straight fight",
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #1",
+   "year": 1963
+  },
+  "rivals": [
+   "spider-man",
+   "kraven-the-hunter"
+  ],
+  "wiki": "Chameleon (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9e7e2",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#eceae4",
+   "maskTrim": "#9a978f",
+   "eyes": "white",
+   "eyeColor": "#d9d9d9",
+   "suit": "#3c3f48",
+   "trim": "#7b5a2e",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#55483a"
+  }
+ },
+ {
+  "id": "morbius",
+  "name": "Morbius",
+  "real": "Michael Morbius",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons"
+  ],
+  "base": 32,
+  "peak": 32,
+  "why": "On his debut he took on the Lizard and a six-armed Spider-Man.",
+  "line": "A scientist who tried to cure his blood disease and became a living vampire.",
+  "powers": [
+   "Gliding",
+   "Strength",
+   "Blood drinking",
+   "Healing"
+  ],
+  "weak": "His thirst for blood",
+  "grid": [
+   5,
+   4,
+   3,
+   4,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #101",
+   "year": 1971
+  },
+  "rivals": [
+   "spider-man",
+   "blade",
+   "lizard"
+  ],
+  "wiki": "Morbius, the Living Vampire",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e7e4ee",
+   "hair": "long",
+   "hairColor": "#111018",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#e01b2f",
+   "suit": "#4a1622",
+   "trim": "#8c1c30",
+   "cape": "#2a1030",
+   "extras": [
+    "fangs",
+    "collar"
+   ],
+   "extraColor": "#8c1c30"
+  }
+ },
+ {
+  "id": "black-tarantula",
+  "name": "Black Tarantula",
+  "real": "Carlos LaMuerto",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [],
+  "base": 28,
+  "peak": 28,
+  "why": "Charged the assassin Bullseye in prison and healed from wounds that should have killed him.",
+  "line": "An Argentine crime lord with inherited powers who later fought beside Daredevil.",
+  "powers": [
+   "Strength",
+   "Healing",
+   "Eye blasts"
+  ],
+  "weak": "A crime boss past",
+  "grid": [
+   3,
+   4,
+   3,
+   4,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #419",
+   "year": 1997
+  },
+  "rivals": [
+   "daredevil",
+   "bullseye",
+   "spider-man"
+  ],
+  "wiki": "Black Tarantula",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#c68642",
+   "hair": "long",
+   "hairColor": "#0f0c0c",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff5533",
+   "suit": "#1b1b1f",
+   "trim": "#8c1420",
+   "cape": null,
+   "extras": [
+    "goatee"
+   ],
+   "extraColor": "#0f0c0c"
+  }
+ },
+ {
+  "id": "hammerhead",
+  "name": "Hammerhead",
+  "side": "villain",
+  "origin": "tech",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [
+   "maggia"
+  ],
+  "base": 17,
+  "peak": 17,
+  "why": "Survived near death when surgeons rebuilt his skull with steel, which he now rams into foes.",
+  "line": "A 1920s style mob boss with a flat metal skull.",
+  "powers": [
+   "Steel skull",
+   "Crime boss",
+   "Brawling"
+  ],
+  "weak": "Only his head is armored",
+  "grid": [
+   2,
+   3,
+   2,
+   3,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #113",
+   "year": 1972
+  },
+  "rivals": [
+   "spider-man",
+   "silvermane",
+   "tombstone"
+  ],
+  "wiki": "Hammerhead (comics)",
+  "look": {
+   "body": "bighead",
+   "build": "broad",
+   "skin": "#f1c27d",
+   "hair": "slick",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#222222",
+   "suit": "#2f3140",
+   "trim": "#f2f2f2",
+   "cape": null,
+   "extras": [
+    "hat",
+    "scar"
+   ],
+   "extraColor": "#1b1c24"
+  }
+ },
+ {
+  "id": "tombstone",
+  "name": "Tombstone",
+  "real": "Lonnie Lincoln",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [],
+  "base": 26,
+  "peak": 26,
+  "why": "After a chemical gas soaked into him, he could shrug off Spider-Man's punches.",
+  "line": "A chalk-white enforcer with filed teeth and a voice that never rises above a whisper.",
+  "powers": [
+   "Tough skin",
+   "Strength",
+   "Intimidation"
+  ],
+  "weak": "No range or speed",
+  "grid": [
+   3,
+   4,
+   2,
+   5,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Web of Spider-Man #36",
+   "year": 1988
+  },
+  "rivals": [
+   "spider-man",
+   "kingpin",
+   "daredevil"
+  ],
+  "wiki": "Tombstone (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#ece9e4",
+   "hair": "crop",
+   "hairColor": "#f4f4f4",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#c0392b",
+   "suit": "#6e6a78",
+   "trim": "#e8e8e8",
+   "cape": null,
+   "extras": [
+    "fangs"
+   ],
+   "extraColor": "#f8f8f8"
+  }
+ },
+ {
+  "id": "kingpin",
+  "name": "Kingpin",
+  "real": "Wilson Fisk",
+  "side": "villain",
+  "origin": "human",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [
+   "maggia"
+  ],
+  "base": 21,
+  "peak": 21,
+  "why": "Learned Daredevil's name and took his life apart piece by piece without throwing a punch.",
+  "line": "New York's crime boss, who was even elected mayor, and very little of his bulk is fat.",
+  "powers": [
+   "Crime empire",
+   "Huge strength",
+   "Strategy"
+  ],
+  "weak": "Love for his wife Vanessa",
+  "grid": [
+   5,
+   3,
+   2,
+   3,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #50",
+   "year": 1967
+  },
+  "rivals": [
+   "daredevil",
+   "spider-man",
+   "punisher"
+  ],
+  "wiki": "Kingpin (character)",
+  "look": {
+   "body": "bighead",
+   "build": "giant",
+   "skin": "#f7d7b5",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a2a2a",
+   "suit": "#f4f2ec",
+   "trim": "#6b3fa0",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#2b2b35"
+  }
+ },
+ {
+  "id": "silvermane",
+  "name": "Silvermane",
+  "real": "Silvio Manfredi",
+  "side": "villain",
+  "origin": "tech",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [
+   "maggia"
+  ],
+  "base": 17,
+  "peak": 27,
+  "peakForm": "Cyborg body",
+  "why": "Drank a youth formula to cheat death and aged backwards until he was a baby.",
+  "whyPeak": "Rebuilt as a machine, he could trade blows with Spider-Man despite his great age.",
+  "line": "An old mob boss so afraid of dying that he ended up a cyborg.",
+  "powers": [
+   "Crime empire",
+   "Cyborg body"
+  ],
+  "weak": "Desperate fear of death",
+  "grid": [
+   4,
+   3,
+   2,
+   3,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #73",
+   "year": 1969
+  },
+  "rivals": [
+   "spider-man",
+   "hammerhead",
+   "kingpin"
+  ],
+  "wiki": "Silvermane",
+  "look": {
+   "body": "robot",
+   "build": "normal",
+   "skin": "#e2c2a4",
+   "hair": "slick",
+   "hairColor": "#e3e6ee",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff4a3a",
+   "suit": "#8d96a6",
+   "trim": "#c5ccd8",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#4a5060"
+  }
+ },
+ {
+  "id": "mister-negative",
+  "name": "Mister Negative",
+  "real": "Martin Li",
+  "side": "villain",
+  "origin": "magic",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 31,
+  "peak": 31,
+  "why": "Corrupted people with a touch and turned them into willing servants of his dark side.",
+  "line": "A beloved charity director whose other self is a crime lord with inverted colours.",
+  "powers": [
+   "Corrupting touch",
+   "Darkforce",
+   "Charged blades",
+   "Healing"
+  ],
+  "weak": "His good half fights him",
+  "grid": [
+   4,
+   3,
+   3,
+   3,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #546",
+   "year": 2008
+  },
+  "rivals": [
+   "spider-man",
+   "anti-venom",
+   "hammerhead"
+  ],
+  "wiki": "Mister Negative",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#1a1a22",
+   "hair": "short",
+   "hairColor": "#f4f4fa",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#f2f2f8",
+   "trim": "#101018",
+   "cape": null,
+   "extras": [
+    "smoke"
+   ],
+   "extraColor": "#7de8ff"
+  }
+ },
+ {
+  "id": "the-spot",
+  "name": "The Spot",
+  "real": "Jonathan Ohnn",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 28,
+  "peak": 28,
+  "why": "Threw punches through portals from every side and humiliated Spider-Man in their first fight.",
+  "line": "A scientist covered in black holes that work as doorways.",
+  "powers": [
+   "Portals",
+   "Teleporting",
+   "Ambush"
+  ],
+  "weak": "Poor fighter, easily goaded",
+  "grid": [
+   5,
+   2,
+   2,
+   2,
+   5,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Spectacular Spider-Man #98",
+   "year": 1985
+  },
+  "rivals": [
+   "spider-man",
+   "black-cat",
+   "tombstone"
+  ],
+  "wiki": "Spot (character)",
+  "look": {
+   "body": "energy",
+   "build": "slim",
+   "skin": "#f6f6f8",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#f6f6f8",
+   "maskTrim": "#111111",
+   "eyes": "none",
+   "eyeColor": "#111111",
+   "suit": "#f6f6f8",
+   "trim": "#111111",
+   "cape": null,
+   "extras": [
+    "spikes"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "morlun",
+  "name": "Morlun",
+  "side": "villain",
+  "origin": "demon",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "inheritors"
+  ],
+  "base": 48,
+  "peak": 54,
+  "peakForm": "Freshly fed",
+  "why": "Beat Spider-Man so badly that Peter phoned Aunt May to say goodbye.",
+  "whyPeak": "After feeding on a spider totem he swells with power and shrugs off almost any attack.",
+  "line": "An ageless hunter who travels between worlds to eat spider-powered people.",
+  "powers": [
+   "Life draining",
+   "Strength",
+   "Tracking",
+   "Immortality"
+  ],
+  "weak": "Radiation poisons him",
+  "grid": [
+   4,
+   5,
+   3,
+   6,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #30",
+   "year": 2001
+  },
+  "rivals": [
+   "spider-man",
+   "silk",
+   "black-panther"
+  ],
+  "wiki": "Morlun",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9d3d0",
+   "hair": "long",
+   "hairColor": "#0e0c10",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#c81e3a",
+   "suit": "#1c1420",
+   "trim": "#7a1f35",
+   "cape": "#2b0f1d",
+   "extras": [
+    "collar",
+    "fangs"
+   ],
+   "extraColor": "#7a1f35"
+  }
+ },
+ {
+  "id": "jackal",
+  "name": "Jackal",
+  "real": "Miles Warren",
+  "side": "villain",
+  "origin": "tech",
+  "home": "empire-state-university",
+  "world": "earth-616",
+  "groups": [],
+  "base": 18,
+  "peak": 26,
+  "peakForm": "Jackal mutant form",
+  "why": "Cloned both Gwen Stacy and Peter Parker.",
+  "whyPeak": "Mutated his own body for claws, speed and agility that could trouble Spider-Man.",
+  "line": "A professor obsessed with Gwen Stacy who turned cloning into a weapon.",
+  "powers": [
+   "Cloning",
+   "Genius",
+   "Claws"
+  ],
+  "weak": "Obsession and madness",
+  "grid": [
+   6,
+   2,
+   3,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #129",
+   "year": 1974
+  },
+  "rivals": [
+   "spider-man",
+   "kaine",
+   "scarlet-spider"
+  ],
+  "wiki": "Jackal (Marvel Comics)",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#5fb356",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ff3b30",
+   "suit": "#4a8f43",
+   "trim": "#6b2f7a",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "fangs",
+    "fur"
+   ],
+   "extraColor": "#3f7a39"
+  }
+ },
+ {
+  "id": "prowler",
+  "name": "Prowler",
+  "real": "Hobie Brown",
+  "side": "hero",
+  "origin": "tech",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [],
+  "base": 18,
+  "peak": 18,
+  "why": "A window washer who built his own wall-scaling claws and gas-powered wrist guns.",
+  "line": "An inventor who tried crime once, then became one of Spider-Man's trusted friends.",
+  "powers": [
+   "Gadgets",
+   "Climbing",
+   "Stealth"
+  ],
+  "weak": "No powers without the suit",
+  "grid": [
+   4,
+   2,
+   3,
+   2,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #78",
+   "year": 1969
+  },
+  "rivals": [
+   "spider-man",
+   "kingpin"
+  ],
+  "wiki": "Prowler (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#5c3a21",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#5b2a86",
+   "maskTrim": "#3fae5a",
+   "eyes": "white",
+   "eyeColor": "#e8ffe8",
+   "suit": "#3f7d46",
+   "trim": "#5b2a86",
+   "cape": "#4b2070",
+   "extras": [
+    "spikes",
+    "collar"
+   ],
+   "extraColor": "#7ddc8a"
+  }
+ },
+ {
+  "id": "puma",
+  "name": "Puma",
+  "real": "Thomas Fireheart",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [],
+  "base": 29,
+  "peak": 44,
+  "peakForm": "Focused state",
+  "why": "Hired to kill Spider-Man, he proved a match for him in strength and speed.",
+  "whyPeak": "Focused all his being into a strike at the Beyonder, until doubt broke his power.",
+  "line": "A wealthy businessman raised to be his people's champion, with a big cat form.",
+  "powers": [
+   "Claws",
+   "Agility",
+   "Keen senses",
+   "Healing"
+  ],
+  "weak": "A strict code of honor and debts",
+  "grid": [
+   4,
+   4,
+   4,
+   3,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #256",
+   "year": 1984
+  },
+  "rivals": [
+   "spider-man",
+   "the-beyonder"
+  ],
+  "wiki": "Puma (character)",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#c9883d",
+   "hair": "long",
+   "hairColor": "#4a2a12",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffe14d",
+   "suit": "#c9883d",
+   "trim": "#7a3e1a",
+   "cape": null,
+   "extras": [
+    "catears",
+    "fangs",
+    "fur"
+   ],
+   "extraColor": "#e8b56a"
+  }
+ },
+ {
+  "id": "beetle",
+  "name": "Beetle",
+  "real": "Janice Lincoln",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six"
+  ],
+  "base": 22,
+  "peak": 22,
+  "why": "Schemed her way through the Superior Foes of Spider-Man and came out on top.",
+  "line": "Tombstone's daughter, a sharp young crook in a flying armored suit.",
+  "powers": [
+   "Flight",
+   "Armor",
+   "Stingers"
+  ],
+  "weak": "Daddy issues and loose allies",
+  "grid": [
+   3,
+   3,
+   3,
+   4,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #607",
+   "year": 2010
+  },
+  "rivals": [
+   "spider-man",
+   "boomerang",
+   "tombstone"
+  ],
+  "wiki": "Janice Lincoln",
+  "look": {
+   "body": "robot",
+   "build": "slim",
+   "skin": "#8d5524",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#5b2f8f",
+   "maskTrim": "#d96bd0",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffd84d",
+   "suit": "#6b3aa8",
+   "trim": "#c25bc0",
+   "cape": null,
+   "extras": [
+    "antennae",
+    "headwings"
+   ],
+   "extraColor": "#9a7ad0"
+  }
+ },
+ {
+  "id": "boomerang",
+  "name": "Boomerang",
+  "real": "Fred Myers",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "sinister-six",
+   "thunderbolts"
+  ],
+  "base": 16,
+  "peak": 16,
+  "why": "Led his own Sinister Six and double-crossed friends and mob bosses alike.",
+  "line": "A washed-up baseball pitcher who throws trick boomerangs and tells tall tales.",
+  "powers": [
+   "Trick boomerangs",
+   "Aim",
+   "Lying"
+  ],
+  "weak": "Cannot stop scheming",
+  "grid": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales to Astonish #81",
+   "year": 1966
+  },
+  "rivals": [
+   "spider-man",
+   "shocker",
+   "beetle"
+  ],
+  "wiki": "Boomerang (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1c27d",
+   "hair": "short",
+   "hairColor": "#a86a2f",
+   "mask": "cowl",
+   "maskColor": "#2a5fb0",
+   "maskTrim": "#f2f2f2",
+   "eyes": "plain",
+   "eyeColor": "#2a2a2a",
+   "suit": "#2a5fb0",
+   "trim": "#f2c230",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#a86a2f"
+  }
+ },
+ {
+  "id": "swarm",
+  "name": "Swarm",
+  "real": "Fritz von Meyer",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 31,
+  "peak": 31,
+  "why": "His living cloud of bees gave the Champions, a whole hero team, serious trouble.",
+  "line": "A Nazi scientist who is now a skeleton inside thousands of bees he controls.",
+  "powers": [
+   "Bee swarm",
+   "Flight",
+   "Shapeshifting"
+  ],
+  "weak": "Smoke, cold and insecticide",
+  "grid": [
+   5,
+   2,
+   3,
+   5,
+   2,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Champions #14",
+   "year": 1977
+  },
+  "rivals": [
+   "spider-man",
+   "iceman"
+  ],
+  "wiki": "Swarm (character)",
+  "look": {
+   "body": "skull",
+   "build": "broad",
+   "skin": "#e8d98a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff2a1f",
+   "suit": "#d9a514",
+   "trim": "#1a1408",
+   "cape": null,
+   "extras": [
+    "smoke",
+    "antennae"
+   ],
+   "extraColor": "#c9961a"
+  }
+ },
+ {
+  "id": "hydro-man",
+  "name": "Hydro-Man",
+  "real": "Morris Bench",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "frightful-four"
+  ],
+  "base": 36,
+  "peak": 46,
+  "peakForm": "Mud-Thing",
+  "why": "Merged by accident with Sandman into a huge mud monster.",
+  "whyPeak": "Fused with Sandman into a giant mud brute that rampaged through New York.",
+  "line": "A sailor knocked into the sea by Spider-Man who came back made of water.",
+  "powers": [
+   "Water body",
+   "Shapeshifting",
+   "Water blasts"
+  ],
+  "weak": "Heat and evaporation",
+  "grid": [
+   2,
+   4,
+   2,
+   6,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #212",
+   "year": 1981
+  },
+  "rivals": [
+   "spider-man",
+   "sandman",
+   "human-torch"
+  ],
+  "wiki": "Hydro-Man",
+  "look": {
+   "body": "slime",
+   "build": "broad",
+   "skin": "#6cc6ea",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#e6fbff",
+   "suit": "#2a86c4",
+   "trim": "#9fe2f7",
+   "cape": null,
+   "extras": [
+    "smoke"
+   ],
+   "extraColor": "#cdf1ff"
+  }
+ },
+ {
+  "id": "molten-man",
+  "name": "Molten Man",
+  "real": "Mark Raxton",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 33,
+  "peak": 33,
+  "why": "Fought Spider-Man on the very day of Peter's high school graduation.",
+  "line": "A lab worker coated in a liquid metal that made him a golden, burning strongman.",
+  "powers": [
+   "Metal skin",
+   "Heat",
+   "Strength"
+  ],
+  "weak": "Needs to keep himself cool",
+  "grid": [
+   3,
+   4,
+   2,
+   5,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #28",
+   "year": 1965
+  },
+  "rivals": [
+   "spider-man",
+   "harry-osborn"
+  ],
+  "wiki": "Molten Man",
+  "look": {
+   "body": "energy",
+   "build": "broad",
+   "skin": "#e8a21a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#fff2b0",
+   "suit": "#d9861a",
+   "trim": "#f7c948",
+   "cape": null,
+   "extras": [
+    "flames",
+    "cracks"
+   ],
+   "extraColor": "#ff6a1f"
+  }
+ },
+ {
+  "id": "silver-sable",
+  "name": "Silver Sable",
+  "real": "Silver Sablinova",
+  "side": "antihero",
+  "origin": "human",
+  "home": "symkaria",
+  "world": "earth-616",
+  "groups": [],
+  "base": 18,
+  "peak": 18,
+  "why": "Built a hired army whose contracts kept her small country's economy afloat.",
+  "line": "Head of a mercenary company who hunts war criminals for pay.",
+  "powers": [
+   "Marksmanship",
+   "Martial arts",
+   "Leadership"
+  ],
+  "weak": "No powers",
+  "grid": [
+   3,
+   2,
+   2,
+   2,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #265",
+   "year": 1985
+  },
+  "rivals": [
+   "spider-man",
+   "doctor-octopus",
+   "chameleon"
+  ],
+  "wiki": "Silver Sable",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f7d7b5",
+   "hair": "long",
+   "hairColor": "#e9ecf2",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#6f8aa6",
+   "suit": "#c6ccd6",
+   "trim": "#3a3f4c",
+   "cape": null,
+   "extras": [
+    "collar",
+    "headband"
+   ],
+   "extraColor": "#aeb6c4"
+  }
+ }
+]

@@ -1,0 +1,1095 @@
+[
+ {
+  "id": "galactus-trilogy",
+  "name": "The Galactus Trilogy",
+  "year": 1966,
+  "line": "A giant who eats planets comes for Earth, and his own herald turns against him.",
+  "stakes": 5,
+  "villain": "galactus",
+  "heroes": [
+   "mister-fantastic",
+   "invisible-woman",
+   "human-torch",
+   "thing",
+   "silver-surfer",
+   "watcher-uatu"
+  ],
+  "world": "earth-616",
+  "wiki": "The Galactus Trilogy"
+ },
+ {
+  "id": "kree-skrull-war",
+  "name": "Kree-Skrull War",
+  "year": 1971,
+  "line": "Two alien empires go to war and Earth is stuck in the middle of it.",
+  "stakes": 5,
+  "villain": "supreme-intelligence",
+  "heroes": [
+   "captain-america",
+   "thor",
+   "iron-man",
+   "vision",
+   "scarlet-witch",
+   "quicksilver",
+   "mar-vell",
+   "rick-jones"
+  ],
+  "world": "earth-616",
+  "wiki": "Kree–Skrull War"
+ },
+ {
+  "id": "death-of-gwen-stacy",
+  "name": "The Death of Gwen Stacy",
+  "year": 1973,
+  "line": "The Green Goblin throws Spider-Man's girlfriend off a bridge, and he cannot save her.",
+  "stakes": 1,
+  "villain": "green-goblin",
+  "heroes": [
+   "spider-man"
+  ],
+  "world": "earth-616",
+  "wiki": "The Night Gwen Stacy Died"
+ },
+ {
+  "id": "korvac-saga",
+  "name": "The Korvac Saga",
+  "year": 1978,
+  "line": "A man with godlike power hides in a quiet suburb, and the Avengers go to stop him.",
+  "stakes": 8,
+  "villain": "korvac",
+  "heroes": [
+   "thor",
+   "iron-man",
+   "captain-america",
+   "vision",
+   "wasp",
+   "moondragon",
+   "starhawk",
+   "captain-marvel"
+  ],
+  "world": "earth-616",
+  "wiki": "The Korvac Saga"
+ },
+ {
+  "id": "demon-in-a-bottle",
+  "name": "Demon in a Bottle",
+  "year": 1979,
+  "line": "Tony Stark's armor is turned against him while his drinking takes over his life.",
+  "stakes": 1,
+  "villain": "justin-hammer",
+  "heroes": [
+   "iron-man"
+  ],
+  "world": "earth-616",
+  "wiki": "Demon in a Bottle"
+ },
+ {
+  "id": "dark-phoenix-saga",
+  "name": "The Dark Phoenix Saga",
+  "year": 1980,
+  "line": "Jean Grey's cosmic power turns dark, destroys a star and puts her on trial for her life.",
+  "stakes": 7,
+  "villain": "mastermind",
+  "heroes": [
+   "jean-grey",
+   "cyclops",
+   "professor-x",
+   "wolverine",
+   "storm",
+   "kitty-pryde",
+   "colossus",
+   "nightcrawler"
+  ],
+  "world": "earth-616",
+  "wiki": "The Dark Phoenix Saga"
+ },
+ {
+  "id": "days-of-future-past",
+  "name": "Days of Future Past",
+  "year": 1981,
+  "line": "Kitty Pryde's future mind jumps back to stop the killing that dooms all mutants.",
+  "stakes": 5,
+  "villain": "mystique",
+  "heroes": [
+   "kitty-pryde",
+   "wolverine",
+   "storm",
+   "colossus",
+   "nightcrawler"
+  ],
+  "world": "earth-616",
+  "wiki": "Days of Future Past"
+ },
+ {
+  "id": "secret-wars-1984",
+  "name": "Secret Wars",
+  "year": 1984,
+  "line": "A being called the Beyonder drops heroes and villains on a planet and says fight.",
+  "stakes": 7,
+  "villain": "doctor-doom",
+  "heroes": [
+   "spider-man",
+   "captain-america",
+   "iron-man",
+   "hulk",
+   "thor",
+   "wolverine",
+   "cyclops",
+   "mister-fantastic"
+  ],
+  "world": "earth-616",
+  "wiki": "Secret Wars"
+ },
+ {
+  "id": "surtur-saga",
+  "name": "The Surtur Saga",
+  "year": 1984,
+  "line": "The fire giant Surtur marches on Asgard, and Thor, Odin and Loki fight side by side.",
+  "stakes": 8,
+  "villain": "surtur",
+  "heroes": [
+   "thor",
+   "odin",
+   "loki",
+   "beta-ray-bill",
+   "sif"
+  ],
+  "world": "earth-616",
+  "wiki": "Surtur"
+ },
+ {
+  "id": "mutant-massacre",
+  "name": "Mutant Massacre",
+  "year": 1986,
+  "line": "Hired killers slaughter the Morlocks, mutants living in the tunnels under New York.",
+  "stakes": 3,
+  "villain": "mister-sinister",
+  "heroes": [
+   "wolverine",
+   "storm",
+   "colossus",
+   "kitty-pryde",
+   "nightcrawler",
+   "thor",
+   "angel"
+  ],
+  "world": "earth-616",
+  "wiki": "Mutant Massacre"
+ },
+ {
+  "id": "inferno",
+  "name": "Inferno",
+  "year": 1988,
+  "line": "Demons overrun Manhattan as Cyclops's abandoned wife turns into the Goblin Queen.",
+  "stakes": 5,
+  "villain": "madelyne-pryor",
+  "heroes": [
+   "cyclops",
+   "jean-grey",
+   "storm",
+   "wolverine",
+   "magik",
+   "spider-man"
+  ],
+  "world": "earth-616",
+  "wiki": "Inferno (comics)"
+ },
+ {
+  "id": "infinity-gauntlet",
+  "name": "The Infinity Gauntlet",
+  "year": 1991,
+  "line": "Thanos gathers six gems and wipes out half of all life with a snap of his fingers.",
+  "stakes": 8,
+  "villain": "thanos",
+  "heroes": [
+   "adam-warlock",
+   "silver-surfer",
+   "captain-america",
+   "iron-man",
+   "thor",
+   "doctor-strange",
+   "hulk",
+   "spider-man"
+  ],
+  "world": "earth-616",
+  "wiki": "The Infinity Gauntlet"
+ },
+ {
+  "id": "kree-shiar-war",
+  "name": "Operation: Galactic Storm",
+  "year": 1992,
+  "line": "The Avengers are pulled into a war between the Kree and Shi'ar empires.",
+  "stakes": 7,
+  "villain": "supreme-intelligence",
+  "heroes": [
+   "captain-america",
+   "iron-man",
+   "thor",
+   "vision",
+   "hawkeye",
+   "quasar"
+  ],
+  "world": "earth-616",
+  "wiki": "Operation: Galactic Storm (comics)"
+ },
+ {
+  "id": "infinity-war-1992",
+  "name": "The Infinity War",
+  "year": 1992,
+  "line": "Adam Warlock's evil side returns with an army of twisted copies of the heroes.",
+  "stakes": 8,
+  "villain": "magus",
+  "heroes": [
+   "adam-warlock",
+   "mister-fantastic",
+   "captain-america",
+   "wolverine",
+   "silver-surfer",
+   "doctor-strange"
+  ],
+  "world": "earth-616",
+  "wiki": "The Infinity War"
+ },
+ {
+  "id": "infinity-crusade",
+  "name": "The Infinity Crusade",
+  "year": 1993,
+  "line": "Warlock's good side decides to erase evil by taking away everyone's free will.",
+  "stakes": 8,
+  "villain": "goddess",
+  "heroes": [
+   "adam-warlock",
+   "thanos",
+   "silver-surfer",
+   "iron-man",
+   "doctor-strange",
+   "thor"
+  ],
+  "world": "earth-616",
+  "wiki": "The Infinity Crusade"
+ },
+ {
+  "id": "maximum-carnage",
+  "name": "Maximum Carnage",
+  "year": 1993,
+  "line": "Carnage leads a gang of killers through New York and Spider-Man has to team with Venom.",
+  "stakes": 4,
+  "villain": "carnage",
+  "heroes": [
+   "spider-man",
+   "venom",
+   "black-cat",
+   "captain-america",
+   "cloak",
+   "dagger"
+  ],
+  "world": "earth-616",
+  "wiki": "Maximum Carnage"
+ },
+ {
+  "id": "clone-saga",
+  "name": "The Clone Saga",
+  "year": 1994,
+  "line": "A clone of Peter Parker returns and nobody can be sure which one is the original.",
+  "stakes": 2,
+  "villain": "jackal",
+  "heroes": [
+   "spider-man",
+   "scarlet-spider",
+   "kaine",
+   "mary-jane"
+  ],
+  "world": "earth-616",
+  "wiki": "Clone Saga"
+ },
+ {
+  "id": "age-of-apocalypse",
+  "name": "Age of Apocalypse",
+  "year": 1995,
+  "line": "Professor X is killed in the past, and history turns into a nightmare ruled by Apocalypse.",
+  "stakes": 5,
+  "villain": "apocalypse",
+  "heroes": [
+   "magneto",
+   "wolverine",
+   "rogue",
+   "nate-grey",
+   "blink",
+   "sabretooth"
+  ],
+  "world": "earth-295",
+  "wiki": "Age of Apocalypse"
+ },
+ {
+  "id": "onslaught",
+  "name": "Onslaught",
+  "year": 1996,
+  "line": "A monster born from Professor X and Magneto's minds forces heroes to sacrifice themselves.",
+  "stakes": 5,
+  "villain": "onslaught",
+  "heroes": [
+   "professor-x",
+   "hulk",
+   "captain-america",
+   "iron-man",
+   "thor",
+   "mister-fantastic",
+   "franklin-richards",
+   "cable"
+  ],
+  "world": "earth-616",
+  "wiki": "Onslaught (comics)"
+ },
+ {
+  "id": "heroes-reborn",
+  "name": "Heroes Reborn",
+  "year": 1996,
+  "line": "The missing heroes restart their lives in a pocket world made by a young boy.",
+  "stakes": 2,
+  "villain": null,
+  "heroes": [
+   "captain-america",
+   "iron-man",
+   "thor",
+   "mister-fantastic",
+   "invisible-woman",
+   "franklin-richards"
+  ],
+  "world": "counter-earth",
+  "wiki": "Heroes Reborn (1996 comic)"
+ },
+ {
+  "id": "avengers-forever",
+  "name": "Avengers Forever",
+  "year": 1998,
+  "line": "Avengers from different eras fight across time to stop humanity's future being cut off.",
+  "stakes": 8,
+  "villain": "immortus",
+  "heroes": [
+   "captain-america",
+   "wasp",
+   "hank-pym",
+   "rick-jones",
+   "songbird",
+   "genis-vell"
+  ],
+  "world": "earth-616",
+  "wiki": "Avengers Forever"
+ },
+ {
+  "id": "avengers-disassembled",
+  "name": "Avengers Disassembled",
+  "year": 2004,
+  "line": "The team is torn apart from inside as one of their own loses control of reality.",
+  "stakes": 4,
+  "villain": "scarlet-witch",
+  "heroes": [
+   "captain-america",
+   "iron-man",
+   "hawkeye",
+   "vision",
+   "she-hulk",
+   "wasp"
+  ],
+  "world": "earth-616",
+  "wiki": "Avengers Disassembled"
+ },
+ {
+  "id": "house-of-m",
+  "name": "House of M",
+  "year": 2005,
+  "line": "Wanda rewrites the world, then strips powers from most mutants with three words.",
+  "stakes": 5,
+  "villain": "scarlet-witch",
+  "heroes": [
+   "wolverine",
+   "magneto",
+   "professor-x",
+   "spider-man",
+   "emma-frost",
+   "luke-cage"
+  ],
+  "world": "earth-58163",
+  "wiki": "House of M"
+ },
+ {
+  "id": "civil-war",
+  "name": "Civil War",
+  "year": 2006,
+  "line": "Heroes split over a law forcing them to register, led by Iron Man and Captain America.",
+  "stakes": 4,
+  "villain": null,
+  "heroes": [
+   "captain-america",
+   "iron-man",
+   "spider-man",
+   "mister-fantastic",
+   "luke-cage",
+   "punisher"
+  ],
+  "world": "earth-616",
+  "wiki": "Civil War (comics)"
+ },
+ {
+  "id": "annihilation",
+  "name": "Annihilation",
+  "year": 2006,
+  "line": "A vast insect fleet pours out of the Negative Zone and tears through space.",
+  "stakes": 7,
+  "villain": "annihilus",
+  "heroes": [
+   "nova",
+   "drax",
+   "silver-surfer",
+   "star-lord",
+   "gamora",
+   "ronan"
+  ],
+  "world": "earth-616",
+  "wiki": "Annihilation (comics)"
+ },
+ {
+  "id": "planet-hulk",
+  "name": "Planet Hulk",
+  "year": 2006,
+  "line": "Exiled by his friends, the Hulk goes from gladiator to king on a savage planet.",
+  "stakes": 5,
+  "villain": null,
+  "heroes": [
+   "hulk"
+  ],
+  "world": "earth-616",
+  "wiki": "Planet Hulk"
+ },
+ {
+  "id": "world-war-hulk",
+  "name": "World War Hulk",
+  "year": 2007,
+  "line": "The Hulk comes home furious to punish the heroes who shot him into space.",
+  "stakes": 5,
+  "villain": "hulk",
+  "heroes": [
+   "iron-man",
+   "mister-fantastic",
+   "doctor-strange",
+   "black-bolt",
+   "sentry"
+  ],
+  "world": "earth-616",
+  "wiki": "World War Hulk"
+ },
+ {
+  "id": "annihilation-conquest",
+  "name": "Annihilation: Conquest",
+  "year": 2007,
+  "line": "A machine hive mind takes over the Kree, and the new Guardians take shape.",
+  "stakes": 7,
+  "villain": "ultron",
+  "heroes": [
+   "star-lord",
+   "nova",
+   "quasar",
+   "adam-warlock",
+   "groot",
+   "mantis",
+   "drax",
+   "gamora"
+  ],
+  "world": "earth-616",
+  "wiki": "Annihilation: Conquest"
+ },
+ {
+  "id": "messiah-complex",
+  "name": "Messiah Complex",
+  "year": 2007,
+  "line": "The first mutant baby born since M-Day sets off a race to claim her.",
+  "stakes": 4,
+  "villain": "mister-sinister",
+  "heroes": [
+   "cyclops",
+   "wolverine",
+   "cable",
+   "emma-frost",
+   "bishop",
+   "x-23"
+  ],
+  "world": "earth-616",
+  "wiki": "X-Men: Messiah Complex"
+ },
+ {
+  "id": "secret-invasion",
+  "name": "Secret Invasion",
+  "year": 2008,
+  "line": "Shape-shifting Skrulls turn out to have been posing as trusted heroes for years.",
+  "stakes": 5,
+  "villain": "veranke",
+  "heroes": [
+   "iron-man",
+   "captain-marvel",
+   "spider-man",
+   "thor",
+   "nick-fury",
+   "luke-cage"
+  ],
+  "world": "earth-616",
+  "wiki": "Secret Invasion"
+ },
+ {
+  "id": "war-of-kings",
+  "name": "War of Kings",
+  "year": 2009,
+  "line": "The Inhumans lead the Kree into war with a Shi'ar empire ruled by a mad mutant.",
+  "stakes": 7,
+  "villain": "vulcan",
+  "heroes": [
+   "black-bolt",
+   "medusa",
+   "nova",
+   "star-lord",
+   "havok",
+   "crystal"
+  ],
+  "world": "earth-616",
+  "wiki": "War of Kings"
+ },
+ {
+  "id": "dark-reign",
+  "name": "Dark Reign",
+  "year": 2009,
+  "line": "Norman Osborn, the Green Goblin, is put in charge of national security.",
+  "stakes": 5,
+  "villain": "green-goblin",
+  "heroes": [
+   "luke-cage",
+   "spider-man",
+   "wolverine",
+   "hawkeye",
+   "emma-frost"
+  ],
+  "world": "earth-616",
+  "wiki": "Dark Reign (comics)"
+ },
+ {
+  "id": "siege",
+  "name": "Siege",
+  "year": 2010,
+  "line": "Osborn attacks Asgard, floating over Oklahoma, and the old heroes unite against him.",
+  "stakes": 5,
+  "villain": "green-goblin",
+  "heroes": [
+   "captain-america",
+   "thor",
+   "iron-man",
+   "spider-man",
+   "luke-cage"
+  ],
+  "world": "earth-616",
+  "wiki": "Siege (comics)"
+ },
+ {
+  "id": "second-coming",
+  "name": "Second Coming",
+  "year": 2010,
+  "line": "Mutant hunters trap the X-Men as the girl who may save their kind returns.",
+  "stakes": 4,
+  "villain": "bastion",
+  "heroes": [
+   "cyclops",
+   "cable",
+   "hope-summers",
+   "nightcrawler",
+   "wolverine",
+   "magik"
+  ],
+  "world": "earth-616",
+  "wiki": "X-Men: Second Coming"
+ },
+ {
+  "id": "fear-itself",
+  "name": "Fear Itself",
+  "year": 2011,
+  "line": "Odin's forgotten brother wakes and drops cursed hammers that spread panic on Earth.",
+  "stakes": 5,
+  "villain": "cul-borson",
+  "heroes": [
+   "thor",
+   "captain-america",
+   "iron-man",
+   "odin",
+   "spider-man",
+   "winter-soldier"
+  ],
+  "world": "earth-616",
+  "wiki": "Fear Itself (comics)"
+ },
+ {
+  "id": "schism",
+  "name": "X-Men: Schism",
+  "year": 2011,
+  "line": "Cyclops and Wolverine fall out over child soldiers and split the X-Men in two.",
+  "stakes": 3,
+  "villain": null,
+  "heroes": [
+   "cyclops",
+   "wolverine",
+   "quentin-quire",
+   "emma-frost",
+   "iceman"
+  ],
+  "world": "earth-616",
+  "wiki": "X-Men: Schism"
+ },
+ {
+  "id": "avengers-vs-x-men",
+  "name": "Avengers vs. X-Men",
+  "year": 2012,
+  "line": "The two teams fight over the returning Phoenix, which then takes over five mutants.",
+  "stakes": 5,
+  "villain": "phoenix-force",
+  "heroes": [
+   "captain-america",
+   "cyclops",
+   "wolverine",
+   "iron-man",
+   "hope-summers",
+   "emma-frost",
+   "scarlet-witch"
+  ],
+  "world": "earth-616",
+  "wiki": "Avengers vs. X-Men"
+ },
+ {
+  "id": "age-of-ultron",
+  "name": "Age of Ultron",
+  "year": 2013,
+  "line": "Ultron conquers the world, and time travel to stop him nearly breaks reality.",
+  "stakes": 8,
+  "villain": "ultron",
+  "heroes": [
+   "wolverine",
+   "invisible-woman",
+   "iron-man",
+   "captain-america",
+   "hank-pym"
+  ],
+  "world": "earth-616",
+  "wiki": "Age of Ultron (comics)"
+ },
+ {
+  "id": "infinity",
+  "name": "Infinity",
+  "year": 2013,
+  "line": "The Avengers fight ancient Builders in space while Thanos strikes at Earth.",
+  "stakes": 7,
+  "villain": "thanos",
+  "heroes": [
+   "captain-america",
+   "iron-man",
+   "thor",
+   "captain-marvel",
+   "black-bolt",
+   "hulk"
+  ],
+  "world": "earth-616",
+  "wiki": "Infinity (comic book)"
+ },
+ {
+  "id": "original-sin",
+  "name": "Original Sin",
+  "year": 2014,
+  "line": "The Watcher is murdered, and buried secrets of many heroes come spilling out.",
+  "stakes": 4,
+  "villain": null,
+  "heroes": [
+   "nick-fury",
+   "thor",
+   "captain-america",
+   "black-panther",
+   "punisher",
+   "winter-soldier"
+  ],
+  "world": "earth-616",
+  "wiki": "Original Sin (comics)"
+ },
+ {
+  "id": "axis",
+  "name": "Avengers and X-Men: AXIS",
+  "year": 2014,
+  "line": "A spell meant to beat Red Onslaught flips heroes into villains and villains into heroes.",
+  "stakes": 5,
+  "villain": "red-skull",
+  "heroes": [
+   "iron-man",
+   "magneto",
+   "doctor-doom",
+   "scarlet-witch",
+   "falcon",
+   "deadpool"
+  ],
+  "world": "earth-616",
+  "wiki": "Avengers & X-Men: AXIS"
+ },
+ {
+  "id": "spider-verse",
+  "name": "Spider-Verse",
+  "year": 2014,
+  "line": "A family of hunters feeds on spider heroes across worlds, so they all team up.",
+  "stakes": 9,
+  "villain": "morlun",
+  "heroes": [
+   "spider-man",
+   "spider-gwen",
+   "miles-morales",
+   "spider-ham",
+   "spider-man-noir",
+   "spider-man-2099",
+   "spider-punk"
+  ],
+  "world": "earth-616",
+  "wiki": "Spider-Verse"
+ },
+ {
+  "id": "time-runs-out",
+  "name": "Time Runs Out",
+  "year": 2014,
+  "line": "Earths keep crashing into each other and the last universes are running out of days.",
+  "stakes": 9,
+  "villain": "beyonders",
+  "heroes": [
+   "mister-fantastic",
+   "black-panther",
+   "namor",
+   "iron-man",
+   "doctor-strange",
+   "captain-america"
+  ],
+  "world": "earth-616",
+  "wiki": "Time Runs Out (comics)"
+ },
+ {
+  "id": "secret-wars-2015",
+  "name": "Secret Wars (2015)",
+  "year": 2015,
+  "line": "Every universe dies and Doom rules the scraps as a god until Reed Richards takes him on.",
+  "stakes": 9,
+  "villain": "doctor-doom",
+  "heroes": [
+   "mister-fantastic",
+   "miles-morales",
+   "black-panther",
+   "spider-man",
+   "maker",
+   "thanos"
+  ],
+  "world": "battleworld-2015",
+  "wiki": "Secret Wars (2015 comic book)"
+ },
+ {
+  "id": "civil-war-ii",
+  "name": "Civil War II",
+  "year": 2016,
+  "line": "Heroes fight over whether to arrest people for crimes a young seer says they will commit.",
+  "stakes": 4,
+  "villain": null,
+  "heroes": [
+   "captain-marvel",
+   "iron-man",
+   "miles-morales",
+   "she-hulk",
+   "hawkeye"
+  ],
+  "world": "earth-616",
+  "wiki": "Civil War II"
+ },
+ {
+  "id": "secret-empire",
+  "name": "Secret Empire",
+  "year": 2017,
+  "line": "A rewritten Captain America takes over the country for Hydra.",
+  "stakes": 5,
+  "villain": "captain-america",
+  "heroes": [
+   "falcon",
+   "iron-man",
+   "black-widow",
+   "miles-morales",
+   "nick-fury"
+  ],
+  "world": "earth-616",
+  "wiki": "Secret Empire (comics)"
+ },
+ {
+  "id": "infinity-wars-2018",
+  "name": "Infinity Wars",
+  "year": 2018,
+  "line": "Gamora claims the Infinity Stones and folds half the universe into the other half.",
+  "stakes": 8,
+  "villain": "gamora",
+  "heroes": [
+   "adam-warlock",
+   "doctor-strange",
+   "star-lord",
+   "loki"
+  ],
+  "world": "earth-616",
+  "wiki": "Infinity Wars"
+ },
+ {
+  "id": "war-of-the-realms",
+  "name": "The War of the Realms",
+  "year": 2019,
+  "line": "The dark elf king brings his armies from the other realms to conquer Earth.",
+  "stakes": 5,
+  "villain": "malekith",
+  "heroes": [
+   "thor",
+   "jane-foster",
+   "captain-america",
+   "spider-man",
+   "wolverine",
+   "daredevil",
+   "punisher"
+  ],
+  "world": "earth-616",
+  "wiki": "The War of the Realms"
+ },
+ {
+  "id": "absolute-carnage",
+  "name": "Absolute Carnage",
+  "year": 2019,
+  "line": "Carnage hunts everyone who ever wore a symbiote to wake their dark god.",
+  "stakes": 5,
+  "villain": "carnage",
+  "heroes": [
+   "venom",
+   "spider-man",
+   "miles-morales",
+   "captain-america",
+   "hulk"
+  ],
+  "world": "earth-616",
+  "wiki": "Absolute Carnage"
+ },
+ {
+  "id": "house-of-x",
+  "name": "House of X and Powers of X",
+  "year": 2019,
+  "line": "Mutants found their own nation on a living island and learn to beat death.",
+  "stakes": 5,
+  "villain": "nimrod",
+  "heroes": [
+   "professor-x",
+   "magneto",
+   "moira-mactaggert",
+   "cyclops",
+   "wolverine",
+   "jean-grey"
+  ],
+  "world": "earth-616",
+  "wiki": "House of X and Powers of X"
+ },
+ {
+  "id": "empyre",
+  "name": "Empyre",
+  "year": 2020,
+  "line": "A united Kree and Skrull fleet heads to Earth, where an old plant race is waking.",
+  "stakes": 5,
+  "villain": null,
+  "heroes": [
+   "captain-america",
+   "iron-man",
+   "hulkling",
+   "wiccan",
+   "mister-fantastic",
+   "invisible-woman"
+  ],
+  "world": "earth-616",
+  "wiki": "Empyre"
+ },
+ {
+  "id": "x-of-swords",
+  "name": "X of Swords",
+  "year": 2020,
+  "line": "Mutant champions must each find a sword and duel to stop an invasion from another realm.",
+  "stakes": 5,
+  "villain": null,
+  "heroes": [
+   "wolverine",
+   "storm",
+   "magik",
+   "cable",
+   "apocalypse",
+   "captain-britain"
+  ],
+  "world": "earth-616",
+  "wiki": "X of Swords"
+ },
+ {
+  "id": "king-in-black",
+  "name": "King in Black",
+  "year": 2020,
+  "line": "The god of symbiotes wraps Earth in living darkness.",
+  "stakes": 5,
+  "villain": "knull",
+  "heroes": [
+   "venom",
+   "dylan-brock",
+   "thor",
+   "iron-man",
+   "silver-surfer",
+   "miles-morales",
+   "jean-grey"
+  ],
+  "world": "earth-616",
+  "wiki": "King in Black"
+ },
+ {
+  "id": "judgment-day",
+  "name": "A.X.E.: Judgment Day",
+  "year": 2022,
+  "line": "Eternals, mutants and Avengers clash, and a new god judges everyone on Earth.",
+  "stakes": 5,
+  "villain": "the-progenitor",
+  "heroes": [
+   "sersi",
+   "iron-man",
+   "cyclops",
+   "jean-grey",
+   "emma-frost",
+   "captain-america"
+  ],
+  "world": "earth-616",
+  "wiki": "A.X.E.: Judgment Day"
+ },
+ {
+  "id": "fall-of-x",
+  "name": "Fall of the House of X",
+  "year": 2023,
+  "line": "A human plot with advanced machines crushes the mutant nation on Krakoa.",
+  "stakes": 4,
+  "villain": "nimrod",
+  "heroes": [
+   "cyclops",
+   "professor-x",
+   "magneto",
+   "kitty-pryde",
+   "emma-frost",
+   "wolverine"
+  ],
+  "world": "earth-616",
+  "wiki": "Fall of X"
+ },
+ {
+  "id": "blood-hunt",
+  "name": "Blood Hunt",
+  "year": 2024,
+  "line": "The sun is blacked out and vampires attack the whole world at once.",
+  "stakes": 5,
+  "villain": null,
+  "heroes": [
+   "doctor-strange",
+   "clea",
+   "black-panther",
+   "captain-marvel",
+   "miles-morales",
+   "doctor-doom"
+  ],
+  "world": "earth-616",
+  "wiki": "Blood Hunt (comics)"
+ },
+ {
+  "id": "one-world-under-doom",
+  "name": "One World Under Doom",
+  "year": 2025,
+  "line": "Doctor Doom becomes Sorcerer Supreme and declares himself emperor of Earth.",
+  "stakes": 5,
+  "villain": "doctor-doom",
+  "heroes": [
+   "mister-fantastic",
+   "invisible-woman",
+   "captain-america",
+   "doctor-strange"
+  ],
+  "world": "earth-616",
+  "wiki": "One World Under Doom"
+ },
+ {
+  "id": "imperial",
+  "name": "Imperial",
+  "year": 2025,
+  "line": "Murdered leaders push space empires into war, with the Inhuman royals behind it.",
+  "stakes": 7,
+  "villain": "black-bolt",
+  "heroes": [
+   "nova",
+   "hulk",
+   "black-panther",
+   "star-lord"
+  ],
+  "world": "earth-616",
+  "wiki": "Imperial (comics)"
+ },
+ {
+  "id": "age-of-revelation",
+  "name": "Age of Revelation",
+  "year": 2025,
+  "line": "Ten years ahead, the mutant Revelation rules a territory built on Apocalypse's legacy.",
+  "stakes": 5,
+  "villain": "cypher",
+  "heroes": [
+   "cyclops",
+   "wolverine",
+   "rogue",
+   "magik"
+  ],
+  "world": "earth-616",
+  "wiki": "Age of Revelation"
+ },
+ {
+  "id": "armageddon",
+  "name": "Avengers: Armageddon",
+  "year": 2026,
+  "line": "Red Hulk's rampage draws in the Avengers and ends with the world turning on heroes.",
+  "stakes": 5,
+  "villain": "red-hulk",
+  "heroes": [
+   "captain-america",
+   "wolverine",
+   "captain-marvel",
+   "mister-fantastic"
+  ],
+  "world": "earth-616",
+  "wiki": "Avengers: Armageddon"
+ },
+ {
+  "id": "queen-in-black",
+  "name": "Queen in Black",
+  "year": 2026,
+  "line": "Hela seizes the throne of the symbiotes and invades Earth, while Knull fights back.",
+  "stakes": 5,
+  "villain": "hela",
+  "heroes": [
+   "venom",
+   "mary-jane",
+   "iron-man",
+   "spider-man",
+   "captain-america",
+   "dylan-brock"
+  ],
+  "world": "earth-616",
+  "wiki": "Queen in Black"
+ },
+ {
+  "id": "dnx",
+  "name": "DNX",
+  "year": 2026,
+  "line": "The X-Men and a rival group called 3K fight over a future both leaders have seen.",
+  "stakes": 5,
+  "villain": null,
+  "heroes": [
+   "cyclops"
+  ],
+  "world": "earth-616",
+  "wiki": "DNX (comics)"
+ }
+]

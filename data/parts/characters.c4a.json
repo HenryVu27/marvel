@@ -1,0 +1,3137 @@
+[
+ {
+  "id": "doctor-strange",
+  "name": "Doctor Strange",
+  "real": "Stephen Strange",
+  "side": "hero",
+  "origin": "magic",
+  "home": "sanctum-sanctorum",
+  "world": "earth-616",
+  "groups": [
+   "defenders",
+   "illuminati",
+   "avengers",
+   "sorcerers-supreme",
+   "midnight-sons"
+  ],
+  "base": 66,
+  "peak": 82,
+  "peakForm": "Full Sorcerer Supreme",
+  "whyPeak": "Raised the destroyed city of Las Vegas from its ruins with magic.",
+  "why": "Beat Dormammu in a duel and made him swear to leave Earth alone.",
+  "line": "Arrogant surgeon who wrecked his hands and became Earth's master of magic.",
+  "powers": [
+   "Spells",
+   "Astral form",
+   "Flight",
+   "Portals"
+  ],
+  "weak": "Damaged hands, and magic always has a price",
+  "grid": [
+   6,
+   2,
+   3,
+   2,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #110",
+   "year": 1963
+  },
+  "rivals": [
+   "dormammu",
+   "baron-mordo",
+   "mephisto"
+  ],
+  "wiki": "Doctor Strange",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "slick",
+   "hairColor": "#2b2624",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a3a3a",
+   "suit": "#1f4e8c",
+   "trim": "#e8b830",
+   "cape": "#b81e2d",
+   "extras": [
+    "goatee",
+    "collar",
+    "gem"
+   ],
+   "extraColor": "#d9d9d9"
+  }
+ },
+ {
+  "id": "clea",
+  "name": "Clea",
+  "real": "Clea Strange",
+  "side": "hero",
+  "origin": "magic",
+  "home": "dark-dimension",
+  "world": "earth-616",
+  "groups": [
+   "defenders",
+   "sorcerers-supreme"
+  ],
+  "base": 63,
+  "peak": 74,
+  "peakForm": "Ruler of the Dark Dimension",
+  "whyPeak": "Led the rebellion that took the Dark Dimension's throne from Umar.",
+  "why": "Took over as Earth's Sorcerer Supreme when Doctor Strange was murdered.",
+  "line": "Sorceress from the Dark Dimension, Strange's wife and Dormammu's niece.",
+  "powers": [
+   "Spells",
+   "Flames",
+   "Flight",
+   "Portals"
+  ],
+  "weak": "Her family keeps trying to use her",
+  "grid": [
+   4,
+   2,
+   3,
+   3,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #126",
+   "year": 1964
+  },
+  "rivals": [
+   "dormammu",
+   "umar"
+  ],
+  "wiki": "Clea (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0cbb0",
+   "hair": "long",
+   "hairColor": "#e9e6ee",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#b86bff",
+   "suit": "#6b2c91",
+   "trim": "#f26b1d",
+   "cape": "#2a1440",
+   "extras": [
+    "collar",
+    "flames"
+   ],
+   "extraColor": "#ff9a2e"
+  }
+ },
+ {
+  "id": "wong",
+  "name": "Wong",
+  "side": "hero",
+  "origin": "human",
+  "home": "sanctum-sanctorum",
+  "world": "earth-616",
+  "groups": [
+   "defenders",
+   "midnight-sons",
+   "sorcerers-supreme"
+  ],
+  "base": 31,
+  "peak": 31,
+  "why": "Pulled the Midnight Sons together to rescue Doctor Strange from Mephisto's Las Vegas.",
+  "line": "Doctor Strange's closest friend, keeper of his house and a trained fighter.",
+  "powers": [
+   "Martial arts",
+   "Spells",
+   "Magic lore"
+  ],
+  "weak": "Still a mortal body",
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #110",
+   "year": 1963
+  },
+  "rivals": [
+   "baron-mordo"
+  ],
+  "wiki": "Wong (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d9a57a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a1d16",
+   "suit": "#2f6b45",
+   "trim": "#d9b44a",
+   "cape": null,
+   "extras": [
+    "collar",
+    "stubble"
+   ],
+   "extraColor": "#4a4038"
+  }
+ },
+ {
+  "id": "ancient-one",
+  "name": "Ancient One",
+  "real": "Yao",
+  "side": "hero",
+  "origin": "magic",
+  "home": "kamar-taj",
+  "world": "earth-616",
+  "groups": [
+   "sorcerers-supreme"
+  ],
+  "base": 70,
+  "peak": 70,
+  "why": "Guarded Earth from magical invasion for centuries and trained Doctor Strange.",
+  "line": "The old master in the mountains who taught Strange everything.",
+  "powers": [
+   "Spells",
+   "Astral form",
+   "Foresight"
+  ],
+  "weak": "A body worn out by age",
+  "grid": [
+   6,
+   2,
+   2,
+   3,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #110",
+   "year": 1963
+  },
+  "rivals": [
+   "baron-mordo",
+   "dormammu"
+  ],
+  "wiki": "Ancient One",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c99b74",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#e0a32e",
+   "trim": "#7a1f1f",
+   "cape": null,
+   "extras": [
+    "fullbeard",
+    "halo"
+   ],
+   "extraColor": "#f1eee4"
+  }
+ },
+ {
+  "id": "brother-voodoo",
+  "name": "Doctor Voodoo",
+  "real": "Jericho Drumm",
+  "side": "hero",
+  "origin": "magic",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "midnight-sons",
+   "sorcerers-supreme"
+  ],
+  "base": 49,
+  "peak": 64,
+  "peakForm": "Sorcerer Supreme",
+  "whyPeak": "Held Earth's top magic post and kept the Cloak and Eye of Agamotto.",
+  "why": "Sacrificed himself to stop the sorcerer Agamotto from taking the Eye back.",
+  "line": "Haitian-born psychologist turned houngan, helped by his dead brother's spirit.",
+  "powers": [
+   "Spirit control",
+   "Possession",
+   "Spells",
+   "Smoke"
+  ],
+  "weak": "Relies on his brother's spirit",
+  "grid": [
+   5,
+   2,
+   2,
+   3,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #169",
+   "year": 1973
+  },
+  "rivals": [
+   "agamotto",
+   "dormammu"
+  ],
+  "wiki": "Doctor Voodoo",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#7a4b32",
+   "hair": "short",
+   "hairColor": "#1a1412",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#ffd27a",
+   "suit": "#1f6f5c",
+   "trim": "#e2542c",
+   "cape": "#8e1b1b",
+   "extras": [
+    "facepaint",
+    "smoke",
+    "goatee"
+   ],
+   "extraColor": "#e8e8e0"
+  },
+  "unsure": [
+   "home"
+  ]
+ },
+ {
+  "id": "baron-mordo",
+  "name": "Baron Mordo",
+  "real": "Karl Mordo",
+  "side": "villain",
+  "origin": "magic",
+  "home": "kamar-taj",
+  "world": "earth-616",
+  "groups": [],
+  "base": 54,
+  "peak": 68,
+  "peakForm": "Empowered by Dormammu",
+  "whyPeak": "Fought Strange as Dormammu's chosen pawn, fed with his master's power.",
+  "why": "Plotted to kill his own teacher and has dueled Strange for decades.",
+  "line": "Strange's fellow student who chose power and never forgave him for winning.",
+  "powers": [
+   "Spells",
+   "Astral form",
+   "Hypnosis"
+  ],
+  "weak": "Envy makes him careless",
+  "grid": [
+   5,
+   2,
+   2,
+   2,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #111",
+   "year": 1963
+  },
+  "rivals": [
+   "doctor-strange",
+   "ancient-one"
+  ],
+  "wiki": "Baron Mordo",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0ad86",
+   "hair": "slick",
+   "hairColor": "#14100f",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#57d96b",
+   "suit": "#1d5c3a",
+   "trim": "#c9a227",
+   "cape": "#3b0f4a",
+   "extras": [
+    "goatee",
+    "collar",
+    "moustache"
+   ],
+   "extraColor": "#14100f"
+  }
+ },
+ {
+  "id": "dormammu",
+  "name": "Dormammu",
+  "side": "villain",
+  "origin": "magic",
+  "home": "dark-dimension",
+  "world": "earth-616",
+  "groups": [
+   "hell-lords"
+  ],
+  "base": 81,
+  "peak": 88,
+  "peakForm": "Empowered Dark Lord",
+  "whyPeak": "Challenged Eternity and shook the universe before the battle was broken off.",
+  "why": "Rules the Dark Dimension and has fought Eternity, the universe in person.",
+  "line": "Flaming-headed tyrant of another dimension who has always wanted Earth.",
+  "powers": [
+   "Dark magic",
+   "Energy",
+   "Immortality",
+   "Reality warping"
+  ],
+  "weak": "Bound by his own sworn vows",
+  "grid": [
+   5,
+   6,
+   5,
+   6,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #126",
+   "year": 1964
+  },
+  "rivals": [
+   "doctor-strange",
+   "eternity",
+   "clea"
+  ],
+  "wiki": "Dormammu",
+  "look": {
+   "body": "energy",
+   "build": "broad",
+   "skin": "#ff8a1f",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#4a1466",
+   "trim": "#b3122a",
+   "cape": "#2a0838",
+   "extras": [
+    "flames",
+    "collar"
+   ],
+   "extraColor": "#ffb52e"
+  }
+ },
+ {
+  "id": "umar",
+  "name": "Umar",
+  "real": "Umar the Unrelenting",
+  "side": "villain",
+  "origin": "magic",
+  "home": "dark-dimension",
+  "world": "earth-616",
+  "groups": [],
+  "base": 74,
+  "peak": 79,
+  "peakForm": "Queen of the Dark Dimension",
+  "whyPeak": "Ruled her realm with its full power and forced Strange to free Zom to fight her.",
+  "why": "Seized the throne of the Dark Dimension when her brother Dormammu fell.",
+  "line": "Dormammu's sister, Clea's mother, and every bit as ambitious.",
+  "powers": [
+   "Dark magic",
+   "Energy",
+   "Immortality"
+  ],
+  "weak": "Vanity, and rivalry with her brother",
+  "grid": [
+   5,
+   5,
+   4,
+   6,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #150",
+   "year": 1966
+  },
+  "rivals": [
+   "dormammu",
+   "clea",
+   "doctor-strange"
+  ],
+  "wiki": "Umar (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d8c2e0",
+   "hair": "flow",
+   "hairColor": "#161019",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff5a2a",
+   "suit": "#14532d",
+   "trim": "#e0b12e",
+   "cape": "#3d0b46",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#e0b12e"
+  }
+ },
+ {
+  "id": "nightmare",
+  "name": "Nightmare",
+  "side": "villain",
+  "origin": "demon",
+  "home": "dream-dimension",
+  "world": "earth-616",
+  "groups": [],
+  "base": 67,
+  "peak": 75,
+  "peakForm": "Master of the dream realm",
+  "whyPeak": "Took Eternity, the living universe, as his prisoner and dared Strange to free him.",
+  "why": "Tormented Bruce Banner's sleep until the Hulk lost all of Banner and ran wild.",
+  "line": "Lord of the realm of bad dreams who feeds on everyone who sleeps.",
+  "powers": [
+   "Dream control",
+   "Illusions",
+   "Magic"
+  ],
+  "weak": "Weak outside dreams",
+  "grid": [
+   5,
+   3,
+   3,
+   5,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #110",
+   "year": 1963
+  },
+  "rivals": [
+   "doctor-strange",
+   "hulk"
+  ],
+  "wiki": "Nightmare (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#cfe3d0",
+   "hair": "wild",
+   "hairColor": "#1f3b2b",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#c8ff4d",
+   "suit": "#1e2a22",
+   "trim": "#4fb06a",
+   "cape": "#14201a",
+   "extras": [
+    "collar",
+    "smoke"
+   ],
+   "extraColor": "#6fdc8c"
+  }
+ },
+ {
+  "id": "mephisto",
+  "name": "Mephisto",
+  "side": "villain",
+  "origin": "demon",
+  "home": "hell-mephisto",
+  "world": "earth-616",
+  "groups": [
+   "hell-lords"
+  ],
+  "base": 77,
+  "peak": 86,
+  "peakForm": "Lord of his own realm",
+  "whyPeak": "Held Doctor Doom's mother's soul until Doom and Strange came to Hell to fight for it.",
+  "why": "Traded away Spider-Man's entire marriage in exchange for Aunt May's life.",
+  "line": "Marvel's devil, a deal maker who wants souls, the nobler the better.",
+  "powers": [
+   "Soul deals",
+   "Reality warping",
+   "Immortality",
+   "Hellfire"
+  ],
+  "weak": "Held to the terms of his own bargains",
+  "grid": [
+   6,
+   6,
+   4,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Silver Surfer #3",
+   "year": 1968
+  },
+  "rivals": [
+   "silver-surfer",
+   "doctor-strange",
+   "blackheart"
+  ],
+  "wiki": "Mephisto (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#c4202b",
+   "hair": "slick",
+   "hairColor": "#161010",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffd23a",
+   "suit": "#2a0a0d",
+   "trim": "#e0641c",
+   "cape": "#7d0d15",
+   "extras": [
+    "horns",
+    "fangs",
+    "pointedears"
+   ],
+   "extraColor": "#2b1a17"
+  }
+ },
+ {
+  "id": "satannish",
+  "name": "Satannish",
+  "real": "Satannish the Supreme",
+  "side": "villain",
+  "origin": "demon",
+  "home": "hell-mephisto",
+  "world": "earth-616",
+  "groups": [
+   "hell-lords"
+  ],
+  "base": 73,
+  "peak": 73,
+  "why": "Claimed the soul of cult leader Asmodeus after Strange beat him.",
+  "line": "Rival devil who grants power to sorcerers and always comes to collect.",
+  "powers": [
+   "Soul deals",
+   "Hellfire",
+   "Magic"
+  ],
+  "weak": "Needs followers to reach Earth",
+  "grid": [
+   5,
+   5,
+   4,
+   6,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Doctor Strange #174",
+   "year": 1968
+  },
+  "rivals": [
+   "mephisto",
+   "doctor-strange",
+   "dormammu"
+  ],
+  "wiki": "Satannish",
+  "look": {
+   "body": "skull",
+   "build": "giant",
+   "skin": "#8a1f5c",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#a6ff3d",
+   "suit": "#3a0d2e",
+   "trim": "#d4572a",
+   "cape": null,
+   "extras": [
+    "ramhorns",
+    "flames",
+    "fangs"
+   ],
+   "extraColor": "#ff5f2e"
+  }
+ },
+ {
+  "id": "blackheart",
+  "name": "Blackheart",
+  "side": "villain",
+  "origin": "demon",
+  "home": "hell-mephisto",
+  "world": "earth-616",
+  "groups": [
+   "hell-lords"
+  ],
+  "base": 61,
+  "peak": 73,
+  "peakForm": "Usurper of Hell",
+  "whyPeak": "Apparently killed Mephisto and took over his father's piece of Hell.",
+  "why": "Tried to recruit Ghost Rider, Wolverine and the Punisher to help him topple Mephisto.",
+  "line": "Mephisto's son, grown from the evil soaked into one cursed patch of ground.",
+  "powers": [
+   "Hellfire",
+   "Shapeshifting",
+   "Mind control"
+  ],
+  "weak": "Resents and underrates his father",
+  "grid": [
+   4,
+   5,
+   3,
+   6,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #270",
+   "year": 1989
+  },
+  "rivals": [
+   "mephisto",
+   "ghost-rider",
+   "daredevil"
+  ],
+  "wiki": "Blackheart (comics)",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#1b1b22",
+   "hair": "wild",
+   "hairColor": "#0e0e14",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff2b2b",
+   "suit": "#111118",
+   "trim": "#5a1a2a",
+   "cape": null,
+   "extras": [
+    "spikes",
+    "fangs",
+    "smoke"
+   ],
+   "extraColor": "#3b3b4d"
+  }
+ },
+ {
+  "id": "lilith",
+  "name": "Lilith",
+  "real": "Lilith, Mother of Demons",
+  "side": "villain",
+  "origin": "demon",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [],
+  "base": 66,
+  "peak": 66,
+  "why": "Woke after ages asleep and set her brood of monsters on the Midnight Sons.",
+  "line": "Ancient mother of demons whose children never stay dead for long.",
+  "powers": [
+   "Spawning demons",
+   "Magic",
+   "Immortality"
+  ],
+  "weak": "Needs her children, the Lilin",
+  "grid": [
+   4,
+   4,
+   3,
+   6,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Ghost Rider #28",
+   "year": 1992
+  },
+  "rivals": [
+   "ghost-rider",
+   "blade",
+   "doctor-strange"
+  ],
+  "wiki": "Lilith (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#b9a3b8",
+   "hair": "wild",
+   "hairColor": "#3a0f16",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffb000",
+   "suit": "#4a0e1c",
+   "trim": "#7a8f3a",
+   "cape": null,
+   "extras": [
+    "antlers",
+    "fangs"
+   ],
+   "extraColor": "#5b4636"
+  }
+ },
+ {
+  "id": "shuma-gorath",
+  "name": "Shuma-Gorath",
+  "side": "villain",
+  "origin": "demon",
+  "home": "astral-plane",
+  "world": "earth-616",
+  "groups": [],
+  "base": 87,
+  "peak": 91,
+  "peakForm": "In its home dimension",
+  "whyPeak": "Ruled a whole dimension where it is close to all-powerful.",
+  "why": "Tried to reach Earth through the Ancient One's mind, so Strange had to end it.",
+  "line": "A one-eyed tentacled thing older than the universe, out to own every reality.",
+  "powers": [
+   "Reality warping",
+   "Mind invasion",
+   "Immortality",
+   "Tentacles"
+  ],
+  "weak": "Barred from our universe without a door",
+  "grid": [
+   5,
+   6,
+   4,
+   7,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Premiere #10",
+   "year": 1973
+  },
+  "rivals": [
+   "doctor-strange",
+   "chthon"
+  ],
+  "wiki": "Shuma-Gorath",
+  "look": {
+   "body": "slime",
+   "build": "giant",
+   "skin": "#3f8f5a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "single",
+   "eyeColor": "#ff3b30",
+   "suit": "#2c6e49",
+   "trim": "#b33fa0",
+   "cape": null,
+   "extras": [
+    "tentacles"
+   ],
+   "extraColor": "#7fbf6a"
+  }
+ },
+ {
+  "id": "zom",
+  "name": "Zom",
+  "side": "villain",
+  "origin": "demon",
+  "home": "dark-dimension",
+  "world": "earth-616",
+  "groups": [],
+  "base": 83,
+  "peak": 83,
+  "why": "So dangerous that the cosmic judge, the Living Tribunal, came to have Earth destroyed.",
+  "line": "A chained monster Strange let out of its jar, and instantly regretted.",
+  "powers": [
+   "Raw magic",
+   "Strength",
+   "Energy"
+  ],
+  "weak": "Can be sealed back in a magic jar",
+  "grid": [
+   3,
+   7,
+   4,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #156",
+   "year": 1967
+  },
+  "rivals": [
+   "doctor-strange",
+   "umar",
+   "living-tribunal"
+  ],
+  "wiki": "List of Marvel Comics characters: Z#Zom",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#d7b23a",
+   "hair": "ponytail",
+   "hairColor": "#111111",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff4a1a",
+   "suit": "#5b1f6e",
+   "trim": "#3a3a3a",
+   "cape": null,
+   "extras": [
+    "cracks",
+    "collar"
+   ],
+   "extraColor": "#ff6a00"
+  },
+  "unsure": [
+   "why"
+  ]
+ },
+ {
+  "id": "chthon",
+  "name": "Chthon",
+  "side": "villain",
+  "origin": "god",
+  "home": "wundagore-mountain",
+  "world": "earth-616",
+  "groups": [
+   "elder-gods"
+  ],
+  "base": 84,
+  "peak": 91,
+  "peakForm": "Unbound Elder God",
+  "whyPeak": "Entered the Scarlet Witch's body and began remaking Wundagore around himself.",
+  "why": "Wrote the Darkhold, the book of black magic that still ruins lives today.",
+  "line": "Elder god of black magic sealed under a mountain, always hunting for a body.",
+  "powers": [
+   "Chaos magic",
+   "Possession",
+   "Immortality"
+  ],
+  "weak": "Trapped unless he has a host",
+  "grid": [
+   6,
+   5,
+   4,
+   7,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #187",
+   "year": 1979
+  },
+  "rivals": [
+   "scarlet-witch",
+   "gaea",
+   "doctor-strange"
+  ],
+  "wiki": "Chthon (comics)",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#5c1f2b",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff1f4b",
+   "suit": "#2b0a12",
+   "trim": "#8b1e3f",
+   "cape": null,
+   "extras": [
+    "horns",
+    "tentacles",
+    "fangs"
+   ],
+   "extraColor": "#a3203c"
+  }
+ },
+ {
+  "id": "cyttorak",
+  "name": "Cyttorak",
+  "side": "neutral",
+  "origin": "god",
+  "home": "cyttorak-cosmos",
+  "world": "earth-616",
+  "groups": [],
+  "base": 82,
+  "peak": 82,
+  "why": "A single gem of his power turned one man into the unstoppable Juggernaut.",
+  "line": "God of destruction whose red crystal makes people unstoppable.",
+  "powers": [
+   "Gem power",
+   "Force fields",
+   "Destruction"
+  ],
+  "weak": "Acts mostly through chosen hosts",
+  "grid": [
+   4,
+   7,
+   4,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #124",
+   "year": 1964
+  },
+  "rivals": [
+   "juggernaut"
+  ],
+  "wiki": "Cyttorak",
+  "look": {
+   "body": "rock",
+   "build": "giant",
+   "skin": "#a5121e",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#7d0c17",
+   "maskTrim": "#ff6b4a",
+   "eyes": "glow",
+   "eyeColor": "#ffdc5e",
+   "suit": "#8c0f1c",
+   "trim": "#ff3b3b",
+   "cape": null,
+   "extras": [
+    "gem",
+    "horns"
+   ],
+   "extraColor": "#ff2244"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "agamotto",
+  "name": "Agamotto",
+  "real": "The All-Seeing",
+  "side": "neutral",
+  "origin": "god",
+  "home": "astral-plane",
+  "world": "earth-616",
+  "groups": [
+   "vishanti",
+   "elder-gods"
+  ],
+  "base": 80,
+  "peak": 80,
+  "why": "Made the Eye of Agamotto that Doctor Strange wears to see through any lie.",
+  "line": "One of the three gods sorcerers call on, and a price collector underneath.",
+  "powers": [
+   "All seeing",
+   "Magic",
+   "Immortality"
+  ],
+  "weak": "Expects repayment for every favour",
+  "grid": [
+   7,
+   3,
+   4,
+   6,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Premiere #5",
+   "year": 1972
+  },
+  "rivals": [
+   "doctor-strange",
+   "brother-voodoo"
+  ],
+  "wiki": "Agamotto",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#d98f2b",
+   "hair": "wild",
+   "hairColor": "#8a4a12",
+   "mask": "none",
+   "eyes": "single",
+   "eyeColor": "#7ef0ff",
+   "suit": "#2e5a88",
+   "trim": "#f2c14e",
+   "cape": null,
+   "extras": [
+    "halo",
+    "catears"
+   ],
+   "extraColor": "#f7e27a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "oshtur",
+  "name": "Oshtur",
+  "side": "hero",
+  "origin": "god",
+  "home": "astral-plane",
+  "world": "earth-616",
+  "groups": [
+   "vishanti",
+   "elder-gods"
+  ],
+  "base": 82,
+  "peak": 82,
+  "why": "Kept her own nature while other elder gods turned into devouring demons.",
+  "line": "Sky goddess, mother of Agamotto and a patron of Earth's sorcerers.",
+  "powers": [
+   "Magic",
+   "Flight",
+   "Immortality"
+  ],
+  "weak": "Rarely steps in directly",
+  "grid": [
+   6,
+   4,
+   5,
+   6,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #120",
+   "year": 1964
+  },
+  "rivals": [
+   "chthon",
+   "set"
+  ],
+  "wiki": "Oshtur",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f6d9b8",
+   "hair": "flow",
+   "hairColor": "#f2d36b",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#f4f1e6",
+   "trim": "#5aa9e6",
+   "cape": "#cfe8ff",
+   "extras": [
+    "halo",
+    "headwings"
+   ],
+   "extraColor": "#ffe47a"
+  },
+  "unsure": [
+   "first",
+   "why"
+  ]
+ },
+ {
+  "id": "hoggoth",
+  "name": "Hoggoth",
+  "real": "The Hoary Host",
+  "side": "neutral",
+  "origin": "god",
+  "home": "astral-plane",
+  "world": "earth-616",
+  "groups": [
+   "vishanti"
+  ],
+  "base": 79,
+  "peak": 79,
+  "why": "Called in Strange's debts for a 5,000 year war, then cut him off for saying no.",
+  "line": "The animal-faced third of the Vishanti, famous from Strange's spell chants.",
+  "powers": [
+   "Magic",
+   "Immortality",
+   "Spell granting"
+  ],
+  "weak": "Power comes with a contract",
+  "grid": [
+   6,
+   4,
+   3,
+   6,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #116",
+   "year": 1964
+  },
+  "rivals": [
+   "doctor-strange"
+  ],
+  "wiki": "Vishanti#Hoggoth",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#8a6b4a",
+   "hair": "wild",
+   "hairColor": "#d8d0c0",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffb83d",
+   "suit": "#4a3b5c",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "tusks",
+    "halo",
+    "fullbeard"
+   ],
+   "extraColor": "#e8d8a8"
+  },
+  "unsure": [
+   "first",
+   "why"
+  ]
+ },
+ {
+  "id": "gaea",
+  "name": "Gaea",
+  "side": "hero",
+  "origin": "god",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [
+   "elder-gods"
+  ],
+  "base": 77,
+  "peak": 77,
+  "why": "Bore Thor to Odin and lends Earth's own strength to those she favours.",
+  "line": "Earth itself as a goddess, the mother many pantheons remember.",
+  "powers": [
+   "Earth control",
+   "Life force",
+   "Immortality"
+  ],
+  "weak": "Weakens when Earth is harmed",
+  "grid": [
+   5,
+   5,
+   3,
+   7,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Doctor Strange #6",
+   "year": 1975
+  },
+  "rivals": [
+   "chthon",
+   "set"
+  ],
+  "wiki": "Gaea (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#b98a5e",
+   "hair": "long",
+   "hairColor": "#4f7a2a",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#9be15d",
+   "suit": "#356b34",
+   "trim": "#8b5a2b",
+   "cape": null,
+   "extras": [
+    "antlers",
+    "gem"
+   ],
+   "extraColor": "#86c45a"
+  }
+ },
+ {
+  "id": "set",
+  "name": "Set",
+  "real": "The Serpent God",
+  "side": "villain",
+  "origin": "god",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [
+   "elder-gods"
+  ],
+  "base": 83,
+  "peak": 87,
+  "peakForm": "Seven-headed serpent",
+  "whyPeak": "Clawed back to Earth as a seven-headed serpent in the Atlantis Attacks crossover.",
+  "why": "Became the first murderer among the gods and grew into a seven-headed serpent.",
+  "line": "Snake elder god behind snake cults, always trying to crawl back to Earth.",
+  "powers": [
+   "Dark magic",
+   "Possession",
+   "Immortality"
+  ],
+  "weak": "Banished, so needs worshippers",
+  "grid": [
+   5,
+   6,
+   3,
+   7,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Conan the Barbarian #7",
+   "year": 1971
+  },
+  "rivals": [
+   "gaea",
+   "thor"
+  ],
+  "wiki": "Set (Marvel Comics)",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#3d5c2a",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#243a1a",
+   "maskTrim": "#c9b23a",
+   "eyes": "slit",
+   "eyeColor": "#f5e642",
+   "suit": "#1f3317",
+   "trim": "#8a2b2b",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "scales",
+    "horns"
+   ],
+   "extraColor": "#d8c95a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "demogorge",
+  "name": "Atum",
+  "real": "Demogorge",
+  "side": "hero",
+  "origin": "god",
+  "home": "heliopolis",
+  "world": "earth-616",
+  "groups": [
+   "elder-gods"
+  ],
+  "base": 75,
+  "peak": 85,
+  "peakForm": "Demogorge the God Eater",
+  "whyPeak": "Swallowed god after god and grew with each, ending the age of demon gods.",
+  "why": "Devoured the elder gods who had turned into demons, earning the name God Eater.",
+  "line": "Gaea's son with a sun spirit, built to kill gods that go bad.",
+  "powers": [
+   "God eating",
+   "Solar fire",
+   "Strength",
+   "Immortality"
+  ],
+  "weak": "Swells and loses himself when he feeds",
+  "grid": [
+   4,
+   7,
+   5,
+   7,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor Annual #10",
+   "year": 1982
+  },
+  "rivals": [
+   "set",
+   "chthon"
+  ],
+  "wiki": "Demogorge",
+  "look": {
+   "body": "titan",
+   "build": "broad",
+   "skin": "#f0a82c",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#c9891a",
+   "maskTrim": "#fff0a0",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#b35a10",
+   "trim": "#ffe066",
+   "cape": "#e86a12",
+   "extras": [
+    "flames",
+    "halo"
+   ],
+   "extraColor": "#ffd23f"
+  }
+ },
+ {
+  "id": "mikaboshi",
+  "name": "Chaos King",
+  "real": "Amatsu-Mikaboshi",
+  "side": "villain",
+  "origin": "god",
+  "home": "japan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 86,
+  "peak": 93,
+  "peakForm": "Chaos King",
+  "whyPeak": "Swallowed Eternity's realm piece by piece in the Chaos War, threatening all reality.",
+  "why": "Overran the hells and heavens of Earth's gods and put out whole pantheons.",
+  "line": "The darkness from before creation, wearing the shape of a Japanese god.",
+  "powers": [
+   "Void power",
+   "Enslaving gods",
+   "Immortality",
+   "Darkness"
+  ],
+  "weak": "Creation itself can outwit him",
+  "grid": [
+   5,
+   6,
+   5,
+   7,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor: Blood Oath #6",
+   "year": 2006
+  },
+  "rivals": [
+   "hercules",
+   "zeus"
+  ],
+  "wiki": "Amatsu-Mikaboshi (comics)",
+  "look": {
+   "body": "energy",
+   "build": "giant",
+   "skin": "#0b0b14",
+   "hair": "flow",
+   "hairColor": "#05050a",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#0d0d18",
+   "trim": "#7a0f2a",
+   "cape": "#12121f",
+   "extras": [
+    "smoke",
+    "crown"
+   ],
+   "extraColor": "#b01a3a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "kaecilius",
+  "name": "Kaecilius",
+  "side": "villain",
+  "origin": "magic",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [],
+  "base": 34,
+  "peak": 34,
+  "why": "Served as Baron Mordo's underling in early plots against Doctor Strange.",
+  "line": "A minor comic henchman who became a main villain only in the first film.",
+  "powers": [
+   "Spells",
+   "Martial arts"
+  ],
+  "weak": "Follows stronger masters",
+  "grid": [
+   3,
+   2,
+   2,
+   2,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #130",
+   "year": 1965
+  },
+  "rivals": [
+   "doctor-strange",
+   "wong"
+  ],
+  "wiki": "Kaecilius",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e2b291",
+   "hair": "crop",
+   "hairColor": "#6b6560",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#c04cff",
+   "suit": "#5a2a2a",
+   "trim": "#8a7a5a",
+   "cape": null,
+   "extras": [
+    "stubble",
+    "cracks"
+   ],
+   "extraColor": "#7b2fb5"
+  }
+ },
+ {
+  "id": "ghost-rider",
+  "name": "Ghost Rider",
+  "real": "Johnny Blaze",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons",
+   "spirits-of-vengeance",
+   "defenders"
+  ],
+  "base": 52,
+  "peak": 74,
+  "peakForm": "King of Hell",
+  "whyPeak": "Took the throne of Hell and ruled it.",
+  "why": "His Penance Stare makes a villain feel all the pain they ever caused.",
+  "line": "Stunt rider who made a devil's deal and got a flaming skull for it.",
+  "powers": [
+   "Hellfire",
+   "Penance stare",
+   "Chains",
+   "Regeneration"
+  ],
+  "weak": "The demon inside can take over",
+  "grid": [
+   3,
+   5,
+   3,
+   6,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Spotlight #5",
+   "year": 1972
+  },
+  "rivals": [
+   "mephisto",
+   "blackheart"
+  ],
+  "wiki": "Ghost Rider (Johnny Blaze)",
+  "look": {
+   "body": "skull",
+   "build": "normal",
+   "skin": "#f1e6c8",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff7a1a",
+   "suit": "#141414",
+   "trim": "#b9bfc7",
+   "cape": null,
+   "extras": [
+    "flames",
+    "spikes",
+    "collar"
+   ],
+   "extraColor": "#ff8c1a"
+  }
+ },
+ {
+  "id": "danny-ketch",
+  "name": "Ghost Rider (Danny Ketch)",
+  "real": "Daniel Ketch",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "brooklyn",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons",
+   "spirits-of-vengeance"
+  ],
+  "base": 47,
+  "peak": 59,
+  "peakForm": "Unleashed Spirit of Vengeance",
+  "whyPeak": "Gathered the power of Ghost Riders from around the world for a rogue angel.",
+  "why": "Led the Midnight Sons against Lilith with a chain that cuts through demons.",
+  "line": "The 1990s Rider, a young man who changes when innocent blood is spilled.",
+  "powers": [
+   "Hellfire",
+   "Penance stare",
+   "Chains"
+  ],
+  "weak": "Bound to the spirit's anger",
+  "grid": [
+   3,
+   4,
+   3,
+   5,
+   4,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Ghost Rider #1",
+   "year": 1990
+  },
+  "rivals": [
+   "lilith",
+   "blackheart"
+  ],
+  "wiki": "Ghost Rider (Danny Ketch)",
+  "look": {
+   "body": "skull",
+   "build": "broad",
+   "skin": "#ece7d4",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff3d1a",
+   "suit": "#1b2440",
+   "trim": "#8d95a3",
+   "cape": null,
+   "extras": [
+    "flames",
+    "collar",
+    "spikes"
+   ],
+   "extraColor": "#ffb347"
+  }
+ },
+ {
+  "id": "robbie-reyes",
+  "name": "Ghost Rider (Robbie Reyes)",
+  "real": "Roberto Reyes",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "spirits-of-vengeance"
+  ],
+  "base": 45,
+  "peak": 71,
+  "peakForm": "Celestial Rider",
+  "whyPeak": "Possessed a dead Celestial and drove the space god's body like a car.",
+  "why": "Burns through gang gunmen from a haunted muscle car while raising his brother.",
+  "line": "Los Angeles teen mechanic whose car came back with a passenger inside.",
+  "powers": [
+   "Hellfire",
+   "Haunted car",
+   "Regeneration",
+   "Portals"
+  ],
+  "weak": "The spirit of a killer uncle",
+  "grid": [
+   3,
+   4,
+   3,
+   5,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "All-New Ghost Rider #1",
+   "year": 2014
+  },
+  "rivals": [
+   "ghost-rider"
+  ],
+  "wiki": "Ghost Rider (Robbie Reyes)",
+  "look": {
+   "body": "skull",
+   "build": "slim",
+   "skin": "#3c4048",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#c9ced6",
+   "maskTrim": "#1a1a1a",
+   "eyes": "glow",
+   "eyeColor": "#ffae00",
+   "suit": "#1f1f26",
+   "trim": "#e8e8e8",
+   "cape": null,
+   "extras": [
+    "flames",
+    "chinlines"
+   ],
+   "extraColor": "#ffdd33"
+  }
+ },
+ {
+  "id": "cosmic-ghost-rider",
+  "name": "Cosmic Ghost Rider",
+  "real": "Frank Castle",
+  "side": "antihero",
+  "origin": "cosmic",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [
+   "spirits-of-vengeance",
+   "heralds-of-galactus",
+   "guardians-of-the-galaxy"
+  ],
+  "base": 74,
+  "peak": 74,
+  "why": "Served as Thanos's enforcer at the end of time with three powers in one body.",
+  "line": "A future Punisher who became Ghost Rider and then herald of a planet eater.",
+  "powers": [
+   "Power Cosmic",
+   "Hellfire",
+   "Chains",
+   "Flight"
+  ],
+  "weak": "Cracked mind after ages alone",
+  "grid": [
+   3,
+   6,
+   6,
+   6,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thanos #13",
+   "year": 2017
+  },
+  "rivals": [
+   "thanos",
+   "galactus"
+  ],
+  "wiki": "Cosmic Ghost Rider",
+  "look": {
+   "body": "skull",
+   "build": "broad",
+   "skin": "#e9eef5",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#5fd4ff",
+   "suit": "#17171f",
+   "trim": "#e8e8f0",
+   "cape": null,
+   "extras": [
+    "flames",
+    "stars",
+    "spikes"
+   ],
+   "extraColor": "#4fb8ff"
+  }
+ },
+ {
+  "id": "spirit-of-vengeance-zarathos",
+  "name": "Zarathos",
+  "side": "antihero",
+  "origin": "demon",
+  "home": "hell-mephisto",
+  "world": "earth-616",
+  "groups": [
+   "spirits-of-vengeance"
+  ],
+  "base": 69,
+  "peak": 77,
+  "peakForm": "Freed Zarathos",
+  "whyPeak": "Once commanded so many souls that Mephisto needed a trap to bring him down.",
+  "why": "Lived inside Johnny Blaze for years, taking over to punish the guilty.",
+  "line": "The old demon behind the flaming skull, long at war with Mephisto.",
+  "powers": [
+   "Hellfire",
+   "Soul eating",
+   "Immortality"
+  ],
+  "weak": "Mephisto has trapped him before",
+  "grid": [
+   4,
+   5,
+   3,
+   6,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Spotlight #5",
+   "year": 1972
+  },
+  "rivals": [
+   "mephisto",
+   "ghost-rider"
+  ],
+  "wiki": "Zarathos",
+  "look": {
+   "body": "skull",
+   "build": "giant",
+   "skin": "#d9c9a0",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff1500",
+   "suit": "#3b0d0d",
+   "trim": "#ff9100",
+   "cape": null,
+   "extras": [
+    "flames",
+    "horns",
+    "fangs"
+   ],
+   "extraColor": "#ff4d00"
+  }
+ },
+ {
+  "id": "daimon-hellstrom",
+  "name": "Hellstorm",
+  "real": "Daimon Hellstrom",
+  "side": "antihero",
+  "origin": "demon",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "defenders",
+   "midnight-sons"
+  ],
+  "base": 53,
+  "peak": 65,
+  "peakForm": "Heir to Hell",
+  "whyPeak": "Defeated his father and became one of the lords of Hell.",
+  "why": "Turned down his own devil father's throne and fights demons with a trident.",
+  "line": "The Son of Satan who spends his life working against the family business.",
+  "powers": [
+   "Soulfire",
+   "Trident",
+   "Spells",
+   "Flight"
+  ],
+  "weak": "His demon side pulls at him",
+  "grid": [
+   4,
+   4,
+   3,
+   4,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Ghost Rider #1",
+   "year": 1973
+  },
+  "rivals": [
+   "satana",
+   "mephisto"
+  ],
+  "wiki": "Daimon Hellstrom",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e3a889",
+   "hair": "spiky",
+   "hairColor": "#c43a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#ffcc00",
+   "suit": "#b5651d",
+   "trim": "#3a0f0f",
+   "cape": "#7a1010",
+   "extras": [
+    "horns",
+    "goatee"
+   ],
+   "extraColor": "#c43a1a"
+  }
+ },
+ {
+  "id": "satana",
+  "name": "Satana",
+  "real": "Satana Hellstrom",
+  "side": "antihero",
+  "origin": "demon",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [],
+  "base": 46,
+  "peak": 46,
+  "why": "Survived on the souls of evil men after being raised in Hell by her father.",
+  "line": "Daimon's sister, a half-demon who prefers her father's side of the family.",
+  "powers": [
+   "Soul stealing",
+   "Hellfire",
+   "Spells"
+  ],
+  "weak": "Must feed on souls",
+  "grid": [
+   4,
+   3,
+   3,
+   4,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Vampire Tales #2",
+   "year": 1973
+  },
+  "rivals": [
+   "daimon-hellstrom"
+  ],
+  "wiki": "Satana (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc2a8",
+   "hair": "wild",
+   "hairColor": "#d2301f",
+   "mask": "domino",
+   "maskColor": "#111111",
+   "eyes": "slit",
+   "eyeColor": "#ffd000",
+   "suit": "#151515",
+   "trim": "#d2301f",
+   "cape": "#2a0a0a",
+   "extras": [
+    "horns",
+    "fangs"
+   ],
+   "extraColor": "#2a1a1a"
+  }
+ },
+ {
+  "id": "blade",
+  "name": "Blade",
+  "real": "Eric Brooks",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons",
+   "avengers",
+   "vampires"
+  ],
+  "base": 26,
+  "peak": 46,
+  "peakForm": "Possessed by Varnae",
+  "whyPeak": "Led a worldwide vampire uprising under darkened skies in Blood Hunt.",
+  "why": "Has hunted vampires for decades with swords and stakes, immune to their bite.",
+  "line": "Half-vampire hunter with all their strengths and none of the sun problem.",
+  "powers": [
+   "Swords",
+   "Vampire strength",
+   "Healing",
+   "Tracking"
+  ],
+  "weak": "Thirst for blood",
+  "grid": [
+   3,
+   3,
+   3,
+   3,
+   1,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tomb of Dracula #10",
+   "year": 1973
+  },
+  "rivals": [
+   "dracula"
+  ],
+  "wiki": "Blade (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6e432c",
+   "hair": "crop",
+   "hairColor": "#14100e",
+   "mask": "visor",
+   "maskColor": "#0c0c0c",
+   "maskTrim": "#b8242a",
+   "eyes": "plain",
+   "eyeColor": "#e03030",
+   "suit": "#151515",
+   "trim": "#8d1f24",
+   "cape": null,
+   "extras": [
+    "collar",
+    "goatee",
+    "fangs"
+   ],
+   "extraColor": "#f2f2f2"
+  }
+ },
+ {
+  "id": "dracula",
+  "name": "Dracula",
+  "real": "Vlad Dracula",
+  "side": "villain",
+  "origin": "undead",
+  "home": "castle-dracula",
+  "world": "earth-616",
+  "groups": [
+   "vampires"
+  ],
+  "base": 39,
+  "peak": 58,
+  "peakForm": "Lord of all vampires",
+  "whyPeak": "Commanded whole vampire nations as their single ruler.",
+  "why": "Launched a vampire army at Britain from a base on the Moon.",
+  "line": "The king of vampires, a Romanian warlord who has ruled the night for centuries.",
+  "powers": [
+   "Mind control",
+   "Shapeshifting",
+   "Strength",
+   "Immortality"
+  ],
+  "weak": "Sunlight, stakes, faith",
+  "grid": [
+   4,
+   3,
+   3,
+   5,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tomb of Dracula #1",
+   "year": 1972
+  },
+  "rivals": [
+   "blade",
+   "captain-britain"
+  ],
+  "wiki": "Dracula (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9d5cf",
+   "hair": "long",
+   "hairColor": "#e8e6e2",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#d40000",
+   "suit": "#3b0a12",
+   "trim": "#c9a227",
+   "cape": "#111111",
+   "extras": [
+    "fangs",
+    "moustache",
+    "collar"
+   ],
+   "extraColor": "#e8e6e2"
+  }
+ },
+ {
+  "id": "elsa-bloodstone",
+  "name": "Elsa Bloodstone",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [],
+  "base": 25,
+  "peak": 25,
+  "why": "Blasted her way through monster armies with the Nextwave squad.",
+  "line": "Sharp-tongued monster hunter raised to it by her famous father.",
+  "powers": [
+   "Guns",
+   "Enhanced strength",
+   "Healing"
+  ],
+  "weak": "Short temper",
+  "grid": [
+   3,
+   3,
+   3,
+   3,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Bloodstone #1",
+   "year": 2001
+  },
+  "rivals": [
+   "dracula"
+  ],
+  "wiki": "Elsa Bloodstone",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f2c6a8",
+   "hair": "ponytail",
+   "hairColor": "#d9541e",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2f8f5b",
+   "suit": "#7a4a2a",
+   "trim": "#1c1c1c",
+   "cape": null,
+   "extras": [
+    "gem",
+    "scar"
+   ],
+   "extraColor": "#d1101f"
+  }
+ },
+ {
+  "id": "ulysses-bloodstone",
+  "name": "Ulysses Bloodstone",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [],
+  "base": 29,
+  "peak": 29,
+  "why": "Hunted monsters for some 10,000 years thanks to a gem stuck in his chest.",
+  "line": "The original immortal monster hunter and Elsa's father.",
+  "powers": [
+   "Immortality",
+   "Strength",
+   "Tracking"
+  ],
+  "weak": "Lose the gem, lose his life",
+  "grid": [
+   3,
+   3,
+   2,
+   4,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Presents #1",
+   "year": 1975
+  },
+  "rivals": [
+   "dracula"
+  ],
+  "wiki": "Ulysses Bloodstone",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d9a07c",
+   "hair": "wild",
+   "hairColor": "#e6dccb",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#444444",
+   "suit": "#8a6a3a",
+   "trim": "#4a3522",
+   "cape": null,
+   "extras": [
+    "gem",
+    "fullbeard",
+    "scar"
+   ],
+   "extraColor": "#e3172c"
+  }
+ },
+ {
+  "id": "man-thing",
+  "name": "Man-Thing",
+  "real": "Ted Sallis",
+  "side": "neutral",
+  "origin": "mutate",
+  "home": "manthing-swamp",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons",
+   "howling-commandos"
+  ],
+  "base": 43,
+  "peak": 68,
+  "peakForm": "Guardian of the Nexus",
+  "whyPeak": "Stood as the keeper of the crossroads where every reality meets.",
+  "why": "Whoever feels fear burns at his touch.",
+  "line": "A scientist turned mindless swamp creature that guards a doorway to all realities.",
+  "powers": [
+   "Fear burn",
+   "Regeneration",
+   "Strength"
+  ],
+  "weak": "Barely thinks, weak away from swamp",
+  "grid": [
+   1,
+   4,
+   1,
+   6,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Savage Tales #1",
+   "year": 1971
+  },
+  "rivals": [],
+  "wiki": "Man-Thing",
+  "look": {
+   "body": "slime",
+   "build": "giant",
+   "skin": "#5e7a2e",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#e3222b",
+   "suit": "#3f5a22",
+   "trim": "#8a6b35",
+   "cape": null,
+   "extras": [
+    "tentacles",
+    "fur"
+   ],
+   "extraColor": "#7f9c3a"
+  }
+ },
+ {
+  "id": "frankensteins-monster",
+  "name": "Frankenstein's Monster",
+  "real": "Adam",
+  "side": "antihero",
+  "origin": "undead",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [],
+  "base": 30,
+  "peak": 30,
+  "why": "Survived a century frozen in ice and woke up still strong enough to fight.",
+  "line": "Mary Shelley's stitched-together creature, wandering the Marvel world.",
+  "powers": [
+   "Strength",
+   "Endurance"
+  ],
+  "weak": "Slow, and haunted",
+  "grid": [
+   3,
+   4,
+   2,
+   5,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Monster of Frankenstein #1",
+   "year": 1973
+  },
+  "rivals": [
+   "dracula"
+  ],
+  "wiki": "Frankenstein's Monster (Marvel Comics)",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#9fb08a",
+   "hair": "long",
+   "hairColor": "#1a1a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#d9c23a",
+   "suit": "#4a3f35",
+   "trim": "#6d6050",
+   "cape": null,
+   "extras": [
+    "scar",
+    "chinlines"
+   ],
+   "extraColor": "#3d4a32"
+  },
+  "unsure": [
+   "home"
+  ]
+ },
+ {
+  "id": "n-kantu",
+  "name": "The Living Mummy",
+  "real": "N'Kantu",
+  "side": "antihero",
+  "origin": "undead",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [
+   "howling-commandos"
+  ],
+  "base": 32,
+  "peak": 32,
+  "why": "Broke out of 3,000 years of paralysed burial and smashed through Cairo.",
+  "line": "An African prince enslaved, embalmed alive and finally awake.",
+  "powers": [
+   "Strength",
+   "Durability",
+   "Longevity"
+  ],
+  "weak": "Slow, and prone to pain",
+  "grid": [
+   2,
+   4,
+   1,
+   6,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Supernatural Thrillers #5",
+   "year": 1973
+  },
+  "rivals": [],
+  "wiki": "Living Mummy",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#8a7a5c",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#cbbd97",
+   "maskTrim": "#8f8060",
+   "eyes": "glow",
+   "eyeColor": "#ffd84a",
+   "suit": "#bfae85",
+   "trim": "#6e5f43",
+   "cape": null,
+   "extras": [
+    "cracks"
+   ],
+   "extraColor": "#5c4a30"
+  }
+ },
+ {
+  "id": "simon-garth",
+  "name": "Zombie",
+  "real": "Simon Garth",
+  "side": "antihero",
+  "origin": "undead",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [],
+  "base": 18,
+  "peak": 18,
+  "why": "Keeps walking after death, obeying whoever holds his matching amulet.",
+  "line": "A murdered businessman raised by voodoo as a shambling slave.",
+  "powers": [
+   "Undead",
+   "Strength",
+   "Durability"
+  ],
+  "weak": "Controlled by an amulet",
+  "grid": [
+   1,
+   3,
+   1,
+   5,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Menace #5",
+   "year": 1953
+  },
+  "rivals": [],
+  "wiki": "Zombie (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#7f9a86",
+   "hair": "wild",
+   "hairColor": "#3a3a30",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#e8e8d0",
+   "suit": "#5a5140",
+   "trim": "#2e2a22",
+   "cape": null,
+   "extras": [
+    "cracks",
+    "stubble",
+    "gem"
+   ],
+   "extraColor": "#c9a227"
+  }
+ },
+ {
+  "id": "jennifer-kale",
+  "name": "Jennifer Kale",
+  "side": "hero",
+  "origin": "magic",
+  "home": "manthing-swamp",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons"
+  ],
+  "base": 40,
+  "peak": 40,
+  "why": "Called up the Man-Thing and Howard the Duck through a spell gone sideways.",
+  "line": "Florida sorceress from a family of magic keepers, friend of the swamp beast.",
+  "powers": [
+   "Spells",
+   "Portals",
+   "Empathy"
+  ],
+  "weak": "Still learning",
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Adventure into Fear #11",
+   "year": 1972
+  },
+  "rivals": [],
+  "wiki": "Jennifer Kale",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f3caa6",
+   "hair": "bob",
+   "hairColor": "#e3b44a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a7bd5",
+   "suit": "#2b6e8f",
+   "trim": "#e86a9a",
+   "cape": null,
+   "extras": [
+    "headband",
+    "gem"
+   ],
+   "extraColor": "#8ad0ff"
+  }
+ },
+ {
+  "id": "morgan-le-fay",
+  "name": "Morgan le Fay",
+  "side": "villain",
+  "origin": "magic",
+  "home": "otherworld",
+  "world": "earth-616",
+  "groups": [],
+  "base": 65,
+  "peak": 76,
+  "peakForm": "World rewriter",
+  "whyPeak": "Used the Scarlet Witch to remake the whole world into her medieval kingdom.",
+  "why": "Lent Doctor Doom an army of the undead against Iron Man and King Arthur.",
+  "line": "The sorceress of Arthur's legends, half fairy and still scheming.",
+  "powers": [
+   "Spells",
+   "Time travel",
+   "Immortality"
+  ],
+  "weak": "Iron and her own pride",
+  "grid": [
+   5,
+   2,
+   3,
+   4,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Black Knight #1",
+   "year": 1955
+  },
+  "rivals": [
+   "doctor-doom",
+   "merlin"
+  ],
+  "wiki": "Morgan le Fay (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1d2b8",
+   "hair": "long",
+   "hairColor": "#2a7a4a",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#8cff66",
+   "suit": "#1f6b4a",
+   "trim": "#c9a227",
+   "cape": "#4a1060",
+   "extras": [
+    "crown",
+    "pointedears"
+   ],
+   "extraColor": "#d9b43a"
+  }
+ },
+ {
+  "id": "merlin",
+  "name": "Merlyn",
+  "side": "neutral",
+  "origin": "magic",
+  "home": "otherworld",
+  "world": "earth-616",
+  "groups": [],
+  "base": 78,
+  "peak": 83,
+  "peakForm": "Guardian of the Omniverse",
+  "whyPeak": "Moved Captain Britain like a chess piece to stop a warp that threatened all of reality.",
+  "why": "Set up the Captain Britain Corps to guard every version of Earth.",
+  "line": "Marvel's take on Merlin, a schemer who plays games with whole realities.",
+  "powers": [
+   "Reality magic",
+   "Foresight",
+   "Immortality"
+  ],
+  "weak": "Treats people as chess pieces",
+  "grid": [
+   7,
+   2,
+   3,
+   5,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain Britain #1",
+   "year": 1976
+  },
+  "rivals": [
+   "morgan-le-fay"
+  ],
+  "wiki": "Merlyn (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e6c3a5",
+   "hair": "long",
+   "hairColor": "#f4f4f4",
+   "mask": "hood",
+   "maskColor": "#23306b",
+   "maskTrim": "#d9d9e8",
+   "eyes": "white",
+   "eyeColor": "#aee8ff",
+   "suit": "#1d2a5c",
+   "trim": "#c0c8e0",
+   "cape": "#10193d",
+   "extras": [
+    "fullbeard",
+    "stars"
+   ],
+   "extraColor": "#f4f4f4"
+  }
+ },
+ {
+  "id": "roma",
+  "name": "Roma",
+  "side": "neutral",
+  "origin": "magic",
+  "home": "otherworld",
+  "world": "earth-616",
+  "groups": [
+   "captain-britain-corps"
+  ],
+  "base": 79,
+  "peak": 79,
+  "why": "Brought the X-Men back to life after they died saving the world in Dallas.",
+  "line": "Merlyn's daughter, who inherited the job of watching over every reality.",
+  "powers": [
+   "Reality magic",
+   "Resurrection",
+   "Foresight"
+  ],
+  "weak": "Meddles and gets betrayed",
+  "grid": [
+   6,
+   2,
+   3,
+   5,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain Britain #1",
+   "year": 1976
+  },
+  "rivals": [
+   "merlin"
+  ],
+  "wiki": "Roma (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f4d5bd",
+   "hair": "long",
+   "hairColor": "#161616",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#f5f3ea",
+   "trim": "#c9a227",
+   "cape": "#e8e4d8",
+   "extras": [
+    "crown",
+    "gem"
+   ],
+   "extraColor": "#4fc3f7"
+  }
+ },
+ {
+  "id": "modred-the-mystic",
+  "name": "Modred the Mystic",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "wundagore-mountain",
+  "world": "earth-616",
+  "groups": [],
+  "base": 57,
+  "peak": 57,
+  "why": "Summoned the elder god Chthon into the Scarlet Witch as his servant.",
+  "line": "A young wizard from King Arthur's time, corrupted by the Darkhold.",
+  "powers": [
+   "Spells",
+   "Flight",
+   "Force fields"
+  ],
+  "weak": "Chthon's grip on his mind",
+  "grid": [
+   4,
+   2,
+   2,
+   3,
+   5,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Chillers #1",
+   "year": 1975
+  },
+  "rivals": [
+   "scarlet-witch",
+   "chthon"
+  ],
+  "wiki": "Modred the Mystic",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#edc7a6",
+   "hair": "flow",
+   "hairColor": "#b5772f",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff4fa3",
+   "suit": "#6a1b1b",
+   "trim": "#4b7f52",
+   "cape": "#27408b",
+   "extras": [
+    "headband",
+    "gem"
+   ],
+   "extraColor": "#d9b43a"
+  }
+ },
+ {
+  "id": "topaz",
+  "name": "Topaz",
+  "side": "hero",
+  "origin": "magic",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons"
+  ],
+  "base": 36,
+  "peak": 36,
+  "why": "Used her empathy to calm Jack Russell's werewolf rage.",
+  "line": "A young woman with mind and mystic gifts raised by a wicked sorcerer.",
+  "powers": [
+   "Empathy",
+   "Spells",
+   "Mind sense"
+  ],
+  "weak": "Feels others' pain",
+  "grid": [
+   3,
+   2,
+   2,
+   2,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Werewolf by Night #13",
+   "year": 1974
+  },
+  "rivals": [],
+  "wiki": "Topaz (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c8946c",
+   "hair": "curly",
+   "hairColor": "#2b1a12",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffc933",
+   "suit": "#8a2f62",
+   "trim": "#e8b830",
+   "cape": null,
+   "extras": [
+    "gem",
+    "headband"
+   ],
+   "extraColor": "#ffcb3d"
+  }
+ },
+ {
+  "id": "stephen-strange-sinister",
+  "name": "Sinister Strange",
+  "real": "Stephen Strange",
+  "side": "villain",
+  "origin": "magic",
+  "home": "sanctum-sanctorum",
+  "world": "earth-199999",
+  "groups": [],
+  "base": 71,
+  "peak": 71,
+  "why": "Hunting a happier life with the Darkhold, he wrecked his own universe.",
+  "line": "The film variant of Doctor Strange with a third eye, from Multiverse of Madness.",
+  "powers": [
+   "Dark magic",
+   "Dreamwalking",
+   "Spells"
+  ],
+  "weak": "The Darkhold's corruption",
+  "grid": [
+   6,
+   2,
+   3,
+   3,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Doctor Strange in the Multiverse of Madness (film)",
+   "year": 2022
+  },
+  "rivals": [
+   "doctor-strange"
+  ],
+  "wiki": "Doctor Strange in the Multiverse of Madness",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d4a589",
+   "hair": "slick",
+   "hairColor": "#1c1715",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#b3001b",
+   "suit": "#16202e",
+   "trim": "#5c5f66",
+   "cape": "#3d0a12",
+   "extras": [
+    "goatee",
+    "gem",
+    "cracks"
+   ],
+   "extraColor": "#9b0f2a"
+  },
+  "unsure": [
+   "world"
+  ]
+ },
+ {
+  "id": "belasco",
+  "name": "Belasco",
+  "side": "villain",
+  "origin": "magic",
+  "home": "limbo-otherplace",
+  "world": "earth-616",
+  "groups": [
+   "hell-lords"
+  ],
+  "base": 60,
+  "peak": 60,
+  "why": "Kidnapped young Illyana and spent years bending her toward darkness in Limbo.",
+  "line": "A Renaissance sorcerer turned demon lord who ruled Magik's Limbo.",
+  "powers": [
+   "Spells",
+   "Portals",
+   "Immortality"
+  ],
+  "weak": "The girl he trained overthrew him",
+  "grid": [
+   5,
+   3,
+   3,
+   4,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Ka-Zar the Savage #11",
+   "year": 1982
+  },
+  "rivals": [
+   "magik"
+  ],
+  "wiki": "Belasco (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#b8423a",
+   "hair": "slick",
+   "hairColor": "#1a1010",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffe14d",
+   "suit": "#2f2440",
+   "trim": "#a8863a",
+   "cape": null,
+   "extras": [
+    "horns",
+    "goatee",
+    "pointedears"
+   ],
+   "extraColor": "#e8d8b0"
+  }
+ },
+ {
+  "id": "sym",
+  "name": "S'ym",
+  "side": "villain",
+  "origin": "demon",
+  "home": "limbo-otherplace",
+  "world": "earth-616",
+  "groups": [],
+  "base": 44,
+  "peak": 61,
+  "peakForm": "Techno-organic S'ym",
+  "whyPeak": "Caught the alien techno-virus and came back far stronger.",
+  "why": "Traded blows with the X-Men as Belasco's cigar-chomping enforcer.",
+  "line": "A big purple demon in a vest who serves whoever is winning in Limbo.",
+  "powers": [
+   "Strength",
+   "Durability",
+   "Healing"
+  ],
+  "weak": "Disloyal and not very subtle",
+  "grid": [
+   2,
+   5,
+   2,
+   6,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #160",
+   "year": 1982
+  },
+  "rivals": [
+   "magik",
+   "colossus"
+  ],
+  "wiki": "S'ym",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#7a3fa0",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#ffe14d",
+   "suit": "#3b2a1a",
+   "trim": "#6b4a2a",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "fangs",
+    "smoke"
+   ],
+   "extraColor": "#c9c9c9"
+  }
+ },
+ {
+  "id": "nastirh",
+  "name": "N'astirh",
+  "side": "villain",
+  "origin": "demon",
+  "home": "limbo-otherplace",
+  "world": "earth-616",
+  "groups": [],
+  "base": 55,
+  "peak": 70,
+  "peakForm": "Infected N'astirh",
+  "whyPeak": "Took on the techno-organic virus and turned Manhattan into a demon city.",
+  "why": "Tricked Madelyne Pryor into becoming the Goblin Queen and invaded New York.",
+  "line": "A wiry schemer of a demon who engineered the X-Men crossover Inferno.",
+  "powers": [
+   "Magic",
+   "Flight",
+   "Trickery"
+  ],
+  "weak": "Overconfident plotter",
+  "grid": [
+   5,
+   3,
+   4,
+   4,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Factor #32",
+   "year": 1988
+  },
+  "rivals": [
+   "madelyne-pryor",
+   "magik"
+  ],
+  "wiki": "N'astirh",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#d8862b",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ff2a2a",
+   "suit": "#4a2a12",
+   "trim": "#2f6b2f",
+   "cape": "#6b1f1f",
+   "extras": [
+    "horns",
+    "fangs",
+    "headwings"
+   ],
+   "extraColor": "#5a3a1a"
+  }
+ },
+ {
+  "id": "loki",
+  "name": "Loki",
+  "real": "Loki Laufeyson",
+  "side": "antihero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians",
+   "young-avengers"
+  ],
+  "base": 58,
+  "peak": 82,
+  "peakForm": "God of Stories",
+  "whyPeak": "Stepped outside the story as the multiverse ended and came back alive.",
+  "why": "Tricked the heroes so well that the first Avengers team formed to stop Loki.",
+  "line": "Thor's adopted sibling, a shapeshifting trickster who is now god of stories.",
+  "powers": [
+   "Illusions",
+   "Shapeshifting",
+   "Magic",
+   "Trickery"
+  ],
+  "weak": "Pride and a need to be noticed",
+  "grid": [
+   6,
+   4,
+   3,
+   5,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #85",
+   "year": 1962
+  },
+  "rivals": [
+   "thor",
+   "odin"
+  ],
+  "wiki": "Loki (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0d0b4",
+   "hair": "flow",
+   "hairColor": "#161616",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#46e07a",
+   "suit": "#1f6b3a",
+   "trim": "#d9a72c",
+   "cape": "#0f3d22",
+   "extras": [
+    "horns",
+    "crown"
+   ],
+   "extraColor": "#e0b83a"
+  }
+ },
+ {
+  "id": "odin",
+  "name": "Odin",
+  "real": "Odin Borson",
+  "side": "neutral",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 79,
+  "peak": 85,
+  "peakForm": "Full Odinforce",
+  "whyPeak": "Merged Asgard's souls into the giant Destroyer armor to fight the Celestials.",
+  "why": "Sealed the fire giant Surtur and held off threats to all Nine Realms for ages.",
+  "line": "Thor's father and the old one-eyed king of Asgard.",
+  "powers": [
+   "Odinforce",
+   "Magic",
+   "Strength",
+   "Immortality"
+  ],
+  "weak": "The Odinsleep, and stubbornness",
+  "grid": [
+   6,
+   7,
+   5,
+   7,
+   7,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #86",
+   "year": 1962
+  },
+  "rivals": [
+   "surtur",
+   "thor",
+   "loki"
+  ],
+  "wiki": "Odin (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#e5b491",
+   "hair": "long",
+   "hairColor": "#eceae4",
+   "mask": "helmet",
+   "maskColor": "#d4a72c",
+   "maskTrim": "#8a6a14",
+   "eyes": "plain",
+   "eyeColor": "#7ab8ff",
+   "suit": "#27487a",
+   "trim": "#d4a72c",
+   "cape": "#a3161f",
+   "extras": [
+    "fullbeard",
+    "eyepatch",
+    "headwings"
+   ],
+   "extraColor": "#eceae4"
+  }
+ },
+ {
+  "id": "frigga",
+  "name": "Frigga",
+  "real": "Freyja",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 54,
+  "peak": 66,
+  "peakForm": "All-Mother",
+  "whyPeak": "Ran Asgard as one of its three All-Mothers while Odin was away.",
+  "why": "Led Asgard as All-Mother and fought on the front line with sword and spell.",
+  "line": "Queen of Asgard, the mother who raised Thor and Loki.",
+  "powers": [
+   "Magic",
+   "Foresight",
+   "Swordplay",
+   "Immortality"
+  ],
+  "weak": "Her love for her sons",
+  "grid": [
+   5,
+   4,
+   3,
+   5,
+   5,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #92",
+   "year": 1963
+  },
+  "rivals": [
+   "malekith"
+  ],
+  "wiki": "Frigga (character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#efc4a2",
+   "hair": "braid",
+   "hairColor": "#c78a3b",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a6ea5",
+   "suit": "#8c2f39",
+   "trim": "#d9b44a",
+   "cape": "#2d5d7b",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#e6c04a"
+  }
+ }
+]

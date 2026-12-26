@@ -1,0 +1,56 @@
+star-lord
+gamora
+drax
+rocket
+groot
+nebula
+yondu
+cosmo
+adam-warlock
+magus  # Adam Warlock's dark self
+pip-the-troll
+phyla-vell
+mar-vell  # the first Captain Marvel
+genis-vell
+bug
+major-victory  # Vance Astro
+charlie-27
+martinex
+starhawk
+aleta
+silver-surfer
+shalla-bal
+galactus
+firelord
+air-walker
+frankie-raye  # Nova, herald
+morg
+stardust  # herald
+thanos
+proxima-midnight
+corvus-glaive
+ebony-maw
+black-dwarf
+supergiant
+ronan
+supreme-intelligence
+korath
+dr-minerva  # Doctor Minerva
+veranke
+gladiator
+deathbird
+smasher
+starjammers-corsair  # Corsair
+hepzibah
+chod
+broodqueen  # Brood Queen
+ego
+collector
+grandmaster
+champion-of-the-universe
+gardener
+runner-elder  # The Runner
+stranger
+watcher-uatu  # Uatu the Watcher
+celestials  # as a race, one card
+arishem

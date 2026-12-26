@@ -1,0 +1,2978 @@
+[
+ {
+  "id": "baldr",
+  "name": "Balder",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 55,
+  "peak": 55,
+  "why": "Nothing but mistletoe was meant to be able to kill him, and he later took the throne of Asgard.",
+  "line": "Odin's gentle and brave son, the god of light among the Asgardians.",
+  "powers": [
+   "Invulnerability",
+   "Swordsmanship",
+   "Strength"
+  ],
+  "weak": "Mistletoe",
+  "grid": [
+   2,
+   5,
+   3,
+   6,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #85",
+   "year": 1962
+  },
+  "rivals": [
+   "loki",
+   "hela",
+   "karnilla"
+  ],
+  "wiki": "Balder (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f0c9a4",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a78a8",
+   "suit": "#3f6fa8",
+   "trim": "#d9d9d9",
+   "cape": "#f4f1e8",
+   "hairColor": "#e9e4d6",
+   "extras": [
+    "halo"
+   ],
+   "extraColor": "#f3dd7a"
+  }
+ },
+ {
+  "id": "heimdall",
+  "name": "Heimdall",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 52,
+  "peak": 52,
+  "why": "Watches from the Rainbow Bridge and can see and hear trouble stirring across the realms.",
+  "line": "Asgard's sleepless gatekeeper who guards the Rainbow Bridge.",
+  "powers": [
+   "Cosmic senses",
+   "Strength",
+   "Swordsmanship"
+  ],
+  "grid": [
+   3,
+   5,
+   2,
+   6,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #85",
+   "year": 1962
+  },
+  "rivals": [
+   "loki",
+   "surtur"
+  ],
+  "wiki": "Heimdall (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#c99a76",
+   "hair": "short",
+   "mask": "helmet",
+   "eyes": "glow",
+   "eyeColor": "#ffd35a",
+   "suit": "#8a6a2c",
+   "trim": "#e2c46a",
+   "cape": "#5a3b6e",
+   "hairColor": "#d8d8d0",
+   "maskColor": "#c8a24a",
+   "maskTrim": "#7a5c20",
+   "extras": [
+    "horns",
+    "fullbeard"
+   ],
+   "extraColor": "#d8c47a"
+  }
+ },
+ {
+  "id": "hela",
+  "name": "Hela",
+  "side": "villain",
+  "origin": "god",
+  "home": "hel",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 71,
+  "peak": 71,
+  "why": "Seized Knull's throne and ruled his symbiote army as Queen in Black until he killed her in 2026.",
+  "line": "Asgard's goddess of death, who rules the realm of Hel and covets more souls.",
+  "powers": [
+   "Death touch",
+   "Sorcery",
+   "Necromancy"
+  ],
+  "weak": "Loses strength without her cloak",
+  "grid": [
+   4,
+   5,
+   3,
+   6,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #102",
+   "year": 1964
+  },
+  "rivals": [
+   "thor",
+   "odin",
+   "knull"
+  ],
+  "wiki": "Hela (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e7dbd3",
+   "hair": "long",
+   "mask": "cowl",
+   "eyes": "white",
+   "eyeColor": "#d9ffe6",
+   "suit": "#12201a",
+   "trim": "#35a86a",
+   "cape": "#0f3b2a",
+   "hairColor": "#111418",
+   "maskColor": "#14231c",
+   "maskTrim": "#2f8f5b",
+   "extras": [
+    "antlers"
+   ],
+   "extraColor": "#1f6b47"
+  }
+ },
+ {
+  "id": "surtur",
+  "name": "Surtur",
+  "side": "villain",
+  "origin": "demon",
+  "home": "muspelheim",
+  "world": "earth-616",
+  "groups": [
+   "fire-giants"
+  ],
+  "base": 78,
+  "peak": 78,
+  "why": "Led his fire demons against Asgard and fought Odin, Thor and Loki together.",
+  "line": "Giant lord of fire who is destined to burn Asgard at Ragnarok.",
+  "powers": [
+   "Fire",
+   "Vast strength",
+   "Twilight sword"
+  ],
+  "grid": [
+   4,
+   7,
+   3,
+   7,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #97",
+   "year": 1963
+  },
+  "rivals": [
+   "odin",
+   "thor",
+   "ymir"
+  ],
+  "wiki": "Surtur (character)",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#7a1f12",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffd23a",
+   "suit": "#2a120c",
+   "trim": "#ff6a1f",
+   "cape": null,
+   "extras": [
+    "ramhorns",
+    "flames",
+    "goatee"
+   ],
+   "extraColor": "#ff8a1e"
+  }
+ },
+ {
+  "id": "ymir",
+  "name": "Ymir",
+  "side": "villain",
+  "origin": "god",
+  "home": "niflheim",
+  "world": "earth-616",
+  "groups": [
+   "frost-giants"
+  ],
+  "base": 75,
+  "peak": 75,
+  "why": "So hard to destroy that Odin had to trap him inside a ring of fire.",
+  "line": "The first frost giant, a walking ice age older than Asgard itself.",
+  "powers": [
+   "Ice",
+   "Vast size",
+   "Strength"
+  ],
+  "weak": "Heat and fire",
+  "grid": [
+   2,
+   7,
+   2,
+   7,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #97",
+   "year": 1963
+  },
+  "rivals": [
+   "odin",
+   "surtur",
+   "thor"
+  ],
+  "wiki": "Ymir (Marvel Comics)",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#a9d8ee",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#5f93b8",
+   "trim": "#dff4ff",
+   "cape": null,
+   "hairColor": "#eaf8ff",
+   "extras": [
+    "spikes",
+    "fullbeard"
+   ],
+   "extraColor": "#e8fbff"
+  }
+ },
+ {
+  "id": "malekith",
+  "name": "Malekith",
+  "side": "villain",
+  "origin": "magic",
+  "home": "svartalfheim",
+  "world": "earth-616",
+  "groups": [
+   "dark-elves"
+  ],
+  "base": 47,
+  "peak": 47,
+  "why": "Conquered most of the Ten Realms in the War of the Realms.",
+  "line": "Sadistic king of the Dark Elves who loves a war more than a throne.",
+  "powers": [
+   "Sorcery",
+   "Cunning",
+   "Swordsmanship"
+  ],
+  "weak": "Iron",
+  "grid": [
+   4,
+   3,
+   3,
+   4,
+   4,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #344",
+   "year": 1984
+  },
+  "rivals": [
+   "thor",
+   "kurse",
+   "angela"
+  ],
+  "wiki": "Malekith the Accursed",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#4a63a8",
+   "hair": "long",
+   "mask": "halfmask",
+   "eyes": "slit",
+   "eyeColor": "#ffb020",
+   "suit": "#1d1f33",
+   "trim": "#a03050",
+   "cape": "#2a1030",
+   "hairColor": "#f2f2f2",
+   "maskColor": "#e8ecf5",
+   "maskTrim": "#202a44",
+   "extras": [
+    "pointedears",
+    "facepaint"
+   ],
+   "extraColor": "#f5f5ff"
+  }
+ },
+ {
+  "id": "laufey",
+  "name": "Laufey",
+  "side": "villain",
+  "origin": "god",
+  "home": "jotunheim",
+  "world": "earth-616",
+  "groups": [
+   "frost-giants"
+  ],
+  "base": 52,
+  "peak": 52,
+  "why": "Swallowed his own son Loki whole during the War of the Realms.",
+  "line": "King of the frost giants, old enemy of Odin and birth father of Loki.",
+  "powers": [
+   "Giant size",
+   "Ice",
+   "Strength"
+  ],
+  "grid": [
+   3,
+   6,
+   2,
+   6,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #112",
+   "year": 1965
+  },
+  "rivals": [
+   "odin",
+   "loki",
+   "thor"
+  ],
+  "wiki": "List of Marvel Comics characters: L#Laufey",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#6fa9c9",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#d8232a",
+   "suit": "#4b3a2c",
+   "trim": "#c7b28a",
+   "cape": "#3a2c22",
+   "extras": [
+    "crown",
+    "tusks",
+    "chinlines"
+   ],
+   "extraColor": "#cfe9f5"
+  }
+ },
+ {
+  "id": "fenris",
+  "name": "Fenris Wolf",
+  "side": "villain",
+  "origin": "animal",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [],
+  "base": 60,
+  "peak": 60,
+  "why": "Took a magic binding forged by the dwarves to hold him, because no chain of iron could.",
+  "line": "Gigantic wolf of Norse prophecy that waits for Ragnarok to get loose.",
+  "powers": [
+   "Giant size",
+   "Jaws",
+   "Speech"
+  ],
+  "weak": "Enchanted bindings",
+  "grid": [
+   2,
+   6,
+   4,
+   6,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #114",
+   "year": 1965
+  },
+  "rivals": [
+   "thor",
+   "tyr",
+   "odin"
+  ],
+  "wiki": "Fenrir",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#4a4a55",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffcc00",
+   "suit": "#3a3a44",
+   "trim": "#6b6b78",
+   "cape": null,
+   "hairColor": "#2a2a32",
+   "extras": [
+    "pointedears",
+    "fangs",
+    "fur"
+   ],
+   "extraColor": "#e8e8e8"
+  }
+ },
+ {
+  "id": "midgard-serpent",
+  "name": "Midgard Serpent",
+  "side": "villain",
+  "origin": "animal",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [],
+  "base": 72,
+  "peak": 72,
+  "why": "Crushed nearly every bone in an armored Thor's body before the thunder god finally brought it down.",
+  "line": "Snake so long it circles the whole Earth, fated to kill Thor at Ragnarok.",
+  "powers": [
+   "Vast size",
+   "Venom",
+   "Strength"
+  ],
+  "grid": [
+   2,
+   7,
+   2,
+   7,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Tales #105",
+   "year": 1952
+  },
+  "rivals": [
+   "thor",
+   "odin"
+  ],
+  "wiki": "J\u00f6rmungandr",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#2f7a4a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ff3020",
+   "suit": "#1f5c38",
+   "trim": "#b8d46a",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "scales",
+    "spikes"
+   ],
+   "extraColor": "#e6f2a0"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "angela",
+  "name": "Angela",
+  "side": "antihero",
+  "origin": "god",
+  "home": "heven",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 55,
+  "peak": 55,
+  "why": "Invaded Hel and took its throne to win back the soul of the woman she loves.",
+  "line": "Thor and Loki's long lost sister, raised by the angels of Heven as a hunter.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Ribbons",
+   "Combat"
+  ],
+  "grid": [
+   3,
+   5,
+   4,
+   5,
+   3,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Spawn #9",
+   "year": 1993
+  },
+  "rivals": [
+   "hela",
+   "malekith",
+   "loki"
+  ],
+  "wiki": "Angela (character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f2c6a0",
+   "hair": "long",
+   "mask": "domino",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#b01e2e",
+   "trim": "#d9dbe0",
+   "cape": "#c92a34",
+   "hairColor": "#b5321f",
+   "maskColor": "#e8e8e8",
+   "maskTrim": "#b01e2e",
+   "extras": [
+    "headwings",
+    "facepaint"
+   ],
+   "extraColor": "#f1f1f1"
+  }
+ },
+ {
+  "id": "gorr",
+  "name": "Gorr the God Butcher",
+  "side": "villain",
+  "origin": "alien",
+  "home": "milky-way",
+  "world": "earth-616",
+  "groups": [],
+  "base": 68,
+  "peak": 82,
+  "peakForm": "Godbomb era",
+  "whyPeak": "Built a bomb to kill every god in history, and Thor needed two hammers to stop it.",
+  "why": "Hunted and killed gods of many pantheons for thousands of years with a living black blade.",
+  "line": "An alien who lost his family, decided gods are the problem and set out to kill them all.",
+  "powers": [
+   "Living darkness",
+   "Flight",
+   "Immortality"
+  ],
+  "weak": "Cut off from the All-Black blade",
+  "grid": [
+   3,
+   5,
+   5,
+   6,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor: God of Thunder #2",
+   "year": 2013
+  },
+  "rivals": [
+   "thor",
+   "knull",
+   "zeus"
+  ],
+  "wiki": "Gorr the God Butcher",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c9c9cc",
+   "hair": "none",
+   "mask": "hood",
+   "eyes": "glow",
+   "eyeColor": "#ff2a2a",
+   "suit": "#0d0d10",
+   "trim": "#55555f",
+   "cape": "#08080a",
+   "maskColor": "#101014",
+   "maskTrim": "#3a3a42",
+   "extras": [
+    "tentacles",
+    "cracks"
+   ],
+   "extraColor": "#101010"
+  }
+ },
+ {
+  "id": "karnilla",
+  "name": "Karnilla",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 57,
+  "peak": 57,
+  "why": "Claimed rule over Hel after Hela fell, commanding its dead as its self-declared queen.",
+  "line": "Queen of the Norns, a proud sorceress with a long soft spot for Balder.",
+  "powers": [
+   "Sorcery",
+   "Prophecy",
+   "Enchantment"
+  ],
+  "grid": [
+   5,
+   2,
+   2,
+   4,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #107",
+   "year": 1964
+  },
+  "rivals": [
+   "hela",
+   "baldr",
+   "loki"
+  ],
+  "wiki": "Karnilla",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#eac3a5",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#7b3fb0",
+   "suit": "#5a2a72",
+   "trim": "#d4a83a",
+   "cape": "#3a1a50",
+   "hairColor": "#1b1320",
+   "extras": [
+    "crown",
+    "gem"
+   ],
+   "extraColor": "#e2b84a"
+  }
+ },
+ {
+  "id": "volstagg",
+  "name": "Volstagg",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 35,
+  "peak": 35,
+  "why": "A rigged fight had him blamed for blowing up a packed stadium, which sparked the Siege of Asgard.",
+  "line": "Enormous, boastful and big hearted member of the Warriors Three.",
+  "powers": [
+   "Strength",
+   "Endurance",
+   "Swordplay"
+  ],
+  "grid": [
+   2,
+   5,
+   2,
+   5,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #119",
+   "year": 1965
+  },
+  "rivals": [
+   "ulik"
+  ],
+  "wiki": "Volstagg",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#f0bd9a",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a5a30",
+   "suit": "#4e7a3a",
+   "trim": "#b88a3a",
+   "cape": null,
+   "hairColor": "#c4451c",
+   "extras": [
+    "fullbeard",
+    "collar"
+   ],
+   "extraColor": "#c4451c"
+  }
+ },
+ {
+  "id": "fandral",
+  "name": "Fandral",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 30,
+  "peak": 30,
+  "why": "Sailed with Thor on the long voyage to find the menace behind the threat of Ragnarok.",
+  "line": "The dashing swordsman and flirt of Asgard's Warriors Three.",
+  "powers": [
+   "Swordsmanship",
+   "Agility",
+   "Strength"
+  ],
+  "grid": [
+   3,
+   4,
+   3,
+   4,
+   1,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #119",
+   "year": 1965
+  },
+  "rivals": [
+   "ulik"
+  ],
+  "wiki": "Fandral",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2caa2",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a6aa0",
+   "suit": "#2f7d4f",
+   "trim": "#d8b24a",
+   "cape": "#7a2030",
+   "hairColor": "#e8c25a",
+   "extras": [
+    "moustache",
+    "goatee",
+    "hat"
+   ],
+   "extraColor": "#2f6a45"
+  }
+ },
+ {
+  "id": "hogun",
+  "name": "Hogun",
+  "side": "hero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 32,
+  "peak": 32,
+  "why": "Stood with the Warriors Three to defend Asgard when Norman Osborn's forces invaded.",
+  "line": "Grim, silent mace fighter of the Warriors Three.",
+  "powers": [
+   "Mace combat",
+   "Endurance",
+   "Strength"
+  ],
+  "grid": [
+   2,
+   4,
+   3,
+   4,
+   1,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #119",
+   "year": 1965
+  },
+  "rivals": [
+   "ulik"
+  ],
+  "wiki": "Hogun",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#dcae86",
+   "hair": "braid",
+   "mask": "helmet",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#5a2f22",
+   "trim": "#8a8f96",
+   "cape": null,
+   "hairColor": "#14100e",
+   "maskColor": "#4a4038",
+   "maskTrim": "#a07c3a",
+   "extras": [
+    "moustache",
+    "spikes"
+   ],
+   "extraColor": "#9aa0a8"
+  }
+ },
+ {
+  "id": "tyr",
+  "name": "Tyr",
+  "side": "neutral",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 54,
+  "peak": 54,
+  "why": "Gave up a hand so the other gods could bind the Fenris Wolf.",
+  "line": "Asgard's one handed god of war, who often resents living in Thor's shadow.",
+  "powers": [
+   "Battle mastery",
+   "Strength",
+   "Swordsmanship"
+  ],
+  "grid": [
+   3,
+   5,
+   3,
+   5,
+   2,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #85",
+   "year": 1962
+  },
+  "rivals": [
+   "thor",
+   "fenris"
+  ],
+  "wiki": "T\u00fdr (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b48e",
+   "hair": "crop",
+   "mask": "helmet",
+   "eyes": "plain",
+   "eyeColor": "#5a6a80",
+   "suit": "#6a2a22",
+   "trim": "#b8bcc4",
+   "cape": "#283850",
+   "hairColor": "#7a4a22",
+   "maskColor": "#8c929c",
+   "maskTrim": "#4c525c",
+   "extras": [
+    "beard",
+    "scar"
+   ],
+   "extraColor": "#7a4a22"
+  }
+ },
+ {
+  "id": "bor",
+  "name": "Bor",
+  "side": "antihero",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 77,
+  "peak": 77,
+  "why": "Returned in Thor #600 and fought so savagely that Thor had to kill him to save New York.",
+  "line": "Odin's father and a former king of Asgard, with a temper from a harsher age.",
+  "powers": [
+   "Cosmic power",
+   "Sorcery",
+   "Strength"
+  ],
+  "grid": [
+   4,
+   7,
+   4,
+   7,
+   6,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #97",
+   "year": 1963
+  },
+  "rivals": [
+   "thor",
+   "loki",
+   "odin"
+  ],
+  "wiki": "List of Marvel Comics characters: B#Bor",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#d9a884",
+   "hair": "long",
+   "mask": "helmet",
+   "eyes": "glow",
+   "eyeColor": "#8fd4ff",
+   "suit": "#4a4d58",
+   "trim": "#c9a648",
+   "cape": "#5c1c1c",
+   "hairColor": "#b9b9bd",
+   "maskColor": "#6d6f78",
+   "maskTrim": "#c9a648",
+   "extras": [
+    "horns",
+    "fullbeard"
+   ],
+   "extraColor": "#cfcfd4"
+  }
+ },
+ {
+  "id": "cul-borson",
+  "name": "The Serpent",
+  "real": "Cul Borson",
+  "side": "villain",
+  "origin": "god",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 70,
+  "peak": 82,
+  "peakForm": "The Serpent, fed on fear (Fear Itself)",
+  "whyPeak": "Broke Captain America's shield with his bare hands, and it cost Thor his life to kill him.",
+  "why": "Once a lord of Asgard, so dangerous that Odin chained him at the bottom of the sea.",
+  "line": "Odin's brother Cul, a god of fear who came back to claim the throne.",
+  "powers": [
+   "Fear feeding",
+   "Sorcery",
+   "Strength"
+  ],
+  "grid": [
+   4,
+   6,
+   4,
+   7,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fear Itself: Book of the Skull #1",
+   "year": 2011
+  },
+  "rivals": [
+   "odin",
+   "thor"
+  ],
+  "wiki": "Cul Borson",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#c9b7a8",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff4030",
+   "suit": "#26343a",
+   "trim": "#7f9a94",
+   "cape": "#101a20",
+   "hairColor": "#d9d9de",
+   "extras": [
+    "fullbeard",
+    "scales"
+   ],
+   "extraColor": "#8fa8a0"
+  }
+ },
+ {
+  "id": "ulik",
+  "name": "Ulik",
+  "side": "villain",
+  "origin": "magic",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "trolls"
+  ],
+  "base": 47,
+  "peak": 47,
+  "why": "Traded blows with Thor hand to hand using enchanted metal pounders on his fists.",
+  "line": "The strongest troll, a schemer who keeps trying to raid Asgard.",
+  "powers": [
+   "Strength",
+   "Durability",
+   "Pounders"
+  ],
+  "grid": [
+   3,
+   5,
+   2,
+   6,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #137",
+   "year": 1967
+  },
+  "rivals": [
+   "thor",
+   "volstagg"
+  ],
+  "wiki": "Ulik",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#c96a2a",
+   "hair": "mohawk",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#ffe04a",
+   "suit": "#5a4a2c",
+   "trim": "#b0b4bc",
+   "cape": null,
+   "hairColor": "#5a2a0c",
+   "extras": [
+    "fangs",
+    "spikes",
+    "chinlines"
+   ],
+   "extraColor": "#c9ccd2"
+  }
+ },
+ {
+  "id": "kurse",
+  "name": "Kurse",
+  "real": "Algrim the Strong",
+  "side": "villain",
+  "origin": "magic",
+  "home": "svartalfheim",
+  "world": "earth-616",
+  "groups": [
+   "dark-elves"
+  ],
+  "base": 65,
+  "peak": 65,
+  "why": "The Beyonder rebuilt him into a brute who could overpower Thor, and he went on to kill Malekith.",
+  "line": "A dark elf betrayed by his king and remade into an armored engine of revenge.",
+  "powers": [
+   "Vast strength",
+   "Armor",
+   "Gravity"
+  ],
+  "grid": [
+   2,
+   7,
+   3,
+   7,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #347",
+   "year": 1984
+  },
+  "rivals": [
+   "thor",
+   "malekith",
+   "beta-ray-bill"
+  ],
+  "wiki": "Kurse (comics)",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#3d3f66",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "glow",
+   "eyeColor": "#ffdd33",
+   "suit": "#41305c",
+   "trim": "#9a8a50",
+   "cape": null,
+   "maskColor": "#5a3a7a",
+   "maskTrim": "#b9a24a",
+   "extras": [
+    "horns",
+    "spikes"
+   ],
+   "extraColor": "#c8b060"
+  }
+ },
+ {
+  "id": "mangog",
+  "name": "Mangog",
+  "side": "villain",
+  "origin": "magic",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [],
+  "base": 77,
+  "peak": 83,
+  "peakForm": "Fed on hatred of the gods (2018)",
+  "whyPeak": "Wrecked Asgard until Jane Foster died chaining him and flinging him into the sun.",
+  "why": "Carries the strength of a billion beings and marched on the Odinsword to end the universe.",
+  "line": "A monster made from the hatred of an entire race that Odin condemned.",
+  "powers": [
+   "Vast strength",
+   "Durability",
+   "Energy blasts"
+  ],
+  "grid": [
+   2,
+   7,
+   4,
+   7,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #154",
+   "year": 1968
+  },
+  "rivals": [
+   "odin",
+   "thor",
+   "jane-foster"
+  ],
+  "wiki": "Mangog",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#8a5a2c",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff6a00",
+   "suit": "#6a3f1c",
+   "trim": "#d8c090",
+   "cape": null,
+   "hairColor": "#3a220c",
+   "extras": [
+    "ramhorns",
+    "fangs",
+    "tusks"
+   ],
+   "extraColor": "#efe2bc"
+  }
+ },
+ {
+  "id": "throg",
+  "name": "Throg",
+  "real": "Simon Walterson",
+  "side": "hero",
+  "origin": "magic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 33,
+  "peak": 33,
+  "why": "Lifted a sliver of Mjolnir and became a frog with his own hammer and thunder.",
+  "line": "A man turned frog who found he was worthy enough to be a tiny Thor.",
+  "powers": [
+   "Storms",
+   "Strength",
+   "Flight",
+   "Animal speech"
+  ],
+  "grid": [
+   3,
+   4,
+   3,
+   4,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Lockjaw and the Pet Avengers #1",
+   "year": 2009
+  },
+  "rivals": [
+   "loki"
+  ],
+  "wiki": "Throg",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#4fae3a",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "bigwhite",
+   "eyeColor": "#111111",
+   "suit": "#1f3f7a",
+   "trim": "#e0b83a",
+   "cape": "#c22a2a",
+   "maskColor": "#c9ced6",
+   "maskTrim": "#8a9098",
+   "extras": [
+    "headwings"
+   ],
+   "extraColor": "#eef2f7"
+  }
+ },
+ {
+  "id": "zeus",
+  "name": "Zeus",
+  "side": "neutral",
+  "origin": "god",
+  "home": "olympus",
+  "world": "earth-616",
+  "groups": [
+   "olympians"
+  ],
+  "base": 78,
+  "peak": 78,
+  "why": "Struck the Hulk down when the green giant climbed Olympus to ask for help.",
+  "line": "King of the Greek gods, father of Hercules and Ares, and very sure of himself.",
+  "powers": [
+   "Lightning",
+   "Sorcery",
+   "Strength",
+   "Immortality"
+  ],
+  "grid": [
+   4,
+   6,
+   5,
+   6,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Venus #5",
+   "year": 1949
+  },
+  "rivals": [
+   "odin",
+   "hulk",
+   "pluto"
+  ],
+  "wiki": "Zeus (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eab48c",
+   "hair": "curly",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#bfe6ff",
+   "suit": "#f2ead8",
+   "trim": "#d9ac32",
+   "cape": "#6a2a7a",
+   "hairColor": "#f4f4f4",
+   "extras": [
+    "fullbeard",
+    "crown",
+    "lightning"
+   ],
+   "extraColor": "#ffe566"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "athena",
+  "name": "Athena",
+  "side": "hero",
+  "origin": "god",
+  "home": "olympus",
+  "world": "earth-616",
+  "groups": [
+   "olympians"
+  ],
+  "base": 57,
+  "peak": 57,
+  "why": "Secretly steered Hercules and Amadeus Cho as their strategist in the fight against Hera.",
+  "line": "Greek goddess of wisdom and war who plays a longer game than anyone.",
+  "powers": [
+   "Strategy",
+   "Combat",
+   "Flight"
+  ],
+  "grid": [
+   6,
+   4,
+   4,
+   5,
+   4,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #164",
+   "year": 1969
+  },
+  "rivals": [
+   "ares",
+   "loki"
+  ],
+  "wiki": "Athena (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9bd94",
+   "hair": "ponytail",
+   "mask": "helmet",
+   "eyes": "plain",
+   "eyeColor": "#5a7a8a",
+   "suit": "#e8e2d0",
+   "trim": "#d3a638",
+   "cape": "#8a1c1c",
+   "hairColor": "#4a2a18",
+   "maskColor": "#d3a638",
+   "maskTrim": "#8a1c1c",
+   "extras": [
+    "collar",
+    "gem"
+   ],
+   "extraColor": "#4fb0c0"
+  }
+ },
+ {
+  "id": "pluto",
+  "name": "Pluto",
+  "real": "Hades",
+  "side": "villain",
+  "origin": "god",
+  "home": "olympus",
+  "world": "earth-616",
+  "groups": [
+   "olympians"
+  ],
+  "base": 68,
+  "peak": 68,
+  "why": "Tricked Hercules into signing a contract to replace him as ruler of the underworld.",
+  "line": "Lord of the Greek underworld, better known as Hades, forever plotting against Zeus.",
+  "powers": [
+   "Death powers",
+   "Sorcery",
+   "Teleportation"
+  ],
+  "grid": [
+   4,
+   5,
+   3,
+   6,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #127",
+   "year": 1966
+  },
+  "rivals": [
+   "zeus",
+   "hercules",
+   "thor"
+  ],
+  "wiki": "Pluto (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#b9a5a0",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff5530",
+   "suit": "#231a2e",
+   "trim": "#7a2430",
+   "cape": "#4a0f1a",
+   "hairColor": "#121212",
+   "extras": [
+    "crown",
+    "goatee",
+    "flames"
+   ],
+   "extraColor": "#8a5ac8"
+  }
+ },
+ {
+  "id": "bast",
+  "name": "Bast",
+  "side": "neutral",
+  "origin": "god",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [
+   "wakandans"
+  ],
+  "base": 70,
+  "peak": 70,
+  "why": "The source of the Black Panther's power, she decides who is fit to rule Wakanda.",
+  "line": "Panther goddess and protector of Wakanda.",
+  "powers": [
+   "Divine power",
+   "Claws",
+   "Shapeshifting"
+  ],
+  "grid": [
+   5,
+   5,
+   5,
+   5,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #52",
+   "year": 1966
+  },
+  "rivals": [
+   "seth"
+  ],
+  "wiki": "Bast (Marvel Comics)",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#1c1622",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#e8c13a",
+   "suit": "#2a1f36",
+   "trim": "#d9b13c",
+   "cape": null,
+   "hairColor": "#120e18",
+   "extras": [
+    "catears",
+    "collar",
+    "gem"
+   ],
+   "extraColor": "#e2bb45"
+  }
+ },
+ {
+  "id": "seth",
+  "name": "Seth",
+  "side": "villain",
+  "origin": "god",
+  "home": "heliopolis",
+  "world": "earth-616",
+  "groups": [],
+  "base": 72,
+  "peak": 72,
+  "why": "Marched an army on Asgard and waged open war on its gods.",
+  "line": "Egyptian god of death who wants every living thing snuffed out.",
+  "powers": [
+   "Death energy",
+   "Sorcery",
+   "Immortality"
+  ],
+  "grid": [
+   5,
+   5,
+   3,
+   6,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #240",
+   "year": 1975
+  },
+  "rivals": [
+   "odin",
+   "thor",
+   "bast"
+  ],
+  "wiki": "Seth (comics)",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#35505a",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "slit",
+   "eyeColor": "#ff3a1a",
+   "suit": "#1d2a30",
+   "trim": "#d0a430",
+   "cape": "#123a40",
+   "maskColor": "#2a6a72",
+   "maskTrim": "#d0a430",
+   "extras": [
+    "pointedears",
+    "collar",
+    "crown"
+   ],
+   "extraColor": "#e0b840"
+  }
+ },
+ {
+  "id": "the-dweller-in-darkness",
+  "name": "Dweller-in-Darkness",
+  "side": "villain",
+  "origin": "demon",
+  "home": "dream-dimension",
+  "world": "earth-616",
+  "groups": [],
+  "base": 68,
+  "peak": 68,
+  "why": "Has fed on human fear since the ancient wars between Atlantis and Lemuria.",
+  "line": "A tentacled Fear Lord that grows stronger the more scared you are.",
+  "powers": [
+   "Fear control",
+   "Sorcery",
+   "Tentacles"
+  ],
+  "grid": [
+   5,
+   5,
+   2,
+   6,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #229",
+   "year": 1974
+  },
+  "rivals": [
+   "doctor-strange",
+   "nightmare",
+   "d-spayre"
+  ],
+  "wiki": "Dweller-in-Darkness",
+  "look": {
+   "body": "slime",
+   "build": "giant",
+   "skin": "#4a2a55",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#c6ff3a",
+   "suit": "#2a1236",
+   "trim": "#7a3a80",
+   "cape": null,
+   "extras": [
+    "tentacles",
+    "fangs",
+    "smoke"
+   ],
+   "extraColor": "#8a4a9a"
+  }
+ },
+ {
+  "id": "d-spayre",
+  "name": "D'Spayre",
+  "side": "villain",
+  "origin": "demon",
+  "home": "manthing-swamp",
+  "world": "earth-616",
+  "groups": [],
+  "base": 50,
+  "peak": 50,
+  "why": "Trapped Spider-Man and Man-Thing in his web of hopelessness.",
+  "line": "A demon that feeds on despair and pushes people to give up.",
+  "powers": [
+   "Despair",
+   "Illusions",
+   "Sorcery"
+  ],
+  "weak": "People who master their own fear",
+  "grid": [
+   4,
+   3,
+   3,
+   4,
+   5,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Team-Up #68",
+   "year": 1978
+  },
+  "rivals": [
+   "man-thing",
+   "spider-man",
+   "the-dweller-in-darkness"
+  ],
+  "wiki": "D'Spayre",
+  "look": {
+   "body": "skull",
+   "build": "slim",
+   "skin": "#b7c48a",
+   "hair": "wild",
+   "mask": "hood",
+   "eyes": "glow",
+   "eyeColor": "#ff2a2a",
+   "suit": "#27301f",
+   "trim": "#8a2a1a",
+   "cape": "#1a2014",
+   "hairColor": "#d8d8c8",
+   "maskColor": "#2c3a22",
+   "maskTrim": "#6a7a3a",
+   "extras": [
+    "fangs",
+    "pointedears"
+   ],
+   "extraColor": "#e8e8d0"
+  }
+ },
+ {
+  "id": "margali-szardos",
+  "name": "Margali Szardos",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [],
+  "base": 48,
+  "peak": 48,
+  "why": "Threw the X-Men into a magical recreation of Dante's Inferno to punish Nightcrawler.",
+  "line": "Circus fortune teller and powerful witch who raised Nightcrawler.",
+  "powers": [
+   "Sorcery",
+   "Illusions",
+   "Teleportation"
+  ],
+  "grid": [
+   4,
+   2,
+   2,
+   3,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men Annual #4",
+   "year": 1980
+  },
+  "rivals": [
+   "nightcrawler",
+   "belasco"
+  ],
+  "wiki": "Margali Szardos",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#c89070",
+   "hair": "curly",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2a1a",
+   "suit": "#8a1f4a",
+   "trim": "#e0a82a",
+   "cape": "#35205a",
+   "hairColor": "#2a1a16",
+   "extras": [
+    "headband",
+    "gem"
+   ],
+   "extraColor": "#e0a82a"
+  }
+ },
+ {
+  "id": "ikaris",
+  "name": "Ikaris",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 63,
+  "peak": 63,
+  "why": "Has been killed and rebuilt by the Eternals' resurrection machine, then gone straight back to war.",
+  "line": "The Eternals' best known champion, a flying warrior sworn to guard humanity.",
+  "powers": [
+   "Flight",
+   "Eye beams",
+   "Strength"
+  ],
+  "grid": [
+   3,
+   6,
+   5,
+   6,
+   5,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals #1",
+   "year": 1976
+  },
+  "rivals": [
+   "kro",
+   "druig"
+  ],
+  "wiki": "Ikaris",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eec09c",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffd84a",
+   "suit": "#2a4a9a",
+   "trim": "#c8262c",
+   "cape": "#c8262c",
+   "hairColor": "#e8c450",
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#c8262c"
+  }
+ },
+ {
+  "id": "thena",
+  "name": "Thena",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 57,
+  "peak": 57,
+  "why": "Led the Eternals as their Prime and had twins with the Deviant warlord Kro.",
+  "line": "Warrior daughter of Zuras and one of the best fighters among the Eternals.",
+  "powers": [
+   "Combat",
+   "Energy blasts",
+   "Flight"
+  ],
+  "grid": [
+   4,
+   5,
+   4,
+   6,
+   5,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals #5",
+   "year": 1976
+  },
+  "rivals": [
+   "kro",
+   "druig"
+  ],
+  "wiki": "Thena",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2caa8",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a7a9a",
+   "suit": "#d8d2c2",
+   "trim": "#b8902c",
+   "cape": "#2a6a7a",
+   "hairColor": "#e6b84a",
+   "extras": [
+    "crown",
+    "gem"
+   ],
+   "extraColor": "#e0bc50"
+  }
+ },
+ {
+  "id": "makkari",
+  "name": "Makkari",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 54,
+  "peak": 54,
+  "why": "Nearly won a footrace of superhuman speedsters to the Moon.",
+  "line": "The Eternals' speedster, who has posed as Mercury and as a modern hero.",
+  "powers": [
+   "Super speed",
+   "Telepathy",
+   "Durability"
+  ],
+  "grid": [
+   3,
+   4,
+   7,
+   5,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Red Raven Comics #1",
+   "year": 1940
+  },
+  "rivals": [
+   "quicksilver"
+  ],
+  "wiki": "Makkari (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9b48a",
+   "hair": "crop",
+   "mask": "domino",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#c42a22",
+   "trim": "#f0d040",
+   "cape": null,
+   "hairColor": "#8a3a1a",
+   "maskColor": "#b81f24",
+   "maskTrim": "#f0d040",
+   "extras": [
+    "headwings",
+    "lightning"
+   ],
+   "extraColor": "#f2d648"
+  }
+ },
+ {
+  "id": "ajak",
+  "name": "Ajak",
+  "side": "neutral",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 49,
+  "peak": 49,
+  "why": "Served as the Eternals' chosen speaker to the giant Celestials during their visits to Earth.",
+  "line": "Eternal priest and scholar who talks with space gods.",
+  "powers": [
+   "Celestial contact",
+   "Energy blasts",
+   "Flight"
+  ],
+  "grid": [
+   5,
+   5,
+   3,
+   6,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals #2",
+   "year": 1976
+  },
+  "rivals": [
+   "druig"
+  ],
+  "wiki": "Ajak",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#b87a4e",
+   "hair": "short",
+   "mask": "helmet",
+   "eyes": "plain",
+   "eyeColor": "#3a1c0c",
+   "suit": "#2a7a6c",
+   "trim": "#d4ac38",
+   "cape": "#7a3a1a",
+   "hairColor": "#1a120c",
+   "maskColor": "#c8a030",
+   "maskTrim": "#2a8a7a",
+   "extras": [
+    "gem",
+    "collar"
+   ],
+   "extraColor": "#44d0b8"
+  }
+ },
+ {
+  "id": "kingo",
+  "name": "Kingo",
+  "real": "Kingo Sunen",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 48,
+  "peak": 48,
+  "why": "Spent centuries as a samurai, then became a star of Japanese action films.",
+  "line": "A showman of an Eternal who loves swords and the spotlight.",
+  "powers": [
+   "Swordsmanship",
+   "Energy blasts",
+   "Flight"
+  ],
+  "grid": [
+   3,
+   5,
+   4,
+   6,
+   4,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals #11",
+   "year": 1977
+  },
+  "rivals": [
+   "kro"
+  ],
+  "wiki": "Kingo Sunen",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a878",
+   "hair": "bun",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1a120c",
+   "suit": "#e4e0d4",
+   "trim": "#1c2a5a",
+   "cape": null,
+   "hairColor": "#111111",
+   "extras": [
+    "goatee",
+    "moustache",
+    "headband"
+   ],
+   "extraColor": "#c22a2a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "phastos",
+  "name": "Phastos",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 47,
+  "peak": 47,
+  "why": "Forged weapons and machines for the Eternals, the craftsman behind their arsenal.",
+  "line": "The Eternals' inventor and smith, who would rather build than fight.",
+  "powers": [
+   "Invention",
+   "Energy hammer",
+   "Strength"
+  ],
+  "grid": [
+   7,
+   5,
+   2,
+   6,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Eternals (vol. 2) #1",
+   "year": 1985
+  },
+  "rivals": [
+   "druig"
+  ],
+  "wiki": "Phastos",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#7a4a2e",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#ffb030",
+   "suit": "#4a3a2a",
+   "trim": "#c87a2a",
+   "cape": null,
+   "hairColor": "#161010",
+   "extras": [
+    "beard",
+    "circuit"
+   ],
+   "extraColor": "#ffc94a"
+  }
+ },
+ {
+  "id": "sprite",
+  "name": "Sprite",
+  "side": "antihero",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 36,
+  "peak": 36,
+  "why": "Wiped the Eternals' memories and remade himself as a mortal child actor.",
+  "line": "A trickster Eternal stuck forever in the body of a child.",
+  "powers": [
+   "Illusions",
+   "Flight",
+   "Immortality"
+  ],
+  "weak": "Forever eleven years old",
+  "grid": [
+   5,
+   2,
+   3,
+   4,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals #9",
+   "year": 1977
+  },
+  "rivals": [
+   "zuras",
+   "druig"
+  ],
+  "wiki": "Sprite (Eternal)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f4cfae",
+   "hair": "spiky",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a8a3a",
+   "suit": "#2f8a46",
+   "trim": "#e8c840",
+   "cape": null,
+   "hairColor": "#c8521c",
+   "extras": [
+    "pointedears",
+    "stars"
+   ],
+   "extraColor": "#f4e27a"
+  }
+ },
+ {
+  "id": "druig",
+  "name": "Druig",
+  "side": "villain",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 52,
+  "peak": 52,
+  "why": "Schemed his way to Prime Eternal and led the war on the mutant nation of Krakoa in Judgment Day.",
+  "line": "A cruel Eternal who reads minds and enjoys breaking them.",
+  "powers": [
+   "Mind reading",
+   "Fire control",
+   "Scheming"
+  ],
+  "grid": [
+   5,
+   4,
+   3,
+   6,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals #11",
+   "year": 1977
+  },
+  "rivals": [
+   "ikaris",
+   "thena",
+   "zuras"
+  ],
+  "wiki": "Druig",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e4c0a4",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ff7a20",
+   "suit": "#1a1a20",
+   "trim": "#8a1a22",
+   "cape": "#3a0c10",
+   "hairColor": "#1c1c22",
+   "extras": [
+    "goatee",
+    "collar"
+   ],
+   "extraColor": "#8a1a22"
+  }
+ },
+ {
+  "id": "zuras",
+  "name": "Zuras",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "olympia",
+  "world": "earth-616",
+  "groups": [
+   "eternals"
+  ],
+  "base": 64,
+  "peak": 64,
+  "why": "Gathered his people into the Uni-Mind, one giant being made from many Eternals.",
+  "line": "Old and wise ruler of the Eternals, often mistaken by ancient Greeks for Zeus.",
+  "powers": [
+   "Telekinesis",
+   "Energy blasts",
+   "Flight"
+  ],
+  "grid": [
+   5,
+   5,
+   4,
+   6,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals #5",
+   "year": 1976
+  },
+  "rivals": [
+   "kro",
+   "druig"
+  ],
+  "wiki": "Zuras",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b894",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffe98a",
+   "suit": "#6a5a9a",
+   "trim": "#d8b040",
+   "cape": "#2a2a6a",
+   "hairColor": "#c9c4bc",
+   "extras": [
+    "fullbeard",
+    "headband",
+    "halo"
+   ],
+   "extraColor": "#e8c858"
+  }
+ },
+ {
+  "id": "kro",
+  "name": "Kro",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "lemuria",
+  "world": "earth-616",
+  "groups": [
+   "deviants"
+  ],
+  "base": 40,
+  "peak": 40,
+  "why": "Reshaped his own face with horns and posed as the devil to terrify humans.",
+  "line": "Shape changing Deviant warlord with a centuries long love for Thena.",
+  "powers": [
+   "Shapeshifting",
+   "Longevity",
+   "Strategy"
+  ],
+  "grid": [
+   4,
+   4,
+   2,
+   5,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals #1",
+   "year": 1976
+  },
+  "rivals": [
+   "ikaris",
+   "thena"
+  ],
+  "wiki": "Kro (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#b83a2a",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffd020",
+   "suit": "#33223a",
+   "trim": "#c89030",
+   "cape": "#1a0f22",
+   "hairColor": "#1a0c0c",
+   "extras": [
+    "horns",
+    "goatee",
+    "pointedears"
+   ],
+   "extraColor": "#f0e0c0"
+  }
+ },
+ {
+  "id": "ghaur",
+  "name": "Ghaur",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "lemuria",
+  "world": "earth-616",
+  "groups": [
+   "deviants"
+  ],
+  "base": 56,
+  "peak": 56,
+  "why": "Tried to summon the serpent god Set into the world by gathering him seven brides.",
+  "line": "Deviant high priest who wants godhood and will use any dark magic to get it.",
+  "powers": [
+   "Sorcery",
+   "Energy control",
+   "Mind control"
+  ],
+  "grid": [
+   6,
+   4,
+   2,
+   5,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Eternals (vol. 2) #2",
+   "year": 1985
+  },
+  "rivals": [
+   "ikaris",
+   "kro",
+   "set"
+  ],
+  "wiki": "Ghaur",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#7a9a5a",
+   "hair": "none",
+   "mask": "hood",
+   "eyes": "glow",
+   "eyeColor": "#e838ff",
+   "suit": "#48143e",
+   "trim": "#c8a838",
+   "cape": "#2a0a28",
+   "maskColor": "#5a1a50",
+   "maskTrim": "#c8a838",
+   "extras": [
+    "scales",
+    "gem",
+    "chinlines"
+   ],
+   "extraColor": "#d8c050"
+  }
+ },
+ {
+  "id": "black-bolt",
+  "name": "Black Bolt",
+  "real": "Blackagar Boltagon",
+  "side": "antihero",
+  "origin": "inhuman",
+  "home": "attilan",
+  "world": "earth-616",
+  "groups": [
+   "inhumans"
+  ],
+  "base": 61,
+  "peak": 69,
+  "peakForm": "Unrestrained voice (War of Kings)",
+  "whyPeak": "Took on the Shi'ar emperor Vulcan in a duel that helped tear a hole in space.",
+  "why": "Destroyed his own city with a shout and spread the mutating Terrigen cloud across Earth.",
+  "line": "Silent king of the Inhumans, whose quietest word can level mountains.",
+  "powers": [
+   "Sonic voice",
+   "Flight",
+   "Strength"
+  ],
+  "weak": "Cannot speak without causing ruin",
+  "grid": [
+   4,
+   6,
+   5,
+   5,
+   7,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #45",
+   "year": 1965
+  },
+  "rivals": [
+   "thanos",
+   "maximus",
+   "vulcan"
+  ],
+  "wiki": "Black Bolt",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b896",
+   "hair": "short",
+   "mask": "cowl",
+   "eyes": "glow",
+   "eyeColor": "#8fd8ff",
+   "suit": "#14141c",
+   "trim": "#d8dee8",
+   "cape": "#2a3a7a",
+   "hairColor": "#14141a",
+   "maskColor": "#14141c",
+   "maskTrim": "#e8ecf4",
+   "extras": [
+    "gem",
+    "lightning"
+   ],
+   "extraColor": "#e8ecf4"
+  }
+ },
+ {
+  "id": "medusa",
+  "name": "Medusa",
+  "real": "Medusalith Amaquelin",
+  "side": "hero",
+  "origin": "inhuman",
+  "home": "attilan",
+  "world": "earth-616",
+  "groups": [
+   "inhumans"
+  ],
+  "base": 38,
+  "peak": 38,
+  "why": "Filled in for the Invisible Woman on the Fantastic Four, fighting with her living hair.",
+  "line": "Inhuman queen whose long red hair moves like a hundred strong arms.",
+  "powers": [
+   "Living hair",
+   "Leadership",
+   "Combat"
+  ],
+  "grid": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #36",
+   "year": 1965
+  },
+  "rivals": [
+   "maximus"
+  ],
+  "wiki": "Medusa (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2c4a2",
+   "hair": "flow",
+   "mask": "domino",
+   "eyes": "plain",
+   "eyeColor": "#2a7a4a",
+   "suit": "#6a2a8a",
+   "trim": "#e0b840",
+   "cape": null,
+   "hairColor": "#d8301c",
+   "maskColor": "#4a1a6a",
+   "maskTrim": "#e0b840",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#e0b840"
+  }
+ },
+ {
+  "id": "karnak",
+  "name": "Karnak",
+  "side": "hero",
+  "origin": "inhuman",
+  "home": "attilan",
+  "world": "earth-616",
+  "groups": [
+   "inhumans"
+  ],
+  "base": 34,
+  "peak": 34,
+  "why": "Can find the flaw in a wall, a machine or a person and break it with one strike.",
+  "line": "The Inhuman royal family's strategist and martial artist, who never gained showy powers.",
+  "powers": [
+   "Finding weakness",
+   "Martial arts"
+  ],
+  "grid": [
+   5,
+   3,
+   3,
+   3,
+   1,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #45",
+   "year": 1965
+  },
+  "rivals": [
+   "maximus"
+  ],
+  "wiki": "Karnak (character)",
+  "look": {
+   "body": "bighead",
+   "build": "slim",
+   "skin": "#e6bd9a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#2a2a2a",
+   "suit": "#2c6a3a",
+   "trim": "#1a1a1a",
+   "cape": null,
+   "extras": [
+    "facepaint",
+    "goatee"
+   ],
+   "extraColor": "#1c5a34"
+  }
+ },
+ {
+  "id": "gorgon",
+  "name": "Gorgon",
+  "real": "Gorgon Petragon",
+  "side": "hero",
+  "origin": "inhuman",
+  "home": "attilan",
+  "world": "earth-616",
+  "groups": [
+   "inhumans"
+  ],
+  "base": 42,
+  "peak": 42,
+  "why": "Stamps a hoof and sets off shockwaves strong enough to topple buildings.",
+  "line": "Loud, bull headed bodyguard of the Inhuman royals, with hooves for feet.",
+  "powers": [
+   "Quake stomp",
+   "Strength",
+   "Durability"
+  ],
+  "grid": [
+   2,
+   5,
+   2,
+   5,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #44",
+   "year": 1965
+  },
+  "rivals": [
+   "maximus"
+  ],
+  "wiki": "Gorgon (Inhuman)",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#c98a62",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a1608",
+   "suit": "#8a3a1c",
+   "trim": "#e0b040",
+   "cape": null,
+   "hairColor": "#3a2010",
+   "extras": [
+    "fullbeard",
+    "headband"
+   ],
+   "extraColor": "#5a3418"
+  }
+ },
+ {
+  "id": "triton",
+  "name": "Triton",
+  "side": "hero",
+  "origin": "inhuman",
+  "home": "attilan",
+  "world": "earth-616",
+  "groups": [
+   "inhumans"
+  ],
+  "base": 37,
+  "peak": 37,
+  "why": "Seemed to die in a Kree blast in Death of the Inhumans, but turned up alive and returned in Imperial.",
+  "line": "Green scaled Inhuman who lives in water and scouts the depths for his family.",
+  "powers": [
+   "Underwater breathing",
+   "Swimming",
+   "Strength"
+  ],
+  "weak": "Needs water to breathe",
+  "grid": [
+   3,
+   4,
+   4,
+   4,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #45",
+   "year": 1965
+  },
+  "rivals": [
+   "maximus"
+  ],
+  "wiki": "Triton (Marvel Comics)",
+  "look": {
+   "body": "beast",
+   "build": "normal",
+   "skin": "#3f9a72",
+   "hair": "fins",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "eyeColor": "#111111",
+   "suit": "#1f6a58",
+   "trim": "#d8c040",
+   "cape": null,
+   "hairColor": "#e8b830",
+   "extras": [
+    "gills",
+    "scales"
+   ],
+   "extraColor": "#8fe0b0"
+  }
+ },
+ {
+  "id": "maximus",
+  "name": "Maximus",
+  "real": "Maximus Boltagon",
+  "side": "villain",
+  "origin": "inhuman",
+  "home": "attilan",
+  "world": "earth-616",
+  "groups": [
+   "inhumans"
+  ],
+  "base": 40,
+  "peak": 40,
+  "why": "Stole his brother's throne, and in Imperial helped engineer a war between galactic empires.",
+  "line": "Black Bolt's brilliant and unstable brother, always one plot from the crown.",
+  "powers": [
+   "Mind control",
+   "Genius",
+   "Scheming"
+  ],
+  "grid": [
+   7,
+   2,
+   2,
+   3,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #47",
+   "year": 1966
+  },
+  "rivals": [
+   "black-bolt",
+   "medusa",
+   "karnak"
+  ],
+  "wiki": "Maximus (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8c0a2",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#b0ff50",
+   "suit": "#6a1c2a",
+   "trim": "#d8a830",
+   "cape": "#2c4a2a",
+   "hairColor": "#22140e",
+   "extras": [
+    "goatee",
+    "crown"
+   ],
+   "extraColor": "#c8c8d0"
+  }
+ },
+ {
+  "id": "lockjaw",
+  "name": "Lockjaw",
+  "side": "hero",
+  "origin": "inhuman",
+  "home": "attilan",
+  "world": "earth-616",
+  "groups": [
+   "inhumans"
+  ],
+  "base": 41,
+  "peak": 41,
+  "why": "Teleports the whole royal family across space, such as from the Moon to Earth in an instant.",
+  "line": "The Inhumans' giant bulldog with a tuning fork on his head, and the best ride in comics.",
+  "powers": [
+   "Teleportation",
+   "Strength",
+   "Tracking"
+  ],
+  "grid": [
+   2,
+   4,
+   2,
+   4,
+   5,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #45",
+   "year": 1965
+  },
+  "rivals": [],
+  "wiki": "Lockjaw (comics)",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#b9854e",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2412",
+   "suit": "#b9854e",
+   "trim": "#5a3a20",
+   "cape": null,
+   "extras": [
+    "antennae",
+    "collar",
+    "pointedears"
+   ],
+   "extraColor": "#3a3a44"
+  }
+ },
+ {
+  "id": "high-evolutionary",
+  "name": "High Evolutionary",
+  "real": "Herbert Wyndham",
+  "side": "villain",
+  "origin": "tech",
+  "home": "wundagore-mountain",
+  "world": "earth-616",
+  "groups": [
+   "knights-of-wundagore"
+  ],
+  "base": 63,
+  "peak": 76,
+  "peakForm": "Self evolved godform",
+  "whyPeak": "Pushed his own evolution until he became a godlike being of energy.",
+  "why": "Built a whole second Earth on the far side of the sun and filled it with life.",
+  "line": "A scientist in purple armor who keeps forcing evolution on others, whether they like it or not.",
+  "powers": [
+   "Evolution control",
+   "Genius",
+   "Armor"
+  ],
+  "grid": [
+   7,
+   5,
+   3,
+   6,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #134",
+   "year": 1966
+  },
+  "rivals": [
+   "galactus",
+   "adam-warlock",
+   "thor"
+  ],
+  "wiki": "High Evolutionary",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#8a8f9a",
+   "hair": "none",
+   "mask": "faceplate",
+   "eyes": "glow",
+   "eyeColor": "#ff4a4a",
+   "suit": "#6a3a9a",
+   "trim": "#c0c4d0",
+   "cape": "#2a1a50",
+   "maskColor": "#b8bcc8",
+   "maskTrim": "#4a2a7a",
+   "extras": [
+    "circuit",
+    "collar"
+   ],
+   "extraColor": "#ffb83a"
+  }
+ },
+ {
+  "id": "wendigo",
+  "name": "Wendigo",
+  "side": "villain",
+  "origin": "magic",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [],
+  "base": 45,
+  "peak": 45,
+  "why": "Traded blows with the Hulk in the Canadian woods in the fight that brought in Wolverine.",
+  "line": "Anyone who eats human flesh in the northern woods turns into this white furred beast.",
+  "powers": [
+   "Strength",
+   "Claws",
+   "Healing"
+  ],
+  "weak": "The curse passes on but can be broken",
+  "grid": [
+   1,
+   5,
+   3,
+   6,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk #162",
+   "year": 1973
+  },
+  "rivals": [
+   "hulk",
+   "wolverine",
+   "sasquatch"
+  ],
+  "wiki": "Wendigo (comics)",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#e8ecef",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#d81818",
+   "suit": "#dfe5e8",
+   "trim": "#a8b4bc",
+   "cape": null,
+   "hairColor": "#ffffff",
+   "extras": [
+    "fangs",
+    "fur",
+    "pointedears"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "giganto",
+  "name": "Giganto",
+  "side": "villain",
+  "origin": "animal",
+  "home": "atlantis",
+  "world": "earth-616",
+  "groups": [],
+  "base": 46,
+  "peak": 46,
+  "why": "Rose from the sea at Namor's call and stomped through New York City.",
+  "line": "Whale sized sea monster with legs that Namor can summon with a horn.",
+  "powers": [
+   "Vast size",
+   "Strength"
+  ],
+  "weak": "A bomb carried into its belly",
+  "grid": [
+   1,
+   6,
+   2,
+   6,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #4",
+   "year": 1962
+  },
+  "rivals": [
+   "thing",
+   "namor",
+   "mister-fantastic"
+  ],
+  "wiki": "List of monsters in Marvel Comics#Giganto",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#3a7a8a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "eyeColor": "#111111",
+   "suit": "#2a5a6a",
+   "trim": "#9ad0c8",
+   "cape": null,
+   "extras": [
+    "gills",
+    "scales",
+    "spikes"
+   ],
+   "extraColor": "#c8e8e0"
+  }
+ },
+ {
+  "id": "orrgo",
+  "name": "Orrgo",
+  "side": "villain",
+  "origin": "alien",
+  "home": "monster-isle",
+  "world": "earth-616",
+  "groups": [],
+  "base": 55,
+  "peak": 55,
+  "why": "Hypnotized the whole human race, until a circus gorilla he had ignored killed him in his sleep.",
+  "line": "A giant alien mind master from the monster comics that came before Marvel's heroes.",
+  "powers": [
+   "Hypnosis",
+   "Levitation",
+   "Telekinesis"
+  ],
+  "weak": "Animals are immune to him",
+  "grid": [
+   6,
+   4,
+   1,
+   3,
+   6,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #90",
+   "year": 1961
+  },
+  "rivals": [],
+  "wiki": "List of monsters in Marvel Comics#Orrgo",
+  "look": {
+   "body": "bighead",
+   "build": "giant",
+   "skin": "#d8884a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#fff04a",
+   "suit": "#a0542a",
+   "trim": "#5a8a3a",
+   "cape": null,
+   "extras": [
+    "antennae",
+    "tentacles",
+    "spikes"
+   ],
+   "extraColor": "#7aa848"
+  }
+ }
+]

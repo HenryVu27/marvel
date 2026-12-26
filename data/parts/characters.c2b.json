@@ -1,0 +1,4674 @@
+[
+ {
+  "id": "valeria-richards",
+  "name": "Valeria Richards",
+  "real": "Valeria Richards",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "baxter-building",
+  "world": "earth-616",
+  "groups": [
+   "fantastic-four"
+  ],
+  "base": 9,
+  "peak": 9,
+  "why": "Made herself Doctor Doom's trusted ally as a small child, to protect her own family.",
+  "line": "Reed and Sue's daughter, a child genius who often out-thinks her father.",
+  "powers": [
+   "Genius",
+   "Invention",
+   "Planning"
+  ],
+  "weak": "Still a child in a grown-up fight",
+  "grid": [
+   7,
+   1,
+   2,
+   1,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four vol. 3 #15",
+   "year": 1999
+  },
+  "rivals": [
+   "doctor-doom"
+  ],
+  "wiki": "Valeria Richards",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f4c9a8",
+   "hair": "bob",
+   "hairColor": "#f2d46b",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a6fb0",
+   "suit": "#2456a6",
+   "trim": "#ffffff",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#d23b3b"
+  }
+ },
+ {
+  "id": "alicia-masters",
+  "name": "Alicia Masters",
+  "side": "hero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 3,
+  "peak": 3,
+  "why": "Talked the Silver Surfer into defending Earth against Galactus.",
+  "line": "Blind sculptor who loves Ben Grimm and saw the person inside the rock.",
+  "powers": [
+   "Sculpting",
+   "Empathy"
+  ],
+  "weak": "No powers and no sight",
+  "grid": [
+   3,
+   1,
+   2,
+   1,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #8",
+   "year": 1962
+  },
+  "rivals": [
+   "puppet-master"
+  ],
+  "wiki": "Alicia Masters",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2c6a4",
+   "hair": "long",
+   "hairColor": "#b5562e",
+   "mask": "none",
+   "eyes": "none",
+   "suit": "#7a9e5c",
+   "trim": "#e8d8a8",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#3f6b45"
+  }
+ },
+ {
+  "id": "she-thing",
+  "name": "She-Thing",
+  "real": "Sharon Ventura",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "fantastic-four"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "Served on the Fantastic Four as its resident muscle alongside Ben Grimm.",
+  "line": "Stunt wrestler turned rock-skinned powerhouse who joined the Fantastic Four.",
+  "powers": [
+   "Strength",
+   "Rock skin",
+   "Toughness"
+  ],
+  "weak": "Grief over losing her old face",
+  "grid": [
+   2,
+   5,
+   1,
+   4,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Thing #27",
+   "year": 1985
+  },
+  "rivals": [
+   "titania"
+  ],
+  "wiki": "Sharon Ventura",
+  "look": {
+   "body": "rock",
+   "build": "broad",
+   "skin": "#d9803a",
+   "hair": "long",
+   "hairColor": "#7a3b1d",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a7a4a",
+   "suit": "#1f3f8f",
+   "trim": "#f2f2f2",
+   "cape": null
+  }
+ },
+ {
+  "id": "agatha-harkness",
+  "name": "Agatha Harkness",
+  "side": "neutral",
+  "origin": "magic",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [],
+  "base": 57,
+  "peak": 57,
+  "why": "Taught Wanda Maximoff real witchcraft, turning raw hex power into spellcraft.",
+  "line": "Ancient witch who served as Franklin's nanny and trained the Scarlet Witch.",
+  "powers": [
+   "Sorcery",
+   "Wards",
+   "Long life"
+  ],
+  "weak": "Old enemies in her own coven",
+  "grid": [
+   6,
+   1,
+   2,
+   4,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #94",
+   "year": 1970
+  },
+  "rivals": [
+   "scarlet-witch"
+  ],
+  "wiki": "Agatha Harkness",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8c4a8",
+   "hair": "bun",
+   "hairColor": "#d9d9d9",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#6a3fa0",
+   "suit": "#3b2350",
+   "trim": "#c9b36b",
+   "cape": "#22132f",
+   "extras": [
+    "gem"
+   ],
+   "extraColor": "#8e4fd1"
+  }
+ },
+ {
+  "id": "doctor-doom",
+  "name": "Doctor Doom",
+  "real": "Victor von Doom",
+  "side": "villain",
+  "origin": "tech",
+  "home": "latveria",
+  "world": "earth-616",
+  "groups": [
+   "cabal"
+  ],
+  "base": 57,
+  "peak": 93,
+  "peakForm": "God Emperor Doom",
+  "whyPeak": "Built Battleworld from a dying multiverse and ruled it as its god in Secret Wars (2015).",
+  "why": "Stole the Silver Surfer's cosmic power and used it to lord over the Fantastic Four.",
+  "line": "Ruler of Latveria, master of science and sorcery, sure he alone can save the world.",
+  "powers": [
+   "Armor",
+   "Sorcery",
+   "Genius",
+   "Force fields"
+  ],
+  "weak": "Pride, and his rivalry with Reed Richards",
+  "grid": [
+   7,
+   4,
+   4,
+   6,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #5",
+   "year": 1962
+  },
+  "rivals": [
+   "mister-fantastic",
+   "doctor-strange"
+  ],
+  "wiki": "Doctor Doom",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#c9c9c9",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#a8adb3",
+   "maskTrim": "#5b6066",
+   "eyes": "slit",
+   "eyeColor": "#2b1a0e",
+   "suit": "#2f6b3a",
+   "trim": "#c9a227",
+   "cape": "#1f4a2a",
+   "extras": [
+    "hoodup"
+   ],
+   "extraColor": "#1f4a2a"
+  }
+ },
+ {
+  "id": "puppet-master",
+  "name": "Puppet Master",
+  "real": "Phillip Masters",
+  "side": "villain",
+  "origin": "magic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 21,
+  "peak": 21,
+  "why": "Used a clay doll to make the Thing turn on his own teammates.",
+  "line": "Sculptor who controls people by moving little clay dolls of them.",
+  "powers": [
+   "Mind control",
+   "Sculpting"
+  ],
+  "weak": "Needs his radioactive clay",
+  "grid": [
+   4,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #8",
+   "year": 1962
+  },
+  "rivals": [
+   "thing",
+   "mister-fantastic"
+  ],
+  "wiki": "Puppet Master (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e3b48f",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#6b4a2b",
+   "trim": "#c98b4a",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#888888"
+  }
+ },
+ {
+  "id": "mole-man",
+  "name": "Mole Man",
+  "real": "Harvey Elder",
+  "side": "villain",
+  "origin": "human",
+  "home": "subterranea",
+  "world": "earth-616",
+  "groups": [
+   "mole-people"
+  ],
+  "base": 19,
+  "peak": 19,
+  "why": "Sent giant monsters to the surface in the Fantastic Four's very first issue.",
+  "line": "Outcast scientist who rules an army of creatures deep underground.",
+  "powers": [
+   "Monster army",
+   "Radar sense",
+   "Staff fighting"
+  ],
+  "weak": "Bright light and weak eyes",
+  "grid": [
+   5,
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #1",
+   "year": 1961
+  },
+  "rivals": [
+   "thing",
+   "tyrannus"
+  ],
+  "wiki": "Mole Man",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d8a27f",
+   "hair": "crop",
+   "hairColor": "#5a3a22",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#3ad1c4",
+   "suit": "#3d6b3a",
+   "trim": "#8a6d3b",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#8a6d3b"
+  }
+ },
+ {
+  "id": "super-skrull",
+  "name": "Super-Skrull",
+  "real": "Kl'rt",
+  "side": "villain",
+  "origin": "alien",
+  "home": "skrullos",
+  "world": "earth-616",
+  "groups": [
+   "skrulls"
+  ],
+  "base": 53,
+  "peak": 53,
+  "why": "Destroyed one of the Annihilation Wave's planet-killing Harvesters from the inside.",
+  "line": "Skrull warrior engineered to carry all four powers of the Fantastic Four.",
+  "powers": [
+   "Shapeshifting",
+   "Stretching",
+   "Flame",
+   "Strength"
+  ],
+  "weak": "Powers once relied on a beam from home",
+  "grid": [
+   3,
+   5,
+   5,
+   5,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #18",
+   "year": 1963
+  },
+  "rivals": [
+   "thing",
+   "human-torch",
+   "mister-fantastic"
+  ],
+  "wiki": "Super-Skrull",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6fae4f",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#e8e24a",
+   "suit": "#5b2a86",
+   "trim": "#1d1d1d",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "chinlines",
+    "flames"
+   ],
+   "extraColor": "#ff8a1f"
+  }
+ },
+ {
+  "id": "annihilus",
+  "name": "Annihilus",
+  "side": "villain",
+  "origin": "alien",
+  "home": "negative-zone",
+  "world": "earth-616",
+  "groups": [],
+  "base": 65,
+  "peak": 77,
+  "peakForm": "Annihilation Wave lord",
+  "whyPeak": "At the head of his fleet he overran the Nova Corps and much of the Kree frontier.",
+  "why": "Led the Annihilation Wave across space and killed the hero Quasar to take his Quantum Bands.",
+  "line": "Insect tyrant of the Negative Zone, terrified of death and willing to kill all else.",
+  "powers": [
+   "Cosmic rod",
+   "Flight",
+   "Exoskeleton",
+   "Armies"
+  ],
+  "weak": "Needs his Cosmic Control Rod to live",
+  "grid": [
+   4,
+   5,
+   6,
+   6,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four Annual #6",
+   "year": 1968
+  },
+  "rivals": [
+   "nova",
+   "blastaar",
+   "mister-fantastic"
+  ],
+  "wiki": "Annihilus",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#8a2f8f",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#4d9a57",
+   "maskTrim": "#c9c24a",
+   "eyes": "glow",
+   "eyeColor": "#ff3b3b",
+   "suit": "#4a7a3f",
+   "trim": "#b0269b",
+   "cape": "#2f5a2a",
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#c9c24a"
+  }
+ },
+ {
+  "id": "blastaar",
+  "name": "Blastaar",
+  "side": "villain",
+  "origin": "alien",
+  "home": "negative-zone",
+  "world": "earth-616",
+  "groups": [],
+  "base": 45,
+  "peak": 45,
+  "why": "Besieged the Negative Zone prison called 42 with his army and seized it.",
+  "line": "The Living Bomb-Burst, a hot-headed warlord of the Negative Zone.",
+  "powers": [
+   "Force blasts",
+   "Strength",
+   "Toughness"
+  ],
+  "weak": "Temper",
+  "grid": [
+   2,
+   5,
+   2,
+   4,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #62",
+   "year": 1967
+  },
+  "rivals": [
+   "annihilus",
+   "mister-fantastic",
+   "star-lord"
+  ],
+  "wiki": "Blastaar",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#b08968",
+   "hair": "wild",
+   "hairColor": "#cfcfcf",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#c0392b",
+   "suit": "#7a1f1f",
+   "trim": "#d9a441",
+   "cape": null,
+   "extras": [
+    "fullbeard",
+    "spikes"
+   ],
+   "extraColor": "#cfcfcf"
+  }
+ },
+ {
+  "id": "mad-thinker",
+  "name": "Mad Thinker",
+  "side": "villain",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 13,
+  "peak": 13,
+  "why": "Planned his way into the Baxter Building after clearing the Fantastic Four out of it.",
+  "line": "Criminal genius who calculates every move his enemies will make.",
+  "powers": [
+   "Genius",
+   "Prediction",
+   "Robotics"
+  ],
+  "weak": "Cannot plan for the truly random",
+  "grid": [
+   6,
+   1,
+   2,
+   1,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #15",
+   "year": 1963
+  },
+  "rivals": [
+   "mister-fantastic"
+  ],
+  "wiki": "Thinker (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e6bfa0",
+   "hair": "slick",
+   "hairColor": "#2b2b2b",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#9ad0e8",
+   "suit": "#2e4a5a",
+   "trim": "#cfd8dc",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#6fe3ff"
+  }
+ },
+ {
+  "id": "awesome-android",
+  "name": "Awesome Android",
+  "side": "neutral",
+  "origin": "machine",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 39,
+  "peak": 39,
+  "why": "Stood up to the whole Fantastic Four by copying their own powers.",
+  "line": "The Mad Thinker's faceless block-headed robot, later an unlikely office worker.",
+  "powers": [
+   "Strength",
+   "Power mimicry",
+   "Toughness"
+  ],
+  "weak": "Speaks only through signs at first",
+  "grid": [
+   2,
+   4,
+   1,
+   6,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #15",
+   "year": 1963
+  },
+  "rivals": [
+   "thing",
+   "she-hulk"
+  ],
+  "wiki": "Awesome Android",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#9a8f86",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#8a7f76",
+   "maskTrim": "#6b625a",
+   "eyes": "none",
+   "suit": "#8a7f76",
+   "trim": "#5c544d",
+   "cape": null
+  }
+ },
+ {
+  "id": "wizard",
+  "name": "Wizard",
+  "real": "Bentley Wittman",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "frightful-four"
+  ],
+  "base": 25,
+  "peak": 25,
+  "why": "Put together a team that ambushed and held the Fantastic Four captive.",
+  "line": "Vain inventor who formed the Frightful Four to humble the Fantastic Four.",
+  "powers": [
+   "Anti-gravity",
+   "Genius",
+   "Gadgets"
+  ],
+  "weak": "His own ego",
+  "grid": [
+   6,
+   2,
+   2,
+   2,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #102",
+   "year": 1962
+  },
+  "rivals": [
+   "human-torch",
+   "mister-fantastic"
+  ],
+  "wiki": "Wizard (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#eac3a3",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#5b2a86",
+   "maskTrim": "#e0c14a",
+   "eyes": "plain",
+   "eyeColor": "#222222",
+   "suit": "#6a35a8",
+   "trim": "#e0c14a",
+   "cape": null,
+   "extras": [
+    "goatee"
+   ],
+   "extraColor": "#3a2a1a"
+  }
+ },
+ {
+  "id": "trapster",
+  "name": "Trapster",
+  "real": "Peter Petruski",
+  "side": "villain",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "frightful-four"
+  ],
+  "base": 14,
+  "peak": 14,
+  "why": "Invented a glue strong enough to pin the Human Torch and the Thing.",
+  "line": "Chemist who started as Paste-Pot Pete and fights with super glue.",
+  "powers": [
+   "Adhesives",
+   "Glue guns",
+   "Chemistry"
+  ],
+  "weak": "Nothing without his paste",
+  "grid": [
+   4,
+   1,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #104",
+   "year": 1963
+  },
+  "rivals": [
+   "human-torch"
+  ],
+  "wiki": "Trapster (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0b090",
+   "hair": "short",
+   "hairColor": "#8a5a2b",
+   "mask": "domino",
+   "maskColor": "#7a3fa0",
+   "maskTrim": "#7a3fa0",
+   "eyes": "plain",
+   "suit": "#8a4bb0",
+   "trim": "#d9d24a",
+   "cape": null,
+   "extras": [
+    "hoodup"
+   ],
+   "extraColor": "#8a4bb0"
+  }
+ },
+ {
+  "id": "klaw",
+  "name": "Klaw",
+  "real": "Ulysses Klaw",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil",
+   "frightful-four"
+  ],
+  "base": 47,
+  "peak": 47,
+  "why": "Killed King T'Chaka of Wakanda, starting his long war with the Black Panther.",
+  "line": "Vibranium smuggler who became a being made of solid sound.",
+  "powers": [
+   "Sonic blasts",
+   "Sound body",
+   "Constructs"
+  ],
+  "weak": "Vibranium can unravel him",
+  "grid": [
+   4,
+   4,
+   3,
+   5,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #53",
+   "year": 1966
+  },
+  "rivals": [
+   "black-panther"
+  ],
+  "wiki": "Klaw (character)",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#e0407a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffffff",
+   "suit": "#c2185b",
+   "trim": "#6a1b9a",
+   "cape": null,
+   "extras": [
+    "cracks"
+   ],
+   "extraColor": "#ff9ecb"
+  }
+ },
+ {
+  "id": "diablo",
+  "name": "Diablo",
+  "real": "Esteban Corazon de Ablo",
+  "side": "villain",
+  "origin": "magic",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [],
+  "base": 22,
+  "peak": 22,
+  "why": "Used his alchemy to lure the Thing into serving him and betraying the team.",
+  "line": "Centuries-old alchemist whose potions can turn matter against you.",
+  "powers": [
+   "Alchemy",
+   "Potions",
+   "Long life"
+  ],
+  "weak": "Relies on prepared potions",
+  "grid": [
+   5,
+   1,
+   2,
+   2,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #30",
+   "year": 1964
+  },
+  "rivals": [
+   "thing",
+   "mister-fantastic"
+  ],
+  "wiki": "Diablo (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d9a57e",
+   "hair": "slick",
+   "hairColor": "#1a1a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#8a1c1c",
+   "suit": "#2b2b2b",
+   "trim": "#b32020",
+   "cape": "#7a1414",
+   "extras": [
+    "goatee",
+    "moustache"
+   ],
+   "extraColor": "#1a1a1a"
+  }
+ },
+ {
+  "id": "molecule-man",
+  "name": "Molecule Man",
+  "real": "Owen Reece",
+  "side": "neutral",
+  "origin": "cosmic",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [],
+  "base": 72,
+  "peak": 94,
+  "peakForm": "Unbound Molecule Man",
+  "whyPeak": "His power across every universe fed Doom's godhood and held Battleworld together.",
+  "why": "Dropped a whole mountain range on the heroes during the first Secret Wars.",
+  "line": "Timid man from Brooklyn who can reshape any matter in existence.",
+  "powers": [
+   "Matter control",
+   "Force fields",
+   "Flight"
+  ],
+  "weak": "His own anxiety and self-doubt",
+  "grid": [
+   3,
+   1,
+   7,
+   6,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #20",
+   "year": 1963
+  },
+  "rivals": [
+   "the-beyonder",
+   "doctor-doom"
+  ],
+  "wiki": "Molecule Man",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8bd9d",
+   "hair": "short",
+   "hairColor": "#6b4a2f",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a6fa5",
+   "trim": "#f2f2f2",
+   "cape": null,
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#ffe14a"
+  }
+ },
+ {
+  "id": "terrax",
+  "name": "Terrax the Tamer",
+  "real": "Tyros",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "milky-way",
+  "world": "earth-616",
+  "groups": [
+   "heralds-of-galactus"
+  ],
+  "base": 65,
+  "peak": 65,
+  "why": "Ripped the island of Manhattan loose and lifted it into space.",
+  "line": "Brutal warlord whom Galactus made his herald, armed with a cosmic axe.",
+  "powers": [
+   "Earth control",
+   "Cosmic axe",
+   "Flight"
+  ],
+  "weak": "Arrogance toward his own master",
+  "grid": [
+   3,
+   6,
+   6,
+   6,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #211",
+   "year": 1979
+  },
+  "rivals": [
+   "silver-surfer",
+   "galactus"
+  ],
+  "wiki": "Terrax",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d08a5a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#4b3a8f",
+   "trim": "#c9ccd1",
+   "cape": null,
+   "extras": [
+    "spikes",
+    "stars"
+   ],
+   "extraColor": "#e8e8ff"
+  }
+ },
+ {
+  "id": "red-ghost",
+  "name": "Red Ghost",
+  "real": "Ivan Kragoff",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [],
+  "base": 27,
+  "peak": 27,
+  "why": "Raced the Fantastic Four to the Moon and fought them there with his apes.",
+  "line": "Soviet scientist who walks through walls and leads a team of super-apes.",
+  "powers": [
+   "Intangibility",
+   "Trained apes",
+   "Science"
+  ],
+  "weak": "His apes do not always obey",
+  "grid": [
+   5,
+   1,
+   2,
+   2,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #13",
+   "year": 1963
+  },
+  "rivals": [
+   "mister-fantastic",
+   "thing"
+  ],
+  "wiki": "Red Ghost",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d8b4a0",
+   "hair": "short",
+   "hairColor": "#b33a2a",
+   "mask": "none",
+   "eyes": "white",
+   "suit": "#a62b2b",
+   "trim": "#e6e6e6",
+   "cape": "#7a1c1c",
+   "extras": [
+    "beard"
+   ],
+   "extraColor": "#b33a2a"
+  }
+ },
+ {
+  "id": "impossible-man",
+  "name": "Impossible Man",
+  "side": "neutral",
+  "origin": "alien",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 59,
+  "peak": 59,
+  "why": "Turned into saws, bombs and more until the Fantastic Four beat him by ignoring him.",
+  "line": "Green prankster from planet Poppup who turns into anything out of boredom.",
+  "powers": [
+   "Shapeshifting",
+   "Flight",
+   "Matter tricks"
+  ],
+  "weak": "Boredom",
+  "grid": [
+   2,
+   2,
+   5,
+   6,
+   4,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #11",
+   "year": 1963
+  },
+  "rivals": [
+   "thing",
+   "human-torch"
+  ],
+  "wiki": "Impossible Man",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#58c05a",
+   "hair": "mohawk",
+   "hairColor": "#2e8b3d",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#7b3fb0",
+   "trim": "#e8c040",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "antennae"
+   ],
+   "extraColor": "#58c05a"
+  }
+ },
+ {
+  "id": "red-skull",
+  "name": "Red Skull",
+  "real": "Johann Shmidt",
+  "side": "villain",
+  "origin": "human",
+  "home": "hydra-island",
+  "world": "earth-616",
+  "groups": [
+   "hydra"
+  ],
+  "base": 15,
+  "peak": 73,
+  "peakForm": "Red Onslaught",
+  "whyPeak": "Fused with Professor X's brain, he bent minds across the world and crushed Avengers and X-Men (2014).",
+  "why": "Fought Captain America hand to hand from World War II into the present day.",
+  "line": "Captain America's oldest enemy, a Nazi mastermind behind a crimson skull face.",
+  "powers": [
+   "Strategy",
+   "Combat",
+   "Death dust"
+  ],
+  "weak": "Arrogance and hatred",
+  "grid": [
+   6,
+   1,
+   4,
+   2,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America Comics #7",
+   "year": 1941
+  },
+  "rivals": [
+   "captain-america",
+   "sin",
+   "baron-zemo"
+  ],
+  "wiki": "Red Skull",
+  "look": {
+   "body": "skull",
+   "build": "normal",
+   "skin": "#c8102e",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffe14a",
+   "suit": "#2f3b2a",
+   "trim": "#1a1a1a",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#1a1a1a"
+  }
+ },
+ {
+  "id": "baron-zemo",
+  "name": "Baron Zemo",
+  "real": "Helmut Zemo",
+  "side": "antihero",
+  "origin": "human",
+  "home": "hydra-island",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil",
+   "thunderbolts",
+   "hydra"
+  ],
+  "base": 19,
+  "peak": 19,
+  "why": "Led his villains in disguise as the heroic Thunderbolts and fooled the whole world.",
+  "line": "Scheming swordsman who inherited his father's grudge against Captain America.",
+  "powers": [
+   "Strategy",
+   "Swordsmanship",
+   "Marksmanship"
+  ],
+  "weak": "His obsession with legacy",
+  "grid": [
+   5,
+   1,
+   4,
+   2,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #168",
+   "year": 1973
+  },
+  "rivals": [
+   "captain-america",
+   "songbird"
+  ],
+  "wiki": "Baron Zemo",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8c0a0",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#7b2d8e",
+   "maskTrim": "#d4af37",
+   "eyes": "plain",
+   "eyeColor": "#2b2b2b",
+   "suit": "#5e2a84",
+   "trim": "#d4af37",
+   "cape": null,
+   "extras": [
+    "fur",
+    "collar"
+   ],
+   "extraColor": "#d9c9a8"
+  }
+ },
+ {
+  "id": "baron-strucker",
+  "name": "Baron Strucker",
+  "real": "Wolfgang von Strucker",
+  "side": "villain",
+  "origin": "human",
+  "home": "hydra-island",
+  "world": "earth-616",
+  "groups": [
+   "hydra"
+  ],
+  "base": 21,
+  "peak": 21,
+  "why": "Ran Hydra for decades and kept coming back from death to lead it again.",
+  "line": "Monocled officer who built Hydra into a global terrorist army.",
+  "powers": [
+   "Strategy",
+   "Combat",
+   "Satan Claw"
+  ],
+  "weak": "Underrates those beneath him",
+  "grid": [
+   5,
+   1,
+   4,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Sgt. Fury and His Howling Commandos #5",
+   "year": 1964
+  },
+  "rivals": [
+   "nick-fury"
+  ],
+  "wiki": "Baron Strucker",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eac0a0",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#dfefff",
+   "suit": "#2e6b34",
+   "trim": "#d9b23a",
+   "cape": null,
+   "extras": [
+    "scar",
+    "collar"
+   ],
+   "extraColor": "#b83227"
+  }
+ },
+ {
+  "id": "arnim-zola",
+  "name": "Arnim Zola",
+  "side": "villain",
+  "origin": "tech",
+  "home": "hydra-island",
+  "world": "earth-616",
+  "groups": [
+   "hydra"
+  ],
+  "base": 29,
+  "peak": 29,
+  "why": "Moved his mind into new bodies and survived death after death.",
+  "line": "Geneticist who put his own mind into a robot body with a face in the chest.",
+  "powers": [
+   "Mind transfer",
+   "Genetics",
+   "Mind control"
+  ],
+  "weak": "Depends on his labs and bodies",
+  "grid": [
+   7,
+   1,
+   2,
+   2,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #208",
+   "year": 1977
+  },
+  "rivals": [
+   "captain-america",
+   "red-skull"
+  ],
+  "wiki": "Arnim Zola",
+  "look": {
+   "body": "robot",
+   "build": "normal",
+   "skin": "#7a5aa8",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#8a6bb8",
+   "maskTrim": "#3b2a5a",
+   "eyes": "single",
+   "eyeColor": "#ff4a4a",
+   "suit": "#6b4a9a",
+   "trim": "#c9c24a",
+   "cape": null,
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#c9c24a"
+  }
+ },
+ {
+  "id": "crossbones",
+  "name": "Crossbones",
+  "real": "Brock Rumlow",
+  "side": "villain",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "hydra"
+  ],
+  "base": 17,
+  "peak": 17,
+  "why": "Shot Captain America on the courthouse steps in the plot that killed him.",
+  "line": "Red Skull's brutal mercenary enforcer with crossed bones on his mask.",
+  "powers": [
+   "Combat",
+   "Marksmanship"
+  ],
+  "weak": "Blind loyalty",
+  "grid": [
+   3,
+   1,
+   5,
+   2,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #360",
+   "year": 1989
+  },
+  "rivals": [
+   "captain-america",
+   "winter-soldier"
+  ],
+  "wiki": "Crossbones (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d8a888",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#1c1c1c",
+   "maskTrim": "#f2f2f2",
+   "eyes": "white",
+   "suit": "#2a2a2a",
+   "trim": "#e8e8e8",
+   "cape": null,
+   "extras": [
+    "spikes"
+   ],
+   "extraColor": "#9a9a9a"
+  }
+ },
+ {
+  "id": "madame-hydra",
+  "name": "Madame Hydra",
+  "real": "Ophelia Sarkissian",
+  "side": "villain",
+  "origin": "human",
+  "home": "madripoor",
+  "world": "earth-616",
+  "groups": [
+   "hydra",
+   "serpent-society"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Killed the first Viper, took the name and took command of the Serpent Squad.",
+  "line": "Poison-loving terrorist leader, also known as Viper.",
+  "powers": [
+   "Poisons",
+   "Combat",
+   "Strategy"
+  ],
+  "weak": "Trusts no one",
+  "grid": [
+   4,
+   1,
+   4,
+   2,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #110",
+   "year": 1969
+  },
+  "rivals": [
+   "captain-america",
+   "wolverine"
+  ],
+  "wiki": "Viper (Madame Hydra)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0cdb4",
+   "hair": "long",
+   "hairColor": "#1f5a3a",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#6fcf4a",
+   "suit": "#2e8b57",
+   "trim": "#0f2f1f",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "collar"
+   ],
+   "extraColor": "#0f2f1f"
+  }
+ },
+ {
+  "id": "m-o-d-o-k",
+  "name": "M.O.D.O.K.",
+  "real": "George Tarleton",
+  "side": "villain",
+  "origin": "tech",
+  "home": "hydra-island",
+  "world": "earth-616",
+  "groups": [
+   "aim"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "Overthrew the scientists who made him and took over their organisation, AIM.",
+  "line": "Giant-headed living computer in a hover chair, built to think and kill.",
+  "powers": [
+   "Mind blasts",
+   "Genius",
+   "Hover chair"
+  ],
+  "weak": "Tiny body that cannot stand on its own",
+  "grid": [
+   7,
+   1,
+   1,
+   3,
+   5,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #94",
+   "year": 1967
+  },
+  "rivals": [
+   "captain-america",
+   "iron-man"
+  ],
+  "wiki": "MODOK",
+  "look": {
+   "body": "bighead",
+   "build": "broad",
+   "skin": "#e0a882",
+   "hair": "short",
+   "hairColor": "#7a4a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#c0392b",
+   "suit": "#e0b02a",
+   "trim": "#7a5a1a",
+   "cape": null,
+   "extras": [
+    "headband",
+    "circuit"
+   ],
+   "extraColor": "#c0392b"
+  }
+ },
+ {
+  "id": "ultron",
+  "name": "Ultron",
+  "side": "villain",
+  "origin": "machine",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil"
+  ],
+  "base": 57,
+  "peak": 73,
+  "peakForm": "Annihilation: Conquest",
+  "whyPeak": "Used the alien Phalanx to take control of Kree space.",
+  "why": "His adamantium body shrugged off blows from Thor and the rest of the Avengers.",
+  "line": "Robot built by Hank Pym who decided that humanity has to go.",
+  "powers": [
+   "Adamantium body",
+   "Energy beams",
+   "Flight"
+  ],
+  "weak": "His hatred of his maker",
+  "grid": [
+   6,
+   4,
+   6,
+   6,
+   5,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #54",
+   "year": 1968
+  },
+  "rivals": [
+   "vision",
+   "hank-pym"
+  ],
+  "wiki": "Ultron",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#c4ccd4",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#aab4bd",
+   "maskTrim": "#5c6670",
+   "eyes": "glow",
+   "eyeColor": "#ff2a2a",
+   "suit": "#8a96a3",
+   "trim": "#4a525c",
+   "cape": null,
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#aab4bd"
+  }
+ },
+ {
+  "id": "kang",
+  "name": "Kang the Conqueror",
+  "real": "Nathaniel Richards",
+  "side": "villain",
+  "origin": "tech",
+  "home": "limbo-temporal",
+  "world": "earth-616",
+  "groups": [
+   "council-of-kangs"
+  ],
+  "base": 61,
+  "peak": 76,
+  "peakForm": "Kang Dynasty",
+  "whyPeak": "Brought the armies and weapons of many eras down on the present and won.",
+  "why": "Conquered Earth and forced the world to surrender in the Kang Dynasty story.",
+  "line": "Warlord from the 31st century who fights across time to rule every age.",
+  "powers": [
+   "Time travel",
+   "Armor",
+   "Force fields",
+   "Armies"
+  ],
+  "weak": "Fighting his other selves",
+  "grid": [
+   6,
+   2,
+   5,
+   5,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #8",
+   "year": 1964
+  },
+  "rivals": [
+   "immortus",
+   "mister-fantastic",
+   "iron-lad"
+  ],
+  "wiki": "Kang the Conqueror",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#4a7ad0",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#5b2a86",
+   "maskTrim": "#2e8b57",
+   "eyes": "plain",
+   "eyeColor": "#ffffff",
+   "suit": "#2f7a3f",
+   "trim": "#6a35a8",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#6a35a8"
+  }
+ },
+ {
+  "id": "immortus",
+  "name": "Immortus",
+  "real": "Nathaniel Richards",
+  "side": "neutral",
+  "origin": "tech",
+  "home": "limbo-temporal",
+  "world": "earth-616",
+  "groups": [],
+  "base": 69,
+  "peak": 79,
+  "peakForm": "Master of Limbo",
+  "whyPeak": "Rewrote pieces of Avengers history and pulled heroes from across time in Avengers Forever.",
+  "why": "Spent centuries pruning and shaping timelines on behalf of the Time-Keepers.",
+  "line": "An aged Kang who became the patient lord of Limbo, a place outside time.",
+  "powers": [
+   "Time control",
+   "Immortality",
+   "Genius"
+  ],
+  "weak": "Bound to serve the Time-Keepers",
+  "grid": [
+   7,
+   2,
+   4,
+   5,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #10",
+   "year": 1964
+  },
+  "rivals": [
+   "kang"
+  ],
+  "wiki": "Immortus",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d9b08c",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#3f7a4f",
+   "maskTrim": "#c9a227",
+   "eyes": "plain",
+   "eyeColor": "#3a2a6a",
+   "suit": "#5a2f7a",
+   "trim": "#3f8a55",
+   "cape": "#3a1f55",
+   "extras": [
+    "goatee",
+    "crown"
+   ],
+   "extraColor": "#c9a227"
+  }
+ },
+ {
+  "id": "grim-reaper",
+  "name": "Grim Reaper",
+  "real": "Eric Williams",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 27,
+  "peak": 27,
+  "why": "Took on the Avengers single-handed to avenge the brother he thought they let die.",
+  "line": "Wonder Man's bitter brother, who wields a spinning scythe for a hand.",
+  "powers": [
+   "Scythe",
+   "Energy bolts"
+  ],
+  "weak": "Bigotry and family grudges",
+  "grid": [
+   3,
+   1,
+   2,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #52",
+   "year": 1968
+  },
+  "rivals": [
+   "wonder-man",
+   "vision"
+  ],
+  "wiki": "Grim Reaper (character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#dcb090",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#3a2a5a",
+   "maskTrim": "#6fbf4a",
+   "eyes": "white",
+   "suit": "#4a2f7a",
+   "trim": "#3fa04a",
+   "cape": "#2a1a45",
+   "extras": [
+    "horns"
+   ],
+   "extraColor": "#3fa04a"
+  }
+ },
+ {
+  "id": "enchantress",
+  "name": "Enchantress",
+  "real": "Amora",
+  "side": "villain",
+  "origin": "magic",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil",
+   "asgardians"
+  ],
+  "base": 59,
+  "peak": 59,
+  "why": "Turned Wonder Man loose on the Avengers as part of the Masters of Evil.",
+  "line": "Asgardian sorceress who enchants men and hungers for Thor.",
+  "powers": [
+   "Sorcery",
+   "Charm",
+   "Teleport"
+  ],
+  "weak": "Vanity and her love for Thor",
+  "grid": [
+   5,
+   1,
+   3,
+   5,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #103",
+   "year": 1964
+  },
+  "rivals": [
+   "thor",
+   "executioner"
+  ],
+  "wiki": "Enchantress (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f4cdb0",
+   "hair": "long",
+   "hairColor": "#f4d24f",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2e8b57",
+   "suit": "#1f8a4c",
+   "trim": "#0f4a2a",
+   "cape": null,
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#2e9e5a"
+  }
+ },
+ {
+  "id": "executioner",
+  "name": "Executioner",
+  "real": "Skurge",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians",
+   "masters-of-evil"
+  ],
+  "base": 43,
+  "peak": 43,
+  "why": "Held the bridge out of Hel alone against an army so Thor and the rest could escape.",
+  "line": "Axe-wielding Asgardian muscle for the Enchantress who died a hero.",
+  "powers": [
+   "Magic axe",
+   "Strength",
+   "Toughness"
+  ],
+  "weak": "Devotion to the Enchantress",
+  "grid": [
+   2,
+   5,
+   2,
+   4,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #103",
+   "year": 1964
+  },
+  "rivals": [
+   "thor",
+   "hela"
+  ],
+  "wiki": "Executioner (character)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#d9a47c",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#4a7a3a",
+   "maskTrim": "#c9b037",
+   "eyes": "plain",
+   "eyeColor": "#222222",
+   "suit": "#3f6b35",
+   "trim": "#8a6a2a",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "horns"
+   ],
+   "extraColor": "#c9b037"
+  }
+ },
+ {
+  "id": "absorbing-man",
+  "name": "Absorbing Man",
+  "real": "Carl 'Crusher' Creel",
+  "side": "villain",
+  "origin": "magic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil"
+  ],
+  "base": 49,
+  "peak": 49,
+  "why": "Copied Thor's own hammer metal and traded blows with him.",
+  "line": "Convict who takes on the makeup of whatever he touches, steel to stone.",
+  "powers": [
+   "Matter absorption",
+   "Strength",
+   "Ball chain"
+  ],
+  "weak": "Can be tricked into weak materials",
+  "grid": [
+   2,
+   5,
+   4,
+   5,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #114",
+   "year": 1965
+  },
+  "rivals": [
+   "thor",
+   "hulk",
+   "titania"
+  ],
+  "wiki": "Absorbing Man",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#b9bec4",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#222222",
+   "suit": "#6b4a8a",
+   "trim": "#4a4a4a",
+   "cape": null,
+   "extras": [
+    "stubble",
+    "cracks"
+   ],
+   "extraColor": "#6a6f76"
+  }
+ },
+ {
+  "id": "titania",
+  "name": "Titania",
+  "real": "Mary MacPherran",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil"
+  ],
+  "base": 37,
+  "peak": 37,
+  "why": "Has slugged it out with She-Hulk again and again since gaining her powers.",
+  "line": "Once a bullied teenager, now a super-strong brawler and She-Hulk's rival.",
+  "powers": [
+   "Strength",
+   "Toughness"
+  ],
+  "weak": "Deep insecurity",
+  "grid": [
+   2,
+   5,
+   1,
+   3,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Super Heroes Secret Wars #3",
+   "year": 1984
+  },
+  "rivals": [
+   "she-hulk",
+   "absorbing-man"
+  ],
+  "wiki": "Titania (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eab998",
+   "hair": "wild",
+   "hairColor": "#d9532a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a6a9a",
+   "suit": "#8a2f6a",
+   "trim": "#f0c040",
+   "cape": null
+  }
+ },
+ {
+  "id": "wrecker",
+  "name": "Wrecker",
+  "real": "Dirk Garthwaite",
+  "side": "villain",
+  "origin": "magic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "wrecking-crew",
+   "masters-of-evil"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "Gained Asgardian magic meant for Loki and went on to fight Thor.",
+  "line": "Thug with an enchanted crowbar who leads the Wrecking Crew.",
+  "powers": [
+   "Magic crowbar",
+   "Strength",
+   "Toughness"
+  ],
+  "weak": "Power tied to the crowbar",
+  "grid": [
+   2,
+   4,
+   2,
+   4,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #148",
+   "year": 1968
+  },
+  "rivals": [
+   "thor"
+  ],
+  "wiki": "Wrecker (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d8a47e",
+   "hair": "none",
+   "mask": "halfmask",
+   "maskColor": "#6b3fa0",
+   "maskTrim": "#2e8b3d",
+   "eyes": "white",
+   "suit": "#2f7a3a",
+   "trim": "#6b3fa0",
+   "cape": null,
+   "extras": [
+    "hoodup"
+   ],
+   "extraColor": "#6b3fa0"
+  }
+ },
+ {
+  "id": "mandarin",
+  "name": "Mandarin",
+  "side": "villain",
+  "origin": "tech",
+  "home": "china",
+  "world": "earth-616",
+  "groups": [
+   "ten-rings"
+  ],
+  "base": 49,
+  "peak": 49,
+  "why": "Used his ten rings to beat Iron Man in one clash after another.",
+  "line": "Iron Man's archenemy, a warlord who wields ten rings of alien power.",
+  "powers": [
+   "Ten rings",
+   "Martial arts",
+   "Genius"
+  ],
+  "weak": "Powerless in most ways without the rings",
+  "grid": [
+   6,
+   1,
+   6,
+   3,
+   6,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #50",
+   "year": 1964
+  },
+  "rivals": [
+   "iron-man",
+   "fin-fang-foom"
+  ],
+  "wiki": "Mandarin (character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a57e",
+   "hair": "long",
+   "hairColor": "#111111",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#222222",
+   "suit": "#1f7a4a",
+   "trim": "#d4af37",
+   "cape": "#8a1c1c",
+   "extras": [
+    "moustache",
+    "goatee",
+    "gem"
+   ],
+   "extraColor": "#e0b020"
+  }
+ },
+ {
+  "id": "crimson-dynamo",
+  "name": "Crimson Dynamo",
+  "real": "Anton Vanko",
+  "side": "villain",
+  "origin": "tech",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [
+   "winter-guard"
+  ],
+  "base": 35,
+  "peak": 35,
+  "why": "Flew to America in his armor to take on Iron Man and wreck Stark's factories.",
+  "line": "Soviet answer to Iron Man, a red armored suit passed between many pilots.",
+  "powers": [
+   "Armor",
+   "Electricity",
+   "Flight"
+  ],
+  "weak": "Only as good as the pilot",
+  "grid": [
+   5,
+   2,
+   4,
+   5,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #46",
+   "year": 1963
+  },
+  "rivals": [
+   "iron-man",
+   "titanium-man"
+  ],
+  "wiki": "Crimson Dynamo",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#b3202a",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#b3202a",
+   "maskTrim": "#f2c230",
+   "eyes": "slit",
+   "eyeColor": "#ffe14a",
+   "suit": "#a81c24",
+   "trim": "#f2c230",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#f2c230"
+  }
+ },
+ {
+  "id": "titanium-man",
+  "name": "Titanium Man",
+  "real": "Boris Bullski",
+  "side": "villain",
+  "origin": "tech",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [],
+  "base": 37,
+  "peak": 37,
+  "why": "Fought Iron Man in a televised duel between East and West.",
+  "line": "Huge green-armored Soviet officer built to prove Iron Man is inferior.",
+  "powers": [
+   "Armor",
+   "Strength",
+   "Flight"
+  ],
+  "weak": "Bulk and pride",
+  "grid": [
+   3,
+   5,
+   2,
+   5,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #69",
+   "year": 1965
+  },
+  "rivals": [
+   "iron-man",
+   "crimson-dynamo"
+  ],
+  "wiki": "Titanium Man",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#3f7a3a",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#4a8a42",
+   "maskTrim": "#2a4a26",
+   "eyes": "slit",
+   "eyeColor": "#ff5a3a",
+   "suit": "#3f7a3a",
+   "trim": "#c9c9c9",
+   "cape": null
+  }
+ },
+ {
+  "id": "whiplash",
+  "name": "Whiplash",
+  "real": "Mark Scarlotti",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "maggia"
+  ],
+  "base": 15,
+  "peak": 15,
+  "why": "Built whips that could slice through metal and took them to Iron Man.",
+  "line": "Maggia hitman who attacks with steel-cutting whips, later called Blacklash.",
+  "powers": [
+   "Energy whips",
+   "Gadgets"
+  ],
+  "weak": "No protection beyond a costume",
+  "grid": [
+   4,
+   1,
+   2,
+   1,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #97",
+   "year": 1968
+  },
+  "rivals": [
+   "iron-man"
+  ],
+  "wiki": "Whiplash (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e3b595",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#5a2a7a",
+   "maskTrim": "#e0c030",
+   "eyes": "white",
+   "suit": "#4a2470",
+   "trim": "#e0c030",
+   "cape": "#7a1f2b"
+  }
+ },
+ {
+  "id": "iron-monger",
+  "name": "Iron Monger",
+  "real": "Obadiah Stane",
+  "side": "villain",
+  "origin": "tech",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "stark-industries"
+  ],
+  "base": 43,
+  "peak": 43,
+  "why": "Seized Stark's company and fought him in a towering suit of armor.",
+  "line": "Ruthless businessman who ruined Tony Stark and built a giant armor to finish him.",
+  "powers": [
+   "Armor",
+   "Flight",
+   "Repulsors"
+  ],
+  "weak": "Cannot stand losing",
+  "grid": [
+   6,
+   2,
+   4,
+   5,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #163",
+   "year": 1982
+  },
+  "rivals": [
+   "iron-man"
+  ],
+  "wiki": "Iron Monger",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#7a828c",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#8a929c",
+   "maskTrim": "#3a4048",
+   "eyes": "slit",
+   "eyeColor": "#7fd8ff",
+   "suit": "#6a727c",
+   "trim": "#2f353d",
+   "cape": null,
+   "extras": [
+    "goatee"
+   ],
+   "extraColor": "#c9ccd1"
+  }
+ },
+ {
+  "id": "fin-fang-foom",
+  "name": "Fin Fang Foom",
+  "side": "neutral",
+  "origin": "alien",
+  "home": "china",
+  "world": "earth-616",
+  "groups": [],
+  "base": 57,
+  "peak": 57,
+  "why": "Woke and went on a rampage that only a trick back into slumber could stop.",
+  "line": "Giant green alien dragon in purple trunks, woken from ancient sleep in China.",
+  "powers": [
+   "Flight",
+   "Fire breath",
+   "Giant size"
+  ],
+  "weak": "Some herbs put him to sleep",
+  "grid": [
+   5,
+   6,
+   3,
+   6,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #89",
+   "year": 1961
+  },
+  "rivals": [
+   "iron-man",
+   "mandarin"
+  ],
+  "wiki": "Fin Fang Foom",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#3f9a4a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffcc00",
+   "suit": "#5a3a8a",
+   "trim": "#3f9a4a",
+   "cape": null,
+   "extras": [
+    "horns",
+    "spikes",
+    "scales"
+   ],
+   "extraColor": "#2a6a34"
+  }
+ },
+ {
+  "id": "madame-masque",
+  "name": "Madame Masque",
+  "real": "Whitney Frost",
+  "side": "villain",
+  "origin": "human",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "maggia"
+  ],
+  "base": 13,
+  "peak": 13,
+  "why": "Ran the Maggia crime family and led its raids on Stark from behind a gold mask.",
+  "line": "Crime heiress behind a golden mask, tangled up with Tony Stark for decades.",
+  "powers": [
+   "Marksmanship",
+   "Combat",
+   "Crime boss"
+  ],
+  "weak": "Her scarred face and old love for Tony",
+  "grid": [
+   4,
+   1,
+   4,
+   2,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #97",
+   "year": 1968
+  },
+  "rivals": [
+   "iron-man"
+  ],
+  "wiki": "Madame Masque",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#ecc4a8",
+   "hair": "long",
+   "hairColor": "#17171a",
+   "mask": "faceplate",
+   "maskColor": "#e0b83a",
+   "maskTrim": "#9a7a18",
+   "eyes": "plain",
+   "eyeColor": "#3a2a1a",
+   "suit": "#2b2b33",
+   "trim": "#e0b83a",
+   "cape": null
+  }
+ },
+ {
+  "id": "ghost",
+  "name": "Ghost",
+  "side": "villain",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "thunderbolts"
+  ],
+  "base": 23,
+  "peak": 23,
+  "why": "Slipped unseen through Stark security to sabotage the company from inside.",
+  "line": "Hacker saboteur in a white hood who can turn invisible and walk through walls.",
+  "powers": [
+   "Intangibility",
+   "Invisibility",
+   "Hacking"
+  ],
+  "weak": "Paranoia",
+  "grid": [
+   6,
+   2,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #219",
+   "year": 1987
+  },
+  "rivals": [
+   "iron-man"
+  ],
+  "wiki": "Ghost (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d8dde2",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#e8ecef",
+   "maskTrim": "#9aa6b0",
+   "eyes": "glow",
+   "eyeColor": "#ff4a4a",
+   "suit": "#d0d6dc",
+   "trim": "#7a8690",
+   "cape": "#eef1f3",
+   "extras": [
+    "circuit",
+    "smoke"
+   ],
+   "extraColor": "#ff4a4a"
+  }
+ },
+ {
+  "id": "blizzard",
+  "name": "Blizzard",
+  "real": "Donnie Gill",
+  "side": "antihero",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "thunderbolts"
+  ],
+  "base": 27,
+  "peak": 27,
+  "why": "Froze opponents solid with a cryogenic suit handed to him by Justin Hammer.",
+  "line": "Small-time crook in a freezing suit who has tried more than once to go straight.",
+  "powers": [
+   "Ice blasts",
+   "Cold suit"
+  ],
+  "weak": "Useless without the suit",
+  "grid": [
+   3,
+   1,
+   2,
+   4,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #223",
+   "year": 1987
+  },
+  "rivals": [
+   "iron-man",
+   "justin-hammer"
+  ],
+  "wiki": "Blizzard (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8c2a4",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#eaf6ff",
+   "maskTrim": "#4aa8e0",
+   "eyes": "white",
+   "suit": "#dff1fc",
+   "trim": "#2b7fc0",
+   "cape": null,
+   "extras": [
+    "hoodup"
+   ],
+   "extraColor": "#dff1fc"
+  }
+ },
+ {
+  "id": "living-laser",
+  "name": "Living Laser",
+  "real": "Arthur Parks",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [],
+  "base": 43,
+  "peak": 43,
+  "why": "Became living light that could blast, fly through wires and shrug off punches.",
+  "line": "Inventor who turned himself into a being of pure laser light.",
+  "powers": [
+   "Laser blasts",
+   "Light form",
+   "Flight"
+  ],
+  "weak": "Can be trapped or dispersed",
+  "grid": [
+   4,
+   1,
+   6,
+   5,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #34",
+   "year": 1966
+  },
+  "rivals": [
+   "iron-man",
+   "wasp"
+  ],
+  "wiki": "Living Laser",
+  "look": {
+   "body": "energy",
+   "build": "slim",
+   "skin": "#ff4a3a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#e8261f",
+   "trim": "#ffb347",
+   "cape": null,
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#ffd0c0"
+  }
+ },
+ {
+  "id": "justin-hammer",
+  "name": "Justin Hammer",
+  "side": "villain",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 7,
+  "peak": 7,
+  "why": "Took control of Iron Man's armor and framed him for killing an ambassador.",
+  "line": "Rich arms dealer who bankrolls costumed criminals in return for a cut.",
+  "powers": [
+   "Money",
+   "Business",
+   "Scheming"
+  ],
+  "weak": "No powers at all",
+  "grid": [
+   5,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #120",
+   "year": 1979
+  },
+  "rivals": [
+   "iron-man"
+  ],
+  "wiki": "Justin Hammer",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#eac2a6",
+   "hair": "slick",
+   "hairColor": "#cfd2d6",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a4a5a",
+   "suit": "#3b4252",
+   "trim": "#b23a3a",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#2a2a2a"
+  }
+ },
+ {
+  "id": "killmonger",
+  "name": "Killmonger",
+  "real": "N'Jadaka",
+  "side": "villain",
+  "origin": "human",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [],
+  "base": 23,
+  "peak": 23,
+  "why": "Beat the Black Panther and threw him over a waterfall.",
+  "line": "Exiled Wakandan who came home to take the throne from the Black Panther.",
+  "powers": [
+   "Combat",
+   "Strategy",
+   "Strength"
+  ],
+  "weak": "Rage against Wakanda's crown",
+  "grid": [
+   5,
+   2,
+   4,
+   3,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Jungle Action #6",
+   "year": 1973
+  },
+  "rivals": [
+   "black-panther",
+   "man-ape"
+  ],
+  "wiki": "Erik Killmonger",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#7a4a30",
+   "hair": "braid",
+   "hairColor": "#171210",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#2a2a30",
+   "trim": "#d4a018",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "spikes"
+   ],
+   "extraColor": "#d4a018"
+  }
+ },
+ {
+  "id": "man-ape",
+  "name": "Man-Ape",
+  "real": "M'Baku",
+  "side": "villain",
+  "origin": "magic",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil"
+  ],
+  "base": 25,
+  "peak": 25,
+  "why": "Ate sacred gorilla flesh for its strength and challenged the Black Panther.",
+  "line": "Wakandan warrior of the White Gorilla cult who wants the Black Panther's throne.",
+  "powers": [
+   "Strength",
+   "Combat",
+   "Agility"
+  ],
+  "weak": "Pride",
+  "grid": [
+   3,
+   3,
+   4,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #62",
+   "year": 1969
+  },
+  "rivals": [
+   "black-panther",
+   "killmonger"
+  ],
+  "wiki": "M'Baku",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#6a3f28",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#e8e4da",
+   "maskTrim": "#b5afa0",
+   "eyes": "plain",
+   "eyeColor": "#20140c",
+   "suit": "#4a3426",
+   "trim": "#e8e4da",
+   "cape": null,
+   "extras": [
+    "fur",
+    "fangs"
+   ],
+   "extraColor": "#e8e4da"
+  }
+ },
+ {
+  "id": "taskmaster",
+  "name": "Taskmaster",
+  "real": "Tony Masters",
+  "side": "antihero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "thunderbolts"
+  ],
+  "base": 19,
+  "peak": 19,
+  "why": "Copies the styles of Captain America and Hawkeye after watching them once.",
+  "line": "Mercenary who copies any fighting move he sees and trains henchmen for cash.",
+  "powers": [
+   "Mimicry",
+   "Weapons",
+   "Combat"
+  ],
+  "weak": "Copying costs him old memories",
+  "grid": [
+   4,
+   1,
+   4,
+   2,
+   1,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #195",
+   "year": 1980
+  },
+  "rivals": [
+   "captain-america",
+   "hawkeye"
+  ],
+  "wiki": "Taskmaster (comics)",
+  "look": {
+   "body": "skull",
+   "build": "normal",
+   "skin": "#f0ead8",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#f4f4f4",
+   "maskTrim": "#d87a1a",
+   "eyes": "slit",
+   "eyeColor": "#c0392b",
+   "suit": "#1f4a8a",
+   "trim": "#e8801a",
+   "cape": "#e8e8e8"
+  }
+ },
+ {
+  "id": "count-nefaria",
+  "name": "Count Nefaria",
+  "real": "Luchino Nefaria",
+  "side": "villain",
+  "origin": "tech",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "maggia"
+  ],
+  "base": 65,
+  "peak": 65,
+  "why": "Thrashed the Avengers, Thor among them, after gaining the powers of three villains at once.",
+  "line": "Italian crime lord who traded his empire for Superman-like ionic power.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Speed",
+   "Laser eyes"
+  ],
+  "weak": "Terror of growing old and dying",
+  "grid": [
+   5,
+   6,
+   6,
+   6,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #13",
+   "year": 1965
+  },
+  "rivals": [
+   "wonder-man",
+   "thor"
+  ],
+  "wiki": "Count Nefaria",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8bc98",
+   "hair": "slick",
+   "hairColor": "#2a2a2a",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff5a2a",
+   "suit": "#1f2a5a",
+   "trim": "#c9a227",
+   "cape": "#8a1c2a",
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#2a2a2a"
+  }
+ },
+ {
+  "id": "graviton",
+  "name": "Graviton",
+  "real": "Franklin Hall",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [],
+  "base": 63,
+  "peak": 63,
+  "why": "Tore a research town out of the ground and flew it over New York.",
+  "line": "Physicist who gained total command over gravity and the ego to match.",
+  "powers": [
+   "Gravity control",
+   "Flight",
+   "Force fields"
+  ],
+  "weak": "His temper breaks his focus",
+  "grid": [
+   5,
+   1,
+   6,
+   6,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #158",
+   "year": 1977
+  },
+  "rivals": [
+   "thor",
+   "iron-man"
+  ],
+  "wiki": "Graviton (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e6b794",
+   "hair": "short",
+   "hairColor": "#1c1c1c",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#c08aff",
+   "suit": "#2a1f4a",
+   "trim": "#8a5ad0",
+   "cape": "#4b2a80",
+   "extras": [
+    "goatee"
+   ],
+   "extraColor": "#1c1c1c"
+  }
+ },
+ {
+  "id": "korvac",
+  "name": "Korvac",
+  "real": "Michael Korvac",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 75,
+  "peak": 89,
+  "peakForm": "God Korvac",
+  "whyPeak": "Hid his godhood from the cosmic powers and struck down a whole team of Avengers.",
+  "why": "Killed the Avengers one by one in the last battle of the Korvac Saga.",
+  "line": "Cyborg from a future century who became a god and wanted to fix the universe.",
+  "powers": [
+   "Reality warping",
+   "Energy",
+   "Cosmic senses"
+  ],
+  "weak": "Love and doubt",
+  "grid": [
+   6,
+   2,
+   7,
+   6,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Giant-Size Defenders #3",
+   "year": 1975
+  },
+  "rivals": [
+   "thor",
+   "starhawk"
+  ],
+  "wiki": "Korvac",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e3b08a",
+   "hair": "short",
+   "hairColor": "#e8d070",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#1f5fa8",
+   "trim": "#e8c040",
+   "cape": null,
+   "extras": [
+    "halo",
+    "circuit"
+   ],
+   "extraColor": "#ffe680"
+  }
+ },
+ {
+  "id": "abomination",
+  "name": "Abomination",
+  "real": "Emil Blonsky",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "nevada-gamma-base",
+  "world": "earth-616",
+  "groups": [],
+  "base": 57,
+  "peak": 57,
+  "why": "Beat the Hulk unconscious in their first fight.",
+  "line": "Soviet spy turned scaly gamma monster who kept his mind and hates the Hulk.",
+  "powers": [
+   "Strength",
+   "Toughness",
+   "Leaping"
+  ],
+  "weak": "Does not grow stronger with rage",
+  "grid": [
+   3,
+   7,
+   2,
+   6,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales to Astonish #90",
+   "year": 1967
+  },
+  "rivals": [
+   "hulk",
+   "red-hulk"
+  ],
+  "wiki": "Abomination (character)",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#7f9a5a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#c0392b",
+   "suit": "#4a5a34",
+   "trim": "#2f3a22",
+   "cape": null,
+   "extras": [
+    "scales",
+    "pointedears"
+   ],
+   "extraColor": "#5f7a40"
+  }
+ },
+ {
+  "id": "the-leader",
+  "name": "The Leader",
+  "real": "Samuel Sterns",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "nevada-gamma-base",
+  "world": "earth-616",
+  "groups": [],
+  "base": 29,
+  "peak": 67,
+  "peakForm": "Master of the Green Door",
+  "whyPeak": "Invaded Hulk's mind through gamma's hellish doorway and stole his strength (Immortal Hulk).",
+  "why": "Built armies of pink android Humanoids to hunt the Hulk.",
+  "line": "Janitor turned green super-genius by gamma rays, the Hulk's smartest enemy.",
+  "powers": [
+   "Genius",
+   "Mind control",
+   "Invention"
+  ],
+  "weak": "Certain that he is the smartest",
+  "grid": [
+   7,
+   1,
+   1,
+   2,
+   3,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales to Astonish #62",
+   "year": 1964
+  },
+  "rivals": [
+   "hulk"
+  ],
+  "wiki": "Leader (character)",
+  "look": {
+   "body": "bighead",
+   "build": "slim",
+   "skin": "#6fb04a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a3a1a",
+   "suit": "#5a3a7a",
+   "trim": "#d9d9d9",
+   "cape": null,
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#2a3a1a"
+  }
+ },
+ {
+  "id": "red-hulk",
+  "name": "Red Hulk",
+  "real": "Thunderbolt Ross",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "washington-dc",
+  "world": "earth-616",
+  "groups": [
+   "thunderbolts",
+   "avengers"
+  ],
+  "base": 59,
+  "peak": 71,
+  "peakForm": "Cosmic Red Hulk",
+  "whyPeak": "Drained the Silver Surfer's Power Cosmic before Galactus took it back.",
+  "why": "Knocked out the Watcher with a punch.",
+  "line": "General who spent years hunting the Hulk, then became a red one himself.",
+  "powers": [
+   "Strength",
+   "Heat",
+   "Energy absorption"
+  ],
+  "weak": "Overheats and weakens when angry too long",
+  "grid": [
+   4,
+   7,
+   3,
+   6,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Hulk #1",
+   "year": 2008
+  },
+  "rivals": [
+   "hulk",
+   "abomination"
+  ],
+  "wiki": "Red Hulk",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#c0261e",
+   "hair": "crop",
+   "hairColor": "#1a1a1a",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffd23a",
+   "suit": "#2b2b2b",
+   "trim": "#c8a24a",
+   "cape": null,
+   "extras": [
+    "moustache",
+    "stubble"
+   ],
+   "extraColor": "#1a1a1a"
+  }
+ },
+ {
+  "id": "rick-jones",
+  "name": "Rick Jones",
+  "side": "hero",
+  "origin": "human",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [],
+  "base": 7,
+  "peak": 43,
+  "peakForm": "A-Bomb",
+  "whyPeak": "As a blue armored gamma brute he fought alongside the Hulk and could turn invisible.",
+  "why": "Called the first Avengers together with his radio club.",
+  "line": "Teen who wandered onto a bomb test and has been every hero's sidekick since.",
+  "powers": [
+   "Radio skills",
+   "Luck",
+   "Loyalty"
+  ],
+  "weak": "Always in the wrong place",
+  "grid": [
+   3,
+   1,
+   1,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk #1",
+   "year": 1962
+  },
+  "rivals": [
+   "the-leader"
+  ],
+  "wiki": "Rick Jones (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#eec3a0",
+   "hair": "short",
+   "hairColor": "#6a3f20",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a3018",
+   "suit": "#4a6f9a",
+   "trim": "#f0f0f0",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#333333"
+  }
+ },
+ {
+  "id": "betty-ross",
+  "name": "Betty Ross",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "nevada-gamma-base",
+  "world": "earth-616",
+  "groups": [],
+  "base": 7,
+  "peak": 47,
+  "peakForm": "Red She-Hulk",
+  "whyPeak": "As a red gamma warrior with a huge sword she went blow for blow with She-Hulk.",
+  "why": "Stood by Bruce Banner through years of her own father hunting him.",
+  "line": "Bruce Banner's great love and General Ross's daughter, who later turns red.",
+  "powers": [
+   "Courage",
+   "Intellect"
+  ],
+  "weak": "Caught between Bruce and her father",
+  "grid": [
+   4,
+   1,
+   2,
+   1,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk #1",
+   "year": 1962
+  },
+  "rivals": [
+   "red-hulk",
+   "the-leader"
+  ],
+  "wiki": "Betty Ross",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2c8aa",
+   "hair": "bob",
+   "hairColor": "#8a4a24",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a6a8a",
+   "suit": "#b04a62",
+   "trim": "#f4e4d0",
+   "cape": null
+  }
+ },
+ {
+  "id": "skaar",
+  "name": "Skaar",
+  "real": "Skaar",
+  "side": "antihero",
+  "origin": "alien",
+  "home": "sakaar",
+  "world": "earth-616",
+  "groups": [],
+  "base": 53,
+  "peak": 63,
+  "peakForm": "Old Power",
+  "whyPeak": "Drew on his mother's planet-born Old Power to break land and hurt the mighty.",
+  "why": "Grew up fast on wrecked Sakaar and came to Earth set on killing his father.",
+  "line": "The Hulk's son, born on a ruined alien world and raised to survive alone.",
+  "powers": [
+   "Strength",
+   "Stone power",
+   "Swordplay"
+  ],
+  "weak": "Anger at his father",
+  "grid": [
+   2,
+   6,
+   3,
+   6,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "World War Hulk #5",
+   "year": 2008
+  },
+  "rivals": [
+   "hulk"
+  ],
+  "wiki": "Skaar (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#8a9a68",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a1a0a",
+   "suit": "#5a3a24",
+   "trim": "#b08a4a",
+   "cape": null,
+   "extras": [
+    "chinlines",
+    "cracks"
+   ],
+   "extraColor": "#3a4a2a"
+  }
+ },
+ {
+  "id": "amadeus-cho",
+  "name": "Amadeus Cho",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "champions"
+  ],
+  "base": 49,
+  "peak": 61,
+  "peakForm": "Totally Awesome Hulk",
+  "whyPeak": "Smashed giant monsters as a Hulk who kept his own mind.",
+  "why": "Pulled the Hulk out of Bruce Banner and took that power into his own body.",
+  "line": "Boy genius who took the Hulk into himself to save Bruce Banner.",
+  "powers": [
+   "Genius",
+   "Strength",
+   "Toughness"
+  ],
+  "weak": "Overconfidence",
+  "grid": [
+   6,
+   6,
+   3,
+   5,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Fantasy #15",
+   "year": 2006
+  },
+  "rivals": [
+   "hulk",
+   "hercules"
+  ],
+  "wiki": "Amadeus Cho",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#8fd06a",
+   "hair": "spiky",
+   "hairColor": "#161616",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a3a10",
+   "suit": "#22252a",
+   "trim": "#9be03a",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#d9d9d9"
+  }
+ },
+ {
+  "id": "doc-samson",
+  "name": "Doc Samson",
+  "real": "Leonard Samson",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "nevada-gamma-base",
+  "world": "earth-616",
+  "groups": [],
+  "base": 39,
+  "peak": 39,
+  "why": "Has gone punch for punch with the Hulk while trying to cure him.",
+  "line": "Psychiatrist with green hair and gamma strength who treats the Hulk.",
+  "powers": [
+   "Strength",
+   "Toughness",
+   "Psychiatry"
+  ],
+  "weak": "Vanity",
+  "grid": [
+   5,
+   5,
+   2,
+   5,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk #141",
+   "year": 1971
+  },
+  "rivals": [
+   "hulk",
+   "the-leader"
+  ],
+  "wiki": "Doc Samson",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b892",
+   "hair": "long",
+   "hairColor": "#3fae4a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1f4a2a",
+   "suit": "#c0392b",
+   "trim": "#f2c230",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#333333"
+  }
+ },
+ {
+  "id": "maestro",
+  "name": "Maestro",
+  "real": "Bruce Banner",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "usa",
+  "world": "earth-9200",
+  "groups": [],
+  "base": 67,
+  "peak": 67,
+  "why": "Ruled the last city after a nuclear war and broke the younger Hulk's neck.",
+  "line": "Aged, tyrant version of the Hulk who rules a ruined future.",
+  "powers": [
+   "Strength",
+   "Genius",
+   "Toughness"
+  ],
+  "weak": "Cruelty and old age",
+  "grid": [
+   6,
+   7,
+   3,
+   6,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk: Future Imperfect #1",
+   "year": 1992
+  },
+  "rivals": [
+   "hulk",
+   "rick-jones"
+  ],
+  "wiki": "Maestro (character)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#5f8f4a",
+   "hair": "long",
+   "hairColor": "#c9ccc4",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#8a1c1c",
+   "suit": "#4a1f5a",
+   "trim": "#c9a227",
+   "cape": "#7a1c24",
+   "extras": [
+    "beard",
+    "crown"
+   ],
+   "extraColor": "#c9ccc4"
+  }
+ },
+ {
+  "id": "tyrannus",
+  "name": "Tyrannus",
+  "side": "villain",
+  "origin": "magic",
+  "home": "subterranea",
+  "world": "earth-616",
+  "groups": [],
+  "base": 19,
+  "peak": 19,
+  "why": "Schemed from below for centuries and fought the Mole Man for rule of the depths.",
+  "line": "Ancient Roman kept young underground, ruling a subterranean people.",
+  "powers": [
+   "Mind control",
+   "Long life",
+   "Strategy"
+  ],
+  "weak": "Needs the fountain of youth",
+  "grid": [
+   5,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk #5",
+   "year": 1963
+  },
+  "rivals": [
+   "mole-man",
+   "hulk"
+  ],
+  "wiki": "Tyrannus (character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#dcae8a",
+   "hair": "curly",
+   "hairColor": "#e0b84a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#5a2a1a",
+   "suit": "#8a2a6a",
+   "trim": "#d4af37",
+   "cape": "#5a1a3a",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#8aa84a"
+  }
+ },
+ {
+  "id": "attuma",
+  "name": "Attuma",
+  "side": "villain",
+  "origin": "alien",
+  "home": "atlantis",
+  "world": "earth-616",
+  "groups": [
+   "atlanteans"
+  ],
+  "base": 45,
+  "peak": 45,
+  "why": "Led undersea hordes against Namor to take the Atlantean throne.",
+  "line": "Barbarian warlord of the undersea tribes who keeps trying to seize Atlantis.",
+  "powers": [
+   "Strength",
+   "Swordsmanship",
+   "Water breathing"
+  ],
+  "weak": "Weaker out of water",
+  "grid": [
+   3,
+   4,
+   3,
+   5,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #33",
+   "year": 1964
+  },
+  "rivals": [
+   "namor",
+   "tiger-shark"
+  ],
+  "wiki": "Attuma",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#6aa0b8",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#8a6a2a",
+   "maskTrim": "#c9a227",
+   "eyes": "plain",
+   "eyeColor": "#101820",
+   "suit": "#2f5a6a",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "horns",
+    "moustache"
+   ],
+   "extraColor": "#1f2a30"
+  }
+ },
+ {
+  "id": "tiger-shark",
+  "name": "Tiger Shark",
+  "real": "Todd Arliss",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "atlantis",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil"
+  ],
+  "base": 35,
+  "peak": 35,
+  "why": "Gained a mix of shark and Namor's power and went straight after Namor's throne.",
+  "line": "Injured swimmer turned gilled, sharp-toothed enemy of Namor.",
+  "powers": [
+   "Swimming",
+   "Strength",
+   "Water breathing"
+  ],
+  "weak": "Needs water to stay strong",
+  "grid": [
+   2,
+   4,
+   2,
+   4,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Sub-Mariner #5",
+   "year": 1968
+  },
+  "rivals": [
+   "namor",
+   "attuma"
+  ],
+  "wiki": "Tiger Shark (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#aab4bc",
+   "hair": "fins",
+   "hairColor": "#20262e",
+   "mask": "cowl",
+   "maskColor": "#2a4a7a",
+   "maskTrim": "#e8e8e8",
+   "eyes": "white",
+   "suit": "#1f3a6a",
+   "trim": "#f0f0f0",
+   "cape": null,
+   "extras": [
+    "gills",
+    "fangs"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "okoye",
+  "name": "Okoye",
+  "side": "hero",
+  "origin": "human",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [
+   "dora-milaje",
+   "wakandans"
+  ],
+  "base": 15,
+  "peak": 15,
+  "why": "Served as Black Panther's bodyguard, taking on armed attackers with a spear.",
+  "line": "Spear-carrying member of the Dora Milaje, the Black Panther's guard.",
+  "powers": [
+   "Spear combat",
+   "Bodyguard",
+   "Discipline"
+  ],
+  "weak": "Duty comes before herself",
+  "grid": [
+   3,
+   1,
+   4,
+   2,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Black Panther #1",
+   "year": 1998
+  },
+  "rivals": [
+   "black-panther"
+  ],
+  "wiki": "Okoye",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#5a3220",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1f120a",
+   "suit": "#a3261f",
+   "trim": "#d4a53a",
+   "cape": null,
+   "extras": [
+    "collar",
+    "headband"
+   ],
+   "extraColor": "#d4a53a"
+  }
+ },
+ {
+  "id": "squadron-supreme-hyperion",
+  "name": "Hyperion",
+  "real": "Mark Milton",
+  "side": "hero",
+  "origin": "alien",
+  "home": "earth",
+  "world": "earth-712",
+  "groups": [
+   "squadron-supreme"
+  ],
+  "base": 69,
+  "peak": 69,
+  "why": "Fought his own evil double to the death and was the one who walked away.",
+  "line": "Superman-style powerhouse who leads another world's Squadron Supreme.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Atomic vision",
+   "Speed"
+  ],
+  "weak": "Argonite radiation",
+  "grid": [
+   4,
+   6,
+   6,
+   6,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #85",
+   "year": 1971
+  },
+  "rivals": [
+   "thor",
+   "gladiator",
+   "nighthawk"
+  ],
+  "wiki": "Hyperion (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eec4a0",
+   "hair": "slick",
+   "hairColor": "#b8321e",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a6ad0",
+   "suit": "#c42a2a",
+   "trim": "#f2c230",
+   "cape": "#e8b020"
+  }
+ },
+ {
+  "id": "nighthawk",
+  "name": "Nighthawk",
+  "real": "Kyle Richmond",
+  "side": "hero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "squadron-supreme",
+   "defenders"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Served for years in the Defenders, fighting beside the Hulk and Doctor Strange.",
+  "line": "Millionaire in a bird costume whose strength doubles at night.",
+  "powers": [
+   "Night strength",
+   "Flight wings",
+   "Money"
+  ],
+  "weak": "Only ordinary strength by day",
+  "grid": [
+   4,
+   1,
+   3,
+   2,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #69",
+   "year": 1969
+  },
+  "rivals": [
+   "squadron-supreme-hyperion"
+  ],
+  "wiki": "Nighthawk (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e6b896",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#1f2f6a",
+   "maskTrim": "#c0392b",
+   "eyes": "white",
+   "suit": "#24357a",
+   "trim": "#b82a2a",
+   "cape": "#141f4a",
+   "extras": [
+    "headwings"
+   ],
+   "extraColor": "#c0392b"
+  }
+ },
+ {
+  "id": "power-princess",
+  "name": "Power Princess",
+  "real": "Zarda",
+  "side": "hero",
+  "origin": "alien",
+  "home": "earth",
+  "world": "earth-712",
+  "groups": [
+   "squadron-supreme"
+  ],
+  "base": 49,
+  "peak": 49,
+  "why": "Has fought on the front line of the Squadron for her world since World War II.",
+  "line": "Ageless warrior woman of a lost island race, a Squadron Supreme mainstay.",
+  "powers": [
+   "Strength",
+   "Toughness",
+   "Long life"
+  ],
+  "weak": "Outlives those she loves",
+  "grid": [
+   3,
+   5,
+   4,
+   5,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Defenders #112",
+   "year": 1982
+  },
+  "rivals": [
+   "squadron-supreme-hyperion"
+  ],
+  "wiki": "Power Princess",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f0c6a0",
+   "hair": "flow",
+   "hairColor": "#8a2f1a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a7a4a",
+   "suit": "#d9b030",
+   "trim": "#b8202a",
+   "cape": "#b8202a",
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#f2d040"
+  }
+ },
+ {
+  "id": "doctor-spectrum",
+  "name": "Doctor Spectrum",
+  "real": "Joe Ledger",
+  "side": "hero",
+  "origin": "cosmic",
+  "home": "earth",
+  "world": "earth-712",
+  "groups": [
+   "squadron-supreme"
+  ],
+  "base": 55,
+  "peak": 55,
+  "why": "Took on the Avengers with weapons and shields made out of solid light.",
+  "line": "Squadron soldier who shapes solid light with an alien gem called the Power Prism.",
+  "powers": [
+   "Light constructs",
+   "Flight",
+   "Force fields"
+  ],
+  "weak": "Powerless without the Power Prism",
+  "grid": [
+   3,
+   2,
+   5,
+   5,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #69",
+   "year": 1969
+  },
+  "rivals": [
+   "squadron-supreme-hyperion"
+  ],
+  "wiki": "Doctor Spectrum",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a680",
+   "hair": "none",
+   "mask": "domino",
+   "maskColor": "#f2f2f2",
+   "maskTrim": "#f2f2f2",
+   "eyes": "glow",
+   "eyeColor": "#fff27a",
+   "suit": "#c0392b",
+   "trim": "#f2d040",
+   "cape": "#3a9a5a",
+   "extras": [
+    "gem"
+   ],
+   "extraColor": "#7fffd4"
+  }
+ },
+ {
+  "id": "songbird",
+  "name": "Songbird",
+  "real": "Melissa Gold",
+  "side": "hero",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "thunderbolts"
+  ],
+  "base": 33,
+  "peak": 33,
+  "why": "Shapes her screams into solid pink constructs and has led the Thunderbolts.",
+  "line": "Former villain Screaming Mimi who became a hero with solid sound wings.",
+  "powers": [
+   "Sonic screams",
+   "Constructs",
+   "Flight"
+  ],
+  "weak": "Her voice is her weapon",
+  "grid": [
+   3,
+   2,
+   4,
+   4,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Two-in-One #54",
+   "year": 1979
+  },
+  "rivals": [
+   "moonstone",
+   "mach-x"
+  ],
+  "wiki": "Songbird (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c8aa",
+   "hair": "ponytail",
+   "hairColor": "#e8e4f0",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#8a2a6a",
+   "suit": "#2a2a4a",
+   "trim": "#ff6fc0",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#ff6fc0"
+  }
+ },
+ {
+  "id": "moonstone",
+  "name": "Moonstone",
+  "real": "Karla Sofen",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "thunderbolts",
+   "dark-avengers",
+   "masters-of-evil"
+  ],
+  "base": 43,
+  "peak": 53,
+  "peakForm": "Both Moonstones",
+  "whyPeak": "Holding more of the gem gave her far greater force and nearly drove her mad.",
+  "why": "Posed as the hero Meteorite and Ms. Marvel while pulling strings behind the scenes.",
+  "line": "Manipulative psychiatrist who schemed her way to an alien gem's powers.",
+  "powers": [
+   "Flight",
+   "Light blasts",
+   "Intangibility"
+  ],
+  "weak": "Loses power without the gem",
+  "grid": [
+   5,
+   3,
+   4,
+   4,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #192",
+   "year": 1975
+  },
+  "rivals": [
+   "songbird",
+   "baron-zemo"
+  ],
+  "wiki": "Moonstone (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2cbb0",
+   "hair": "long",
+   "hairColor": "#e8cf6a",
+   "mask": "domino",
+   "maskColor": "#f2c230",
+   "maskTrim": "#f2c230",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#e8b020",
+   "trim": "#3a2a6a",
+   "cape": null,
+   "extras": [
+    "gem"
+   ],
+   "extraColor": "#ffef8a"
+  }
+ },
+ {
+  "id": "mach-x",
+  "name": "MACH-X",
+  "real": "Abner Jenkins",
+  "side": "hero",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "thunderbolts"
+  ],
+  "base": 31,
+  "peak": 31,
+  "why": "Went to prison to pay for his past after turning hero with the Thunderbolts.",
+  "line": "Ex-con who was the Beetle, then rebuilt his armor to fight for good.",
+  "powers": [
+   "Flight armor",
+   "Blasters",
+   "Engineering"
+  ],
+  "weak": "A mechanic first, a fighter second",
+  "grid": [
+   4,
+   2,
+   3,
+   4,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #123",
+   "year": 1964
+  },
+  "rivals": [
+   "songbird",
+   "human-torch"
+  ],
+  "wiki": "Abner Jenkins",
+  "look": {
+   "body": "robot",
+   "build": "normal",
+   "skin": "#9aa0a8",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#3a7a5a",
+   "maskTrim": "#d9d9d9",
+   "eyes": "goggles",
+   "eyeColor": "#ffd23a",
+   "suit": "#2f6a50",
+   "trim": "#cfd4d8",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#ffd23a"
+  }
+ },
+ {
+  "id": "flag-smasher",
+  "name": "Flag-Smasher",
+  "side": "villain",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 13,
+  "peak": 13,
+  "why": "Took hostages to deliver his message until Captain America stopped him.",
+  "line": "Anarchist who wants to abolish all nations and attacks their symbols.",
+  "powers": [
+   "Combat",
+   "Weapons",
+   "Languages"
+  ],
+  "weak": "A cause that few share",
+  "grid": [
+   4,
+   1,
+   2,
+   2,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #312",
+   "year": 1985
+  },
+  "rivals": [
+   "captain-america"
+  ],
+  "wiki": "Flag-Smasher",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d8a47c",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#111111",
+   "maskTrim": "#f2f2f2",
+   "eyes": "white",
+   "suit": "#1a1a1a",
+   "trim": "#e8e8e8",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#e8e8e8"
+  }
+ },
+ {
+  "id": "batroc",
+  "name": "Batroc the Leaper",
+  "side": "villain",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 14,
+  "peak": 14,
+  "why": "Has gone hand to hand with Captain America many times using his kicks.",
+  "line": "French mercenary and kickboxing master with a famous curled moustache.",
+  "powers": [
+   "Savate",
+   "Leaping",
+   "Mercenary work"
+  ],
+  "weak": "A sense of honor",
+  "grid": [
+   3,
+   1,
+   3,
+   2,
+   1,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #75",
+   "year": 1966
+  },
+  "rivals": [
+   "captain-america",
+   "crossbones"
+  ],
+  "wiki": "Batroc the Leaper",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0ac88",
+   "hair": "slick",
+   "hairColor": "#2a1a12",
+   "mask": "domino",
+   "maskColor": "#5a2a8a",
+   "maskTrim": "#5a2a8a",
+   "eyes": "plain",
+   "suit": "#e8901a",
+   "trim": "#6a2a9a",
+   "cape": null,
+   "extras": [
+    "moustache",
+    "goatee"
+   ],
+   "extraColor": "#2a1a12"
+  }
+ },
+ {
+  "id": "sin",
+  "name": "Sin",
+  "real": "Sinthea Shmidt",
+  "side": "villain",
+  "origin": "human",
+  "home": "hydra-island",
+  "world": "earth-616",
+  "groups": [
+   "hydra"
+  ],
+  "base": 12,
+  "peak": 12,
+  "why": "Led a new Serpent Squad with Crossbones after he freed her from brainwashing.",
+  "line": "The Red Skull's daughter, raised to carry on his cruelty.",
+  "powers": [
+   "Combat",
+   "Guns",
+   "Cruelty"
+  ],
+  "weak": "Reckless anger",
+  "grid": [
+   3,
+   1,
+   2,
+   2,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain America #290",
+   "year": 1984
+  },
+  "rivals": [
+   "red-skull",
+   "captain-america"
+  ],
+  "wiki": "Sin (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e6b09a",
+   "hair": "wild",
+   "hairColor": "#c0261e",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#6a1010",
+   "suit": "#1c1c1c",
+   "trim": "#b32020",
+   "cape": null,
+   "extras": [
+    "scar",
+    "facepaint"
+   ],
+   "extraColor": "#8a1a1a"
+  }
+ },
+ {
+  "id": "super-adaptoid",
+  "name": "Super-Adaptoid",
+  "side": "villain",
+  "origin": "machine",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 61,
+  "peak": 61,
+  "why": "Copied the powers of several Avengers and turned them all against the team.",
+  "line": "AIM android that copies the powers of any hero it meets.",
+  "powers": [
+   "Power mimicry",
+   "Android body",
+   "Shapechange"
+  ],
+  "weak": "Only as good as what it has copied",
+  "grid": [
+   4,
+   4,
+   5,
+   5,
+   4,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Tales of Suspense #82",
+   "year": 1966
+  },
+  "rivals": [
+   "captain-america",
+   "iron-man"
+  ],
+  "wiki": "Super-Adaptoid",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#5aa89a",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#4a9a8a",
+   "maskTrim": "#2a5a52",
+   "eyes": "slit",
+   "eyeColor": "#ffdd33",
+   "suit": "#3a7a6a",
+   "trim": "#c9a227",
+   "cape": "#2a4a7a",
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#ffdd33"
+  }
+ },
+ {
+  "id": "zemo-heinrich",
+  "name": "Heinrich Zemo",
+  "side": "villain",
+  "origin": "tech",
+  "home": "earth",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil",
+   "hydra"
+  ],
+  "base": 13,
+  "peak": 13,
+  "why": "Formed the first Masters of Evil to attack the Avengers.",
+  "line": "Nazi scientist whose hood was glued to his face, father of Helmut Zemo.",
+  "powers": [
+   "Chemistry",
+   "Inventions",
+   "Leadership"
+  ],
+  "weak": "A hood he can never remove",
+  "grid": [
+   6,
+   1,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #6",
+   "year": 1964
+  },
+  "rivals": [
+   "captain-america",
+   "baron-zemo"
+  ],
+  "wiki": "Baron Heinrich Zemo",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e0b898",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#d94f9a",
+   "maskTrim": "#f2d040",
+   "eyes": "plain",
+   "eyeColor": "#2b2b2b",
+   "suit": "#7a2a6a",
+   "trim": "#f2d040",
+   "cape": "#5a1f4f",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#f2d040"
+  }
+ },
+ {
+  "id": "stingray",
+  "name": "Stingray",
+  "real": "Walter Newell",
+  "side": "hero",
+  "origin": "tech",
+  "home": "atlantis",
+  "world": "earth-616",
+  "groups": [],
+  "base": 29,
+  "peak": 29,
+  "why": "Has swum and glided into battle alongside Namor against threats from the deep.",
+  "line": "Oceanographer who built a winged suit to glide through sea and sky.",
+  "powers": [
+   "Swimming",
+   "Gliding",
+   "Electric sting"
+  ],
+  "weak": "Depends on the suit",
+  "grid": [
+   5,
+   2,
+   3,
+   4,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Sub-Mariner #19",
+   "year": 1969
+  },
+  "rivals": [
+   "namor",
+   "tiger-shark"
+  ],
+  "wiki": "Stingray (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e4b48e",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#d02a2a",
+   "maskTrim": "#ffffff",
+   "eyes": "white",
+   "suit": "#d02a2a",
+   "trim": "#f4f4f4",
+   "cape": "#f4f4f4"
+  }
+ },
+ {
+  "id": "machine-man",
+  "name": "Machine Man",
+  "real": "Aaron Stack",
+  "side": "hero",
+  "origin": "machine",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 45,
+  "peak": 45,
+  "why": "Stretches his limbs and pulls weapons from his body against monsters in Nextwave.",
+  "line": "Sarcastic robot, also called X-51, who was raised to think like a person.",
+  "powers": [
+   "Extending limbs",
+   "Gadgets",
+   "Flight"
+  ],
+  "weak": "Bad attitude",
+  "grid": [
+   4,
+   3,
+   4,
+   4,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "2001: A Space Odyssey #8",
+   "year": 1977
+  },
+  "rivals": [
+   "vision",
+   "deathlok"
+  ],
+  "wiki": "Machine Man",
+  "look": {
+   "body": "robot",
+   "build": "slim",
+   "skin": "#8a5ab8",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#ff4a4a",
+   "suit": "#5a3a8a",
+   "trim": "#c9ccd1",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#c0392b"
+  }
+ },
+ {
+  "id": "deathlok",
+  "name": "Deathlok",
+  "real": "Luther Manning",
+  "side": "antihero",
+  "origin": "tech",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [],
+  "base": 28,
+  "peak": 28,
+  "why": "Fought his way through a ruined future with a computer arguing in his head.",
+  "line": "Dead soldier rebuilt as a half-machine killer who fights his own programming.",
+  "powers": [
+   "Cyborg body",
+   "Marksmanship",
+   "Combat"
+  ],
+  "weak": "Human mind at war with the machine",
+  "grid": [
+   4,
+   2,
+   4,
+   4,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Astonishing Tales #25",
+   "year": 1974
+  },
+  "rivals": [
+   "machine-man"
+  ],
+  "wiki": "Deathlok",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#8a9a8a",
+   "hair": "crop",
+   "hairColor": "#b8b8a8",
+   "mask": "halfmask",
+   "maskColor": "#7a828a",
+   "maskTrim": "#3a4048",
+   "eyes": "single",
+   "eyeColor": "#ff2a2a",
+   "suit": "#4a5a6a",
+   "trim": "#b8322a",
+   "cape": null,
+   "extras": [
+    "circuit",
+    "scar"
+   ],
+   "extraColor": "#ff5a3a"
+  }
+ },
+ {
+  "id": "gorgon-hydra",
+  "name": "Gorgon",
+  "real": "Tomi Shishido",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "japan",
+  "world": "earth-616",
+  "groups": [
+   "hand",
+   "hydra"
+  ],
+  "base": 35,
+  "peak": 35,
+  "why": "Killed Wolverine with a sword so the Hand could bring him back as their weapon.",
+  "line": "Hydra and Hand swordsman whose stare turns people to stone.",
+  "powers": [
+   "Stone gaze",
+   "Swordsmanship",
+   "Mind reading"
+  ],
+  "weak": "His own stare, reflected",
+  "grid": [
+   5,
+   3,
+   4,
+   4,
+   2,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Wolverine #20",
+   "year": 2004
+  },
+  "rivals": [
+   "wolverine",
+   "nick-fury"
+  ],
+  "wiki": "Gorgon (Tomi Shishido)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e0b290",
+   "hair": "long",
+   "hairColor": "#14100e",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff2a2a",
+   "suit": "#181818",
+   "trim": "#8a1c1c",
+   "cape": null,
+   "extras": [
+    "tentacles",
+    "facepaint"
+   ],
+   "extraColor": "#3a6a4a"
+  }
+ },
+ {
+  "id": "destroyer-armor",
+  "name": "The Destroyer",
+  "side": "force",
+  "origin": "magic",
+  "home": "asgard",
+  "world": "earth-616",
+  "groups": [
+   "asgardians"
+  ],
+  "base": 76,
+  "peak": 84,
+  "peakForm": "All of Asgard within",
+  "whyPeak": "Filled with Odin and the life of every Asgardian, it stood 2,000 feet tall against the Celestials.",
+  "why": "Nearly killed Thor the first time it was let loose.",
+  "line": "Living suit of armor Odin forged to face the Celestials.",
+  "powers": [
+   "Disintegrator beam",
+   "Enchanted armor",
+   "Strength"
+  ],
+  "weak": "Needs a spirit inside to move it",
+  "grid": [
+   1,
+   7,
+   7,
+   6,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Journey into Mystery #118",
+   "year": 1965
+  },
+  "rivals": [
+   "thor",
+   "odin",
+   "celestials"
+  ],
+  "wiki": "Destroyer (Thor)",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#8a94a0",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#9aa4b0",
+   "maskTrim": "#4a5462",
+   "eyes": "slit",
+   "eyeColor": "#ffae1a",
+   "suit": "#77828e",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "horns",
+    "flames"
+   ],
+   "extraColor": "#ff9a1f"
+  }
+ }
+]

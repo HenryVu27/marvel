@@ -1,0 +1,1981 @@
+[
+ {
+  "id": "avengers",
+  "name": "Avengers",
+  "kind": "team",
+  "side": "hero",
+  "home": "avengers-mansion",
+  "line": "Earth's headline team of heroes, called in when one hero is not enough.",
+  "score": 80,
+  "why": "In Infinity they led a galaxy-wide alliance that beat the ancient Builders.",
+  "founded": {
+   "issue": "Avengers #1",
+   "year": 1963
+  },
+  "wiki": "Avengers (comics)",
+  "color": "#1b4f9c",
+  "accent": "#d62828"
+ },
+ {
+  "id": "x-men",
+  "name": "X-Men",
+  "kind": "team",
+  "side": "hero",
+  "home": "xavier-school",
+  "line": "Mutant heroes who protect a world that fears them.",
+  "score": 74,
+  "why": "Got Jean Grey to the M'Kraan Crystal in time to save all of reality.",
+  "founded": {
+   "issue": "X-Men #1",
+   "year": 1963
+  },
+  "wiki": "X-Men",
+  "color": "#f2c12e",
+  "accent": "#1d3f8f"
+ },
+ {
+  "id": "fantastic-four",
+  "name": "Fantastic Four",
+  "kind": "family",
+  "side": "hero",
+  "home": "baxter-building",
+  "line": "A family of explorers who gained powers on a space flight.",
+  "score": 68,
+  "why": "Turned back Galactus, the world eater, the first time he came for Earth.",
+  "founded": {
+   "issue": "The Fantastic Four #1",
+   "year": 1961
+  },
+  "wiki": "Fantastic Four",
+  "color": "#1f6fd1",
+  "accent": "#ffffff"
+ },
+ {
+  "id": "guardians-of-the-galaxy",
+  "name": "Guardians of the Galaxy",
+  "kind": "team",
+  "side": "hero",
+  "home": "knowhere",
+  "line": "A crew of misfits who patrol deep space in a borrowed ship.",
+  "score": 61,
+  "why": "Fought off an invasion from a universe where death no longer existed.",
+  "founded": {
+   "issue": "Guardians of the Galaxy #1",
+   "year": 2008
+  },
+  "wiki": "Guardians of the Galaxy (2008 team)",
+  "color": "#8b1e3f",
+  "accent": "#2a9d8f"
+ },
+ {
+  "id": "guardians-3000",
+  "name": "Guardians 3000",
+  "kind": "team",
+  "side": "hero",
+  "home": "earth-691",
+  "line": "The first Guardians, rebels from the 31st century of another timeline.",
+  "score": 64,
+  "why": "Fought to free their future solar system from Badoon conquerors.",
+  "founded": {
+   "issue": "Marvel Super-Heroes #18",
+   "year": 1969
+  },
+  "wiki": "Guardians of the Galaxy (1969 team)",
+  "color": "#2451a6",
+  "accent": "#f4b400"
+ },
+ {
+  "id": "defenders",
+  "name": "Defenders",
+  "kind": "team",
+  "side": "hero",
+  "home": "sanctum-sanctorum",
+  "line": "Powerful loners who team up without ever really wanting to.",
+  "score": 82,
+  "why": "Doctor Strange, Hulk and Namor stopped a doomsday machine on their first outing.",
+  "founded": {
+   "issue": "Marvel Feature #1",
+   "year": 1971
+  },
+  "wiki": "Defenders (comics)",
+  "color": "#4a2c7a",
+  "accent": "#2bb673"
+ },
+ {
+  "id": "midnight-sons",
+  "name": "Midnight Sons",
+  "kind": "team",
+  "side": "antihero",
+  "home": "usa",
+  "line": "Monster hunters and cursed heroes who handle the supernatural.",
+  "score": 68,
+  "why": "Banded together against Lilith, mother of demons, when she moved to take Earth.",
+  "founded": {
+   "issue": "Ghost Rider #28",
+   "year": 1992
+  },
+  "wiki": "Midnight Sons (comics)",
+  "color": "#1a1a2e",
+  "accent": "#e4572e"
+ },
+ {
+  "id": "new-mutants",
+  "name": "New Mutants",
+  "kind": "team",
+  "side": "hero",
+  "home": "xavier-school",
+  "line": "The next class of young mutants trained by Professor X.",
+  "score": 62,
+  "why": "Beat the Demon Bear and pulled their teammate Dani Moonstar back from it.",
+  "founded": {
+   "issue": "Marvel Graphic Novel #4",
+   "year": 1982
+  },
+  "wiki": "New Mutants",
+  "color": "#f0b429",
+  "accent": "#222222"
+ },
+ {
+  "id": "x-force",
+  "name": "X-Force",
+  "kind": "team",
+  "side": "antihero",
+  "home": "usa",
+  "line": "The X-Men's strike squad, willing to do the dirty work.",
+  "score": 54,
+  "why": "Stopped their own teammate Archangel as he tried to remake life on Earth.",
+  "founded": {
+   "issue": "X-Force #1",
+   "year": 1991
+  },
+  "wiki": "X-Force",
+  "color": "#2b2b2b",
+  "accent": "#d7263d"
+ },
+ {
+  "id": "x-factor",
+  "name": "X-Factor",
+  "kind": "team",
+  "side": "hero",
+  "home": "new-york-city",
+  "line": "Mutant team first formed by the five original X-Men; later a detective agency.",
+  "score": 65,
+  "why": "Its founding five beat Apocalypse and took over his living ship.",
+  "founded": {
+   "issue": "X-Factor #1",
+   "year": 1986
+  },
+  "wiki": "X-Factor (comics)",
+  "color": "#1e88a8",
+  "accent": "#ffd23f"
+ },
+ {
+  "id": "excalibur",
+  "name": "Excalibur",
+  "kind": "team",
+  "side": "hero",
+  "home": "london",
+  "line": "Britain's mutant team, with a taste for odd trips across realities.",
+  "score": 70,
+  "why": "Survived a runaway tour through many alternate Earths and found its way home.",
+  "founded": {
+   "issue": "Excalibur Special Edition #1",
+   "year": 1987
+  },
+  "wiki": "Excalibur (comics)",
+  "color": "#b31b1b",
+  "accent": "#1c3c78"
+ },
+ {
+  "id": "alpha-flight",
+  "name": "Alpha Flight",
+  "kind": "team",
+  "side": "hero",
+  "home": "canada",
+  "line": "Canada's official team of heroes.",
+  "score": 52,
+  "why": "Drove back the Great Beasts, ancient monster gods of the Arctic.",
+  "founded": {
+   "issue": "X-Men #120",
+   "year": 1979
+  },
+  "wiki": "Alpha Flight",
+  "color": "#c1121f",
+  "accent": "#ffffff"
+ },
+ {
+  "id": "brotherhood-of-mutants",
+  "name": "Brotherhood of Mutants",
+  "kind": "team",
+  "side": "villain",
+  "home": "asteroid-m",
+  "line": "Mutants who think their kind should rule; first led by Magneto.",
+  "score": 66,
+  "why": "Magneto's first band seized a small nation by force.",
+  "founded": {
+   "issue": "X-Men #4",
+   "year": 1964
+  },
+  "wiki": "Brotherhood of Mutants",
+  "color": "#6a1b4d",
+  "accent": "#c7a008"
+ },
+ {
+  "id": "hellfire-club",
+  "name": "Hellfire Club",
+  "kind": "cult",
+  "side": "villain",
+  "home": "new-york-city",
+  "line": "A rich private club whose inner circle secretly grabs for power.",
+  "score": 65,
+  "why": "Twisted Jean Grey's mind into serving as their Black Queen and captured the X-Men.",
+  "founded": {
+   "issue": "X-Men #129",
+   "year": 1980
+  },
+  "wiki": "Hellfire Club (comics)",
+  "color": "#3b0d11",
+  "accent": "#c9a227"
+ },
+ {
+  "id": "morlocks",
+  "name": "Morlocks",
+  "kind": "gang",
+  "side": "neutral",
+  "home": "morlock-tunnels",
+  "line": "Outcast mutants living in tunnels under Manhattan.",
+  "score": 36,
+  "why": "Kidnapped Angel and held their own tunnels against the X-Men.",
+  "founded": {
+   "issue": "Uncanny X-Men #169",
+   "year": 1983
+  },
+  "wiki": "Morlocks (comics)",
+  "color": "#3f4a2f",
+  "accent": "#a3b18a"
+ },
+ {
+  "id": "marauders",
+  "name": "Marauders",
+  "kind": "gang",
+  "side": "villain",
+  "home": "usa",
+  "line": "Hired killers who work for the scientist Mister Sinister.",
+  "score": 44,
+  "why": "Slaughtered most of the Morlocks in the Mutant Massacre.",
+  "founded": {
+   "issue": "Uncanny X-Men #210",
+   "year": 1986
+  },
+  "wiki": "Marauders (comics)",
+  "color": "#4b0000",
+  "accent": "#9e9e9e"
+ },
+ {
+  "id": "horsemen-of-apocalypse",
+  "name": "Horsemen of Apocalypse",
+  "kind": "team",
+  "side": "villain",
+  "home": "earth",
+  "line": "Four chosen servants that the mutant tyrant Apocalypse powers up.",
+  "score": 62,
+  "why": "Laid siege to Manhattan for Apocalypse, with Angel remade as Death.",
+  "founded": {
+   "issue": "X-Factor #15",
+   "year": 1987
+  },
+  "wiki": "Horsemen of Apocalypse",
+  "color": "#2f3e46",
+  "accent": "#b08968"
+ },
+ {
+  "id": "acolytes",
+  "name": "Acolytes",
+  "kind": "cult",
+  "side": "villain",
+  "home": "asteroid-m",
+  "line": "Devoted followers of Magneto who treat him like a prophet.",
+  "score": 68,
+  "why": "Fought the X-Men in Magneto's name from his base in orbit.",
+  "founded": {
+   "issue": "X-Men #1",
+   "year": 1991
+  },
+  "wiki": "Acolytes (comics)",
+  "color": "#5a189a",
+  "accent": "#e0aaff"
+ },
+ {
+  "id": "sentinel-program",
+  "name": "Sentinel Program",
+  "kind": "agency",
+  "side": "villain",
+  "home": "usa",
+  "line": "Human-built giant robots designed to hunt mutants.",
+  "score": 62,
+  "why": "In one future the Sentinels took over North America and nearly wiped mutants out.",
+  "founded": {
+   "issue": "X-Men #14",
+   "year": 1965
+  },
+  "wiki": "Sentinel (comics)",
+  "color": "#5b2a86",
+  "accent": "#e07a5f"
+ },
+ {
+  "id": "hydra",
+  "name": "Hydra",
+  "kind": "cult",
+  "side": "villain",
+  "home": "hydra-island",
+  "line": "Secret army bent on ruling the world; cut off one head, two replace it.",
+  "score": 58,
+  "why": "Took over the United States with a mind-rewritten Captain America in charge.",
+  "founded": {
+   "issue": "Strange Tales #135",
+   "year": 1965
+  },
+  "wiki": "Hydra (comics)",
+  "color": "#14532d",
+  "accent": "#d9a404"
+ },
+ {
+  "id": "aim",
+  "name": "A.I.M.",
+  "kind": "agency",
+  "side": "villain",
+  "home": "earth",
+  "line": "Rogue scientists in yellow suits who sell dangerous inventions.",
+  "score": 54,
+  "why": "Built the first Cosmic Cube, a box that rewrites reality.",
+  "founded": {
+   "issue": "Strange Tales #146",
+   "year": 1966
+  },
+  "wiki": "A.I.M. (Marvel Comics)",
+  "color": "#e9c400",
+  "accent": "#1f1f1f"
+ },
+ {
+  "id": "shield",
+  "name": "S.H.I.E.L.D.",
+  "kind": "agency",
+  "side": "neutral",
+  "home": "triskelion",
+  "line": "World spy agency that watches for threats too big for police.",
+  "score": 53,
+  "why": "Nick Fury's agents stopped Hydra from setting off its world-threatening Betatron Bomb.",
+  "founded": {
+   "issue": "Strange Tales #135",
+   "year": 1965
+  },
+  "wiki": "S.H.I.E.L.D.",
+  "color": "#22303c",
+  "accent": "#c0c7ce"
+ },
+ {
+  "id": "sword",
+  "name": "S.W.O.R.D.",
+  "kind": "agency",
+  "side": "neutral",
+  "home": "peak-station",
+  "line": "The space branch of Earth's defences, watching for alien threats.",
+  "score": 49,
+  "why": "Led Earth's response when an alien world fired a giant missile at the planet.",
+  "founded": {
+   "issue": "Astonishing X-Men #6",
+   "year": 2004
+  },
+  "wiki": "S.W.O.R.D. (comics)",
+  "color": "#1d4e89",
+  "accent": "#9ad1d4"
+ },
+ {
+  "id": "hand",
+  "name": "The Hand",
+  "kind": "cult",
+  "side": "villain",
+  "home": "japan",
+  "line": "Ancient ninja clan that raises its dead to fight again.",
+  "score": 37,
+  "why": "Brainwashed Wolverine and turned him into their deadliest assassin.",
+  "founded": {
+   "issue": "Daredevil #174",
+   "year": 1981
+  },
+  "wiki": "Hand (comics)",
+  "color": "#9d0208",
+  "accent": "#111111"
+ },
+ {
+  "id": "thunderbolts",
+  "name": "Thunderbolts",
+  "kind": "team",
+  "side": "antihero",
+  "home": "new-york-city",
+  "line": "Villains and rough cases working as heroes, not always honestly.",
+  "score": 52,
+  "why": "Villains fooled the world as new heroes, then some turned on their leader and stayed good.",
+  "founded": {
+   "issue": "The Incredible Hulk #449",
+   "year": 1997
+  },
+  "wiki": "Thunderbolts (comics)",
+  "color": "#111111",
+  "accent": "#ffcc00"
+ },
+ {
+  "id": "masters-of-evil",
+  "name": "Masters of Evil",
+  "kind": "team",
+  "side": "villain",
+  "home": "earth",
+  "line": "Villain alliance formed to take down the Avengers.",
+  "score": 64,
+  "why": "Stormed Avengers Mansion, took it over and left Hercules badly hurt.",
+  "founded": {
+   "issue": "Avengers #6",
+   "year": 1964
+  },
+  "wiki": "Masters of Evil",
+  "color": "#4a0e4e",
+  "accent": "#7fb800"
+ },
+ {
+  "id": "sinister-six",
+  "name": "Sinister Six",
+  "kind": "team",
+  "side": "villain",
+  "home": "new-york-city",
+  "line": "Six of Spider-Man's enemies ganging up on him.",
+  "score": 49,
+  "why": "Took hostages including Aunt May and made Spider-Man fight them one by one.",
+  "founded": {
+   "issue": "The Amazing Spider-Man Annual #1",
+   "year": 1964
+  },
+  "wiki": "Sinister Six",
+  "color": "#2d5016",
+  "accent": "#ff7b00"
+ },
+ {
+  "id": "frightful-four",
+  "name": "Frightful Four",
+  "kind": "team",
+  "side": "villain",
+  "home": "earth",
+  "line": "The villain mirror image of the Fantastic Four.",
+  "score": 46,
+  "why": "Beat the Fantastic Four and left them stranded on an island with a bomb.",
+  "founded": {
+   "issue": "Fantastic Four #36",
+   "year": 1965
+  },
+  "wiki": "Frightful Four",
+  "color": "#5c4d7d",
+  "accent": "#f28f3b"
+ },
+ {
+  "id": "wrecking-crew",
+  "name": "Wrecking Crew",
+  "kind": "gang",
+  "side": "villain",
+  "home": "usa",
+  "line": "Four thugs given magic strength through one enchanted crowbar.",
+  "score": 48,
+  "why": "Took on the Defenders head to head while hunting a hidden bomb.",
+  "founded": {
+   "issue": "Defenders #17",
+   "year": 1974
+  },
+  "wiki": "Wrecking Crew (comics)",
+  "color": "#7b3f00",
+  "accent": "#3a7d44"
+ },
+ {
+  "id": "serpent-society",
+  "name": "Serpent Society",
+  "kind": "gang",
+  "side": "villain",
+  "home": "usa",
+  "line": "A union of snake-themed criminals who take jobs for pay.",
+  "score": 31,
+  "why": "Took a contract on the floating mastermind MODOK and killed him.",
+  "founded": {
+   "issue": "Captain America #310",
+   "year": 1985
+  },
+  "wiki": "Serpent Society",
+  "color": "#386641",
+  "accent": "#bc4749"
+ },
+ {
+  "id": "squadron-supreme",
+  "name": "Squadron Supreme",
+  "kind": "team",
+  "side": "hero",
+  "home": "earth-712",
+  "line": "Another world's mightiest team, built to echo DC's Justice League.",
+  "score": 83,
+  "why": "Took control of their whole world in order to fix it.",
+  "founded": {
+   "issue": "Avengers #85",
+   "year": 1971
+  },
+  "wiki": "Squadron Supreme",
+  "color": "#003f88",
+  "accent": "#fdc500"
+ },
+ {
+  "id": "invaders",
+  "name": "Invaders",
+  "kind": "team",
+  "side": "hero",
+  "home": "london",
+  "line": "World War II heroes who fought the Axis.",
+  "score": 60,
+  "why": "Captain America, Namor and the first Human Torch fought the Axis on the front lines.",
+  "founded": {
+   "issue": "Avengers #71",
+   "year": 1969
+  },
+  "wiki": "Invaders (comics)",
+  "color": "#8d0801",
+  "accent": "#708d81"
+ },
+ {
+  "id": "new-warriors",
+  "name": "New Warriors",
+  "kind": "team",
+  "side": "hero",
+  "home": "new-york-city",
+  "line": "Young heroes who formed their own team in the 1990s.",
+  "score": 66,
+  "why": "Stood up to Terrax, a former herald of Galactus, in their early days.",
+  "founded": {
+   "issue": "Thor #411",
+   "year": 1989
+  },
+  "wiki": "New Warriors",
+  "color": "#d00000",
+  "accent": "#3f88c5"
+ },
+ {
+  "id": "young-avengers",
+  "name": "Young Avengers",
+  "kind": "team",
+  "side": "hero",
+  "home": "new-york-city",
+  "line": "Teen heroes linked to older Avengers by family or fate.",
+  "score": 71,
+  "why": "Fought Kang the Conqueror on their very first mission.",
+  "founded": {
+   "issue": "Young Avengers #1",
+   "year": 2005
+  },
+  "wiki": "Young Avengers",
+  "color": "#7209b7",
+  "accent": "#4cc9f0"
+ },
+ {
+  "id": "champions",
+  "name": "Champions",
+  "kind": "team",
+  "side": "hero",
+  "home": "earth",
+  "line": "Teen heroes such as Ms. Marvel and Miles Morales doing things their own way.",
+  "score": 63,
+  "why": "Walked out of the Avengers after a hero civil war to build a team of their own.",
+  "founded": {
+   "issue": "Champions #1",
+   "year": 2016
+  },
+  "wiki": "Champions (comics)",
+  "color": "#ff6700",
+  "accent": "#004e98"
+ },
+ {
+  "id": "runaways",
+  "name": "Runaways",
+  "kind": "family",
+  "side": "hero",
+  "home": "los-angeles",
+  "line": "Kids who fled home after learning their parents were villains.",
+  "score": 44,
+  "why": "Brought down their own parents' secret crime circle, the Pride.",
+  "founded": {
+   "issue": "Runaways #1",
+   "year": 2003
+  },
+  "wiki": "Runaways (comics)",
+  "color": "#6d597a",
+  "accent": "#e56b6f"
+ },
+ {
+  "id": "illuminati",
+  "name": "Illuminati",
+  "kind": "team",
+  "side": "neutral",
+  "home": "wakanda",
+  "line": "A secret club of Marvel's smartest and most powerful leaders.",
+  "score": 85,
+  "why": "Shot the Hulk into space, a choice that came back to wreck New York.",
+  "founded": {
+   "issue": "New Avengers #7",
+   "year": 2005
+  },
+  "wiki": "Illuminati (comics)",
+  "color": "#343a40",
+  "accent": "#d4af37"
+ },
+ {
+  "id": "heroes-for-hire",
+  "name": "Heroes for Hire",
+  "kind": "agency",
+  "side": "hero",
+  "home": "harlem",
+  "line": "Luke Cage and Iron Fist's business of fighting crime for a fee.",
+  "score": 39,
+  "why": "Luke Cage and Iron Fist turned street fighting into a working business.",
+  "founded": {
+   "issue": "Power Man and Iron Fist #54",
+   "year": 1978
+  },
+  "wiki": "Heroes for Hire",
+  "color": "#f4a300",
+  "accent": "#2e7d32"
+ },
+ {
+  "id": "marvel-knights",
+  "name": "Marvel Knights",
+  "kind": "team",
+  "side": "hero",
+  "home": "hells-kitchen",
+  "line": "Street-level heroes gathered around Daredevil.",
+  "score": 38,
+  "why": "Fought off rock trolls led by Ulik in the subway tunnels under Brooklyn.",
+  "founded": {
+   "issue": "Marvel Knights #1",
+   "year": 2000
+  },
+  "wiki": "Marvel Knights (comics)",
+  "color": "#232323",
+  "accent": "#b23a48"
+ },
+ {
+  "id": "secret-warriors",
+  "name": "Secret Warriors",
+  "kind": "team",
+  "side": "hero",
+  "home": "earth",
+  "line": "Nick Fury's off-the-books squad of unknown young powers.",
+  "score": 46,
+  "why": "Waged a hidden war after Fury found Hydra had long run S.H.I.E.L.D. from inside.",
+  "founded": {
+   "issue": "Mighty Avengers #13",
+   "year": 2008
+  },
+  "wiki": "Secret Warriors",
+  "color": "#264653",
+  "accent": "#e9c46a"
+ },
+ {
+  "id": "dark-avengers",
+  "name": "Dark Avengers",
+  "kind": "team",
+  "side": "villain",
+  "home": "avengers-tower",
+  "line": "Norman Osborn's villains posing as the official Avengers.",
+  "score": 82,
+  "why": "Ran as the nation's official Avengers until the Siege of Asgard brought them down.",
+  "founded": {
+   "issue": "Dark Avengers #1",
+   "year": 2009
+  },
+  "wiki": "Dark Avengers",
+  "color": "#14213d",
+  "accent": "#8d99ae"
+ },
+ {
+  "id": "west-coast-avengers",
+  "name": "West Coast Avengers",
+  "kind": "team",
+  "side": "hero",
+  "home": "los-angeles",
+  "line": "The Avengers' second branch, based in California.",
+  "score": 72,
+  "why": "Got stranded in the past and fought their way home through history.",
+  "founded": {
+   "issue": "West Coast Avengers #1",
+   "year": 1984
+  },
+  "wiki": "West Coast Avengers",
+  "color": "#e76f51",
+  "accent": "#2a9d8f"
+ },
+ {
+  "id": "great-lakes-avengers",
+  "name": "Great Lakes Avengers",
+  "kind": "team",
+  "side": "hero",
+  "home": "usa",
+  "line": "A small-town team of odd heroes that nobody takes seriously.",
+  "score": 33,
+  "why": "Their teammate Squirrel Girl beat Thanos, though mostly off the page.",
+  "founded": {
+   "issue": "West Coast Avengers #46",
+   "year": 1989
+  },
+  "wiki": "Great Lakes Avengers",
+  "color": "#4895ef",
+  "accent": "#f8961e"
+ },
+ {
+  "id": "inhumans",
+  "name": "Inhumans",
+  "kind": "family",
+  "side": "neutral",
+  "home": "attilan",
+  "line": "A hidden people who gain powers from a mist, ruled by a royal family.",
+  "score": 70,
+  "why": "Black Bolt set off a bomb that spread their power mist across the whole Earth.",
+  "founded": {
+   "issue": "Fantastic Four #45",
+   "year": 1965
+  },
+  "wiki": "Inhumans",
+  "color": "#1b263b",
+  "accent": "#e63946"
+ },
+ {
+  "id": "eternals",
+  "name": "Eternals",
+  "kind": "species",
+  "side": "hero",
+  "home": "olympia",
+  "line": "Ageless, near-unkillable people made by the Celestials to guard Earth.",
+  "score": 74,
+  "why": "Merged into a single giant mind, the Uni-Mind, to meet threats none could alone.",
+  "founded": {
+   "issue": "The Eternals #1",
+   "year": 1976
+  },
+  "wiki": "Eternals (comics)",
+  "color": "#d4a017",
+  "accent": "#1d3557"
+ },
+ {
+  "id": "deviants",
+  "name": "Deviants",
+  "kind": "species",
+  "side": "villain",
+  "home": "lemuria",
+  "line": "The unstable, shape-twisted cousins of humans and Eternals.",
+  "score": 50,
+  "why": "Ruled an ancient empire until the Celestials sank it into the sea.",
+  "founded": {
+   "issue": "The Eternals #1",
+   "year": 1976
+  },
+  "wiki": "Deviants (comics)",
+  "color": "#4f6d3a",
+  "accent": "#9b2226"
+ },
+ {
+  "id": "asgardians",
+  "name": "Asgardians",
+  "kind": "species",
+  "side": "hero",
+  "home": "asgard",
+  "line": "The Norse gods, long-lived warriors led by Odin.",
+  "score": 84,
+  "why": "Held off Surtur's demon armies while Odin, Thor and Loki faced Surtur himself.",
+  "founded": {
+   "issue": "Journey into Mystery #83",
+   "year": 1962
+  },
+  "wiki": "Asgard (comics)",
+  "color": "#c99a2e",
+  "accent": "#8b0000"
+ },
+ {
+  "id": "olympians",
+  "name": "Olympians",
+  "kind": "family",
+  "side": "neutral",
+  "home": "olympus",
+  "line": "The Greek gods, ruled by Zeus.",
+  "score": 83,
+  "why": "Zeus crushed the Avengers when he blamed them for Hercules being badly hurt.",
+  "founded": {
+   "issue": "Journey into Mystery Annual #1",
+   "year": 1965
+  },
+  "wiki": "Olympian Gods (Marvel Comics)",
+  "color": "#e9d8a6",
+  "accent": "#005f73"
+ },
+ {
+  "id": "vanir",
+  "name": "Vanir",
+  "kind": "species",
+  "side": "neutral",
+  "home": "vanaheim",
+  "line": "The second family of Norse gods, tied to nature and magic.",
+  "score": 63,
+  "why": "Fought the Asgardians in ancient times before the two sides made peace.",
+  "wiki": "Vanaheim",
+  "color": "#40916c",
+  "accent": "#d8f3dc",
+  "unsure": [
+   "why"
+  ]
+ },
+ {
+  "id": "frost-giants",
+  "name": "Frost Giants",
+  "kind": "species",
+  "side": "villain",
+  "home": "jotunheim",
+  "line": "Huge ice giants and old enemies of Asgard.",
+  "score": 68,
+  "why": "Their king Laufey lost to Odin, who took home Laufey's baby son, Loki.",
+  "founded": {
+   "issue": "Journey into Mystery #97",
+   "year": 1963
+  },
+  "wiki": "Frost Giants (Marvel Comics)",
+  "color": "#8ecae6",
+  "accent": "#023047",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "fire-giants",
+  "name": "Fire Giants",
+  "kind": "species",
+  "side": "villain",
+  "home": "muspelheim",
+  "line": "The flame warriors of the fire realm, led by Surtur.",
+  "score": 80,
+  "why": "Marched with Surtur on Asgard while their demons spilled into New York.",
+  "founded": {
+   "issue": "Journey into Mystery #97",
+   "year": 1963
+  },
+  "wiki": "Muspelheim",
+  "color": "#d00000",
+  "accent": "#ffba08",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "dark-elves",
+  "name": "Dark Elves",
+  "kind": "species",
+  "side": "villain",
+  "home": "svartalfheim",
+  "line": "Cunning elves of the dark realm, often led by Malekith.",
+  "score": 66,
+  "why": "Under Malekith they conquered realm after realm and invaded Earth.",
+  "founded": {
+   "issue": "The Mighty Thor #344",
+   "year": 1984
+  },
+  "wiki": "Dark Elves (Marvel Comics)",
+  "color": "#1b1033",
+  "accent": "#80ffdb"
+ },
+ {
+  "id": "light-elves",
+  "name": "Light Elves",
+  "kind": "species",
+  "side": "neutral",
+  "home": "alfheim",
+  "line": "The bright elves of Alfheim, friends of magic and of Asgard.",
+  "score": 43,
+  "why": "Lost their realm to Malekith in the War of the Realms and fought on in resistance.",
+  "wiki": "Elves (Marvel Comics)",
+  "color": "#fdf0d5",
+  "accent": "#669bbc",
+  "unsure": [
+   "why"
+  ]
+ },
+ {
+  "id": "dwarves",
+  "name": "Dwarves",
+  "kind": "species",
+  "side": "neutral",
+  "home": "nidavellir",
+  "line": "Master smiths who make the weapons of the gods.",
+  "score": 52,
+  "why": "Forged Mjolnir, Thor's hammer, for Odin.",
+  "founded": {
+   "issue": "Journey into Mystery #103",
+   "year": 1964
+  },
+  "wiki": "Dwarves (Marvel Comics)",
+  "color": "#8d5524",
+  "accent": "#c0c0c0"
+ },
+ {
+  "id": "trolls",
+  "name": "Trolls",
+  "kind": "species",
+  "side": "villain",
+  "home": "ten-realms",
+  "line": "Brutish rock folk living under the realms, often at war with Asgard.",
+  "score": 55,
+  "why": "Their champion Ulik has traded blows with Thor many times.",
+  "wiki": "Ulik",
+  "color": "#6b705c",
+  "accent": "#cb997e"
+ },
+ {
+  "id": "wakandans",
+  "name": "Wakandans",
+  "kind": "empire",
+  "side": "hero",
+  "home": "wakanda",
+  "line": "People of a hidden African nation far ahead in technology.",
+  "score": 59,
+  "why": "Turned back a Skrull invasion force on their own soil.",
+  "founded": {
+   "issue": "Fantastic Four #52",
+   "year": 1966
+  },
+  "wiki": "Wakanda",
+  "color": "#2b0a3d",
+  "accent": "#b185db"
+ },
+ {
+  "id": "dora-milaje",
+  "name": "Dora Milaje",
+  "kind": "team",
+  "side": "hero",
+  "home": "birnin-zana",
+  "line": "The elite women bodyguards of Wakanda's king.",
+  "score": 31,
+  "why": "Two of them, Ayo and Aneka, took armor and led their own uprising.",
+  "founded": {
+   "issue": "Black Panther #1",
+   "year": 1998
+  },
+  "wiki": "Dora Milaje",
+  "color": "#9b111e",
+  "accent": "#d4a373"
+ },
+ {
+  "id": "atlanteans",
+  "name": "Atlanteans",
+  "kind": "empire",
+  "side": "antihero",
+  "home": "atlantis",
+  "line": "Water-breathing people of the undersea kingdom Namor rules.",
+  "score": 57,
+  "why": "Followed Namor in an invasion that overran New York.",
+  "founded": {
+   "issue": "Marvel Comics #1",
+   "year": 1939
+  },
+  "wiki": "Atlantis (Marvel Comics)",
+  "color": "#006d77",
+  "accent": "#83c5be"
+ },
+ {
+  "id": "kree",
+  "name": "Kree",
+  "kind": "empire",
+  "side": "neutral",
+  "home": "hala",
+  "line": "A militaristic alien empire of blue and pink-skinned soldiers.",
+  "score": 74,
+  "why": "Fought a galaxy-spanning war with the Skrulls that dragged Earth into it.",
+  "founded": {
+   "issue": "Fantastic Four #65",
+   "year": 1967
+  },
+  "wiki": "Kree",
+  "color": "#4361ee",
+  "accent": "#38b000"
+ },
+ {
+  "id": "skrulls",
+  "name": "Skrulls",
+  "kind": "empire",
+  "side": "villain",
+  "home": "tarnax-iv",
+  "line": "Green shapeshifting aliens who can copy anyone.",
+  "score": 73,
+  "why": "Secretly replaced Earth's heroes with copies before launching Secret Invasion.",
+  "founded": {
+   "issue": "Fantastic Four #2",
+   "year": 1962
+  },
+  "wiki": "Skrull",
+  "color": "#57a773",
+  "accent": "#5f0f40"
+ },
+ {
+  "id": "shiar",
+  "name": "Shi'ar",
+  "kind": "empire",
+  "side": "neutral",
+  "home": "chandilar",
+  "line": "A bird-descended alien empire spanning a whole galaxy.",
+  "score": 76,
+  "why": "Put Dark Phoenix on trial and sent their champions to fight the X-Men for her.",
+  "founded": {
+   "issue": "The X-Men #97",
+   "year": 1976
+  },
+  "wiki": "Shi'ar",
+  "color": "#7b2cbf",
+  "accent": "#ff9f1c"
+ },
+ {
+  "id": "imperial-guard",
+  "name": "Imperial Guard",
+  "kind": "team",
+  "side": "neutral",
+  "home": "chandilar",
+  "line": "The Shi'ar ruler's army of superpowered champions.",
+  "score": 75,
+  "why": "Nearly beat the X-Men in a duel on the Moon over Jean Grey's fate.",
+  "founded": {
+   "issue": "The X-Men #107",
+   "year": 1977
+  },
+  "wiki": "Imperial Guard (comics)",
+  "color": "#9d4edd",
+  "accent": "#ffd60a"
+ },
+ {
+  "id": "starjammers",
+  "name": "Starjammers",
+  "kind": "gang",
+  "side": "hero",
+  "home": "shiar-galaxy",
+  "line": "Space pirates led by Corsair, father of the X-Man Cyclops.",
+  "score": 47,
+  "why": "Helped the X-Men save Lilandra and overthrow her mad brother.",
+  "founded": {
+   "issue": "The X-Men #107",
+   "year": 1977
+  },
+  "wiki": "Starjammers",
+  "color": "#bc6c25",
+  "accent": "#283618"
+ },
+ {
+  "id": "nova-corps",
+  "name": "Nova Corps",
+  "kind": "agency",
+  "side": "hero",
+  "home": "xandar",
+  "line": "Space police of the planet Xandar, powered by the Nova Force.",
+  "score": 72,
+  "why": "Its last member, Richard Rider, carried the whole Corps' power against the Annihilation Wave.",
+  "founded": {
+   "issue": "Nova #1",
+   "year": 1976
+  },
+  "wiki": "Nova Corps",
+  "color": "#1a3a8f",
+  "accent": "#ffd700"
+ },
+ {
+  "id": "black-order",
+  "name": "Black Order",
+  "kind": "team",
+  "side": "villain",
+  "home": "sanctuary-ii",
+  "line": "Thanos's personal crew of deadly lieutenants.",
+  "score": 70,
+  "why": "Led Thanos's assault on Earth during Infinity, striking Wakanda and Attilan.",
+  "founded": {
+   "issue": "Infinity #1",
+   "year": 2013
+  },
+  "wiki": "Black Order (comics)",
+  "color": "#10002b",
+  "accent": "#c77dff",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "heralds-of-galactus",
+  "name": "Heralds of Galactus",
+  "kind": "cosmic",
+  "side": "neutral",
+  "home": "taa-ii",
+  "line": "Scouts given cosmic power to find planets for Galactus to eat.",
+  "score": 82,
+  "why": "The best known, Silver Surfer, turned on Galactus and helped save Earth.",
+  "founded": {
+   "issue": "Fantastic Four #48",
+   "year": 1966
+  },
+  "wiki": "Herald of Galactus",
+  "color": "#adb5bd",
+  "accent": "#6a00f4"
+ },
+ {
+  "id": "elders-of-the-universe",
+  "name": "Elders of the Universe",
+  "kind": "cosmic",
+  "side": "neutral",
+  "home": "knowhere",
+  "line": "Last survivors of ancient races, each obsessed with one pastime.",
+  "score": 81,
+  "why": "Held the six Infinity Gems between them until Thanos took them one by one.",
+  "founded": {
+   "issue": "Avengers #28",
+   "year": 1966
+  },
+  "wiki": "Elders of the Universe",
+  "color": "#7f5539",
+  "accent": "#b5e48c",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "watchers",
+  "name": "The Watchers",
+  "kind": "species",
+  "side": "neutral",
+  "home": "blue-area",
+  "line": "Ancient giant observers sworn never to interfere.",
+  "score": 86,
+  "why": "Uatu broke his oath to help the Fantastic Four stop Galactus.",
+  "founded": {
+   "issue": "Fantastic Four #13",
+   "year": 1963
+  },
+  "wiki": "Watcher (comics)",
+  "color": "#e0e1dd",
+  "accent": "#415a77"
+ },
+ {
+  "id": "celestial-host",
+  "name": "Celestial Host",
+  "kind": "cosmic",
+  "side": "neutral",
+  "home": "milky-way",
+  "line": "A gathering of the towering space gods who judge whole worlds.",
+  "score": 92,
+  "why": "Came to judge Earth and crushed Odin when he led the gods against them.",
+  "founded": {
+   "issue": "The Eternals #2",
+   "year": 1976
+  },
+  "wiki": "Celestial (comics)",
+  "color": "#c1121f",
+  "accent": "#ffc300"
+ },
+ {
+  "id": "cosmic-abstracts",
+  "name": "Cosmic Abstracts",
+  "kind": "cosmic",
+  "side": "neutral",
+  "home": "outside-everything",
+  "line": "Living ideas such as Eternity and Death that make the universe work.",
+  "score": 98,
+  "why": "Gathered in force against Thanos while he wore the Infinity Gauntlet.",
+  "founded": {
+   "issue": "Strange Tales #138",
+   "year": 1965
+  },
+  "wiki": "Eternity (Marvel Comics)",
+  "color": "#240046",
+  "accent": "#ff9e00"
+ },
+ {
+  "id": "beyonders-race",
+  "name": "The Beyonders",
+  "kind": "species",
+  "side": "villain",
+  "home": "the-beyond",
+  "line": "Unknowable beings from outside all universes.",
+  "score": 99,
+  "why": "Killed the Living Tribunal and set the multiverse collapsing before Secret Wars.",
+  "wiki": "Beyonder",
+  "color": "#f8f9fa",
+  "accent": "#7400b8"
+ },
+ {
+  "id": "cosmic-gods",
+  "name": "Cosmic Gods",
+  "kind": "cosmic",
+  "side": "neutral",
+  "home": "superflow",
+  "line": "Godlike powers above planet gods who shape life across the stars.",
+  "score": 90,
+  "why": "One of their rank, Galactus, has stayed alive by devouring world after world.",
+  "wiki": "Galactus",
+  "color": "#3a0ca3",
+  "accent": "#4cc9f0",
+  "unsure": [
+   "why"
+  ]
+ },
+ {
+  "id": "brood",
+  "name": "The Brood",
+  "kind": "species",
+  "side": "villain",
+  "home": "brood-world",
+  "line": "Insect-like aliens that lay eggs inside living hosts.",
+  "score": 53,
+  "why": "Planted eggs inside the X-Men, including a queen inside Professor X.",
+  "founded": {
+   "issue": "Uncanny X-Men #155",
+   "year": 1982
+  },
+  "wiki": "Brood (comics)",
+  "color": "#3c6e71",
+  "accent": "#d9d9d9"
+ },
+ {
+  "id": "phalanx",
+  "name": "Phalanx",
+  "kind": "species",
+  "side": "villain",
+  "home": "milky-way",
+  "line": "A machine hive mind that infects and absorbs living people.",
+  "score": 66,
+  "why": "Took over Kree space and sealed it off in Annihilation: Conquest.",
+  "founded": {
+   "issue": "Uncanny X-Men #305",
+   "year": 1993
+  },
+  "wiki": "Phalanx (comics)",
+  "color": "#212529",
+  "accent": "#ffd166",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "technarchy",
+  "name": "Technarchy",
+  "kind": "species",
+  "side": "villain",
+  "home": "superflow",
+  "line": "Living machines that turn others into circuitry and feed on them.",
+  "score": 70,
+  "why": "Their ruler Magus chased his own son to Earth and fought the New Mutants.",
+  "founded": {
+   "issue": "New Mutants #18",
+   "year": 1984
+  },
+  "wiki": "Technarchy",
+  "color": "#111111",
+  "accent": "#f9c80e"
+ },
+ {
+  "id": "badoon",
+  "name": "Badoon",
+  "kind": "empire",
+  "side": "villain",
+  "home": "milky-way",
+  "line": "Warlike reptile aliens.",
+  "score": 55,
+  "why": "Conquered the whole solar system in one 31st century future.",
+  "founded": {
+   "issue": "Silver Surfer #2",
+   "year": 1968
+  },
+  "wiki": "Badoon",
+  "color": "#606c38",
+  "accent": "#dda15e"
+ },
+ {
+  "id": "chitauri",
+  "name": "Chitauri",
+  "kind": "species",
+  "side": "villain",
+  "home": "milky-way",
+  "line": "Alien invaders first seen in the Ultimate universe, later in the films.",
+  "score": 54,
+  "why": "Hid among humans for decades before open battle with the Ultimates.",
+  "founded": {
+   "issue": "The Ultimates #8",
+   "year": 2002
+  },
+  "wiki": "Chitauri (comics)",
+  "color": "#52796f",
+  "accent": "#84a98c"
+ },
+ {
+  "id": "symbiotes",
+  "name": "Symbiotes",
+  "kind": "species",
+  "side": "neutral",
+  "home": "klyntar",
+  "line": "Living alien goo that bonds to a host and boosts its powers.",
+  "score": 83,
+  "why": "Descended on Earth with their god Knull and covered it in darkness.",
+  "founded": {
+   "issue": "Secret Wars #8",
+   "year": 1984
+  },
+  "wiki": "Symbiote (comics)",
+  "color": "#050505",
+  "accent": "#d90429"
+ },
+ {
+  "id": "spartoi",
+  "name": "Spartoi",
+  "kind": "empire",
+  "side": "neutral",
+  "home": "spartax",
+  "line": "Human-looking people of the Spartax empire, Star-Lord's father's side.",
+  "score": 57,
+  "why": "Their emperor J'son called the Kree, Shi'ar and others to a council on Earth's fate.",
+  "wiki": "Spartax",
+  "color": "#5f6b8a",
+  "accent": "#e36414"
+ },
+ {
+  "id": "xandarians",
+  "name": "Xandarians",
+  "kind": "species",
+  "side": "hero",
+  "home": "xandar",
+  "line": "The peaceful, advanced people who founded the Nova Corps.",
+  "score": 58,
+  "why": "Built the Worldmind, a living computer holding their people's minds and Nova Force.",
+  "founded": {
+   "issue": "Nova #1",
+   "year": 1976
+  },
+  "wiki": "Xandar (comics)",
+  "color": "#90e0ef",
+  "accent": "#b8860b"
+ },
+ {
+  "id": "titans-eternals",
+  "name": "Eternals of Titan",
+  "kind": "family",
+  "side": "neutral",
+  "home": "titan",
+  "line": "The Eternals who settled Saturn's moon Titan, birthplace of Thanos.",
+  "score": 73,
+  "why": "Rebuilt a dead moon into a paradise run by a living world computer.",
+  "founded": {
+   "issue": "Iron Man #55",
+   "year": 1973
+  },
+  "wiki": "Titan (moon)",
+  "color": "#b08968",
+  "accent": "#5e548e",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "ravagers",
+  "name": "Ravagers",
+  "kind": "gang",
+  "side": "antihero",
+  "home": "contraxia",
+  "line": "Space outlaws who steal for a living, best known from the films.",
+  "score": 42,
+  "why": "In the films, Yondu's crew snatched the young Peter Quill from Earth.",
+  "wiki": "Yondu",
+  "color": "#7f1d1d",
+  "accent": "#f4a261",
+  "unsure": [
+   "why",
+   "wiki"
+  ]
+ },
+ {
+  "id": "flora-colossi",
+  "name": "Flora Colossi",
+  "kind": "species",
+  "side": "neutral",
+  "home": "planet-x",
+  "line": "Walking, talking tree people; Groot is the famous one.",
+  "score": 55,
+  "why": "Groot regrew from a single sprig after being blown apart saving others.",
+  "founded": {
+   "issue": "Tales to Astonish #13",
+   "year": 1960
+  },
+  "wiki": "Groot",
+  "color": "#6f4e37",
+  "accent": "#80b918"
+ },
+ {
+  "id": "spider-society",
+  "name": "Web Warriors",
+  "kind": "team",
+  "side": "hero",
+  "home": "new-york-city",
+  "line": "Spider-people from many universes who watch each other's backs.",
+  "score": 57,
+  "why": "Spider-people from many Earths joined up and ended the Inheritors' great hunt.",
+  "founded": {
+   "issue": "Web Warriors #1",
+   "year": 2015
+  },
+  "wiki": "Web Warriors",
+  "color": "#e10600",
+  "accent": "#0a2463"
+ },
+ {
+  "id": "inheritors",
+  "name": "Inheritors",
+  "kind": "family",
+  "side": "villain",
+  "home": "superflow",
+  "line": "A family of hunters who feed on the life force of spider-powered people.",
+  "score": 78,
+  "why": "Hunted and drained Spider-people across universe after universe.",
+  "founded": {
+   "issue": "The Superior Spider-Man #33",
+   "year": 2014
+  },
+  "wiki": "Inheritors (comics)",
+  "color": "#582f0e",
+  "accent": "#a4161a"
+ },
+ {
+  "id": "roxxon",
+  "name": "Roxxon",
+  "kind": "agency",
+  "side": "villain",
+  "home": "usa",
+  "line": "A ruthless oil and energy giant behind many schemes.",
+  "score": 37,
+  "why": "Its boss Dario Agger, a man who turns minotaur, joined Malekith's war on Earth.",
+  "founded": {
+   "issue": "Captain America #180",
+   "year": 1974
+  },
+  "wiki": "Roxxon Energy Corporation",
+  "color": "#b00020",
+  "accent": "#f1faee"
+ },
+ {
+  "id": "stark-industries",
+  "name": "Stark Industries",
+  "kind": "agency",
+  "side": "hero",
+  "home": "usa",
+  "line": "Tony Stark's company, once a weapons maker.",
+  "score": 48,
+  "why": "Its boss Tony Stark built the first Iron Man armor to escape captivity.",
+  "founded": {
+   "issue": "Tales of Suspense #39",
+   "year": 1963
+  },
+  "wiki": "Stark Industries",
+  "color": "#a4161a",
+  "accent": "#ffba08"
+ },
+ {
+  "id": "weapon-x",
+  "name": "Weapon X",
+  "kind": "agency",
+  "side": "villain",
+  "home": "department-h",
+  "line": "A secret program that turns people into living weapons.",
+  "score": 39,
+  "why": "Bonded unbreakable metal to Wolverine's skeleton and wiped his memory.",
+  "founded": {
+   "issue": "Marvel Comics Presents #72",
+   "year": 1991
+  },
+  "wiki": "Weapon X",
+  "color": "#1f2421",
+  "accent": "#e0a100"
+ },
+ {
+  "id": "red-room",
+  "name": "Red Room",
+  "kind": "school",
+  "side": "villain",
+  "home": "red-room-academy",
+  "line": "The Russian program that trains girls into elite spies.",
+  "score": 29,
+  "why": "Trained Natasha Romanoff and Yelena Belova into two of the best spies alive.",
+  "wiki": "Red Room",
+  "color": "#800f2f",
+  "accent": "#dee2e6"
+ },
+ {
+  "id": "winter-guard",
+  "name": "Winter Guard",
+  "kind": "team",
+  "side": "neutral",
+  "home": "russia",
+  "line": "Russia's official team of heroes.",
+  "score": 52,
+  "why": "Went head to head with the Avengers when Russia's interests clashed with theirs.",
+  "founded": {
+   "issue": "Iron Man #9",
+   "year": 1998
+  },
+  "wiki": "Winter Guard",
+  "color": "#d62828",
+  "accent": "#eae2b7",
+  "unsure": [
+   "founded",
+   "why"
+  ]
+ },
+ {
+  "id": "ultimates-616",
+  "name": "The Ultimates",
+  "kind": "team",
+  "side": "hero",
+  "home": "earth",
+  "line": "A team led by heavy hitters that solves cosmic problems before they hit.",
+  "score": 87,
+  "why": "Turned the planet eater Galactus into a giver of life.",
+  "founded": {
+   "issue": "Ultimates #1",
+   "year": 2015
+  },
+  "wiki": "Ultimates",
+  "color": "#0353a4",
+  "accent": "#f7b801"
+ },
+ {
+  "id": "agents-of-atlas",
+  "name": "Agents of Atlas",
+  "kind": "team",
+  "side": "hero",
+  "home": "san-francisco",
+  "line": "Heroes from the 1950s, reunited under agent Jimmy Woo.",
+  "score": 56,
+  "why": "Took over an ancient criminal empire and ran it from the inside.",
+  "founded": {
+   "issue": "Agents of Atlas #1",
+   "year": 2006
+  },
+  "wiki": "Agents of Atlas",
+  "color": "#6b2737",
+  "accent": "#e2c044"
+ },
+ {
+  "id": "agents-of-wakanda",
+  "name": "Agents of Wakanda",
+  "kind": "agency",
+  "side": "hero",
+  "home": "wakanda",
+  "line": "Black Panther's support crew for the Avengers' dangerous jobs.",
+  "score": 48,
+  "why": "Ran field missions to protect the world while the Avengers were stretched thin.",
+  "founded": {
+   "issue": "Black Panther and the Agents of Wakanda #1",
+   "year": 2019
+  },
+  "wiki": "Black Panther and the Agents of Wakanda",
+  "color": "#3c096c",
+  "accent": "#80ed99",
+  "unsure": [
+   "why"
+  ]
+ },
+ {
+  "id": "savage-land-mutates",
+  "name": "Savage Land Mutates",
+  "kind": "gang",
+  "side": "villain",
+  "home": "savage-land",
+  "line": "Jungle tribesfolk given mutant powers by Magneto.",
+  "score": 34,
+  "why": "Rose from a hidden jungle tribe to capture and fight the X-Men.",
+  "founded": {
+   "issue": "The X-Men #62",
+   "year": 1969
+  },
+  "wiki": "Savage Land Mutates",
+  "color": "#386641",
+  "accent": "#f2cc8f"
+ },
+ {
+  "id": "mole-people",
+  "name": "Moloids",
+  "kind": "species",
+  "side": "neutral",
+  "home": "subterranea",
+  "line": "Small underground folk who follow the Mole Man.",
+  "score": 35,
+  "why": "Came up from below with giant monsters to attack the surface world.",
+  "founded": {
+   "issue": "The Fantastic Four #1",
+   "year": 1961
+  },
+  "wiki": "Moloid",
+  "color": "#7f6a54",
+  "accent": "#ffe8a3"
+ },
+ {
+  "id": "sorcerers-supreme",
+  "name": "Masters of the Mystic Arts",
+  "kind": "school",
+  "side": "hero",
+  "home": "kamar-taj",
+  "line": "The line of sorcerers who guard Earth against magical threats.",
+  "score": 72,
+  "why": "Have kept demon lords such as Dormammu from taking Earth.",
+  "founded": {
+   "issue": "Strange Tales #110",
+   "year": 1963
+  },
+  "wiki": "Sorcerer Supreme",
+  "color": "#e85d04",
+  "accent": "#370617"
+ },
+ {
+  "id": "vishanti",
+  "name": "The Vishanti",
+  "kind": "cosmic",
+  "side": "hero",
+  "home": "astral-plane",
+  "line": "Three great beings of good magic that sorcerers call on for power.",
+  "score": 90,
+  "why": "Their power is what lets Doctor Strange hold off demon lords far above him.",
+  "wiki": "Vishanti",
+  "color": "#ffb703",
+  "accent": "#219ebc"
+ },
+ {
+  "id": "elder-gods",
+  "name": "Elder Gods",
+  "kind": "cosmic",
+  "side": "neutral",
+  "home": "earth",
+  "line": "The first gods born on the young Earth, including Gaea and Chthon.",
+  "score": 91,
+  "why": "Ruled the early Earth until Gaea's child Demogorge devoured those gone evil.",
+  "founded": {
+   "issue": "Thor Annual #10",
+   "year": 1982
+  },
+  "wiki": "Elder Gods",
+  "color": "#283618",
+  "accent": "#9b5de5",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "hell-lords",
+  "name": "Hell Lords",
+  "kind": "cosmic",
+  "side": "villain",
+  "home": "hell-mephisto",
+  "line": "Rival demon rulers of the various hells, Mephisto best known.",
+  "score": 84,
+  "why": "Their best-known member, Mephisto, erased Spider-Man's marriage with one deal.",
+  "wiki": "Hell (Marvel Comics)",
+  "color": "#6a040f",
+  "accent": "#faa307"
+ },
+ {
+  "id": "vampires",
+  "name": "Vampires",
+  "kind": "species",
+  "side": "villain",
+  "home": "castle-dracula",
+  "line": "The undead clans that answer, more or less, to Dracula.",
+  "score": 45,
+  "why": "Were so dangerous that Doctor Strange used a spell to wipe them all out.",
+  "founded": {
+   "issue": "The Tomb of Dracula #1",
+   "year": 1972
+  },
+  "wiki": "Vampire (Marvel Comics)",
+  "color": "#4a0404",
+  "accent": "#c9c9c9"
+ },
+ {
+  "id": "spirits-of-vengeance",
+  "name": "Spirits of Vengeance",
+  "kind": "cosmic",
+  "side": "antihero",
+  "home": "usa",
+  "line": "Flaming spirits that bond to humans to punish the guilty.",
+  "score": 72,
+  "why": "Ghost Riders Johnny Blaze and Danny Ketch joined forces against Lilith's brood.",
+  "founded": {
+   "issue": "Ghost Rider/Blaze: Spirits of Vengeance #1",
+   "year": 1992
+  },
+  "wiki": "Ghost Rider",
+  "color": "#ff5400",
+  "accent": "#1b1b1b"
+ },
+ {
+  "id": "ten-rings",
+  "name": "The Ten Rings",
+  "kind": "gang",
+  "side": "villain",
+  "home": "china",
+  "line": "A terror network known from the films, later picked up by the comics.",
+  "score": 41,
+  "why": "In the films they held Tony Stark captive in a cave and forced him to build weapons.",
+  "wiki": "Ten Rings",
+  "color": "#4d4d00",
+  "accent": "#ff4800",
+  "unsure": [
+   "why",
+   "wiki"
+  ]
+ },
+ {
+  "id": "council-of-kangs",
+  "name": "Council of Cross-Time Kangs",
+  "kind": "cult",
+  "side": "villain",
+  "home": "limbo-temporal",
+  "line": "Versions of the time conqueror Kang from many timelines.",
+  "score": 81,
+  "why": "Met across timelines to prune weaker Kangs, erasing rivals and worlds.",
+  "founded": {
+   "issue": "The Avengers #267",
+   "year": 1986
+  },
+  "wiki": "Kang the Conqueror",
+  "color": "#006400",
+  "accent": "#7b2cbf"
+ },
+ {
+  "id": "tva",
+  "name": "Time Variance Authority",
+  "kind": "agency",
+  "side": "neutral",
+  "home": "tva-hq",
+  "line": "A time bureaucracy that files, polices and trims timelines.",
+  "score": 83,
+  "why": "Pulled She-Hulk out of her own time to serve on one of its juries.",
+  "founded": {
+   "issue": "Thor #372",
+   "year": 1986
+  },
+  "wiki": "Time Variance Authority",
+  "color": "#d08c34",
+  "accent": "#3d5a45"
+ },
+ {
+  "id": "captain-britain-corps",
+  "name": "Captain Britain Corps",
+  "kind": "agency",
+  "side": "hero",
+  "home": "otherworld",
+  "line": "One Captain Britain from every universe, guarding the multiverse.",
+  "score": 84,
+  "why": "Fought to keep universes from colliding and fell in huge numbers doing it.",
+  "founded": {
+   "issue": "The Daredevils #6",
+   "year": 1983
+  },
+  "wiki": "Captain Britain Corps",
+  "color": "#c8102e",
+  "accent": "#012169",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "exiles",
+  "name": "Exiles",
+  "kind": "team",
+  "side": "hero",
+  "home": "superflow",
+  "line": "Heroes plucked from different worlds to repair broken realities.",
+  "score": 61,
+  "why": "Fixed broken timelines world after world, knowing failure would strand them.",
+  "founded": {
+   "issue": "Exiles #1",
+   "year": 2001
+  },
+  "wiki": "Exiles (Marvel Comics)",
+  "color": "#00b4d8",
+  "accent": "#ef476f"
+ },
+ {
+  "id": "council-of-reeds",
+  "name": "Council of Reeds",
+  "kind": "cult",
+  "side": "neutral",
+  "home": "superflow",
+  "line": "A club of Reed Richards from many universes who fix problems together.",
+  "score": 83,
+  "why": "Pooled their genius to repair entire universes, even building stars.",
+  "founded": {
+   "issue": "Fantastic Four #570",
+   "year": 2009
+  },
+  "wiki": "Council of Reeds",
+  "color": "#0077b6",
+  "accent": "#caf0f8"
+ },
+ {
+  "id": "cabal",
+  "name": "The Cabal",
+  "kind": "team",
+  "side": "villain",
+  "home": "avengers-tower",
+  "line": "A secret summit of villain rulers who divide up power.",
+  "score": 74,
+  "why": "Doom, Loki, Namor, Emma Frost, the Hood and Osborn secretly carved up control.",
+  "founded": {
+   "issue": "Secret Invasion: Dark Reign #1",
+   "year": 2009
+  },
+  "wiki": "Cabal (comics)",
+  "color": "#1f1f3d",
+  "accent": "#8ac926"
+ },
+ {
+  "id": "knights-of-wundagore",
+  "name": "Knights of Wundagore",
+  "kind": "team",
+  "side": "hero",
+  "home": "wundagore-mountain",
+  "line": "Animals evolved into armored knights by the High Evolutionary.",
+  "score": 40,
+  "why": "Rode flying steeds into battle beside Thor against the Man-Beast.",
+  "founded": {
+   "issue": "Thor #134",
+   "year": 1966
+  },
+  "wiki": "Knights of Wundagore",
+  "color": "#8d99ae",
+  "accent": "#d4a017"
+ },
+ {
+  "id": "zodiac",
+  "name": "Zodiac",
+  "kind": "gang",
+  "side": "villain",
+  "home": "usa",
+  "line": "A crime ring of twelve bosses, each named for a star sign.",
+  "score": 43,
+  "why": "One leader plotted to kill everyone in Manhattan born under a certain sign.",
+  "founded": {
+   "issue": "The Avengers #72",
+   "year": 1970
+  },
+  "wiki": "Zodiac (comics)",
+  "color": "#22223b",
+  "accent": "#f2e9e4"
+ },
+ {
+  "id": "maggia",
+  "name": "Maggia",
+  "kind": "gang",
+  "side": "villain",
+  "home": "new-york-city",
+  "line": "Marvel's old-style organised crime families.",
+  "score": 23,
+  "why": "Run city rackets through bosses such as Hammerhead and Silvermane.",
+  "founded": {
+   "issue": "The Avengers #13",
+   "year": 1965
+  },
+  "wiki": "Maggia (comics)",
+  "color": "#2b2d42",
+  "accent": "#c9ada7"
+ },
+ {
+  "id": "cosmic-builders",
+  "name": "The Builders",
+  "kind": "species",
+  "side": "villain",
+  "home": "superflow",
+  "line": "One of the oldest races, which shapes worlds and wipes them out.",
+  "score": 88,
+  "why": "Marched a vast armada across the galaxies to destroy Earth.",
+  "founded": {
+   "issue": "Avengers #1",
+   "year": 2013
+  },
+  "wiki": "Builders (comics)",
+  "color": "#edf2f4",
+  "accent": "#f77f00"
+ },
+ {
+  "id": "enforcers",
+  "name": "Enforcers",
+  "kind": "gang",
+  "side": "villain",
+  "home": "new-york-city",
+  "line": "Hired toughs with a lasso, big muscles and judo.",
+  "score": 19,
+  "why": "Were hired to take down Spider-Man and gave him a real scrap.",
+  "founded": {
+   "issue": "The Amazing Spider-Man #10",
+   "year": 1964
+  },
+  "wiki": "Enforcers (comics)",
+  "color": "#6f1d1b",
+  "accent": "#bb9457"
+ },
+ {
+  "id": "daughters-of-the-dragon",
+  "name": "Daughters of the Dragon",
+  "kind": "team",
+  "side": "hero",
+  "home": "new-york-city",
+  "line": "Misty Knight and Colleen Wing, private detectives who fight.",
+  "score": 29,
+  "why": "A bionic arm and a samurai sword took on crooks far better armed.",
+  "founded": {
+   "issue": "Deadly Hands of Kung Fu #32",
+   "year": 1977
+  },
+  "wiki": "Daughters of the Dragon",
+  "color": "#ae2012",
+  "accent": "#0a9396",
+  "unsure": [
+   "founded"
+  ]
+ },
+ {
+  "id": "howling-commandos",
+  "name": "Howling Commandos",
+  "kind": "team",
+  "side": "hero",
+  "home": "london",
+  "line": "Nick Fury's hard-fighting squad from World War II.",
+  "score": 22,
+  "why": "Raided behind Nazi lines again and again and came home.",
+  "founded": {
+   "issue": "Sgt. Fury and his Howling Commandos #1",
+   "year": 1963
+  },
+  "wiki": "Howling Commandos",
+  "color": "#556b2f",
+  "accent": "#d9c5a0"
+ },
+ {
+  "id": "damage-control",
+  "name": "Damage Control",
+  "kind": "agency",
+  "side": "neutral",
+  "home": "new-york-city",
+  "line": "The company that cleans up after superhero fights.",
+  "score": 13,
+  "why": "Rebuilds city blocks after battles that flatten them.",
+  "founded": {
+   "issue": "Marvel Age Annual #4",
+   "year": 1988
+  },
+  "wiki": "Damage Control (comics)",
+  "color": "#f77f00",
+  "accent": "#003049"
+ }
+]

@@ -1,0 +1,3697 @@
+[
+ {
+  "id": "fantomex",
+  "name": "Fantomex",
+  "real": "Charlie-Cluster 7",
+  "side": "antihero",
+  "origin": "tech",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "x-force"
+  ],
+  "base": 24,
+  "peak": 24,
+  "why": "Killed the child clone of Apocalypse to stop him growing up evil, while his X-Force partners hesitated.",
+  "line": "A master thief grown in a weapons lab, with his nervous system living outside him as a flying ship.",
+  "powers": [
+   "Misdirection",
+   "Marksmanship",
+   "Fast healing"
+  ],
+  "weak": "His vanity, and damage to his ship EVA",
+  "grid": [
+   5,
+   3,
+   3,
+   3,
+   4,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New X-Men #128",
+   "year": 2002
+  },
+  "rivals": [
+   "deadpool",
+   "sabretooth"
+  ],
+  "wiki": "Fantomex",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8c4a8",
+   "hair": "none",
+   "mask": "full",
+   "eyes": "white",
+   "suit": "#f1f1f1",
+   "trim": "#1a1a1a",
+   "cape": "#e9e9e9",
+   "maskColor": "#f4f4f4",
+   "maskTrim": "#111111",
+   "eyeColor": "#111111"
+  }
+ },
+ {
+  "id": "marrow",
+  "name": "Marrow",
+  "real": "Sarah",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "morlock-tunnels",
+  "world": "earth-616",
+  "groups": [
+   "morlocks",
+   "x-men",
+   "x-force"
+  ],
+  "base": 19,
+  "peak": 19,
+  "why": "Pulls sharp bones out of her own body and has fought armed squads with them.",
+  "line": "A tunnel-raised outcast whose skeleton grows spikes she can snap off and use as knives.",
+  "powers": [
+   "Bone blades",
+   "Fast healing"
+  ],
+  "grid": [
+   2,
+   3,
+   4,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Cable #15",
+   "year": 1994
+  },
+  "rivals": [
+   "storm",
+   "callisto"
+  ],
+  "wiki": "Marrow (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a184",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3f5a3a",
+   "trim": "#8a6a3a",
+   "cape": null,
+   "hairColor": "#d6336c",
+   "eyeColor": "#6b3a2a",
+   "extras": [
+    "spikes",
+    "scar"
+   ],
+   "extraColor": "#efe6cf"
+  }
+ },
+ {
+  "id": "chamber",
+  "name": "Chamber",
+  "real": "Jonothon Starsmore",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "new-mutants"
+  ],
+  "base": 39,
+  "peak": 50,
+  "peakForm": "Fully unleashed furnace",
+  "why": "His first burst of power blew away his own lower face and chest, and he survived it.",
+  "whyPeak": "Built up as an energy source that could level far more than a building if he stopped holding back.",
+  "line": "A British mutant with a furnace of psychic energy where his jaw and chest used to be.",
+  "powers": [
+   "Energy blasts",
+   "Telepathy"
+  ],
+  "grid": [
+   3,
+   2,
+   5,
+   4,
+   6,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Generation X #1",
+   "year": 1994
+  },
+  "rivals": [
+   "emma-frost"
+  ],
+  "wiki": "Chamber (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e5bc9d",
+   "hair": "spiky",
+   "mask": "halfmask",
+   "eyes": "plain",
+   "suit": "#2b2320",
+   "trim": "#c99a3a",
+   "cape": null,
+   "hairColor": "#5a3620",
+   "maskColor": "#8a5a24",
+   "eyeColor": "#4a2f1c",
+   "extras": [
+    "flames",
+    "collar"
+   ],
+   "extraColor": "#ff9a1f"
+  },
+  "unsure": [
+   "whyPeak",
+   "peak"
+  ]
+ },
+ {
+  "id": "husk",
+  "name": "Husk",
+  "real": "Paige Guthrie",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 26,
+  "peak": 26,
+  "why": "Peels off her skin to reveal stone or metal underneath, then fights in that new body.",
+  "line": "A farm girl from Kentucky, Cannonball's sister, who sheds her skin to become other materials.",
+  "powers": [
+   "Skin shedding",
+   "Material shifting"
+  ],
+  "grid": [
+   4,
+   3,
+   4,
+   4,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Force #32",
+   "year": 1994
+  },
+  "rivals": [
+   "emma-frost"
+  ],
+  "wiki": "Husk (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0cbb0",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#b8262f",
+   "trim": "#f2c230",
+   "cape": null,
+   "hairColor": "#e8c25a",
+   "eyeColor": "#3a78c2",
+   "extras": [
+    "cracks"
+   ],
+   "extraColor": "#9aa3ad"
+  }
+ },
+ {
+  "id": "m-monet-st-croix",
+  "name": "M",
+  "real": "Monet St. Croix",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "x-factor"
+  ],
+  "base": 44,
+  "peak": 50,
+  "peakForm": "Penance bond",
+  "why": "Flies, lifts many tons and reads minds, all at once.",
+  "whyPeak": "Merged with her Penance form to gain razor claws and skin almost nothing can cut.",
+  "line": "A brilliant, haughty heiress with nearly every classic power and no patience for anyone.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Telepathy",
+   "Toughness"
+  ],
+  "weak": "Pride, and old trauma from her brother",
+  "grid": [
+   6,
+   5,
+   5,
+   5,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #316",
+   "year": 1994
+  },
+  "rivals": [
+   "emma-frost"
+  ],
+  "wiki": "Monet St. Croix",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#8a5636",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#c11f3a",
+   "trim": "#f0c94a",
+   "cape": null,
+   "hairColor": "#141010",
+   "eyeColor": "#3a2416"
+  }
+ },
+ {
+  "id": "blink",
+  "name": "Blink",
+  "real": "Clarice Ferguson",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "exiles"
+  ],
+  "base": 38,
+  "peak": 45,
+  "peakForm": "Age of Apocalypse veteran",
+  "why": "Throws crystal shards that teleport people and pieces of buildings, and led the Exiles across realities.",
+  "whyPeak": "Mastered crystal teleport javelins while leading the Exiles through one broken world after another.",
+  "line": "A pink-skinned teleporter with green eyes, best loved as leader of a team hopping between worlds.",
+  "powers": [
+   "Teleportation",
+   "Portals"
+  ],
+  "grid": [
+   4,
+   3,
+   4,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #317",
+   "year": 1994
+  },
+  "rivals": [
+   "sabretooth"
+  ],
+  "wiki": "Blink (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d96aa6",
+   "hair": "bob",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#3a7a46",
+   "trim": "#d8b64a",
+   "cape": null,
+   "hairColor": "#c22a7a",
+   "eyeColor": "#57e08a",
+   "extras": [
+    "facepaint"
+   ],
+   "extraColor": "#f7c6de"
+  },
+  "unsure": [
+   "whyPeak"
+  ]
+ },
+ {
+  "id": "sunfire",
+  "name": "Sunfire",
+  "real": "Shiro Yoshida",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "japan",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 47,
+  "peak": 55,
+  "peakForm": "Horseman of Famine",
+  "why": "Throws plasma fire hot enough to melt steel and flies on his own heat.",
+  "whyPeak": "Was remade by Apocalypse into his horseman Famine and sent against the X-Men.",
+  "line": "Japan's proud, hot-tempered fire hero, born to a mother exposed to the Hiroshima bomb.",
+  "powers": [
+   "Plasma fire",
+   "Flight"
+  ],
+  "weak": "Temper and national pride",
+  "grid": [
+   3,
+   3,
+   5,
+   4,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #64",
+   "year": 1970
+  },
+  "rivals": [
+   "silver-samurai",
+   "iceman"
+  ],
+  "wiki": "Sunfire (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e6bc94",
+   "hair": "short",
+   "mask": "halfmask",
+   "eyes": "white",
+   "suit": "#c4161c",
+   "trim": "#ffffff",
+   "cape": null,
+   "hairColor": "#14100e",
+   "maskColor": "#c4161c",
+   "maskTrim": "#ffffff",
+   "eyeColor": "#ffffff",
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ffb020"
+  },
+  "unsure": [
+   "peak"
+  ]
+ },
+ {
+  "id": "thunderbird",
+  "name": "Thunderbird",
+  "real": "John Proudstar",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 25,
+  "peak": 25,
+  "why": "Clung to Count Nefaria's escaping jet and punched it until it blew up, at the cost of his life.",
+  "line": "An Apache ex-Marine who died on his second X-Men mission and was brought back decades later.",
+  "powers": [
+   "Strength",
+   "Speed",
+   "Senses"
+  ],
+  "weak": "Reckless pride",
+  "grid": [
+   2,
+   4,
+   4,
+   3,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Giant-Size X-Men #1",
+   "year": 1975
+  },
+  "rivals": [
+   "cyclops"
+  ],
+  "wiki": "Thunderbird (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#b06f48",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#1f4e8c",
+   "trim": "#c92a22",
+   "cape": null,
+   "hairColor": "#120e0c",
+   "eyeColor": "#3a2314",
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#c92a22"
+  }
+ },
+ {
+  "id": "warpath",
+  "name": "Warpath",
+  "real": "James Proudstar",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-force",
+   "x-men",
+   "new-mutants"
+  ],
+  "base": 33,
+  "peak": 33,
+  "why": "Outfights trained squads with two Bowie knives and can shrug off gunfire.",
+  "line": "Thunderbird's younger brother, a huge and steady fighter who became the muscle of X-Force.",
+  "powers": [
+   "Strength",
+   "Speed",
+   "Flight",
+   "Senses"
+  ],
+  "grid": [
+   3,
+   5,
+   5,
+   4,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Mutants #16",
+   "year": 1984
+  },
+  "rivals": [
+   "emma-frost"
+  ],
+  "wiki": "Warpath (comics)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#ab6c46",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#23262b",
+   "trim": "#b32020",
+   "cape": null,
+   "hairColor": "#15100d",
+   "eyeColor": "#2e1c10",
+   "extras": [
+    "facepaint"
+   ],
+   "extraColor": "#c92a22"
+  }
+ },
+ {
+  "id": "omega-red",
+  "name": "Omega Red",
+  "real": "Arkady Rossovich",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "russia",
+  "world": "earth-616",
+  "groups": [],
+  "base": 32,
+  "peak": 32,
+  "why": "Drains the life out of people with coiling tentacles and has repeatedly gone toe to toe with Wolverine.",
+  "line": "A Soviet super soldier and serial killer with metal whips in his arms and a deadly aura.",
+  "powers": [
+   "Life draining",
+   "Metal tentacles",
+   "Healing"
+  ],
+  "weak": "Must feed on life force; carbonadium",
+  "grid": [
+   3,
+   4,
+   4,
+   5,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #4",
+   "year": 1992
+  },
+  "rivals": [
+   "wolverine"
+  ],
+  "wiki": "Omega Red",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e9ded8",
+   "hair": "ponytail",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#b3161d",
+   "trim": "#8f959c",
+   "cape": null,
+   "hairColor": "#d9d4c4",
+   "eyeColor": "#e01f26",
+   "extras": [
+    "tentacles",
+    "collar"
+   ],
+   "extraColor": "#b9c0c8"
+  }
+ },
+ {
+  "id": "lady-deathstrike",
+  "name": "Lady Deathstrike",
+  "real": "Yuriko Oyama",
+  "side": "villain",
+  "origin": "machine",
+  "home": "japan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 27,
+  "peak": 27,
+  "why": "Traded her body for cybernetics and finger blades that can cut Wolverine.",
+  "line": "A cyborg assassin who believes Wolverine's metal skeleton was stolen from her father.",
+  "powers": [
+   "Metal talons",
+   "Healing",
+   "Martial arts"
+  ],
+  "grid": [
+   3,
+   4,
+   4,
+   4,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #197",
+   "year": 1983
+  },
+  "rivals": [
+   "wolverine",
+   "x-23"
+  ],
+  "wiki": "Lady Deathstrike",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8c2a2",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "slit",
+   "suit": "#5a1f5c",
+   "trim": "#c9ced6",
+   "cape": null,
+   "hairColor": "#161218",
+   "eyeColor": "#c01830",
+   "extras": [
+    "circuit",
+    "fangs"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "sentinels",
+  "name": "Sentinel",
+  "side": "villain",
+  "origin": "machine",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "sentinel-program"
+  ],
+  "base": 39,
+  "peak": 55,
+  "peakForm": "Wild Sentinel swarm",
+  "why": "A single giant robot is built to hunt and capture mutants, and the X-Men struggle against a few.",
+  "whyPeak": "Cassandra Nova's Wild Sentinels wiped out 16 million mutants on Genosha in hours.",
+  "line": "Towering purple robots that humans build to hunt mutants.",
+  "powers": [
+   "Adaptation",
+   "Energy blasts",
+   "Flight"
+  ],
+  "weak": "Rigid programming",
+  "grid": [
+   2,
+   5,
+   6,
+   6,
+   5,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #14",
+   "year": 1965
+  },
+  "rivals": [
+   "magneto",
+   "cyclops"
+  ],
+  "wiki": "Sentinel (comics)",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#9a5fb8",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "glow",
+   "suit": "#6a3596",
+   "trim": "#b9a2d6",
+   "cape": null,
+   "maskColor": "#7b3fa0",
+   "eyeColor": "#ffd21f",
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#c65bd6"
+  }
+ },
+ {
+  "id": "nimrod",
+  "name": "Nimrod",
+  "side": "villain",
+  "origin": "machine",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "sentinel-program"
+  ],
+  "base": 53,
+  "peak": 60,
+  "peakForm": "Krakoan era upgrade",
+  "why": "A lone Sentinel from the future that took on several X-Men and Hellfire Club members at once.",
+  "whyPeak": "Helped Orchis bring down the mutant nation of Krakoa.",
+  "line": "The perfect mutant hunter: a shapeshifting Sentinel sent back from a dark future.",
+  "powers": [
+   "Adaptation",
+   "Self repair",
+   "Energy weapons"
+  ],
+  "grid": [
+   5,
+   5,
+   6,
+   6,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #191",
+   "year": 1985
+  },
+  "rivals": [
+   "rachel-summers",
+   "storm"
+  ],
+  "wiki": "Nimrod (comics)",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#e8b7c8",
+   "hair": "none",
+   "mask": "faceplate",
+   "eyes": "glow",
+   "suit": "#c94f86",
+   "trim": "#f4eef6",
+   "cape": null,
+   "maskColor": "#d9d2dd",
+   "eyeColor": "#ff2a6d",
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#ff7ab0"
+  }
+ },
+ {
+  "id": "master-mold",
+  "name": "Master Mold",
+  "side": "villain",
+  "origin": "machine",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "sentinel-program"
+  ],
+  "base": 42,
+  "peak": 50,
+  "peakForm": "Mother Mold scale",
+  "why": "Builds new Sentinels without end, so destroying its soldiers never finishes the fight.",
+  "whyPeak": "As a space station Mother Mold it was built to make the machines that make Sentinels.",
+  "line": "A giant thinking factory that manufactures Sentinels.",
+  "powers": [
+   "Robot factory",
+   "Energy blasts"
+  ],
+  "weak": "Stuck to its own logic",
+  "grid": [
+   5,
+   1,
+   6,
+   5,
+   4,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #15",
+   "year": 1965
+  },
+  "rivals": [
+   "cyclops",
+   "beast"
+  ],
+  "wiki": "Master Mold",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#7d6a94",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "goggles",
+   "suit": "#4a3a5e",
+   "trim": "#e0902a",
+   "cape": null,
+   "maskColor": "#4d2c6e",
+   "eyeColor": "#ff4020",
+   "extras": [
+    "antennae",
+    "circuit"
+   ],
+   "extraColor": "#e0902a"
+  }
+ },
+ {
+  "id": "bastion",
+  "name": "Bastion",
+  "real": "Sebastion Gilberti",
+  "side": "villain",
+  "origin": "machine",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "sentinel-program"
+  ],
+  "base": 49,
+  "peak": 57,
+  "peakForm": "Techno-organic upgrade",
+  "why": "Ran Operation Zero Tolerance, jailing the X-Men and turning humans into hidden Sentinels.",
+  "whyPeak": "Raised an army of dead mutant foes with a technovirus to storm the X-Men's island.",
+  "line": "A human shaped machine born from Nimrod and Master Mold who wants mutants erased.",
+  "powers": [
+   "Technology control",
+   "Strength",
+   "Planning"
+  ],
+  "grid": [
+   6,
+   5,
+   5,
+   5,
+   4,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #52",
+   "year": 1996
+  },
+  "rivals": [
+   "cyclops",
+   "cable"
+  ],
+  "wiki": "Bastion (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d8c3b6",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#2b2f38",
+   "trim": "#b4262c",
+   "cape": null,
+   "hairColor": "#e6e6ea",
+   "eyeColor": "#ff3b2f",
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#ff5040"
+  }
+ },
+ {
+  "id": "stryfe",
+  "name": "Stryfe",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "westchester",
+  "world": "earth-616",
+  "groups": [],
+  "base": 57,
+  "peak": 65,
+  "peakForm": "Unrestrained psionics",
+  "why": "Shot Professor X with a techno-organic virus and drove the X-Men into the X-Cutioner's Song war.",
+  "whyPeak": "Has matched Cable and Apocalypse with mind power alone.",
+  "line": "A future-born clone of Cable in spiked armor, bitter that he was the copy.",
+  "powers": [
+   "Telekinesis",
+   "Telepathy",
+   "Planning"
+  ],
+  "weak": "Obsession with his origin",
+  "grid": [
+   6,
+   5,
+   6,
+   5,
+   5,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Mutants #86",
+   "year": 1990
+  },
+  "rivals": [
+   "cable",
+   "apocalypse"
+  ],
+  "wiki": "Stryfe",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e3bda0",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "glow",
+   "suit": "#5d6773",
+   "trim": "#8f1d2c",
+   "cape": "#7a1224",
+   "maskColor": "#b9c2cc",
+   "maskTrim": "#8f1d2c",
+   "eyeColor": "#e8f4ff",
+   "extras": [
+    "spikes",
+    "horns"
+   ],
+   "extraColor": "#c9d2dc"
+  }
+ },
+ {
+  "id": "madelyne-pryor",
+  "name": "Madelyne Pryor",
+  "real": "Madelyne Pryor",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "limbo-otherplace",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 55,
+  "peak": 69,
+  "peakForm": "Goblin Queen",
+  "why": "Turned Manhattan into a demon nightmare during the Inferno crossover.",
+  "whyPeak": "Nearly sacrificed baby Nathan to open the way for Limbo's demons to take Earth.",
+  "line": "Jean Grey's clone and Cable's mother, once the Goblin Queen and now the ruler of Limbo.",
+  "powers": [
+   "Telepathy",
+   "Telekinesis",
+   "Dark magic"
+  ],
+  "grid": [
+   5,
+   4,
+   6,
+   4,
+   5,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #168",
+   "year": 1983
+  },
+  "rivals": [
+   "jean-grey",
+   "cyclops",
+   "mister-sinister"
+  ],
+  "wiki": "Madelyne Pryor",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f2ceb4",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#15121a",
+   "trim": "#6a1a7a",
+   "cape": "#4a0f52",
+   "hairColor": "#d2361e",
+   "eyeColor": "#7dff6a",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#d8b64a"
+  }
+ },
+ {
+  "id": "onslaught",
+  "name": "Onslaught",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "westchester",
+  "world": "earth-616",
+  "groups": [],
+  "base": 78,
+  "peak": 83,
+  "peakForm": "Fed by captive children",
+  "why": "Beat the X-Men and Avengers together, and heroes had to give their bodies to end it.",
+  "whyPeak": "Absorbed Franklin Richards and Nate Grey and set out to make its own version of reality.",
+  "line": "A psychic monster born when Professor X's buried rage mixed with Magneto's.",
+  "powers": [
+   "Telepathy",
+   "Reality warping",
+   "Magnetism",
+   "Strength"
+  ],
+  "grid": [
+   6,
+   7,
+   5,
+   7,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #53",
+   "year": 1996
+  },
+  "rivals": [
+   "professor-x",
+   "franklin-richards",
+   "hulk"
+  ],
+  "wiki": "Onslaught (Marvel Comics)",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#8d2f4a",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "glow",
+   "suit": "#54142e",
+   "trim": "#c9a24a",
+   "cape": null,
+   "maskColor": "#7a1030",
+   "eyeColor": "#ffe94a",
+   "extras": [
+    "spikes",
+    "horns"
+   ],
+   "extraColor": "#c9a24a"
+  }
+ },
+ {
+  "id": "cassandra-nova",
+  "name": "Cassandra Nova",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "genosha",
+  "world": "earth-616",
+  "groups": [],
+  "base": 64,
+  "peak": 72,
+  "peakForm": "In Xavier's body",
+  "why": "Sent Sentinels to kill 16 million mutants on Genosha.",
+  "whyPeak": "Seized Charles Xavier's body and used it to command the Shi'ar Empire against Earth.",
+  "line": "Professor X's evil twin, who has hated him since before either was born.",
+  "powers": [
+   "Telepathy",
+   "Telekinesis",
+   "Mind theft"
+  ],
+  "grid": [
+   7,
+   6,
+   5,
+   5,
+   5,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New X-Men #114",
+   "year": 2001
+  },
+  "rivals": [
+   "professor-x",
+   "emma-frost",
+   "quentin-quire"
+  ],
+  "wiki": "Cassandra Nova",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9d5cc",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#2a2d33",
+   "trim": "#8f9aa8",
+   "cape": null,
+   "eyeColor": "#9fe8ff",
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#e8e8ee"
+  }
+ },
+ {
+  "id": "moira-mactaggert",
+  "name": "Moira MacTaggert",
+  "real": "Moira Kinross MacTaggert",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "muir-island",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 9,
+  "peak": 33,
+  "peakForm": "Machine body",
+  "why": "Relived her life again and again, keeping every memory, and used it to steer mutant history.",
+  "whyPeak": "Gave up her humanity for a robot body and hunted her old friends for Orchis.",
+  "line": "A Scottish geneticist long thought human, revealed as a reincarnating mutant who turned on her own.",
+  "powers": [
+   "Reincarnation",
+   "Genius",
+   "Planning"
+  ],
+  "weak": "Fire before her power woke ends her lives",
+  "grid": [
+   7,
+   2,
+   1,
+   2,
+   2,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #96",
+   "year": 1975
+  },
+  "rivals": [
+   "destiny",
+   "mystique",
+   "professor-x"
+  ],
+  "wiki": "Moira MacTaggert",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#efcab0",
+   "hair": "bob",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#f0f0ec",
+   "trim": "#4a5a78",
+   "cape": null,
+   "hairColor": "#7a3b1e",
+   "eyeColor": "#3f6b4a",
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#2a2a2a"
+  }
+ },
+ {
+  "id": "quentin-quire",
+  "name": "Quentin Quire",
+  "real": "Quentin Quire",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "x-force"
+  ],
+  "base": 52,
+  "peak": 64,
+  "peakForm": "Omega-level psi",
+  "why": "Started a riot at Xavier's school as a teenager, using mind powers far beyond his classmates.",
+  "whyPeak": "Fought Cassandra Nova mind to mind inside the psychic plane in the 2026 DNX crossover.",
+  "line": "A pink-haired punk telepath, also called Kid Omega, who is as arrogant as he is gifted.",
+  "powers": [
+   "Telepathy",
+   "Telekinesis",
+   "Psychic weapons"
+  ],
+  "weak": "His own ego",
+  "grid": [
+   7,
+   2,
+   4,
+   4,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New X-Men #134",
+   "year": 2003
+  },
+  "rivals": [
+   "cassandra-nova",
+   "emma-frost"
+  ],
+  "wiki": "Quentin Quire",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc9ae",
+   "hair": "mohawk",
+   "mask": "none",
+   "eyes": "goggles",
+   "suit": "#1c1c22",
+   "trim": "#e8d21f",
+   "cape": null,
+   "hairColor": "#ff4fa3",
+   "eyeColor": "#ff7ac6",
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#ff4fa3"
+  },
+  "unsure": [
+   "whyPeak"
+  ]
+ },
+ {
+  "id": "armor",
+  "name": "Armor",
+  "real": "Hisako Ichiki",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 29,
+  "peak": 38,
+  "peakForm": "Giant armor",
+  "why": "Her psychic exoskeleton let a teenager stand in a fight beside Wolverine on an alien world.",
+  "whyPeak": "Grew her armor to giant size to shield teammates from blows that would crush them.",
+  "line": "A Japanese student who wraps herself in a glowing suit of armor made from ancestral energy.",
+  "powers": [
+   "Psychic armor",
+   "Strength"
+  ],
+  "grid": [
+   3,
+   4,
+   3,
+   5,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Astonishing X-Men #4",
+   "year": 2004
+  },
+  "rivals": [],
+  "wiki": "Armor (Marvel Comics character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#ebc3a0",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#22304f",
+   "trim": "#e8b23a",
+   "cape": null,
+   "hairColor": "#17120f",
+   "eyeColor": "#3a2416",
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ff5a3c"
+  }
+ },
+ {
+  "id": "pixie",
+  "name": "Pixie",
+  "real": "Megan Gwynn",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "new-mutants"
+  ],
+  "base": 23,
+  "peak": 31,
+  "peakForm": "With the soulsword magic",
+  "why": "Can teleport a whole team across the world with one spell.",
+  "whyPeak": "Uses a mass teleport spell that has carried whole X-Men squads in and out of battle.",
+  "line": "A cheerful Welsh student with butterfly wings, hallucinogenic dust and a soul dagger.",
+  "powers": [
+   "Flight",
+   "Pixie dust",
+   "Teleport spell"
+  ],
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New X-Men: Academy X #5",
+   "year": 2004
+  },
+  "rivals": [
+   "magik"
+  ],
+  "wiki": "Pixie (X-Men)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f3d0bb",
+   "hair": "bob",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#7a3ea8",
+   "trim": "#ffd33a",
+   "cape": null,
+   "hairColor": "#ff6fb5",
+   "eyeColor": "#2a1a30",
+   "extras": [
+    "headwings",
+    "antennae"
+   ],
+   "extraColor": "#9fe4ff"
+  },
+  "unsure": [
+   "peak"
+  ]
+ },
+ {
+  "id": "rockslide",
+  "name": "Rockslide",
+  "real": "Santo Vaccarro",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "new-mutants"
+  ],
+  "base": 32,
+  "peak": 32,
+  "why": "Fires his own stone fists like cannonballs and rebuilds himself after being blown apart.",
+  "line": "A loud teenager whose body is living rock that he can burst and reassemble.",
+  "powers": [
+   "Strength",
+   "Rock body",
+   "Reforming"
+  ],
+  "grid": [
+   2,
+   4,
+   3,
+   6,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Mutants #3",
+   "year": 2003
+  },
+  "rivals": [
+   "juggernaut"
+  ],
+  "wiki": "Rockslide (comics)",
+  "look": {
+   "body": "rock",
+   "build": "giant",
+   "skin": "#8c6f55",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#5c4636",
+   "trim": "#2f6f3a",
+   "cape": null,
+   "eyeColor": "#ffb02a",
+   "extras": [
+    "cracks",
+    "spikes"
+   ],
+   "extraColor": "#d98a2b"
+  }
+ },
+ {
+  "id": "surge",
+  "name": "Surge",
+  "real": "Noriko Ashida",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "new-mutants"
+  ],
+  "base": 30,
+  "peak": 30,
+  "why": "Charges herself on electricity and then outruns cars or fires lightning.",
+  "line": "A Japanese runaway with blue hair who needs metal gauntlets to control her overloaded powers.",
+  "powers": [
+   "Electricity",
+   "Super speed"
+  ],
+  "weak": "Must burn off stored charge",
+  "grid": [
+   3,
+   2,
+   6,
+   3,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Mutants #8",
+   "year": 2004
+  },
+  "rivals": [
+   "hellion"
+  ],
+  "wiki": "Surge (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#ecc4a3",
+   "hair": "spiky",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#1f2630",
+   "trim": "#35b5e8",
+   "cape": null,
+   "hairColor": "#2b8fe0",
+   "eyeColor": "#7fd8ff",
+   "extras": [
+    "lightning",
+    "earpiece"
+   ],
+   "extraColor": "#8fe3ff"
+  }
+ },
+ {
+  "id": "hellion",
+  "name": "Hellion",
+  "real": "Julian Keller",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "new-mutants"
+  ],
+  "base": 38,
+  "peak": 52,
+  "peakForm": "Secondary surge",
+  "why": "Lifts vehicles and blocks gunfire with green telekinesis, even after losing both hands.",
+  "whyPeak": "Emma Frost found his mind was holding back far more power than he normally used.",
+  "line": "A rich, cocky telekinetic and natural leader who keeps learning humility the hard way.",
+  "powers": [
+   "Telekinesis",
+   "Flight"
+  ],
+  "weak": "Temper",
+  "grid": [
+   4,
+   3,
+   4,
+   4,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Mutants #2",
+   "year": 2003
+  },
+  "rivals": [
+   "surge"
+  ],
+  "wiki": "Hellion (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e7bd9c",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#8c1f28",
+   "trim": "#e8c545",
+   "cape": null,
+   "hairColor": "#2a1c14",
+   "eyeColor": "#4dff7a",
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#5cff8a"
+  },
+  "unsure": [
+   "whyPeak",
+   "peak"
+  ]
+ },
+ {
+  "id": "dust",
+  "name": "Dust",
+  "real": "Sooraya Qadir",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "new-mutants"
+  ],
+  "base": 31,
+  "peak": 31,
+  "why": "Turns into a sandstorm that can strip the flesh from armed men in seconds.",
+  "line": "A devout young woman from Afghanistan who becomes a living cloud of cutting sand.",
+  "powers": [
+   "Sand form",
+   "Flight"
+  ],
+  "weak": "Wind and moisture",
+  "grid": [
+   3,
+   3,
+   4,
+   4,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New X-Men #133",
+   "year": 2002
+  },
+  "rivals": [
+   "sandman"
+  ],
+  "wiki": "Dust (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c2895e",
+   "hair": "none",
+   "mask": "hood",
+   "eyes": "plain",
+   "suit": "#1b1822",
+   "trim": "#c9a466",
+   "cape": null,
+   "maskColor": "#17141c",
+   "maskTrim": "#17141c",
+   "eyeColor": "#6a4320",
+   "extras": [
+    "smoke"
+   ],
+   "extraColor": "#d8b878"
+  }
+ },
+ {
+  "id": "anole",
+  "name": "Anole",
+  "real": "Victor Borkowski",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "new-mutants"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Regrew a lost arm as a larger, armored one and went back into the fight.",
+  "line": "A friendly green reptile kid who climbs walls and blends into the background.",
+  "powers": [
+   "Camouflage",
+   "Wall climbing",
+   "Regrowth"
+  ],
+  "grid": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Mutants #2",
+   "year": 2003
+  },
+  "rivals": [],
+  "wiki": "Anole (comics)",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#6db84a",
+   "hair": "spiky",
+   "mask": "none",
+   "eyes": "slit",
+   "suit": "#24355a",
+   "trim": "#e8e04a",
+   "cape": null,
+   "hairColor": "#2f6e2a",
+   "eyeColor": "#ffd21f",
+   "extras": [
+    "spikes"
+   ],
+   "extraColor": "#3f8a34"
+  }
+ },
+ {
+  "id": "stepford-cuckoos",
+  "name": "Stepford Cuckoos",
+  "real": "Celeste, Mindee and Phoebe",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 46,
+  "peak": 58,
+  "peakForm": "Phoenix shard hosts",
+  "why": "Linked minds through Cerebra to stop Quentin Quire's riot, at the cost of one sister.",
+  "whyPeak": "Trapped a fragment of the Phoenix Force inside their diamond hearts.",
+  "line": "Identical blonde psychic sisters, cloned from Emma Frost, who often speak as one.",
+  "powers": [
+   "Hive telepathy",
+   "Diamond skin"
+  ],
+  "grid": [
+   6,
+   2,
+   2,
+   3,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New X-Men #118",
+   "year": 2001
+  },
+  "rivals": [
+   "quentin-quire",
+   "emma-frost"
+  ],
+  "wiki": "Stepford Cuckoos",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f6d9c8",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#f4f4f8",
+   "trim": "#8ac6e8",
+   "cape": null,
+   "hairColor": "#f6e08a",
+   "eyeColor": "#c9f2ff",
+   "extras": [
+    "collar",
+    "crown"
+   ],
+   "extraColor": "#d5ecff"
+  }
+ },
+ {
+  "id": "krakoa",
+  "name": "Krakoa",
+  "real": "Krakoa",
+  "side": "neutral",
+  "origin": "mutant",
+  "home": "krakoa-island",
+  "world": "earth-616",
+  "groups": [],
+  "base": 54,
+  "peak": 60,
+  "peakForm": "Mutant homeland",
+  "why": "Swallowed the original X-Men whole as food before a new team blasted it into space.",
+  "whyPeak": "Grew gateways that linked Earth, the Moon and Mars for a whole nation.",
+  "line": "A living, thinking island that once ate mutants and later became their homeland.",
+  "powers": [
+   "Plant control",
+   "Portals",
+   "Life draining"
+  ],
+  "grid": [
+   5,
+   1,
+   5,
+   6,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Giant-Size X-Men #1",
+   "year": 1975
+  },
+  "rivals": [
+   "cyclops",
+   "apocalypse"
+  ],
+  "wiki": "Krakoa",
+  "look": {
+   "body": "slime",
+   "build": "giant",
+   "skin": "#4f9a3c",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#3d7a30",
+   "trim": "#8a5a2c",
+   "cape": null,
+   "hairColor": "#2c6b24",
+   "eyeColor": "#ffd84a",
+   "extras": [
+    "horns",
+    "antlers"
+   ],
+   "extraColor": "#6b4420"
+  }
+ },
+ {
+  "id": "mojo",
+  "name": "Mojo",
+  "side": "villain",
+  "origin": "alien",
+  "home": "mojoworld",
+  "world": "earth-616",
+  "groups": [],
+  "base": 44,
+  "peak": 55,
+  "peakForm": "At peak ratings",
+  "why": "Kidnaps the X-Men and forces them to star in deadly shows on his own world.",
+  "whyPeak": "Remade a whole city into his television set during the Mojo Worldwide event.",
+  "line": "A bloated TV tyrant from another dimension who lives for ratings.",
+  "powers": [
+   "Magic",
+   "Media control",
+   "Robot body"
+  ],
+  "grid": [
+   5,
+   2,
+   4,
+   5,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Longshot #3",
+   "year": 1985
+  },
+  "rivals": [
+   "longshot",
+   "spiral",
+   "dazzler"
+  ],
+  "wiki": "Mojo (comics)",
+  "look": {
+   "body": "bighead",
+   "build": "giant",
+   "skin": "#e8c23a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#5a5e66",
+   "trim": "#c0262c",
+   "cape": null,
+   "eyeColor": "#d81e2c",
+   "extras": [
+    "antennae",
+    "fangs",
+    "circuit"
+   ],
+   "extraColor": "#9aa0a8"
+  }
+ },
+ {
+  "id": "spiral",
+  "name": "Spiral",
+  "real": "Rita Wayword",
+  "side": "villain",
+  "origin": "magic",
+  "home": "mojoworld",
+  "world": "earth-616",
+  "groups": [],
+  "base": 43,
+  "peak": 43,
+  "why": "Dances spells that carry people across dimensions while swinging six arms of blades.",
+  "line": "A six-armed sorceress and swordswoman who serves, and hates, Mojo.",
+  "powers": [
+   "Dance magic",
+   "Dimension travel",
+   "Swordplay"
+  ],
+  "grid": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Longshot #1",
+   "year": 1985
+  },
+  "rivals": [
+   "longshot",
+   "mojo",
+   "psylocke"
+  ],
+  "wiki": "Spiral (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#eec8ae",
+   "hair": "long",
+   "mask": "helmet",
+   "eyes": "white",
+   "suit": "#c2247a",
+   "trim": "#c9ced6",
+   "cape": null,
+   "hairColor": "#e9e9f0",
+   "maskColor": "#b9bfc8",
+   "eyeColor": "#ffffff",
+   "extras": [
+    "tentacles",
+    "headband"
+   ],
+   "extraColor": "#c9ced6"
+  }
+ },
+ {
+  "id": "arcade",
+  "name": "Arcade",
+  "side": "villain",
+  "origin": "human",
+  "home": "murderworld",
+  "world": "earth-616",
+  "groups": [],
+  "base": 13,
+  "peak": 13,
+  "why": "Built Murderworld, a theme park full of death traps that has held many heroes captive.",
+  "line": "A giggling hitman in a white suit who turns assassination into an amusement park game.",
+  "powers": [
+   "Trap design",
+   "Engineering"
+  ],
+  "weak": "Physically ordinary",
+  "grid": [
+   5,
+   2,
+   1,
+   2,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Team-Up #65",
+   "year": 1978
+  },
+  "rivals": [
+   "spider-man",
+   "captain-britain"
+  ],
+  "wiki": "Arcade (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c9ab",
+   "hair": "curly",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#f4f1e8",
+   "trim": "#d8262e",
+   "cape": null,
+   "hairColor": "#d9481c",
+   "eyeColor": "#2f7a4a",
+   "extras": [
+    "smoke"
+   ],
+   "extraColor": "#f2c230"
+  }
+ },
+ {
+  "id": "lockheed",
+  "name": "Lockheed",
+  "side": "hero",
+  "origin": "alien",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "excalibur"
+  ],
+  "base": 21,
+  "peak": 21,
+  "why": "Set the Brood Queen ablaze to save Kitty Pryde.",
+  "line": "Kitty Pryde's small purple dragon, smarter than he looks and fiercely loyal.",
+  "powers": [
+   "Fire breath",
+   "Flight",
+   "Empathy"
+  ],
+  "grid": [
+   4,
+   2,
+   3,
+   3,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #166",
+   "year": 1983
+  },
+  "rivals": [
+   "broodqueen"
+  ],
+  "wiki": "Lockheed (comics)",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#8a4fc2",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "suit": "#7a3fb0",
+   "trim": "#c99ae8",
+   "cape": null,
+   "eyeColor": "#ffd21f",
+   "extras": [
+    "horns",
+    "spikes",
+    "flames"
+   ],
+   "extraColor": "#ff8a1f"
+  },
+  "unsure": [
+   "why"
+  ]
+ },
+ {
+  "id": "caliban",
+  "name": "Caliban",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "morlock-tunnels",
+  "world": "earth-616",
+  "groups": [
+   "morlocks",
+   "x-force"
+  ],
+  "base": 22,
+  "peak": 32,
+  "peakForm": "Remade by Apocalypse",
+  "why": "Senses mutants from miles away, which led the Morlocks and X-Factor straight to them.",
+  "whyPeak": "Took Apocalypse's offer of power to avenge the slaughtered Morlocks and came back a brute.",
+  "line": "A pale, lonely Morlock who speaks of himself by name and can track any mutant.",
+  "powers": [
+   "Mutant tracking",
+   "Fear absorption"
+  ],
+  "weak": "Timid and easily manipulated",
+  "grid": [
+   2,
+   3,
+   4,
+   3,
+   2,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #148",
+   "year": 1981
+  },
+  "rivals": [
+   "sabretooth"
+  ],
+  "wiki": "Caliban (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f1eee6",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#4a3b2a",
+   "trim": "#7a6a4a",
+   "cape": null,
+   "eyeColor": "#f4d63a",
+   "extras": [
+    "pointedears"
+   ],
+   "extraColor": "#f1eee6"
+  },
+  "unsure": [
+   "peak"
+  ]
+ },
+ {
+  "id": "callisto",
+  "name": "Callisto",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "morlock-tunnels",
+  "world": "earth-616",
+  "groups": [
+   "morlocks"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Ruled the Morlocks by strength until Storm beat her in a knife duel.",
+  "line": "The scarred, one-eyed queen of the mutants who live under New York.",
+  "powers": [
+   "Keen senses",
+   "Knife fighting"
+  ],
+  "grid": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #169",
+   "year": 1983
+  },
+  "rivals": [
+   "storm",
+   "marrow"
+  ],
+  "wiki": "Callisto (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d6a684",
+   "hair": "mohawk",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a2e",
+   "trim": "#8a1f28",
+   "cape": null,
+   "hairColor": "#17121a",
+   "eyeColor": "#4a6a3a",
+   "extras": [
+    "eyepatch",
+    "scar",
+    "spikes"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "lilandra",
+  "name": "Lilandra",
+  "real": "Lilandra Neramani",
+  "side": "hero",
+  "origin": "alien",
+  "home": "chandilar",
+  "world": "earth-616",
+  "groups": [
+   "shiar"
+  ],
+  "base": 14,
+  "peak": 14,
+  "why": "Rebelled against her mad brother and took the throne of the Shi'ar with the X-Men's help.",
+  "line": "Empress of the bird-like Shi'ar aliens and the great love of Professor X.",
+  "powers": [
+   "Leadership",
+   "Combat training"
+  ],
+  "weak": "Command is her only great power",
+  "grid": [
+   5,
+   3,
+   2,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #97",
+   "year": 1976
+  },
+  "rivals": [
+   "vulcan",
+   "deathbird"
+  ],
+  "wiki": "Lilandra",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e2b9a0",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#c22d5a",
+   "trim": "#e8c24a",
+   "cape": "#7a1f4a",
+   "hairColor": "#4a1f5c",
+   "eyeColor": "#5a3a8a",
+   "extras": [
+    "crown",
+    "headwings",
+    "facepaint"
+   ],
+   "extraColor": "#e8c24a"
+  }
+ },
+ {
+  "id": "vulcan",
+  "name": "Vulcan",
+  "real": "Gabriel Summers",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "chandilar",
+  "world": "earth-616",
+  "groups": [
+   "shiar"
+  ],
+  "base": 65,
+  "peak": 71,
+  "peakForm": "Emperor Vulcan",
+  "why": "Fought the Imperial Guard, took out Gladiator's eye and seized the Shi'ar throne.",
+  "whyPeak": "Took a space bomb blast with Black Bolt that tore a hole in reality, and lived.",
+  "line": "The lost third Summers brother, an energy wielder so powerful he conquered an alien empire.",
+  "powers": [
+   "Energy control",
+   "Flight",
+   "Power suppression"
+  ],
+  "weak": "Rage and instability",
+  "grid": [
+   4,
+   4,
+   6,
+   6,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men: Deadly Genesis #1",
+   "year": 2006
+  },
+  "rivals": [
+   "cyclops",
+   "havok",
+   "gladiator",
+   "black-bolt"
+  ],
+  "wiki": "Vulcan (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e3b594",
+   "hair": "spiky",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#3a2a6e",
+   "trim": "#f0a21f",
+   "cape": "#8a1f2a",
+   "hairColor": "#2b1a12",
+   "eyeColor": "#ffd83a",
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ffd83a"
+  }
+ },
+ {
+  "id": "vanisher",
+  "name": "Vanisher",
+  "real": "Telford Porter",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "brotherhood-of-mutants",
+   "x-force"
+  ],
+  "base": 19,
+  "peak": 19,
+  "why": "Teleported into secure places to steal defense secrets before the X-Men stopped him.",
+  "line": "One of the X-Men's first enemies, a crook who can simply pop away.",
+  "powers": [
+   "Teleportation",
+   "Theft"
+  ],
+  "weak": "Easily scared off",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   2,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #2",
+   "year": 1963
+  },
+  "rivals": [
+   "professor-x"
+  ],
+  "wiki": "Vanisher (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e6bc9c",
+   "hair": "none",
+   "mask": "cowl",
+   "eyes": "plain",
+   "suit": "#6a2f8a",
+   "trim": "#e8d24a",
+   "cape": "#4a1f6e",
+   "maskColor": "#4a1f6e",
+   "eyeColor": "#3a2a1a",
+   "extras": [
+    "goatee"
+   ],
+   "extraColor": "#2a1a14"
+  }
+ },
+ {
+  "id": "silver-samurai",
+  "name": "Silver Samurai",
+  "real": "Kenuichio Harada",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "japan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 24,
+  "peak": 24,
+  "why": "Charges his katana with energy so it cuts almost anything short of adamantium.",
+  "line": "A Japanese crime lord in gleaming armor who has fought Wolverine and later made uneasy peace.",
+  "powers": [
+   "Energy blade",
+   "Swordsmanship",
+   "Armor"
+  ],
+  "grid": [
+   3,
+   4,
+   3,
+   4,
+   2,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #111",
+   "year": 1974
+  },
+  "rivals": [
+   "wolverine",
+   "sunfire"
+  ],
+  "wiki": "Silver Samurai",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e2b48e",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "white",
+   "suit": "#c2c9d2",
+   "trim": "#b01f2a",
+   "cape": null,
+   "maskColor": "#d3d9e0",
+   "maskTrim": "#b01f2a",
+   "eyeColor": "#ffffff",
+   "extras": [
+    "horns"
+   ],
+   "extraColor": "#e8c24a"
+  }
+ },
+ {
+  "id": "azazel",
+  "name": "Azazel",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "westchester",
+  "world": "earth-616",
+  "groups": [],
+  "base": 40,
+  "peak": 40,
+  "why": "Teleports across battlefields and fathered Nightcrawler as part of a plan to return from exile.",
+  "line": "A red, demon-looking ancient mutant who claims to be the devil of old legends.",
+  "powers": [
+   "Teleportation",
+   "Longevity",
+   "Swordplay"
+  ],
+  "grid": [
+   5,
+   3,
+   4,
+   4,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #428",
+   "year": 2003
+  },
+  "rivals": [
+   "nightcrawler",
+   "mystique"
+  ],
+  "wiki": "Azazel (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#c4232b",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#17131a",
+   "trim": "#6a0f18",
+   "cape": null,
+   "hairColor": "#120c0e",
+   "eyeColor": "#ffd21f",
+   "extras": [
+    "pointedears",
+    "goatee",
+    "horns"
+   ],
+   "extraColor": "#120c0e"
+  }
+ },
+ {
+  "id": "captain-britain",
+  "name": "Captain Britain",
+  "real": "Brian Braddock",
+  "side": "hero",
+  "origin": "magic",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "excalibur",
+   "captain-britain-corps",
+   "avengers"
+  ],
+  "base": 54,
+  "peak": 68,
+  "peakForm": "Otherworld champion",
+  "why": "Flew and brawled as Excalibur's heavy hitter, strong enough to trade blows with the Juggernaut.",
+  "whyPeak": "Has defended Otherworld and the multiverse gateway there as part of the Captain Britain Corps.",
+  "line": "Britain's champion, picked by Merlin. His twin Betsy holds the title now; he became Captain Avalon.",
+  "powers": [
+   "Strength",
+   "Flight",
+   "Force field"
+  ],
+  "weak": "Power fades with his confidence",
+  "grid": [
+   5,
+   4,
+   5,
+   5,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain Britain Weekly #1",
+   "year": 1976
+  },
+  "rivals": [
+   "juggernaut"
+  ],
+  "wiki": "Captain Britain",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#edc3a4",
+   "hair": "short",
+   "mask": "domino",
+   "eyes": "plain",
+   "suit": "#c8102e",
+   "trim": "#f4f4f4",
+   "cape": null,
+   "hairColor": "#e8c45a",
+   "maskColor": "#c8102e",
+   "eyeColor": "#2f62b8",
+   "extras": [
+    "lightning"
+   ],
+   "extraColor": "#f4f4f4"
+  },
+  "unsure": [
+   "why",
+   "whyPeak"
+  ]
+ },
+ {
+  "id": "meggan",
+  "name": "Meggan",
+  "real": "Meggan Puceanu",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "excalibur"
+  ],
+  "base": 50,
+  "peak": 59,
+  "peakForm": "Elemental unleashed",
+  "why": "Sealed a rift in reality at the cost of being trapped in a hell dimension.",
+  "whyPeak": "Drew on the Earth itself to raise storms and quakes around her.",
+  "line": "A gentle shapeshifter and elemental who is married to Captain Britain.",
+  "powers": [
+   "Shapeshifting",
+   "Elements",
+   "Empathy",
+   "Flight"
+  ],
+  "weak": "Takes on the moods around her",
+  "grid": [
+   3,
+   2,
+   5,
+   4,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Mighty World of Marvel #7",
+   "year": 1983
+  },
+  "rivals": [],
+  "wiki": "Meggan",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2cdb2",
+   "hair": "flow",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2f8f6a",
+   "trim": "#e8e070",
+   "cape": null,
+   "hairColor": "#f7dc7a",
+   "eyeColor": "#3aa6c9",
+   "extras": [
+    "pointedears"
+   ],
+   "extraColor": "#f2cdb2"
+  }
+ },
+ {
+  "id": "morph",
+  "name": "Morph",
+  "real": "Kevin Sydney",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 30,
+  "peak": 30,
+  "why": "Posed as Professor X so well that the X-Men believed their leader had died when he did.",
+  "line": "A joking shapeshifter, first called Changeling, famous from the cartoon and other worlds.",
+  "powers": [
+   "Shapeshifting",
+   "Telepathy"
+  ],
+  "grid": [
+   4,
+   2,
+   3,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #35",
+   "year": 1967
+  },
+  "rivals": [
+   "professor-x"
+  ],
+  "wiki": "Changeling (Marvel Comics character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8e6ea",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "suit": "#e3b422",
+   "trim": "#2a2a30",
+   "cape": null,
+   "eyeColor": "#ffffff"
+  }
+ },
+ {
+  "id": "sage",
+  "name": "Sage",
+  "real": "Tessa",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "excalibur",
+   "x-force",
+   "hellfire-club"
+  ],
+  "base": 22,
+  "peak": 22,
+  "why": "Spied inside the Hellfire Club for years for Professor X without being caught.",
+  "line": "A woman with a computer for a mind who remembers everything and reads her enemies.",
+  "powers": [
+   "Computer mind",
+   "Telepathy",
+   "Analysis"
+  ],
+  "grid": [
+   7,
+   2,
+   2,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #132",
+   "year": 1980
+  },
+  "rivals": [
+   "emma-frost",
+   "sebastian-shaw"
+  ],
+  "wiki": "Sage (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9c2a6",
+   "hair": "ponytail",
+   "mask": "none",
+   "eyes": "goggles",
+   "suit": "#1d2430",
+   "trim": "#2fb3a0",
+   "cape": null,
+   "hairColor": "#14111a",
+   "eyeColor": "#6fe0d0",
+   "extras": [
+    "glasses",
+    "facepaint"
+   ],
+   "extraColor": "#2fb3a0"
+  }
+ },
+ {
+  "id": "tempus",
+  "name": "Tempus",
+  "real": "Eva Bell",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 40,
+  "peak": 55,
+  "peakForm": "Mastered time powers",
+  "why": "Freezes people inside bubbles of stopped time.",
+  "whyPeak": "Built a time-sealed refuge and sent whole groups across decades.",
+  "line": "An Australian mutant who controls time and once lived years in the past in one blink.",
+  "powers": [
+   "Time bubbles",
+   "Time travel"
+  ],
+  "weak": "Power can fire out of control",
+  "grid": [
+   4,
+   3,
+   4,
+   3,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "All-New X-Men #1",
+   "year": 2012
+  },
+  "rivals": [],
+  "wiki": "Tempus (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f0c6a8",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#1f2a33",
+   "trim": "#3fd8b0",
+   "cape": null,
+   "hairColor": "#c9542a",
+   "eyeColor": "#8affd0",
+   "extras": [
+    "halo"
+   ],
+   "extraColor": "#8affd0"
+  },
+  "unsure": [
+   "peak",
+   "whyPeak"
+  ]
+ },
+ {
+  "id": "gentle",
+  "name": "Gentle",
+  "real": "Nezhno Abidemi",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 34,
+  "peak": 40,
+  "peakForm": "Full muscle surge",
+  "why": "Swells his muscles to smash through heavy defenses, though the strain can hurt him.",
+  "whyPeak": "Pushed past his safe limit to fight on, at serious risk to his own body.",
+  "line": "A soft-spoken Wakandan student whose strength grows enormous and painful.",
+  "powers": [
+   "Strength",
+   "Toughness"
+  ],
+  "weak": "Overuse damages his body",
+  "grid": [
+   3,
+   6,
+   2,
+   5,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New X-Men #23",
+   "year": 2006
+  },
+  "rivals": [],
+  "wiki": "Gentle (character)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#6b4028",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a4a2a",
+   "trim": "#e8c87a",
+   "cape": null,
+   "hairColor": "#15100d",
+   "eyeColor": "#2a1a10",
+   "extras": [
+    "facepaint"
+   ],
+   "extraColor": "#f2ede0"
+  },
+  "unsure": [
+   "whyPeak"
+  ]
+ },
+ {
+  "id": "glob-herman",
+  "name": "Glob Herman",
+  "real": "Robert Herman",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 14,
+  "peak": 14,
+  "why": "Shrugs off blows that sink into his wax body and can be set alight without dying.",
+  "line": "A see-through pink wax student with his skeleton on show and a big heart.",
+  "powers": [
+   "Flammable body",
+   "Durability"
+  ],
+  "grid": [
+   3,
+   2,
+   2,
+   4,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New X-Men #117",
+   "year": 2001
+  },
+  "rivals": [],
+  "wiki": "Glob Herman",
+  "look": {
+   "body": "skull",
+   "build": "broad",
+   "skin": "#ff8fb8",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#2f4a8a",
+   "trim": "#f2d23a",
+   "cape": null,
+   "eyeColor": "#3a1224",
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ffb04a"
+  }
+ },
+ {
+  "id": "maggott",
+  "name": "Maggott",
+  "real": "Japheth",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 20,
+  "peak": 20,
+  "why": "His two living stomachs crawl out, eat through steel walls and feed him strength.",
+  "line": "A South African mutant whose digestive system is two giant slugs with names.",
+  "powers": [
+   "Matter eating",
+   "Strength boost"
+  ],
+  "weak": "Weak when the slugs are away",
+  "grid": [
+   2,
+   3,
+   2,
+   4,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #345",
+   "year": 1997
+  },
+  "rivals": [],
+  "wiki": "Maggott",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6f86c4",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#e8622a",
+   "trim": "#2a2a30",
+   "cape": null,
+   "hairColor": "#e8e8ec",
+   "eyeColor": "#c22a2a",
+   "extras": [
+    "goatee",
+    "tentacles"
+   ],
+   "extraColor": "#9a7a5a"
+  }
+ },
+ {
+  "id": "cecilia-reyes",
+  "name": "Cecilia Reyes",
+  "real": "Cecilia Reyes",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 17,
+  "peak": 17,
+  "why": "Kept patients and teammates alive with a surgeon's hands behind a personal force field.",
+  "line": "A Bronx doctor who wanted a normal hospital job and ended up patching up the X-Men.",
+  "powers": [
+   "Force field",
+   "Surgery"
+  ],
+  "weak": "Never wanted to be a fighter",
+  "grid": [
+   5,
+   2,
+   2,
+   4,
+   2,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #65",
+   "year": 1997
+  },
+  "rivals": [
+   "bastion"
+  ],
+  "wiki": "Cecilia Reyes",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#a86b45",
+   "hair": "curly",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#f2f4f6",
+   "trim": "#2a9d8f",
+   "cape": null,
+   "hairColor": "#2a1810",
+   "eyeColor": "#3a2416",
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#59626e"
+  }
+ },
+ {
+  "id": "puck",
+  "name": "Puck",
+  "real": "Eugene Judd",
+  "side": "hero",
+  "origin": "magic",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [
+   "alpha-flight"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Bounces through fights with trained acrobatics that outmatch men twice his size.",
+  "line": "Alpha Flight's short, tough, much older than he looks brawler and storyteller.",
+  "powers": [
+   "Acrobatics",
+   "Brawling"
+  ],
+  "weak": "Small size and chronic pain",
+  "grid": [
+   3,
+   3,
+   3,
+   3,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Alpha Flight #1",
+   "year": 1983
+  },
+  "rivals": [],
+  "wiki": "Puck (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b896",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#111318",
+   "trim": "#e8b423",
+   "cape": null,
+   "eyeColor": "#3a2a1a",
+   "extras": [
+    "fullbeard"
+   ],
+   "extraColor": "#2a1c14"
+  }
+ },
+ {
+  "id": "sasquatch",
+  "name": "Sasquatch",
+  "real": "Walter Langkowski",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [
+   "alpha-flight"
+  ],
+  "base": 44,
+  "peak": 44,
+  "why": "Has traded punches with the Hulk.",
+  "line": "A scientist who turns into a huge orange beast, Alpha Flight's powerhouse.",
+  "powers": [
+   "Strength",
+   "Durability",
+   "Healing"
+  ],
+  "weak": "The beast can take over",
+  "grid": [
+   5,
+   5,
+   3,
+   5,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #120",
+   "year": 1979
+  },
+  "rivals": [
+   "hulk",
+   "wendigo"
+  ],
+  "wiki": "Sasquatch (comics)",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#c9661f",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#c9661f",
+   "trim": "#7a3410",
+   "cape": null,
+   "hairColor": "#a84a14",
+   "eyeColor": "#ff3a2a",
+   "extras": [
+    "fur",
+    "fangs"
+   ],
+   "extraColor": "#e8862f"
+  }
+ },
+ {
+  "id": "northstar",
+  "name": "Northstar",
+  "real": "Jean-Paul Beaubier",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [
+   "alpha-flight",
+   "x-men"
+  ],
+  "base": 40,
+  "peak": 47,
+  "peakForm": "With Aurora",
+  "why": "Flies at a large fraction of light speed and can strike many times before anyone moves.",
+  "whyPeak": "Joins hands with his twin to make a blinding flash of light.",
+  "line": "A sharp-tongued Canadian speedster and one of the first openly gay superheroes.",
+  "powers": [
+   "Super speed",
+   "Flight",
+   "Light bursts"
+  ],
+  "grid": [
+   4,
+   3,
+   7,
+   3,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #120",
+   "year": 1979
+  },
+  "rivals": [
+   "quicksilver"
+  ],
+  "wiki": "Northstar",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#edc4a6",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#15151c",
+   "trim": "#f4f4f4",
+   "cape": null,
+   "hairColor": "#141418",
+   "eyeColor": "#2a5a8a",
+   "extras": [
+    "pointedears",
+    "stars"
+   ],
+   "extraColor": "#f4f4f4"
+  }
+ },
+ {
+  "id": "aurora",
+  "name": "Aurora",
+  "real": "Jeanne-Marie Beaubier",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [
+   "alpha-flight"
+  ],
+  "base": 38,
+  "peak": 45,
+  "peakForm": "With Northstar",
+  "why": "Keeps pace with her speedster twin and flashes blinding light.",
+  "whyPeak": "Links with her twin to release a burst of light that stops enemies cold.",
+  "line": "Northstar's twin, a flying speedster who has struggled with split personalities.",
+  "powers": [
+   "Super speed",
+   "Flight",
+   "Light bursts"
+  ],
+  "weak": "Fragile mental health",
+  "grid": [
+   3,
+   3,
+   6,
+   3,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #120",
+   "year": 1979
+  },
+  "rivals": [],
+  "wiki": "Aurora (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c9ae",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#f4f4f4",
+   "trim": "#15151c",
+   "cape": null,
+   "hairColor": "#17161c",
+   "eyeColor": "#fff2a0",
+   "extras": [
+    "pointedears",
+    "halo"
+   ],
+   "extraColor": "#ffe866"
+  }
+ },
+ {
+  "id": "guardian",
+  "name": "Guardian",
+  "real": "James MacDonald Hudson",
+  "side": "hero",
+  "origin": "tech",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [
+   "alpha-flight"
+  ],
+  "base": 37,
+  "peak": 37,
+  "why": "Flies his self-built battle suit at the head of Canada's team against world-class threats.",
+  "line": "The scientist in a maple leaf suit who founded Alpha Flight.",
+  "powers": [
+   "Flight",
+   "Energy blasts",
+   "Force field"
+  ],
+  "weak": "Depends on his suit",
+  "grid": [
+   6,
+   3,
+   4,
+   4,
+   4,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #109",
+   "year": 1978
+  },
+  "rivals": [
+   "wolverine"
+  ],
+  "wiki": "Guardian (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#ecc2a4",
+   "hair": "short",
+   "mask": "cowl",
+   "eyes": "white",
+   "suit": "#c8102e",
+   "trim": "#ffffff",
+   "cape": null,
+   "hairColor": "#6a4020",
+   "maskColor": "#c8102e",
+   "maskTrim": "#ffffff",
+   "eyeColor": "#ffffff",
+   "extras": [
+    "stars",
+    "circuit"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "snowbird",
+  "name": "Snowbird",
+  "real": "Narya",
+  "side": "hero",
+  "origin": "god",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [
+   "alpha-flight"
+  ],
+  "base": 45,
+  "peak": 52,
+  "peakForm": "Great beast forms",
+  "why": "Turned into great northern beasts to fight the ancient evil spirits she was born to stop.",
+  "whyPeak": "Took the form of a giant white Wendigo, at the risk of losing her own mind.",
+  "line": "A demigoddess of the Canadian north who can become any Arctic animal.",
+  "powers": [
+   "Shapeshifting",
+   "Flight",
+   "Magic"
+  ],
+  "weak": "Tied to Canada; forms can consume her",
+  "grid": [
+   3,
+   3,
+   3,
+   5,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Uncanny X-Men #120",
+   "year": 1979
+  },
+  "rivals": [
+   "wendigo"
+  ],
+  "wiki": "Snowbird (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f4e2da",
+   "hair": "flow",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#eef4fa",
+   "trim": "#7fb8e0",
+   "cape": null,
+   "hairColor": "#f6f3e4",
+   "eyeColor": "#d8f4ff",
+   "extras": [
+    "antlers",
+    "fur"
+   ],
+   "extraColor": "#c9d8e4"
+  },
+  "unsure": [
+   "whyPeak"
+  ]
+ },
+ {
+  "id": "doop",
+  "name": "Doop",
+  "real": "Doop",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men"
+  ],
+  "base": 35,
+  "peak": 49,
+  "peakForm": "Full Doop",
+  "why": "Fought Wolverine hard enough to leave him badly beaten.",
+  "whyPeak": "Has survived damage that should kill anything and hidden whole objects inside his body.",
+  "line": "A floating green blob who films his teammates and speaks a language of his own.",
+  "powers": [
+   "Flight",
+   "Durability",
+   "Pocket space"
+  ],
+  "grid": [
+   4,
+   3,
+   4,
+   5,
+   3,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Force #116",
+   "year": 2001
+  },
+  "rivals": [
+   "wolverine"
+  ],
+  "wiki": "Doop (character)",
+  "look": {
+   "body": "slime",
+   "build": "slim",
+   "skin": "#7ed03a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "suit": "#6fc02f",
+   "trim": "#2f7a1f",
+   "cape": null,
+   "eyeColor": "#111111",
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#4a9a1f"
+  },
+  "unsure": [
+   "why",
+   "whyPeak",
+   "peak"
+  ]
+ },
+ {
+  "id": "romulus",
+  "name": "Romulus",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "japan",
+  "world": "earth-616",
+  "groups": [
+   "weapon-x"
+  ],
+  "base": 30,
+  "peak": 30,
+  "why": "Secretly steered Wolverine's life for generations as a hidden puppet master.",
+  "line": "An ancient clawed schemer claimed to be behind much of Wolverine's misery.",
+  "powers": [
+   "Claws",
+   "Healing",
+   "Long life"
+  ],
+  "grid": [
+   5,
+   3,
+   3,
+   4,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Wolverine #50",
+   "year": 2007
+  },
+  "rivals": [
+   "wolverine",
+   "daken",
+   "sabretooth"
+  ],
+  "wiki": "Romulus (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d7a583",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "slit",
+   "suit": "#23201e",
+   "trim": "#8a6a2a",
+   "cape": null,
+   "hairColor": "#e8e2d6",
+   "eyeColor": "#ff8a1f",
+   "extras": [
+    "fangs",
+    "fur",
+    "collar"
+   ],
+   "extraColor": "#7a5a3a"
+  }
+ },
+ {
+  "id": "mimic",
+  "name": "Mimic",
+  "real": "Calvin Rankin",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "xavier-school",
+  "world": "earth-616",
+  "groups": [
+   "x-men",
+   "exiles"
+  ],
+  "base": 40,
+  "peak": 54,
+  "peakForm": "Stored power set",
+  "why": "Copied the powers of all the original X-Men at once and fought them.",
+  "whyPeak": "As an Exile he carried copied powers like optic blasts, claws and ice together.",
+  "line": "A man who borrows the powers of nearby people, and the first new recruit to join the X-Men.",
+  "powers": [
+   "Power copying",
+   "Combat"
+  ],
+  "weak": "Loses powers when sources leave",
+  "grid": [
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #19",
+   "year": 1966
+  },
+  "rivals": [
+   "cyclops",
+   "angel",
+   "beast"
+  ],
+  "wiki": "Mimic (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eac0a0",
+   "hair": "crop",
+   "mask": "visor",
+   "eyes": "goggles",
+   "suit": "#2f6a9a",
+   "trim": "#f2c230",
+   "cape": null,
+   "hairColor": "#8a5a28",
+   "maskColor": "#d82a2a",
+   "eyeColor": "#ff4040",
+   "extras": [
+    "headwings"
+   ],
+   "extraColor": "#f4f4f4"
+  }
+ },
+ {
+  "id": "mastermind",
+  "name": "Mastermind",
+  "real": "Jason Wyngarde",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "london",
+  "world": "earth-616",
+  "groups": [
+   "brotherhood-of-mutants",
+   "hellfire-club"
+  ],
+  "base": 31,
+  "peak": 50,
+  "peakForm": "Hellfire manipulator",
+  "why": "Creates illusions so real that whole teams fight things that are not there.",
+  "whyPeak": "Fed Jean Grey illusions that helped push her toward becoming Dark Phoenix.",
+  "line": "A creepy illusionist who served Magneto and later schemed to control Jean Grey.",
+  "powers": [
+   "Illusions",
+   "Deception"
+  ],
+  "weak": "Frail body",
+  "grid": [
+   5,
+   2,
+   2,
+   3,
+   2,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #4",
+   "year": 1964
+  },
+  "rivals": [
+   "jean-grey",
+   "cyclops"
+  ],
+  "wiki": "Mastermind (Jason Wyngarde)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e3c0a4",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#3a2050",
+   "trim": "#f0e6d0",
+   "cape": "#24142e",
+   "hairColor": "#4a2a18",
+   "eyeColor": "#c06aff",
+   "extras": [
+    "moustache",
+    "hat",
+    "collar"
+   ],
+   "extraColor": "#1c1420"
+  }
+ },
+ {
+  "id": "wild-child",
+  "name": "Wild Child",
+  "real": "Kyle Gibney",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "canada",
+  "world": "earth-616",
+  "groups": [
+   "alpha-flight",
+   "x-factor",
+   "weapon-x"
+  ],
+  "base": 21,
+  "peak": 21,
+  "why": "Tracks prey by scent and tears into them with claws while healing from his own wounds.",
+  "line": "A feral runaway with pointed ears who has bounced between villain gangs and hero teams.",
+  "powers": [
+   "Claws",
+   "Senses",
+   "Healing"
+  ],
+  "grid": [
+   2,
+   4,
+   4,
+   3,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Alpha Flight #1",
+   "year": 1983
+  },
+  "rivals": [
+   "sabretooth",
+   "wolverine"
+  ],
+  "wiki": "Wild Child (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e6c2a8",
+   "hair": "wild",
+   "mask": "none",
+   "eyes": "slit",
+   "suit": "#5a2a2a",
+   "trim": "#2a2a2a",
+   "cape": null,
+   "hairColor": "#f0e8d0",
+   "eyeColor": "#e8d21f",
+   "extras": [
+    "pointedears",
+    "fangs",
+    "stubble"
+   ],
+   "extraColor": "#c8b8a0"
+  }
+ },
+ {
+  "id": "maverick",
+  "name": "Maverick",
+  "real": "Christoph Nord",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "usa",
+  "world": "earth-616",
+  "groups": [
+   "weapon-x"
+  ],
+  "base": 25,
+  "peak": 25,
+  "why": "Soaks up the force of hits and sends it back through his punches and weapons.",
+  "line": "A German black ops soldier, also called Agent Zero, who served beside Wolverine.",
+  "powers": [
+   "Kinetic absorption",
+   "Marksmanship"
+  ],
+  "weak": "Virus and hard living",
+  "grid": [
+   4,
+   3,
+   4,
+   3,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #5",
+   "year": 1992
+  },
+  "rivals": [
+   "wolverine",
+   "sabretooth"
+  ],
+  "wiki": "Agent Zero (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8bd9e",
+   "hair": "short",
+   "mask": "halfmask",
+   "eyes": "goggles",
+   "suit": "#2b2f36",
+   "trim": "#7a8494",
+   "cape": null,
+   "hairColor": "#d9b25a",
+   "maskColor": "#3a3f48",
+   "eyeColor": "#ffb02a",
+   "extras": [
+    "earpiece",
+    "scar"
+   ],
+   "extraColor": "#9aa0a8"
+  }
+ },
+ {
+  "id": "sauron",
+  "name": "Sauron",
+  "real": "Karl Lykos",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "savage-land",
+  "world": "earth-616",
+  "groups": [
+   "savage-land-mutates"
+  ],
+  "base": 31,
+  "peak": 40,
+  "peakForm": "Gorged on mutant energy",
+  "why": "Drains the life energy of mutants, which once let him overpower the X-Men.",
+  "whyPeak": "After feeding on strong mutants he grows bigger and breathes fire.",
+  "line": "A kindly doctor who turns into a hypnotic pterodactyl man when he feeds on energy.",
+  "powers": [
+   "Flight",
+   "Hypnosis",
+   "Energy draining"
+  ],
+  "weak": "Needs to feed or reverts",
+  "grid": [
+   5,
+   3,
+   4,
+   4,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #60",
+   "year": 1969
+  },
+  "rivals": [
+   "havok",
+   "angel",
+   "wolverine"
+  ],
+  "wiki": "Sauron (comics)",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#4f8a3a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "suit": "#3f6e30",
+   "trim": "#c9b04a",
+   "cape": null,
+   "eyeColor": "#ff3020",
+   "extras": [
+    "fangs",
+    "spikes",
+    "headwings"
+   ],
+   "extraColor": "#8a5ac2"
+  },
+  "unsure": [
+   "whyPeak"
+  ]
+ },
+ {
+  "id": "abigail-brand",
+  "name": "Abigail Brand",
+  "real": "Abigail Brand",
+  "side": "villain",
+  "origin": "alien",
+  "home": "peak-station",
+  "world": "earth-616",
+  "groups": [
+   "sword",
+   "shield"
+  ],
+  "base": 16,
+  "peak": 16,
+  "why": "Ran Earth's space defense agency and secretly betrayed Krakoa while sitting among its leaders.",
+  "line": "A green-haired, half-alien spy chief who trusts no one with Earth's safety but herself.",
+  "powers": [
+   "Fire hands",
+   "Espionage",
+   "Leadership"
+  ],
+  "grid": [
+   6,
+   3,
+   2,
+   3,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Astonishing X-Men #3",
+   "year": 2004
+  },
+  "rivals": [
+   "storm",
+   "magneto"
+  ],
+  "wiki": "Abigail Brand",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#efc8b0",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "goggles",
+   "suit": "#1f3a2e",
+   "trim": "#c9ced6",
+   "cape": null,
+   "hairColor": "#3fae5a",
+   "eyeColor": "#7dff9a",
+   "extras": [
+    "glasses",
+    "earpiece"
+   ],
+   "extraColor": "#2f8a5a"
+  }
+ }
+]

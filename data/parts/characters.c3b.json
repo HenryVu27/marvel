@@ -1,0 +1,3319 @@
+[
+ {
+  "id": "sin-eater",
+  "name": "Sin-Eater",
+  "real": "Stan Carter",
+  "side": "villain",
+  "origin": "human",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 15,
+  "peak": 39,
+  "peakForm": "Risen Sin-Eater",
+  "why": "Gunned down public figures with a shotgun while hiding behind his police badge.",
+  "whyPeak": "Came back with a shotgun that stole powers, and took Juggernaut's strength with one blast.",
+  "line": "A cop turned masked killer who decided that sinners should die by his hand.",
+  "powers": [
+   "Marksmanship",
+   "Police training",
+   "Sin absorption"
+  ],
+  "weak": "His own broken mind",
+  "grid": [
+   3,
+   3,
+   2,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Peter Parker, the Spectacular Spider-Man #107",
+   "year": 1985
+  },
+  "rivals": [
+   "spider-man",
+   "daredevil"
+  ],
+  "wiki": "Sin-Eater (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b894",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#3b3b2e",
+   "maskTrim": "#1c1c16",
+   "eyes": "slit",
+   "eyeColor": "#b3261e",
+   "suit": "#4d5a32",
+   "trim": "#22261a",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#2b2f1d"
+  }
+ },
+ {
+  "id": "big-wheel",
+  "name": "Big Wheel",
+  "real": "Jackson Weele",
+  "side": "villain",
+  "origin": "tech",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 11,
+  "peak": 11,
+  "why": "Drove a giant armed wheel up the side of a skyscraper to chase his blackmailer.",
+  "line": "An embezzler who got a giant motorized wheel built and tried to run people over with it.",
+  "powers": [
+   "Giant wheel",
+   "Mounted guns"
+  ],
+  "weak": "Tips over easily",
+  "grid": [
+   2,
+   1,
+   3,
+   3,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #182",
+   "year": 1978
+  },
+  "rivals": [
+   "spider-man"
+  ],
+  "wiki": "Big Wheel (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a882",
+   "hair": "short",
+   "hairColor": "#6b4a2b",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#ffd23f",
+   "suit": "#8a8f98",
+   "trim": "#e0b12e",
+   "cape": null,
+   "extras": [
+    "circuit",
+    "moustache"
+   ],
+   "extraColor": "#5b5f66"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "stilt-man",
+  "name": "Stilt-Man",
+  "real": "Wilbur Day",
+  "side": "villain",
+  "origin": "tech",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 14,
+  "peak": 14,
+  "why": "Strides over traffic on telescoping armoured legs to rob upper floors.",
+  "line": "A bitter inventor whose armour has very long legs, a favourite punching bag of Daredevil.",
+  "powers": [
+   "Extending legs",
+   "Armour"
+  ],
+  "weak": "Trip him",
+  "grid": [
+   3,
+   2,
+   3,
+   4,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #8",
+   "year": 1965
+  },
+  "rivals": [
+   "daredevil"
+  ],
+  "wiki": "Stilt-Man",
+  "look": {
+   "body": "robot",
+   "build": "slim",
+   "skin": "#e8b894",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#7d8894",
+   "maskTrim": "#d4a12a",
+   "eyes": "slit",
+   "eyeColor": "#ffe066",
+   "suit": "#66707c",
+   "trim": "#d4a12a",
+   "cape": null,
+   "extras": [
+    "antennae"
+   ],
+   "extraColor": "#d4a12a"
+  }
+ },
+ {
+  "id": "daredevil",
+  "name": "Daredevil",
+  "real": "Matt Murdock",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [
+   "defenders",
+   "marvel-knights"
+  ],
+  "base": 20,
+  "peak": 20,
+  "why": "Fights whole rooms of gunmen while blind, guided by a radar sense and years of training.",
+  "line": "Blind lawyer by day who guards Hell's Kitchen at night.",
+  "powers": [
+   "Radar sense",
+   "Sharp senses",
+   "Acrobatics",
+   "Billy club"
+  ],
+  "weak": "Loud noise, and his own guilt",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   3,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #1",
+   "year": 1964
+  },
+  "rivals": [
+   "kingpin",
+   "bullseye"
+  ],
+  "wiki": "Daredevil (Marvel Comics character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b894",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#b3121f",
+   "maskTrim": "#7a0c15",
+   "eyes": "white",
+   "eyeColor": "#f2e9e4",
+   "suit": "#b3121f",
+   "trim": "#7a0c15",
+   "cape": null,
+   "extras": [
+    "horns"
+   ],
+   "extraColor": "#8f0f1a"
+  }
+ },
+ {
+  "id": "elektra",
+  "name": "Elektra",
+  "real": "Elektra Natchios",
+  "side": "antihero",
+  "origin": "human",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [
+   "hand"
+  ],
+  "base": 19,
+  "peak": 19,
+  "why": "Took over as Daredevil while Matt Murdock was in prison and kept fighting the Hand.",
+  "line": "Greek assassin, Daredevil's great love, who has been on both sides of the law.",
+  "powers": [
+   "Sai blades",
+   "Ninja skills",
+   "Stealth"
+  ],
+  "weak": "The pull of the Hand",
+  "grid": [
+   4,
+   2,
+   3,
+   2,
+   4,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #168",
+   "year": 1981
+  },
+  "rivals": [
+   "bullseye",
+   "daredevil"
+  ],
+  "wiki": "Elektra (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#dca985",
+   "hair": "long",
+   "hairColor": "#14101c",
+   "mask": "halfmask",
+   "maskColor": "#c4162b",
+   "maskTrim": "#7a0c15",
+   "eyes": "plain",
+   "eyeColor": "#2a1a12",
+   "suit": "#c4162b",
+   "trim": "#e9c46a",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#c4162b"
+  }
+ },
+ {
+  "id": "punisher",
+  "name": "Punisher",
+  "real": "Frank Castle",
+  "side": "antihero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "marvel-knights"
+  ],
+  "base": 16,
+  "peak": 16,
+  "why": "Wiped out the Gnucci crime family nearly single-handed.",
+  "line": "A soldier whose family was murdered, now at war with all criminals, with guns.",
+  "powers": [
+   "Marksmanship",
+   "Military tactics",
+   "Pain tolerance"
+  ],
+  "weak": "Only a man, and cannot stop",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   3,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #129",
+   "year": 1974
+  },
+  "rivals": [
+   "jigsaw",
+   "daredevil"
+  ],
+  "wiki": "Punisher",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d9a27e",
+   "hair": "crop",
+   "hairColor": "#15120f",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2b2b2b",
+   "suit": "#15161a",
+   "trim": "#e9e9e4",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#3a3a3a"
+  }
+ },
+ {
+  "id": "bullseye",
+  "name": "Bullseye",
+  "side": "villain",
+  "origin": "human",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [
+   "dark-avengers",
+   "thunderbolts"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Killed Elektra with one of her own sai.",
+  "line": "A hired killer who can turn anything he throws into a deadly weapon and never wants to miss.",
+  "powers": [
+   "Perfect aim",
+   "Thrown weapons",
+   "Laced bones"
+  ],
+  "weak": "Loses his head when he misses",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   3,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #131",
+   "year": 1976
+  },
+  "rivals": [
+   "daredevil",
+   "elektra"
+  ],
+  "wiki": "Bullseye (character)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e3b08c",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#1f2a52",
+   "maskTrim": "#e8e8e8",
+   "eyes": "plain",
+   "eyeColor": "#1a1a1a",
+   "suit": "#1f2a52",
+   "trim": "#e8e8e8",
+   "cape": null,
+   "extras": [
+    "gem"
+   ],
+   "extraColor": "#f5f5f5"
+  }
+ },
+ {
+  "id": "foggy-nelson",
+  "name": "Foggy Nelson",
+  "real": "Franklin Nelson",
+  "side": "hero",
+  "origin": "human",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [],
+  "base": 2,
+  "peak": 2,
+  "why": "Ran the law firm and covered for Matt through threats from the Kingpin.",
+  "line": "Daredevil's law partner and most loyal friend.",
+  "powers": [
+   "Law",
+   "Loyalty"
+  ],
+  "weak": "No powers, lots of danger",
+  "grid": [
+   4,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #1",
+   "year": 1964
+  },
+  "rivals": [
+   "kingpin"
+  ],
+  "wiki": "Foggy Nelson",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f0c4a0",
+   "hair": "slick",
+   "hairColor": "#b57b3a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a5a6b",
+   "suit": "#6d5a43",
+   "trim": "#2f6b4f",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#f4efe4"
+  }
+ },
+ {
+  "id": "karen-page",
+  "name": "Karen Page",
+  "side": "hero",
+  "origin": "human",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [],
+  "base": 4,
+  "peak": 4,
+  "why": "Stepped in front of Bullseye's throw and died saving Matt Murdock.",
+  "line": "Office secretary who became Daredevil's great love and saw the worst his life could do.",
+  "powers": [
+   "Investigation",
+   "Courage"
+  ],
+  "weak": "No powers",
+  "grid": [
+   3,
+   1,
+   1,
+   1,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #1",
+   "year": 1964
+  },
+  "rivals": [
+   "bullseye",
+   "kingpin"
+  ],
+  "wiki": "Karen Page",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f3caa8",
+   "hair": "bob",
+   "hairColor": "#e9c46a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2f6690",
+   "suit": "#4a6fa5",
+   "trim": "#f4efe4",
+   "cape": null,
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#d9d9d9"
+  }
+ },
+ {
+  "id": "stick",
+  "name": "Stick",
+  "side": "hero",
+  "origin": "human",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [],
+  "base": 22,
+  "peak": 22,
+  "why": "Trained the blind boy Matt Murdock to fight, then gave his life in battle against the Hand.",
+  "line": "A harsh old blind master who leads a secret order of warriors.",
+  "powers": [
+   "Martial arts",
+   "Heightened senses",
+   "Chi"
+  ],
+  "weak": "Age, and his cold methods",
+  "grid": [
+   5,
+   2,
+   4,
+   2,
+   3,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #176",
+   "year": 1981
+  },
+  "rivals": [
+   "elektra",
+   "daredevil"
+  ],
+  "wiki": "Stick (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c99673",
+   "hair": "crop",
+   "hairColor": "#b9b9b4",
+   "mask": "none",
+   "eyes": "none",
+   "suit": "#5a5446",
+   "trim": "#2e2a22",
+   "cape": null,
+   "extras": [
+    "stubble",
+    "headband"
+   ],
+   "extraColor": "#8a8a85"
+  }
+ },
+ {
+  "id": "typhoid-mary",
+  "name": "Typhoid Mary",
+  "real": "Mary Walker",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [],
+  "base": 25,
+  "peak": 25,
+  "why": "Set up the ambush that left Daredevil broken on the street.",
+  "line": "A woman with split personalities, one gentle and others deadly, and mind powers to match.",
+  "powers": [
+   "Telekinesis",
+   "Fire starting",
+   "Suggestion",
+   "Blades"
+  ],
+  "weak": "Her divided mind",
+  "grid": [
+   3,
+   2,
+   3,
+   3,
+   4,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #254",
+   "year": 1988
+  },
+  "rivals": [
+   "daredevil"
+  ],
+  "wiki": "Typhoid Mary (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9b797",
+   "hair": "wild",
+   "hairColor": "#7a2e1d",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2f7d4f",
+   "suit": "#2b1b2e",
+   "trim": "#c2185b",
+   "cape": null,
+   "extras": [
+    "facepaint",
+    "flames"
+   ],
+   "extraColor": "#f2f2f2"
+  }
+ },
+ {
+  "id": "purple-man",
+  "name": "Purple Man",
+  "real": "Zebediah Killgrave",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 27,
+  "peak": 27,
+  "why": "Held Jessica Jones under his control for months using only his voice and presence.",
+  "line": "A man whose purple skin gives off something that makes people obey him.",
+  "powers": [
+   "Mind control"
+  ],
+  "weak": "Strong wills and blocked senses",
+  "grid": [
+   5,
+   1,
+   2,
+   2,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #4",
+   "year": 1964
+  },
+  "rivals": [
+   "jessica-jones",
+   "daredevil"
+  ],
+  "wiki": "Purple Man",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#9b59b6",
+   "hair": "slick",
+   "hairColor": "#4a1f66",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#d9b3ff",
+   "suit": "#2d1b4e",
+   "trim": "#b388e0",
+   "cape": null,
+   "extras": [
+    "collar",
+    "goatee"
+   ],
+   "extraColor": "#4a1f66"
+  }
+ },
+ {
+  "id": "jessica-jones",
+  "name": "Jessica Jones",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "hells-kitchen",
+  "world": "earth-616",
+  "groups": [
+   "defenders",
+   "avengers"
+  ],
+  "base": 29,
+  "peak": 29,
+  "why": "Broke free of the Purple Man's control and beat him.",
+  "line": "Ex-superhero turned private detective with a sharp tongue.",
+  "powers": [
+   "Super strength",
+   "Toughness",
+   "Flight",
+   "Detective work"
+  ],
+  "weak": "Old trauma",
+  "grid": [
+   3,
+   5,
+   4,
+   4,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Alias #1",
+   "year": 2001
+  },
+  "rivals": [
+   "purple-man"
+  ],
+  "wiki": "Jessica Jones",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#edc0a0",
+   "hair": "long",
+   "hairColor": "#2a1c16",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3d2b1f",
+   "suit": "#2f333b",
+   "trim": "#6b7280",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#1b1b1f"
+  }
+ },
+ {
+  "id": "luke-cage",
+  "name": "Luke Cage",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [
+   "defenders",
+   "heroes-for-hire",
+   "avengers"
+  ],
+  "base": 31,
+  "peak": 31,
+  "why": "Went all the way to Latveria and fought Doctor Doom to collect a 200 dollar debt.",
+  "line": "Wrongly jailed man with unbreakable skin who became a hero for hire, then New York's mayor.",
+  "powers": [
+   "Unbreakable skin",
+   "Super strength"
+  ],
+  "weak": "Attacks that get past his skin",
+  "grid": [
+   3,
+   5,
+   5,
+   5,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Luke Cage, Hero for Hire #1",
+   "year": 1972
+  },
+  "rivals": [
+   "diamondback",
+   "cottonmouth"
+  ],
+  "wiki": "Luke Cage",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6b3f2a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1f130c",
+   "suit": "#e6b422",
+   "trim": "#3b3b3b",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "headband"
+   ],
+   "extraColor": "#c9ccd1"
+  }
+ },
+ {
+  "id": "iron-fist",
+  "name": "Iron Fist",
+  "real": "Danny Rand",
+  "side": "hero",
+  "origin": "magic",
+  "home": "kun-lun",
+  "world": "earth-616",
+  "groups": [
+   "defenders",
+   "heroes-for-hire"
+  ],
+  "base": 27,
+  "peak": 36,
+  "peakForm": "Immortal Iron Fist",
+  "why": "Won his power by striking the dragon Shou-Lao and plunging his hands into its molten heart.",
+  "whyPeak": "Mastered lost techniques from the Book of the Iron Fist, using chi for far more than a punch.",
+  "line": "Orphaned heir raised in a hidden mystic city, where he learned to make his fist like iron.",
+  "powers": [
+   "Chi fist",
+   "Martial arts",
+   "Healing"
+  ],
+  "weak": "Drained after using the fist",
+  "grid": [
+   3,
+   3,
+   4,
+   3,
+   4,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Premiere #15",
+   "year": 1974
+  },
+  "rivals": [
+   "steel-serpent"
+  ],
+  "wiki": "Iron Fist (character)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b894",
+   "hair": "short",
+   "hairColor": "#e8c25a",
+   "mask": "domino",
+   "maskColor": "#f2c230",
+   "maskTrim": "#1f7a3d",
+   "eyes": "white",
+   "suit": "#1f7a3d",
+   "trim": "#f2c230",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#f2c230"
+  }
+ },
+ {
+  "id": "misty-knight",
+  "name": "Misty Knight",
+  "real": "Mercedes Knight",
+  "side": "hero",
+  "origin": "tech",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [
+   "daughters-of-the-dragon",
+   "heroes-for-hire",
+   "defenders"
+  ],
+  "base": 18,
+  "peak": 18,
+  "why": "Lost an arm to a bomb and came back punching with a bionic one.",
+  "line": "Former police detective with a metal arm who runs her own investigations.",
+  "powers": [
+   "Bionic arm",
+   "Detective work",
+   "Marksmanship"
+  ],
+  "weak": "Everything but the arm is human",
+  "grid": [
+   4,
+   3,
+   4,
+   3,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Premiere #21",
+   "year": 1975
+  },
+  "rivals": [],
+  "wiki": "Misty Knight",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#8a5436",
+   "hair": "afro",
+   "hairColor": "#1a100b",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1f130c",
+   "suit": "#c0392b",
+   "trim": "#c9ccd1",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#d4d9df"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "colleen-wing",
+  "name": "Colleen Wing",
+  "side": "hero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "daughters-of-the-dragon",
+   "heroes-for-hire"
+  ],
+  "base": 17,
+  "peak": 17,
+  "why": "Cuts through armed gangs with a family katana beside her partner Misty Knight.",
+  "line": "Samurai-trained detective and one half of the Daughters of the Dragon.",
+  "powers": [
+   "Katana",
+   "Martial arts",
+   "Detective work"
+  ],
+  "weak": "No powers",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Premiere #19",
+   "year": 1974
+  },
+  "rivals": [],
+  "wiki": "Colleen Wing",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#eab98f",
+   "hair": "ponytail",
+   "hairColor": "#8c3b22",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2414",
+   "suit": "#e8e3d8",
+   "trim": "#b3121f",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "shang-chi",
+  "name": "Shang-Chi",
+  "side": "hero",
+  "origin": "human",
+  "home": "china",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 25,
+  "peak": 38,
+  "peakForm": "Wielder of the Ten Rings",
+  "why": "Turned on his father's criminal empire and beat the assassins sent after him.",
+  "whyPeak": "Claimed the Ten Rings and used them against the hunters and crime groups who came for them.",
+  "line": "The master of kung fu, raised to be a killer, who chose to be a hero.",
+  "powers": [
+   "Kung fu",
+   "Chi focus",
+   "Fast reflexes"
+  ],
+  "weak": "Still flesh and blood",
+  "grid": [
+   4,
+   2,
+   4,
+   2,
+   4,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Special Marvel Edition #15",
+   "year": 1973
+  },
+  "rivals": [
+   "zheng-zu",
+   "razor-fist"
+  ],
+  "wiki": "Shang-Chi",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a477",
+   "hair": "short",
+   "hairColor": "#101010",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#c62828",
+   "trim": "#f2b705",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#c62828"
+  }
+ },
+ {
+  "id": "moon-knight",
+  "name": "Moon Knight",
+  "real": "Marc Spector",
+  "side": "antihero",
+  "origin": "human",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons",
+   "avengers"
+  ],
+  "base": 21,
+  "peak": 29,
+  "peakForm": "Empowered Fist of Khonshu",
+  "why": "Tracked down and beat Bushman, the mercenary who left him to die in the desert.",
+  "whyPeak": "His strength swells with the phases of the moon, a gift tied to Khonshu.",
+  "line": "Former mercenary who says an Egyptian moon god brought him back from death.",
+  "powers": [
+   "Crescent darts",
+   "Combat",
+   "Fearlessness"
+  ],
+  "weak": "A fractured mind",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Werewolf by Night #32",
+   "year": 1975
+  },
+  "rivals": [
+   "bushman",
+   "khonshu"
+  ],
+  "wiki": "Moon Knight",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b894",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#f4f4f0",
+   "maskTrim": "#c9ced8",
+   "eyes": "glow",
+   "eyeColor": "#bfe6ff",
+   "suit": "#f4f4f0",
+   "trim": "#c9ced8",
+   "cape": "#e9e9e4",
+   "extras": [
+    "hoodup"
+   ],
+   "extraColor": "#f4f4f0"
+  }
+ },
+ {
+  "id": "khonshu",
+  "name": "Khonshu",
+  "side": "neutral",
+  "origin": "god",
+  "home": "heliopolis",
+  "world": "earth-616",
+  "groups": [],
+  "base": 64,
+  "peak": 71,
+  "peakForm": "Age of Khonshu",
+  "why": "Brought the dead Marc Spector back to life to serve as his fist on Earth.",
+  "whyPeak": "Had Moon Knight seize the Phoenix and other great powers in a bid to rule the world.",
+  "line": "Egyptian god of the moon who watches over night travellers and uses people to do it.",
+  "powers": [
+   "Resurrection",
+   "Magic",
+   "Mind influence"
+  ],
+  "weak": "Needs worshippers and servants",
+  "grid": [
+   6,
+   2,
+   5,
+   6,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Moon Knight #1",
+   "year": 1980
+  },
+  "rivals": [
+   "moon-knight"
+  ],
+  "wiki": "Khonshu",
+  "look": {
+   "body": "skull",
+   "build": "giant",
+   "skin": "#e8dfc4",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#d8cfb4",
+   "maskTrim": "#a98f4e",
+   "eyes": "glow",
+   "eyeColor": "#9fd8ff",
+   "suit": "#cfc5a6",
+   "trim": "#8c7440",
+   "cape": null,
+   "extras": [
+    "halo"
+   ],
+   "extraColor": "#cfe8ff"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "werewolf-by-night",
+  "name": "Werewolf by Night",
+  "real": "Jack Russell",
+  "side": "antihero",
+  "origin": "magic",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "midnight-sons"
+  ],
+  "base": 26,
+  "peak": 26,
+  "why": "Burst into Marvel comics as a beast and was soon trading blows with Moon Knight.",
+  "line": "A man under a family curse who turns into a wolf and tries to do good with it.",
+  "powers": [
+   "Claws",
+   "Super strength",
+   "Healing",
+   "Tracking"
+  ],
+  "weak": "Silver, and the full moon",
+  "grid": [
+   2,
+   4,
+   5,
+   5,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Spotlight #2",
+   "year": 1972
+  },
+  "rivals": [
+   "moon-knight",
+   "dracula"
+  ],
+  "wiki": "Werewolf by Night",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#7a4f2e",
+   "hair": "wild",
+   "hairColor": "#4a2f1c",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffcc33",
+   "suit": "#3b4a63",
+   "trim": "#222c3d",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "pointedears",
+    "fur"
+   ],
+   "extraColor": "#8b5e3c"
+  }
+ },
+ {
+  "id": "white-tiger",
+  "name": "White Tiger",
+  "real": "Ava Ayala",
+  "side": "hero",
+  "origin": "magic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 24,
+  "peak": 24,
+  "why": "Carries the jade amulets that cost her family dearly and fights crime with their tiger power.",
+  "line": "The latest White Tiger, heir to amulets that give the power of a tiger spirit.",
+  "powers": [
+   "Amulet strength",
+   "Agility",
+   "Martial arts"
+  ],
+  "weak": "The tiger spirit's temper",
+  "grid": [
+   3,
+   4,
+   4,
+   3,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers Academy #20",
+   "year": 2011
+  },
+  "rivals": [],
+  "wiki": "White Tiger (Ava Ayala)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c48a63",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#fbfbf8",
+   "maskTrim": "#1c1c1c",
+   "eyes": "slit",
+   "eyeColor": "#2fbf71",
+   "suit": "#fbfbf8",
+   "trim": "#1c1c1c",
+   "cape": null,
+   "extras": [
+    "catears",
+    "gem"
+   ],
+   "extraColor": "#2fbf71"
+  }
+ },
+ {
+  "id": "cloak",
+  "name": "Cloak",
+  "real": "Tyrone Johnson",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 36,
+  "peak": 36,
+  "why": "Swallows gunmen into the dark dimension under his cloak and moves people across the city through it.",
+  "line": "A runaway teen given a living darkness, always paired with Dagger.",
+  "powers": [
+   "Teleportation",
+   "Darkness",
+   "Phasing"
+  ],
+  "weak": "A hunger only light can calm",
+  "grid": [
+   3,
+   2,
+   3,
+   4,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Peter Parker, the Spectacular Spider-Man #64",
+   "year": 1982
+  },
+  "rivals": [
+   "dagger"
+  ],
+  "wiki": "Cloak and Dagger (characters)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#5b3624",
+   "hair": "short",
+   "hairColor": "#0f0a08",
+   "mask": "hood",
+   "maskColor": "#1d1a3a",
+   "maskTrim": "#4b3f86",
+   "eyes": "glow",
+   "eyeColor": "#b8a7ff",
+   "suit": "#12101f",
+   "trim": "#4b3f86",
+   "cape": "#1d1a3a",
+   "extras": [
+    "smoke"
+   ],
+   "extraColor": "#2c2560"
+  }
+ },
+ {
+  "id": "dagger",
+  "name": "Dagger",
+  "real": "Tandy Bowen",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 28,
+  "peak": 28,
+  "why": "Throws knives of light that drain enemies and keep Cloak's hunger in check.",
+  "line": "A runaway teen who makes blades of living light, always paired with Cloak.",
+  "powers": [
+   "Light daggers",
+   "Healing light",
+   "Acrobatics"
+  ],
+  "weak": "Power tied to her partner",
+  "grid": [
+   3,
+   2,
+   3,
+   3,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Peter Parker, the Spectacular Spider-Man #64",
+   "year": 1982
+  },
+  "rivals": [
+   "cloak"
+  ],
+  "wiki": "Cloak and Dagger (characters)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f5cfae",
+   "hair": "long",
+   "hairColor": "#f6e27a",
+   "mask": "domino",
+   "maskColor": "#ffffff",
+   "maskTrim": "#bfe9ff",
+   "eyes": "plain",
+   "eyeColor": "#3f8fc4",
+   "suit": "#fdfdfb",
+   "trim": "#8fd6ff",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#fff6a8"
+  }
+ },
+ {
+  "id": "night-nurse",
+  "name": "Night Nurse",
+  "real": "Linda Carter",
+  "side": "hero",
+  "origin": "human",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 7,
+  "peak": 7,
+  "why": "Runs a discreet clinic that stitches up wounded heroes who cannot go to a hospital.",
+  "line": "The medic heroes go to when they cannot explain their injuries.",
+  "powers": [
+   "Medicine",
+   "Discretion"
+  ],
+  "weak": "No powers",
+  "grid": [
+   4,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Linda Carter, Student Nurse #1",
+   "year": 1961
+  },
+  "rivals": [],
+  "wiki": "Night Nurse",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c6a3",
+   "hair": "bun",
+   "hairColor": "#a6542c",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2f5d50",
+   "suit": "#f7f7f5",
+   "trim": "#c0392b",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#c0392b"
+  }
+ },
+ {
+  "id": "owl",
+  "name": "Owl",
+  "real": "Leland Owlsley",
+  "side": "villain",
+  "origin": "mutate",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 13,
+  "peak": 13,
+  "why": "Built a criminal empire and glided after Daredevil across the rooftops.",
+  "line": "A crooked financier turned crime boss who can glide and fights like a bird of prey.",
+  "powers": [
+   "Gliding",
+   "Claws",
+   "Crime boss"
+  ],
+  "weak": "Frail spine, brittle temper",
+  "grid": [
+   4,
+   2,
+   3,
+   3,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #3",
+   "year": 1964
+  },
+  "rivals": [
+   "daredevil",
+   "kingpin"
+  ],
+  "wiki": "Owl (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e0b597",
+   "hair": "wild",
+   "hairColor": "#8d8579",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "eyeColor": "#f2c14e",
+   "suit": "#5b4636",
+   "trim": "#c9b08a",
+   "cape": "#4a3a2c",
+   "extras": [
+    "pointedears",
+    "collar"
+   ],
+   "extraColor": "#8d8579"
+  }
+ },
+ {
+  "id": "jigsaw",
+  "name": "Jigsaw",
+  "real": "Billy Russo",
+  "side": "villain",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 12,
+  "peak": 12,
+  "why": "Survived the Punisher throwing him through a pane of glass and came back for revenge.",
+  "line": "A vain mob killer whose ruined face turned him into the Punisher's oldest enemy.",
+  "powers": [
+   "Street fighting",
+   "Guns",
+   "Crime boss"
+  ],
+  "weak": "His obsession with Castle",
+  "grid": [
+   3,
+   1,
+   3,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Amazing Spider-Man #162",
+   "year": 1976
+  },
+  "rivals": [
+   "punisher"
+  ],
+  "wiki": "Jigsaw (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d99a7c",
+   "hair": "slick",
+   "hairColor": "#1b1412",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a1f1f",
+   "suit": "#6a2c3e",
+   "trim": "#d9d2c3",
+   "cape": null,
+   "extras": [
+    "scar",
+    "cracks",
+    "collar"
+   ],
+   "extraColor": "#8c2f2f"
+  }
+ },
+ {
+  "id": "microchip",
+  "name": "Microchip",
+  "real": "David Linus Lieberman",
+  "side": "antihero",
+  "origin": "tech",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 6,
+  "peak": 6,
+  "why": "Built the Punisher's gadgets and ran his battle van as a partner in the war on crime.",
+  "line": "A computer hacker who served as the Punisher's supplier and tech support.",
+  "powers": [
+   "Hacking",
+   "Gadgets"
+  ],
+  "weak": "No fighter",
+  "grid": [
+   5,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Punisher #4",
+   "year": 1987
+  },
+  "rivals": [
+   "punisher"
+  ],
+  "wiki": "Microchip (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eebd9a",
+   "hair": "short",
+   "hairColor": "#7a5a3a",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#8ad1c2",
+   "suit": "#506b4a",
+   "trim": "#e3d9b0",
+   "cape": null,
+   "extras": [
+    "glasses",
+    "earpiece",
+    "moustache"
+   ],
+   "extraColor": "#333333"
+  }
+ },
+ {
+  "id": "barracuda",
+  "name": "Barracuda",
+  "side": "villain",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-200111",
+  "groups": [],
+  "base": 22,
+  "peak": 22,
+  "why": "Lost fingers and an eye to Frank Castle and still kept coming.",
+  "line": "A huge, cheerful and vicious mercenary, one of the Punisher's nastiest foes.",
+  "powers": [
+   "Raw strength",
+   "Toughness",
+   "Guns"
+  ],
+  "weak": "Overconfidence",
+  "grid": [
+   3,
+   4,
+   3,
+   4,
+   1,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Punisher #31",
+   "year": 2006
+  },
+  "rivals": [
+   "punisher"
+  ],
+  "wiki": "Barracuda (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#4a2a1a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#120a06",
+   "suit": "#e8e4da",
+   "trim": "#1e6f8b",
+   "cape": null,
+   "extras": [
+    "eyepatch",
+    "tusks",
+    "scar"
+   ],
+   "extraColor": "#f2c14e"
+  }
+ },
+ {
+  "id": "cottonmouth",
+  "name": "Cottonmouth",
+  "real": "Cornell Stokes",
+  "side": "villain",
+  "origin": "human",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [],
+  "base": 14,
+  "peak": 14,
+  "why": "Ran a Harlem drug gang that Luke Cage had to join undercover to break.",
+  "line": "A Harlem crime boss with teeth filed into fangs.",
+  "powers": [
+   "Crime boss",
+   "Street fighting"
+  ],
+  "weak": "No powers",
+  "grid": [
+   4,
+   1,
+   3,
+   2,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Power Man #19",
+   "year": 1974
+  },
+  "rivals": [
+   "luke-cage"
+  ],
+  "wiki": "Cottonmouth (Cornell Stokes)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#7a4a30",
+   "hair": "short",
+   "hairColor": "#141010",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#f2d24b",
+   "suit": "#4b2a6b",
+   "trim": "#e0b84c",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "goatee",
+    "collar"
+   ],
+   "extraColor": "#f4f0e6"
+  }
+ },
+ {
+  "id": "diamondback",
+  "name": "Diamondback",
+  "real": "Willis Stryker",
+  "side": "villain",
+  "origin": "human",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [],
+  "base": 15,
+  "peak": 15,
+  "why": "Framed his best friend Carl Lucas, sending the man who became Luke Cage to prison.",
+  "line": "Luke Cage's childhood friend turned enemy, a crime boss deadly with trick knives.",
+  "powers": [
+   "Throwing knives",
+   "Crime boss"
+  ],
+  "weak": "Jealousy",
+  "grid": [
+   4,
+   1,
+   3,
+   2,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Luke Cage, Hero for Hire #1",
+   "year": 1972
+  },
+  "rivals": [
+   "luke-cage"
+  ],
+  "wiki": "Diamondback (Willis Stryker)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#5e3723",
+   "hair": "curly",
+   "hairColor": "#120c09",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#26140c",
+   "suit": "#1f7a5a",
+   "trim": "#f0e2b6",
+   "cape": null,
+   "extras": [
+    "moustache",
+    "gem"
+   ],
+   "extraColor": "#7fe0c3"
+  }
+ },
+ {
+  "id": "shades",
+  "name": "Shades",
+  "real": "Hernan Alvarez",
+  "side": "villain",
+  "origin": "human",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [],
+  "base": 12,
+  "peak": 12,
+  "why": "Came out of the same prison as Luke Cage and went after him with fellow ex-inmate Comanche.",
+  "line": "A street crook who never takes off his sunglasses.",
+  "powers": [
+   "Street fighting",
+   "Guns"
+  ],
+  "weak": "Small time",
+  "grid": [
+   3,
+   1,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Luke Cage, Hero for Hire #1",
+   "year": 1972
+  },
+  "rivals": [
+   "luke-cage",
+   "diamondback"
+  ],
+  "wiki": "Shades (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#b9805a",
+   "hair": "slick",
+   "hairColor": "#17100c",
+   "mask": "visor",
+   "maskColor": "#111418",
+   "maskTrim": "#d4af37",
+   "eyes": "none",
+   "suit": "#8c6239",
+   "trim": "#d9c7a3",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#2a1c12"
+  },
+  "unsure": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "mariah-dillard",
+  "name": "Black Mariah",
+  "real": "Mariah Dillard",
+  "side": "villain",
+  "origin": "human",
+  "home": "harlem",
+  "world": "earth-616",
+  "groups": [],
+  "base": 11,
+  "peak": 11,
+  "why": "Ran a gang that used a fake ambulance to rob the dead.",
+  "line": "A Harlem gang boss who fights dirty and throws her weight around.",
+  "powers": [
+   "Crime boss",
+   "Brawling"
+  ],
+  "weak": "No powers",
+  "grid": [
+   3,
+   2,
+   3,
+   3,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Luke Cage, Hero for Hire #5",
+   "year": 1973
+  },
+  "rivals": [
+   "luke-cage"
+  ],
+  "wiki": "Mariah Dillard",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6e432c",
+   "hair": "curly",
+   "hairColor": "#1c1009",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#22130b",
+   "suit": "#f1f1ee",
+   "trim": "#b3121f",
+   "cape": null,
+   "extras": [
+    "hat"
+   ],
+   "extraColor": "#f1f1ee"
+  }
+ },
+ {
+  "id": "zheng-zu",
+  "name": "Zheng Zu",
+  "side": "villain",
+  "origin": "magic",
+  "home": "china",
+  "world": "earth-616",
+  "groups": [],
+  "base": 31,
+  "peak": 31,
+  "why": "Lived for centuries and built the Five Weapons Society into a force that outlasted him.",
+  "line": "Shang-Chi's father, a centuries-old martial arts master and leader of a secret society.",
+  "powers": [
+   "Sorcery",
+   "Long life",
+   "Martial arts"
+  ],
+  "weak": "His need to control his children",
+  "grid": [
+   6,
+   3,
+   4,
+   3,
+   4,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Special Marvel Edition #15",
+   "year": 1973
+  },
+  "rivals": [
+   "shang-chi"
+  ],
+  "wiki": "Zheng Zu",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d6a578",
+   "hair": "long",
+   "hairColor": "#1c1a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2b1c14",
+   "suit": "#1f3d36",
+   "trim": "#c9a44c",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "crown",
+    "collar"
+   ],
+   "extraColor": "#c9a44c"
+  }
+ },
+ {
+  "id": "razor-fist",
+  "name": "Razor Fist",
+  "real": "William Young",
+  "side": "villain",
+  "origin": "human",
+  "home": "china",
+  "world": "earth-616",
+  "groups": [],
+  "base": 17,
+  "peak": 17,
+  "why": "Fought Shang-Chi with steel blades where his hands should be.",
+  "line": "A hired enforcer who has swords in place of hands.",
+  "powers": [
+   "Blade hands",
+   "Combat"
+  ],
+  "weak": "Cannot hold anything",
+  "grid": [
+   2,
+   3,
+   3,
+   3,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Master of Kung Fu #29",
+   "year": 1975
+  },
+  "rivals": [
+   "shang-chi"
+  ],
+  "wiki": "Razor Fist",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d8a07c",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#b8c0c8",
+   "maskTrim": "#5c2d91",
+   "eyes": "slit",
+   "eyeColor": "#ff5a36",
+   "suit": "#5c2d91",
+   "trim": "#b8c0c8",
+   "cape": null,
+   "extras": [
+    "spikes"
+   ],
+   "extraColor": "#e1e6ea"
+  }
+ },
+ {
+  "id": "steel-serpent",
+  "name": "Steel Serpent",
+  "real": "Davos",
+  "side": "villain",
+  "origin": "magic",
+  "home": "kun-lun",
+  "world": "earth-616",
+  "groups": [],
+  "base": 29,
+  "peak": 37,
+  "peakForm": "Holder of the Iron Fist",
+  "why": "Failed to win the Iron Fist in K'un-Lun, then stole the power from Danny Rand.",
+  "whyPeak": "Drained the Iron Fist power from Danny Rand and wielded it as his own.",
+  "line": "A bitter rival from Iron Fist's mystic home who believes the power should be his.",
+  "powers": [
+   "Chi strikes",
+   "Martial arts"
+  ],
+  "weak": "Envy",
+  "grid": [
+   3,
+   3,
+   4,
+   3,
+   3,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Deadly Hands of Kung Fu #10",
+   "year": 1975
+  },
+  "rivals": [
+   "iron-fist"
+  ],
+  "wiki": "Steel Serpent",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#dcb08a",
+   "hair": "spiky",
+   "hairColor": "#0e0e10",
+   "mask": "domino",
+   "maskColor": "#101010",
+   "maskTrim": "#b91c1c",
+   "eyes": "glow",
+   "eyeColor": "#ff6b4a",
+   "suit": "#121214",
+   "trim": "#b91c1c",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "lightning"
+   ],
+   "extraColor": "#ff6b4a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "squirrel-girl",
+  "name": "Squirrel Girl",
+  "real": "Doreen Green",
+  "side": "hero",
+  "origin": "mutate",
+  "home": "empire-state-university",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "great-lakes-avengers"
+  ],
+  "base": 29,
+  "peak": 29,
+  "why": "Beat Doctor Doom with a swarm of squirrels, and later talked Galactus out of eating Earth.",
+  "line": "A cheerful computer science student who talks to squirrels and keeps winning.",
+  "powers": [
+   "Squirrel army",
+   "Agility",
+   "Strength",
+   "Befriending foes"
+  ],
+  "weak": "Needs squirrels and goodwill",
+  "grid": [
+   4,
+   3,
+   4,
+   3,
+   3,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Super-Heroes #8",
+   "year": 1991
+  },
+  "rivals": [
+   "doctor-doom",
+   "galactus"
+  ],
+  "wiki": "Squirrel Girl",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2c6a0",
+   "hair": "bob",
+   "hairColor": "#a0522d",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a2e1a",
+   "suit": "#7a4b2a",
+   "trim": "#e8c9a0",
+   "cape": null,
+   "extras": [
+    "headband",
+    "pointedears"
+   ],
+   "extraColor": "#b5713a"
+  }
+ },
+ {
+  "id": "howard-the-duck",
+  "name": "Howard the Duck",
+  "real": "Howard",
+  "side": "hero",
+  "origin": "animal",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 8,
+  "peak": 8,
+  "why": "Ran for President of the United States in 1976 and fights with a style called Quack Fu.",
+  "line": "A grumpy talking duck from another world, stuck on ours.",
+  "powers": [
+   "Quack Fu",
+   "Sarcasm"
+  ],
+  "weak": "He is a duck",
+  "grid": [
+   3,
+   1,
+   1,
+   1,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Adventure into Fear #19",
+   "year": 1973
+  },
+  "rivals": [],
+  "wiki": "Howard the Duck",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#f5f5ee",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#111111",
+   "suit": "#3a5a9b",
+   "trim": "#c0392b",
+   "cape": null,
+   "extras": [
+    "hat",
+    "smoke",
+    "collar"
+   ],
+   "extraColor": "#f59e0b"
+  }
+ },
+ {
+  "id": "moon-girl",
+  "name": "Moon Girl",
+  "real": "Lunella Lafayette",
+  "side": "hero",
+  "origin": "inhuman",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [
+   "champions"
+  ],
+  "base": 23,
+  "peak": 23,
+  "why": "Built her own gadgets as a child and ended up swapping minds with a giant red dinosaur.",
+  "line": "A grade-school genius who fights crime with inventions and a dinosaur best friend.",
+  "powers": [
+   "Genius",
+   "Gadgets",
+   "Mind swap"
+  ],
+  "weak": "She is still a kid",
+  "grid": [
+   7,
+   2,
+   2,
+   2,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Moon Girl and Devil Dinosaur #1",
+   "year": 2015
+  },
+  "rivals": [],
+  "wiki": "Moon Girl",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#7d4a2f",
+   "hair": "bun",
+   "hairColor": "#140d09",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#ffd23f",
+   "suit": "#d62839",
+   "trim": "#f7c948",
+   "cape": null,
+   "extras": [
+    "headband",
+    "glasses"
+   ],
+   "extraColor": "#f7c948"
+  }
+ },
+ {
+  "id": "devil-dinosaur",
+  "name": "Devil Dinosaur",
+  "side": "hero",
+  "origin": "animal",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 31,
+  "peak": 31,
+  "why": "Fought off invaders beside Moon Boy, then protected Moon Girl in modern New York.",
+  "line": "A huge red dinosaur from a prehistoric world with a very loyal heart.",
+  "powers": [
+   "Giant size",
+   "Bite",
+   "Strength",
+   "Toughness"
+  ],
+  "weak": "Simple animal mind",
+  "grid": [
+   2,
+   5,
+   2,
+   6,
+   1,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Devil Dinosaur #1",
+   "year": 1978
+  },
+  "rivals": [],
+  "wiki": "Devil Dinosaur",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#c92a2a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffd93d",
+   "suit": "#c92a2a",
+   "trim": "#7f1717",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "spikes",
+    "scales"
+   ],
+   "extraColor": "#f4e3c1"
+  }
+ },
+ {
+  "id": "gwenpool",
+  "name": "Gwenpool",
+  "real": "Gwen Poole",
+  "side": "antihero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "champions"
+  ],
+  "base": 18,
+  "peak": 47,
+  "peakForm": "Gutter Powers",
+  "why": "Came from our world and survives as a mercenary by knowing how comic stories work.",
+  "whyPeak": "Stepped outside the comic panels and reached back into earlier moments of her own story.",
+  "line": "A comics fan who landed inside the comics and dressed herself up as a hero.",
+  "powers": [
+   "Fourth wall",
+   "Weapons",
+   "Story knowledge"
+  ],
+  "weak": "No real training",
+  "grid": [
+   4,
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Howard the Duck #1",
+   "year": 2015
+  },
+  "rivals": [
+   "deadpool"
+  ],
+  "wiki": "Gwenpool",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f6d0b4",
+   "hair": "bob",
+   "hairColor": "#f7e6b5",
+   "mask": "domino",
+   "maskColor": "#1c1c22",
+   "maskTrim": "#ff5fa2",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#fbfbfb",
+   "trim": "#ff5fa2",
+   "cape": null,
+   "extras": [
+    "hoodup"
+   ],
+   "extraColor": "#ff5fa2"
+  }
+ },
+ {
+  "id": "forbush-man",
+  "name": "Forbush Man",
+  "real": "Irving Forbush",
+  "side": "hero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 4,
+  "peak": 31,
+  "peakForm": "Nextwave Forbush Man",
+  "why": "Wears a cooking pot on his head and wins, when he wins, by dumb luck.",
+  "whyPeak": "Trapped most of the Nextwave team inside their worst nightmares from behind his pot.",
+  "line": "Marvel's own joke hero, a clumsy nobody with a pot for a helmet.",
+  "powers": [
+   "Dumb luck",
+   "Pot helmet"
+  ],
+  "weak": "Everything",
+  "grid": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Not Brand Echh #1",
+   "year": 1967
+  },
+  "rivals": [],
+  "wiki": "Forbush Man",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c8a8",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#a7adb5",
+   "maskTrim": "#6d737c",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#c0392b",
+   "trim": "#f1c40f",
+   "cape": "#c0392b",
+   "extras": [
+    "hat"
+   ],
+   "extraColor": "#a7adb5"
+  },
+  "unsure": [
+   "peak"
+  ]
+ },
+ {
+  "id": "hit-monkey",
+  "name": "Hit-Monkey",
+  "side": "antihero",
+  "origin": "animal",
+  "home": "japan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 17,
+  "peak": 17,
+  "why": "Learned the trade by watching a hired killer, then turned both guns on other killers.",
+  "line": "A Japanese snow monkey in a suit who hunts assassins.",
+  "powers": [
+   "Marksmanship",
+   "Agility",
+   "Rage"
+  ],
+  "weak": "Temper",
+  "grid": [
+   3,
+   3,
+   4,
+   2,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Hit-Monkey #1",
+   "year": 2010
+  },
+  "rivals": [
+   "deadpool",
+   "bullseye"
+  ],
+  "wiki": "Hit-Monkey",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#d9786a",
+   "hair": "wild",
+   "hairColor": "#d8d5cc",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#e8a33d",
+   "suit": "#23262e",
+   "trim": "#f4f4f0",
+   "cape": null,
+   "extras": [
+    "fur",
+    "collar",
+    "glasses"
+   ],
+   "extraColor": "#cfcabd"
+  }
+ },
+ {
+  "id": "solo",
+  "name": "Solo",
+  "real": "James Bourne",
+  "side": "antihero",
+  "origin": "mutant",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 24,
+  "peak": 24,
+  "why": "Teleported into the middle of ULTIMATUM terrorists and fought them alongside Spider-Man.",
+  "line": "A one-man army who hunts terrorists and can blink from place to place.",
+  "powers": [
+   "Teleportation",
+   "Guns",
+   "Combat"
+  ],
+  "weak": "Hot temper",
+  "grid": [
+   3,
+   2,
+   3,
+   2,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Web of Spider-Man #19",
+   "year": 1986
+  },
+  "rivals": [
+   "spider-man"
+  ],
+  "wiki": "Solo (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d8a884",
+   "hair": "crop",
+   "hairColor": "#3a3a3a",
+   "mask": "domino",
+   "maskColor": "#1a1a1a",
+   "maskTrim": "#8a8f98",
+   "eyes": "plain",
+   "eyeColor": "#222222",
+   "suit": "#3f4a2f",
+   "trim": "#111111",
+   "cape": null,
+   "extras": [
+    "headband",
+    "earpiece"
+   ],
+   "extraColor": "#b3121f"
+  },
+  "unsure": [
+   "wiki",
+   "origin"
+  ]
+ },
+ {
+  "id": "paladin",
+  "name": "Paladin",
+  "side": "antihero",
+  "origin": "mutate",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 21,
+  "peak": 21,
+  "why": "Traded blows with Daredevil while hunting the same target for a paycheck.",
+  "line": "A smooth mercenary who is often on the heroes' side when the price is right.",
+  "powers": [
+   "Strength",
+   "Stun gun",
+   "Combat"
+  ],
+  "weak": "Money comes first",
+  "grid": [
+   4,
+   3,
+   3,
+   3,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Daredevil #150",
+   "year": 1978
+  },
+  "rivals": [
+   "daredevil"
+  ],
+  "wiki": "Paladin (comics)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e6b593",
+   "hair": "slick",
+   "hairColor": "#5a3a1f",
+   "mask": "visor",
+   "maskColor": "#d4af37",
+   "maskTrim": "#5a1e73",
+   "eyes": "none",
+   "suit": "#6c2a7d",
+   "trim": "#d4af37",
+   "cape": null,
+   "extras": [
+    "chinlines"
+   ],
+   "extraColor": "#3d1548"
+  },
+  "unsure": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "ka-zar",
+  "name": "Ka-Zar",
+  "real": "Kevin Plunder",
+  "side": "hero",
+  "origin": "human",
+  "home": "savage-land",
+  "world": "earth-616",
+  "groups": [],
+  "base": 19,
+  "peak": 29,
+  "peakForm": "Savage Land Champion",
+  "why": "Grew up alone among dinosaurs in a hidden jungle with a sabretooth tiger as family.",
+  "whyPeak": "Came back from death with the jungle's own power, able to command its plant life.",
+  "line": "An English lord raised wild who rules the Savage Land in a loincloth.",
+  "powers": [
+   "Survival",
+   "Beast bond",
+   "Knife fighting"
+  ],
+  "weak": "Out of place in cities",
+  "grid": [
+   3,
+   3,
+   4,
+   3,
+   2,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #10",
+   "year": 1965
+  },
+  "rivals": [
+   "sauron"
+  ],
+  "wiki": "Ka-Zar (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d9a06b",
+   "hair": "long",
+   "hairColor": "#e6c15a",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3f5f2a",
+   "suit": "#d9a06b",
+   "trim": "#7a4a22",
+   "cape": null,
+   "extras": [
+    "stubble",
+    "headband"
+   ],
+   "extraColor": "#7a4a22"
+  }
+ },
+ {
+  "id": "shanna",
+  "name": "Shanna",
+  "real": "Shanna O'Hara",
+  "side": "hero",
+  "origin": "human",
+  "home": "savage-land",
+  "world": "earth-616",
+  "groups": [],
+  "base": 18,
+  "peak": 18,
+  "why": "Protects the Savage Land's animals and has fought dinosaurs and poachers hand to hand.",
+  "line": "A trained zoologist turned jungle warrior, Ka-Zar's partner.",
+  "powers": [
+   "Survival",
+   "Athletics",
+   "Animal skills"
+  ],
+  "weak": "Mostly human",
+  "grid": [
+   4,
+   2,
+   4,
+   3,
+   2,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Shanna the She-Devil #1",
+   "year": 1972
+  },
+  "rivals": [],
+  "wiki": "Shanna the She-Devil",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d99b6c",
+   "hair": "flow",
+   "hairColor": "#c8501e",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2f6b3a",
+   "suit": "#d99a2b",
+   "trim": "#2b1a0e",
+   "cape": null,
+   "extras": [
+    "collar",
+    "facepaint"
+   ],
+   "extraColor": "#5a3a1a"
+  }
+ },
+ {
+  "id": "zabu",
+  "name": "Zabu",
+  "side": "hero",
+  "origin": "animal",
+  "home": "savage-land",
+  "world": "earth-616",
+  "groups": [],
+  "base": 20,
+  "peak": 20,
+  "why": "Protected the orphaned Ka-Zar and raised him in the jungle.",
+  "line": "A sabretooth tiger, one of the last of his kind, and Ka-Zar's best friend.",
+  "powers": [
+   "Fangs",
+   "Hunting",
+   "Speed"
+  ],
+  "weak": "Still an animal",
+  "grid": [
+   2,
+   4,
+   4,
+   4,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #10",
+   "year": 1965
+  },
+  "rivals": [],
+  "wiki": "Zabu (comics)",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#d9932f",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#9be15d",
+   "suit": "#d9932f",
+   "trim": "#5a3310",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "tusks",
+    "catears"
+   ],
+   "extraColor": "#fff5dc"
+  }
+ },
+ {
+  "id": "runaways-nico-minoru",
+  "name": "Nico Minoru",
+  "real": "Nico Minoru",
+  "side": "hero",
+  "origin": "magic",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "runaways"
+  ],
+  "base": 38,
+  "peak": 38,
+  "why": "Draws the Staff of One from her own body and casts spells that each work only once.",
+  "line": "Goth teen witch who learned her parents were villains and ran away with friends.",
+  "powers": [
+   "Spell casting",
+   "Staff"
+  ],
+  "weak": "Never the same spell twice",
+  "grid": [
+   4,
+   2,
+   3,
+   5,
+   2,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Runaways #1",
+   "year": 2003
+  },
+  "rivals": [],
+  "wiki": "Nico Minoru",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc7a3",
+   "hair": "spiky",
+   "hairColor": "#1b1030",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#4a2a5e",
+   "suit": "#1a1a1e",
+   "trim": "#8e44ad",
+   "cape": null,
+   "extras": [
+    "facepaint",
+    "collar",
+    "gem"
+   ],
+   "extraColor": "#7d3c98"
+  }
+ },
+ {
+  "id": "karolina-dean",
+  "name": "Karolina Dean",
+  "side": "hero",
+  "origin": "alien",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "runaways"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "Flies and blasts rainbow light once she takes off the bracelet that hides her alien nature.",
+  "line": "A Hollywood girl who found out she is a glowing alien.",
+  "powers": [
+   "Flight",
+   "Light blasts",
+   "Force fields"
+  ],
+  "weak": "Loses power without sunlight",
+  "grid": [
+   3,
+   3,
+   4,
+   5,
+   5,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Runaways #1",
+   "year": 2003
+  },
+  "rivals": [],
+  "wiki": "Karolina Dean",
+  "look": {
+   "body": "energy",
+   "build": "slim",
+   "skin": "#ffd9ec",
+   "hair": "flow",
+   "hairColor": "#ffd36b",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#8fffea",
+   "suit": "#ff8fd8",
+   "trim": "#8ad8ff",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#fff2a8"
+  }
+ },
+ {
+  "id": "molly-hayes",
+  "name": "Molly Hayes",
+  "side": "hero",
+  "origin": "mutant",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "runaways"
+  ],
+  "base": 32,
+  "peak": 32,
+  "why": "Sent Wolverine flying through a roof when he upset her.",
+  "line": "The youngest Runaway, a kid with huge strength who gets sleepy after using it.",
+  "powers": [
+   "Super strength",
+   "Toughness"
+  ],
+  "weak": "Falls asleep after big efforts",
+  "grid": [
+   2,
+   5,
+   2,
+   4,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Runaways #1",
+   "year": 2003
+  },
+  "rivals": [
+   "wolverine"
+  ],
+  "wiki": "Molly Hayes",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d9a47c",
+   "hair": "curly",
+   "hairColor": "#5a3418",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3b2414",
+   "suit": "#ff7eb6",
+   "trim": "#fff3f8",
+   "cape": null,
+   "extras": [
+    "hat",
+    "catears"
+   ],
+   "extraColor": "#ff7eb6"
+  }
+ },
+ {
+  "id": "chase-stein",
+  "name": "Chase Stein",
+  "side": "hero",
+  "origin": "tech",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "runaways"
+  ],
+  "base": 16,
+  "peak": 16,
+  "why": "Took his mad scientist parents' flame gauntlets and used them against their criminal circle.",
+  "line": "The Runaways' driver and muscle, armed with gear stolen from his parents.",
+  "powers": [
+   "Flame gauntlets",
+   "Driving",
+   "Gadgets"
+  ],
+  "weak": "Acts before thinking",
+  "grid": [
+   3,
+   2,
+   3,
+   3,
+   1,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Runaways #1",
+   "year": 2003
+  },
+  "rivals": [],
+  "wiki": "Chase Stein",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#eebc95",
+   "hair": "spiky",
+   "hairColor": "#c9963f",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#ff8c1a",
+   "suit": "#2c5f8a",
+   "trim": "#e8edf2",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ff7a1a"
+  }
+ },
+ {
+  "id": "gertrude-yorkes",
+  "name": "Gertrude Yorkes",
+  "side": "hero",
+  "origin": "human",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "runaways"
+  ],
+  "base": 10,
+  "peak": 10,
+  "why": "Died in battle and was later pulled back through time by Chase to live again.",
+  "line": "A sharp-tongued Runaway with a mind link to a dinosaur.",
+  "powers": [
+   "Dinosaur link",
+   "Quick wit"
+  ],
+  "weak": "Helpless without Old Lace",
+  "grid": [
+   5,
+   1,
+   1,
+   2,
+   1,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Runaways #1",
+   "year": 2003
+  },
+  "rivals": [],
+  "wiki": "Gertrude Yorkes",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f2c8a6",
+   "hair": "long",
+   "hairColor": "#7b4bb3",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#30503a",
+   "suit": "#2e3a46",
+   "trim": "#7fa650",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#2b1d3a"
+  }
+ },
+ {
+  "id": "old-lace",
+  "name": "Old Lace",
+  "side": "hero",
+  "origin": "animal",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "runaways"
+  ],
+  "base": 23,
+  "peak": 23,
+  "why": "A genetically engineered dinosaur that obeys its partner's thoughts and fights for the team.",
+  "line": "The Runaways' pet raptor, linked by mind to Gertrude.",
+  "powers": [
+   "Claws",
+   "Speed",
+   "Mind link"
+  ],
+  "weak": "Feels its partner's pain",
+  "grid": [
+   2,
+   4,
+   4,
+   4,
+   1,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Runaways #2",
+   "year": 2003
+  },
+  "rivals": [],
+  "wiki": "Old Lace (comics)",
+  "look": {
+   "body": "beast",
+   "build": "normal",
+   "skin": "#8a9a3b",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffb000",
+   "suit": "#8a9a3b",
+   "trim": "#4f5a1c",
+   "cape": null,
+   "extras": [
+    "scales",
+    "fangs",
+    "collar"
+   ],
+   "extraColor": "#b5651d"
+  },
+  "unsure": [
+   "first",
+   "wiki"
+  ]
+ },
+ {
+  "id": "victor-mancha",
+  "name": "Victor Mancha",
+  "side": "hero",
+  "origin": "machine",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "runaways",
+   "champions"
+  ],
+  "base": 38,
+  "peak": 38,
+  "why": "Turned his magnetic and electric powers against Ultron, the machine that built him.",
+  "line": "A teenage cyborg built by Ultron to become a threat, who chose to be a hero.",
+  "powers": [
+   "Magnetism",
+   "Electricity",
+   "Machine body"
+  ],
+  "weak": "Water and power drain",
+  "grid": [
+   4,
+   3,
+   5,
+   5,
+   4,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Runaways #1",
+   "year": 2005
+  },
+  "rivals": [
+   "ultron"
+  ],
+  "wiki": "Victor Mancha",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#bd8460",
+   "hair": "short",
+   "hairColor": "#1a120c",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#56e1ff",
+   "suit": "#1f2933",
+   "trim": "#c0392b",
+   "cape": null,
+   "extras": [
+    "circuit",
+    "lightning"
+   ],
+   "extraColor": "#56e1ff"
+  }
+ },
+ {
+  "id": "bushman",
+  "name": "Bushman",
+  "real": "Raoul Bushman",
+  "side": "villain",
+  "origin": "human",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [],
+  "base": 16,
+  "peak": 16,
+  "why": "Left Marc Spector to die in the desert, which is how Moon Knight began.",
+  "line": "A brutal mercenary warlord with steel teeth and Moon Knight's worst enemy.",
+  "powers": [
+   "Combat",
+   "Weapons",
+   "Brutality"
+  ],
+  "weak": "Arrogance",
+  "grid": [
+   3,
+   2,
+   3,
+   3,
+   2,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Moon Knight #1",
+   "year": 1980
+  },
+  "rivals": [
+   "moon-knight"
+  ],
+  "wiki": "Bushman (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#4f2d1c",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#1a0d06",
+   "suit": "#6b5b35",
+   "trim": "#2f2a1a",
+   "cape": null,
+   "extras": [
+    "facepaint",
+    "fangs",
+    "chinlines"
+   ],
+   "extraColor": "#dfe3e6"
+  }
+ },
+ {
+  "id": "the-hood",
+  "name": "Hood",
+  "real": "Parker Robbins",
+  "side": "villain",
+  "origin": "magic",
+  "home": "manhattan",
+  "world": "earth-616",
+  "groups": [
+   "masters-of-evil"
+  ],
+  "base": 34,
+  "peak": 52,
+  "peakForm": "Spirit of Vengeance",
+  "why": "Organised a huge army of criminals using a demon's cloak and boots.",
+  "whyPeak": "Seized Johnny Blaze's demon spirit and became a new Ghost Rider.",
+  "line": "A small-time crook who took a demon's cloak and became a crime lord.",
+  "powers": [
+   "Flight",
+   "Invisibility",
+   "Demon magic",
+   "Guns"
+  ],
+  "weak": "Depends on borrowed magic",
+  "grid": [
+   4,
+   2,
+   3,
+   4,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Hood #1",
+   "year": 2002
+  },
+  "rivals": [
+   "doctor-strange",
+   "luke-cage"
+  ],
+  "wiki": "Hood (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e2b08a",
+   "hair": "short",
+   "hairColor": "#4a2f1c",
+   "mask": "hood",
+   "maskColor": "#8b1a1a",
+   "maskTrim": "#3d0a0a",
+   "eyes": "glow",
+   "eyeColor": "#ff4b2b",
+   "suit": "#2a2a2e",
+   "trim": "#8b1a1a",
+   "cape": "#8b1a1a",
+   "extras": [
+    "smoke"
+   ],
+   "extraColor": "#ff4b2b"
+  }
+ },
+ {
+  "id": "venom-sleeper",
+  "name": "Sleeper",
+  "side": "hero",
+  "origin": "symbiote",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 34,
+  "peak": 34,
+  "why": "Took the shape of a cat to guard young Dylan Brock during Carnage's rampage.",
+  "line": "A child of the Venom symbiote that grew up to make its own choices.",
+  "powers": [
+   "Shapeshifting",
+   "Chemical control",
+   "Bonding"
+  ],
+  "weak": "Fire and sound",
+  "grid": [
+   4,
+   3,
+   4,
+   4,
+   3,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Venom #165",
+   "year": 2018
+  },
+  "rivals": [
+   "carnage",
+   "venom"
+  ],
+  "wiki": "Sleeper (Marvel Comics)",
+  "look": {
+   "body": "slime",
+   "build": "slim",
+   "skin": "#5b3fa0",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "eyeColor": "#c9ffb0",
+   "suit": "#5b3fa0",
+   "trim": "#8ee05a",
+   "cape": null,
+   "extras": [
+    "catears",
+    "fangs",
+    "tentacles"
+   ],
+   "extraColor": "#8ee05a"
+  },
+  "unsure": [
+   "first",
+   "wiki"
+  ]
+ },
+ {
+  "id": "dylan-brock",
+  "name": "Dylan Brock",
+  "side": "hero",
+  "origin": "symbiote",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 37,
+  "peak": 54,
+  "peakForm": "Codex",
+  "why": "Used his hold over symbiotes to force Carnage out of his father's body.",
+  "whyPeak": "Formed a Necrosword, the living blade of the symbiote god, and took on the form of the Codex.",
+  "line": "Eddie Brock's son, part symbiote, who can command the alien creatures.",
+  "powers": [
+   "Symbiote control",
+   "Living weapons"
+  ],
+  "weak": "A child with little training",
+  "grid": [
+   4,
+   2,
+   4,
+   5,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Venom #7",
+   "year": 2018
+  },
+  "rivals": [
+   "carnage",
+   "knull"
+  ],
+  "wiki": "Dylan Brock",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c3a0",
+   "hair": "spiky",
+   "hairColor": "#d9a441",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#0e0e14",
+   "trim": "#d9a441",
+   "cape": null,
+   "extras": [
+    "tentacles"
+   ],
+   "extraColor": "#0e0e14"
+  }
+ }
+]
