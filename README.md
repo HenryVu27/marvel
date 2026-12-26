@@ -13,7 +13,7 @@ npm run build
 npx astro dev --port 4410
 ```
 
-Character pictures are not in this repository. Without them the site draws every portrait itself (`src/lib/portrait.mjs`).
+Character pictures are not in this repository. Without them the site shows initials.
 
 ## Where things are
 

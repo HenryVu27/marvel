@@ -1,7 +1,7 @@
 ---
 import '../styles/base.css'; import { SITE } from '../site.mjs';
-import display from '@fontsource/bowlby-one/files/bowlby-one-latin-400-normal.woff2?url'; import text from '@fontsource/balsamiq-sans/files/balsamiq-sans-latin-400-normal.woff2?url'; import bold from '@fontsource/balsamiq-sans/files/balsamiq-sans-latin-700-normal.woff2?url';
-const { title, desc = SITE.desc, image = '/og/home.png', here = '', theme = '#ffffff', foot = true, noindex = false, path = '' } = Astro.props;
+import display from '@fontsource/anton/files/anton-latin-400-normal.woff2?url'; import text from '@fontsource/barlow/files/barlow-latin-500-normal.woff2?url'; import bold from '@fontsource/barlow/files/barlow-latin-700-normal.woff2?url';
+const { title, desc = SITE.desc, image = '/og/home.jpg', here = '', theme = '#ffffff', foot = true, noindex = false, path = '' } = Astro.props;
 const canonical = new URL((path || Astro.url.pathname).replace(/\.html$/, '').replace(/^\/(r|yt|tt|ig|x|hn)$/, '/').replace(/\/index$/, '/'), SITE.url).href; const NAV = [['/', 'Map'], ['/power', 'Power'], ['/versus', 'Versus'], ['/mcu', 'Movies'], ['/worlds', 'Worlds']];
 ---
 <!doctype html>

@@ -1,16 +1,16 @@
-// The power scale. One definition, used by the build, the pages and the browser.
+// The power scale. One definition, used by the build, the pages and the browser. Colour runs from pale to red as power goes up.
 export const TIERS = [
-  { name: 'Civilian', reach: 'Themselves', color: '#e8e2d4' },
-  { name: 'Street', reach: 'A room of fighters', color: '#b9e0a5' },
-  { name: 'Enhanced', reach: 'A squad or a truck', color: '#4fc98f' },
-  { name: 'Powerhouse', reach: 'A building', color: '#39c3e6' },
-  { name: 'City', reach: 'A city', color: '#5a94f5' },
-  { name: 'Planet', reach: 'A planet', color: '#9b7bff' },
-  { name: 'Star', reach: 'Stars', color: '#e06be0' },
-  { name: 'Galaxy', reach: 'A galaxy', color: '#ff5c8a' },
-  { name: 'Universe', reach: 'A universe', color: '#ff5a36' },
-  { name: 'Multiverse', reach: 'Many universes', color: '#ff9f1a' },
-  { name: 'Above all', reach: 'Everything', color: '#ffd400' },
+  { name: 'Civilian', reach: 'Themselves', color: '#ebedf0' },
+  { name: 'Street', reach: 'A room of fighters', color: '#fff4cc' },
+  { name: 'Enhanced', reach: 'A squad or a truck', color: '#ffea99' },
+  { name: 'Powerhouse', reach: 'A building', color: '#ffdf5c' },
+  { name: 'City', reach: 'A city', color: '#ffd21f' },
+  { name: 'Planet', reach: 'A planet', color: '#ffbd1a' },
+  { name: 'Star', reach: 'Stars', color: '#ffa31a' },
+  { name: 'Galaxy', reach: 'A galaxy', color: '#ff8a1f' },
+  { name: 'Universe', reach: 'A universe', color: '#ff6f24' },
+  { name: 'Multiverse', reach: 'Many universes', color: '#ff5528' },
+  { name: 'Above all', reach: 'Everything', color: '#f7402d' },
 ];
 export const tierOf = (n) => Math.floor(n / 10);
 // How a fight reads from the gap in score.

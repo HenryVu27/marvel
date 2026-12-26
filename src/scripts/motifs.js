@@ -18,5 +18,3 @@ export const MOTIF = {
 let s = 11; const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
 export const CUT = Array.from({ length: 8 }, () => { const n = 11 + Math.floor(r() * 3), a0 = r(); let d = ''; for (let i = 0; i < n; i++) { const a = ((i + a0 + (r() - 0.5) * 0.45) / n) * Math.PI * 2, q = 1 + r() * 0.07; d += (i ? 'L' : 'M') + (Math.cos(a) * q).toFixed(3) + ' ' + (Math.sin(a) * q).toFixed(3); } return P(d + 'Z'); });
 export const DISC = P('M1 0A1 1 0 1 1-1 0A1 1 0 1 1 1 0Z');
-// Energy dots that crowd the rim of a universe, after the way space was drawn in 1960s comics.
-export const KRACKLE = Array.from({ length: 5 }, () => { let d = ''; const blobs = 4 + Math.floor(r() * 3); for (let b = 0; b < blobs; b++) { const a = r() * 6.283, span = 0.3 + r() * 0.5; for (let i = 0; i < 26; i++) { const t = (r() + r() - 1) * span, q = 1.0 + Math.abs(r() + r() - 1) * 0.16 * (1 - Math.abs(t) / span * 0.6), rad = 0.012 + 0.042 * r() * (1 - Math.abs(t) / span * 0.7); const x = Math.cos(a + t) * q, y = Math.sin(a + t) * q; d += `M${(x + rad).toFixed(3)} ${y.toFixed(3)}a${rad.toFixed(3)} ${rad.toFixed(3)} 0 1 0 0 .001Z`; } } return P(d); });

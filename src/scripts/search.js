@@ -2,8 +2,8 @@
 import { TIERS, tierOf } from '../lib/scale.mjs'; import { key, score } from '../lib/find.mjs';
 const box = document.querySelector('#find'), list = document.querySelector('#found'); let items = null, hits = [], cur = -1, loading;
 const load = () => (loading ||= fetch('/atlas.json').then((r) => r.json()).then((D) => { items = [
-  ...Object.entries(D.c).map(([id, a]) => ({ id, name: a[0], alt: a[6], url: '/c/' + id, img: id, tag: a[1], base: a[1], w: 3 })), ...Object.entries(D.p).map(([id, a]) => ({ id, name: a[0], alt: a[6] && a[6] !== 'none' ? 'earth ' + a[6] : '', url: '/w/' + id, color: a[2], tag: a[1], w: 2 })),
-  ...Object.entries(D.s).map(([id, a]) => ({ id, name: a[0], alt: a[8], url: '/mcu/' + id.slice(4), img: id, tag: 'film ' + a[1], base: a[1], w: 1 })), ...D.g.map(([id, name]) => ({ id: '', name, alt: '', url: '/g/' + id, color: '#17120f', tag: 'team', w: 1.8 })), ...D.t.map(([id, name]) => ({ id: '', name, alt: '', url: '/mcu#' + id, color: '#f04e98', tag: 'screen', w: 1.6 }))];
+  ...Object.entries(D.c).map(([id, a]) => ({ id, name: a[0], alt: a[6], url: '/c/' + id, img: id, tag: a[1], base: a[1], w: 3 })), ...Object.entries(D.p).map(([id, a]) => ({ id, name: a[0], alt: a[6] && a[6] !== 'none' ? 'earth ' + a[6] : '', url: '/w/' + id, color: '#14459c', tag: a[1], w: 2 })),
+  ...Object.entries(D.s).map(([id, a]) => ({ id, name: a[0], alt: a[8], url: '/mcu/' + id.slice(4), img: id, tag: 'film ' + a[1], base: a[1], w: 1 })), ...D.g.map(([id, name]) => ({ id: '', name, alt: '', url: '/g/' + id, color: '#111', tag: 'team', w: 1.8 })), ...D.t.map(([id, name]) => ({ id: '', name, alt: '', url: '/mcu#' + id, color: '#d3161c', tag: 'screen', w: 1.6 }))];
   for (const i of items) { i.n = key(i.name); i.a = key(i.alt); } show(); }));
 function show() { const q = box.value.trim(); if (!q || !items) { hide(); return; }
   hits = items.map((i) => { const s = score(q, i.n, i.a); return s ? [s + i.w * 0.5 - i.name.length * 0.01, i] : null; }).filter(Boolean).sort((a, b) => b[0] - a[0]).slice(0, 9).map((h) => h[1]);

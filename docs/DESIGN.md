@@ -51,19 +51,14 @@ Each comics character also has six 1 to 7 skills, in the shape of Marvel's print
 ## Pictures
 Changed 2026-12-25 on Henry's word: use the actual superhero images, small, for simple identification.
 Source is the lead picture of each character's Wikipedia article (about 330 px), cropped to the face, credited on `/credits`.
-Where there is none, our portrait kit draws a small comic bust from a short spec (skin, hair, mask, eyes, horns, cape,
-colours), no chest emblems. Share images and videos always use the drawings, and `DRAWN=1` rebuilds the site without any
-downloaded picture. This rests on a fair use argument, not a licence.
+Where that is missing: a picture inside a list article, a group shot cropped to one person, the public superhero-api set, and
+for film characters the comics picture or a free photo of the actor (`tools/fetch_more.py`). Whoever is left shows initials.
+We do not draw characters. Share images use the same pictures. `PLAIN=1` rebuilds the site without any downloaded picture.
+This rests on a fair use argument, not a licence.
 
 ## Look
-Comic-like, its own art direction, light by default. Four-colour print on warm paper: black ink, cyan, magenta,
-yellow, halftone dots, panels and gutters. No helper text under labels. No emojis, no em dashes.
-
-## Approaches considered
-- A wiki with nicer pages: thorough, and the very thing Henry finds hard to use.
-- A single poster image: striking, but nothing to search, compare or link to.
-- A map plus a ladder over one data set, each entry linkable (chosen): the map gives the wonder, the ladder gives the
-  argument, the small pages give search traffic.
-
-## Build
-Static Astro site on Cloudflare, the same setup as eukleos. Data in `data/*.json`, checked by `tools/validate.mjs`.
+Changed 2026-12-25 on Henry's word: no dots, no cartoon drawings, no rainbow of backgrounds.
+The character art carries the colour and everything else stays quiet: black ink `#111`, white, one red `#d3161c`, one yellow
+`#ffd21f`. Worlds are navy to light blue, lighter the closer you get to the ground, and the ground is white. Power is one ramp
+from pale through yellow to red. Fights are blue against red. Titles are Anton in capitals, like a cover; text is Barlow.
+Square corners, 3 px black borders, scores in square boxes. No helper text under labels. No emojis, no em dashes.
