@@ -2,4 +2,4 @@
 import { who, tint, V, href, S } from '../lib/db.mjs'; import { verdict, fullPower } from '../lib/scale.mjs'; const { a, b } = Astro.props; const gap = Math.abs(a.base - b.base), win = a.base === b.base ? null : a.base > b.base ? a : b, lose = win === a ? b : a; const flip = win && lose.peak > win.base && lose.peak > lose.base;
 ---
 <div class="fight">{[a, b].map((o) => <a class="side" href={href(o)} style={`--c:${tint(o.base)}`}><img src={`/p/${o.id}-l.webp?v=${V}`} alt="" width="320" height="320" /><span class="burst" style={`--tier:${tint(o.base)}`}>{o.base}</span><span class="who">{o.name}{S.has(o.id) && <small>on screen</small>}</span></a>)}<b class="vs" aria-hidden="true">VS</b></div>
-<div class="call"><h2>{win ? `${win.name} wins` : 'Dead even'}</h2>{win && <p class="how">{verdict(gap)}</p>}{win && <p>{win.why}</p>}{flip && <p><b>At full power</b> {fullPower(lose, win)}</p>}</div>
+<div class="call"><h2>{win ? `We pick ${win.name}` : 'Too close to call'}</h2>{win && <p class="how">{verdict(gap)}</p>}{win && <p>{win.why}</p>}{flip && <p><b>At full power</b> {fullPower(lose, win)}</p>}</div>

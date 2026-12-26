@@ -67,7 +67,7 @@ const wide = everything(false), tall = everything(true); for (const o of wide.pu
 const db = { characters, places, universes, groups, relics, events, titles, screen };
 const sid = (o) => ({ id: o.id, n: o.name });
 const seen = new Set(nodes.map((n) => n[0]));
-const slim = { nodes, box: wide.box, tall: Object.fromEntries(tall.put.map((o) => [o.k, [+o.x.toFixed(2), +o.y.toFixed(2), +o.r.toFixed(2)]])), tallBox: tall.box, face: Object.fromEntries(universes.map((u) => [u.id, u.face])),
+const slim = { nodes, box: wide.box, tall: Object.fromEntries(tall.put.map((o) => [o.k, [+o.x.toFixed(2), +o.y.toFixed(2), +o.r.toFixed(2)]])), tallBox: tall.box, face: Object.fromEntries(universes.filter((u) => !u.spoiler).map((u) => [u.id, u.face])),
   c: Object.fromEntries(characters.map((c) => [c.id, [c.name, c.base, c.peak, c.side[0] === 'a' ? 'x' : c.side[0], c.line, c.why, c.real || '', c.peakForm || '', c.whyPeak || '', c.look.suit, c.origin, c.world]])),
   s: Object.fromEntries(screen.filter((s) => !s.spoiler).map((s) => [s.id, [s.name, s.base, s.spoilerPeak ? s.base : s.peak, s.fateSpoiler ? '' : s.fate, s.why, s.spoilerPeak ? '' : s.peakForm || '', s.spoilerPeak ? '' : s.whyPeak || '', s.comic || '', s.actor, s.world]])),
   p: Object.fromEntries([...places, ...universes].filter((p) => !p.spoiler).map((p) => [p.id, [p.name, p.kind || 'universe', p.color, p.accent, p.motif || '', p.line, p.number || '']])),

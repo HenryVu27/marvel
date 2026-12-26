@@ -46,7 +46,7 @@ Five things, linked to each other. Every page is made of these and nothing else.
 Each character has two scores, `base` (usual showings) and `peak` (the strongest form that is really theirs in the
 main continuity, named). Each score has a one-line reason naming something that happened on the page or screen.
 Comics and MCU use the same scale and separate scores. The scores are ours and the site says so.
-Marvel's own printed 1 to 7 power grid is used as an outside check, not as the score.
+Each comics character also has six 1 to 7 skills, in the shape of Marvel's printed power grid. The numbers are our estimates, not Marvel's.
 
 ## Pictures
 Changed 2026-12-25 on Henry's word: use the actual superhero images, small, for simple identification.

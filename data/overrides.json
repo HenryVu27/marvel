@@ -13,7 +13,7 @@
    "rt": 63
   },
   "the-punisher-2004": {
-   "rt": 30
+   "rt": 29
   },
   "blade-trinity": {
    "rt": 24
@@ -92,7 +92,7 @@
    "rt": 87
   },
   "x-men-97-season-2": {
-   "rt": 98
+   "rt": 100
   },
   "i-am-groot": {
    "rt": 89
@@ -110,7 +110,7 @@
    "rt": 86
   },
   "iron-fist-season-2": {
-   "rt": 56
+   "rt": 55
   },
   "the-punisher": {
    "rt": 68
@@ -168,7 +168,8 @@
   "visionquest": {
    "hidden": [
     "mcu-doctor-doom",
-    "mcu-scarlet-witch"
+    "mcu-scarlet-witch",
+    "mcu-virgil-horton"
    ]
   },
   "the-fantastic-four-first-steps": {
@@ -340,7 +341,8 @@
    "spoilerPeak": true
   },
   "mcu-haazareth-witches": {
-   "why": "Three witches of Latveria whose shared magic can hold a body still and reach into a mind."
+   "why": "Three witches of Latveria whose shared magic can hold a body still and reach into a mind.",
+   "spoiler": true
   },
   "mcu-gorr": {
    "base": 62,
@@ -389,6 +391,24 @@
   },
   "mcu-hulk": {
    "base": 54
+  },
+  "mcu-jean-grey": {
+   "spoiler": true
+  },
+  "mcu-virgil-horton": {
+   "spoiler": true
+  },
+  "mcu-spider-man": {
+   "spoilerPeak": true
+  },
+  "mcu-jocasta": {
+   "why": "A machine built to serve one master."
+  },
+  "mcu-paladin": {
+   "why": "Pierced Vision's vibranium body with adamantium bullets."
+  },
+  "mcu-bill-metzger": {
+   "why": "Heads the agency that polices people with powers."
   }
  },
  "characters": {

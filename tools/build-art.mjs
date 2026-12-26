@@ -6,15 +6,15 @@ import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node
 const root = path.join(import.meta.dirname, '..'), read = (f, d) => (fs.existsSync(path.join(root, f)) ? JSON.parse(fs.readFileSync(path.join(root, f))) : d);
 const db = read('src/data/db.json'), pics = process.env.DRAWN ? {} : read('data/raw/pics.json', {}), crops = read('data/crops.json', {}); const out = path.join(root, 'public/p'), only = process.argv.slice(2);
 if (!only.length) fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true }); const S = 80, cols = 40, F = 184, L = 360;
-const all = [...db.characters, ...db.screen], credits = {}, tiles = new Array(all.length); let real = 0;
+const all = [...db.characters, ...db.screen.filter((s) => !s.spoiler)], credits = {}, tiles = new Array(all.length); let real = 0;
 const ring = (t) => Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="${S}" height="${S}"><circle cx="50" cy="50" r="43" fill="none" stroke="${t.color}" stroke-width="8"/><circle cx="50" cy="50" r="38.5" fill="none" stroke="#17120f" stroke-width="2.4"/><circle cx="50" cy="50" r="47.5" fill="none" stroke="#17120f" stroke-width="4"/></svg>`);
 const disc = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="${S}" height="${S}"><circle cx="50" cy="50" r="46"/></svg>`);
 async function one(c, i) { const t = TIERS[tierOf(c.base)], p = pics[c.id], src = p && path.join(root, 'data/img', p.local); const crop = crops[c.id]; let face;
   if (src && fs.existsSync(src) && crop !== null) { try {
     const base = sharp(src, { failOn: 'none' }).rotate().flatten({ background: '#ffffff' }).toColourspace('srgb'); const { data, info } = await base.png().toBuffer({ resolveWithObject: true }); const { width: w, height: h } = info; const m = Math.min(w, h);
-    const [x, y, z] = crop || [0.5, Math.min(0.32, (0.5 * h) / w), 0.56]; let s = Math.round(Math.min(z * w * 1.12, m)); const clamp = (v, a) => Math.max(0, Math.min(a, Math.round(v)));
+    const [x, y, z, cap] = crop || [0.5, Math.min(0.32, (0.5 * h) / w), 0.56]; let s = Math.round(Math.min(z * w * 1.12, m)); const clamp = (v, a) => Math.max(0, Math.min(a, Math.round(v)));
     const box = { left: clamp(x * w - s / 2, w - s), top: clamp(y * w - s / 2, h - s), width: s, height: s }; face = await sharp(data).extract(box).resize(F, F, { kernel: 'lanczos3' }).png().toBuffer();
-    const b = Math.round(Math.min(m, Math.max(s * 1.9, m * 0.86))); await sharp(data).extract({ left: clamp(x * w - b / 2, w - b), top: clamp(y * w - b * 0.36, h - b), width: b, height: b }).resize(Math.min(L, Math.max(b, 300))).webp({ quality: 80 }).toFile(path.join(out, c.id + '-l.webp'));
+    const b = Math.round(Math.min(m, cap ? cap * w : Math.max(s * 1.9, m * 0.86))); await sharp(data).extract({ left: clamp(x * w - b / 2, w - b), top: clamp(y * w - b * 0.36, h - b), width: b, height: b }).resize(Math.min(L, Math.max(b, 300))).webp({ quality: 80 }).toFile(path.join(out, c.id + '-l.webp'));
     credits[c.id] = [p.file, p.page]; real++; } catch (e) { console.log('bad picture', c.id, e.message); face = null; } }
   if (!face) { const svg = bust(c.look, { id: 'a' }); const draw = (n) => new Resvg(svg, { fitTo: { mode: 'width', value: n }, font: { loadSystemFonts: false } }).render().asPng(); face = draw(F); await sharp(draw(L)).webp({ quality: 84 }).toFile(path.join(out, c.id + '-l.webp')); }
   await sharp(face).webp({ quality: 78 }).toFile(path.join(out, c.id + '.webp'));

@@ -115,7 +115,7 @@ function pick(n, move) { sel = n; const body = card.querySelector('.card-body');
 function bar(b, p) { const o = el('div', 'bar'); o.style.setProperty('--b', b); o.style.setProperty('--p', p); o.style.setProperty('--tier', TIERS[tierOf(b)].color); o.setAttribute('role', 'img'); o.setAttribute('aria-label', p > b ? `${b} of 100, up to ${p}` : `${b} of 100`); o.append(el('i'), el('u')); return o; }
 card.querySelector('.close').onclick = () => { close(); cv.focus({ preventScroll: true }); };
 const goto = (id, o) => { const n = at.get(id); if (n) { pick(n, false); fly(n, o); } return !!n; };
-document.addEventListener('atlas:pick', (e) => { if (goto(e.detail)) e.preventDefault(); });
+document.addEventListener('atlas:pick', (e) => { if (goto(e.detail)) { e.preventDefault(); card.focus({ preventScroll: true }); } }); card.tabIndex = -1; card.addEventListener('keydown', (e) => { if (e.key === 'Escape') { close(); cv.focus({ preventScroll: true }); } });
 document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => { const n = at.get(b.dataset.go); if (n) { isWho(n) ? pick(n, true) : (close(), fly(n)); } }));
 addEventListener('hashchange', () => goto(decodeURIComponent(location.hash.slice(1))));
 ready = true; new ResizeObserver(size).observe(cv); size(); await document.fonts.ready; if (location.hash.length > 1) goto(decodeURIComponent(location.hash.slice(1)), { instant: true }); ask();

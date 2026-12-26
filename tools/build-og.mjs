@@ -1,7 +1,7 @@
 // Share images, 1200 x 630, one per person and per fight plus the main pages. Always our own drawings, never downloaded pictures,
 // and never a spoiler. Run: node tools/build-og.mjs [name ...]
 import fs from 'node:fs'; import path from 'node:path'; import sharp from 'sharp'; import { Resvg } from '@resvg/resvg-js'; import { bust } from '../src/lib/portrait.mjs'; import { tierOf, TIERS, verdict } from '../src/lib/scale.mjs'; import { SITE } from '../src/site.mjs';
-const root = path.join(import.meta.dirname, '..'), out = path.join(root, 'public/og'), only = process.argv.slice(2); fs.mkdirSync(out, { recursive: true });
+const root = path.join(import.meta.dirname, '..'), out = path.join(root, 'public/og'), only = process.argv.slice(2); if (!only.length) fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out, { recursive: true });
 const db = JSON.parse(fs.readFileSync(path.join(root, 'src/data/db.json'))); const src = fs.readFileSync(path.join(root, 'src/lib/db.mjs'), 'utf8');
 const all = new Map([...db.characters, ...db.screen.filter((s) => !s.spoiler).map((s) => s.spoilerPeak ? { ...s, peak: s.base } : s)].map((o) => [o.id, o]));
 const fights = src.match(/FIGHTS = \[([\s\S]*?)\]\.map/)[1].match(/'[^']+'/g).map((s) => s.slice(1, -1).split(' ')).filter(([a, b]) => all.has(a) && all.has(b));
