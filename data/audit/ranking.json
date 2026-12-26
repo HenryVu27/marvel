@@ -1,0 +1,163 @@
+{
+ "characters": {
+  "phoenix-force": {
+   "peak": 93,
+   "peakForm": "Full power in the White Hot Room",
+   "whyPeak": "Outclassed even the Beyonder when he faced it inside its own realm in Defenders: Beyond.",
+   "_was": "peak: 89; peakForm: None; whyPeak: None",
+   "_evidence": "https://marvelheroeslibrary.com/comics/go-to-comic.aspx?comic=DBEY-3 says the Beyonder is outclassed by the Phoenix Force in the White Hot Room; https://en.wikipedia.org/wiki/Beyonder says he is considerably less powerful than the multiversal Phoenix Force. Exact number is a judgement. ANCHOR CHANGE.",
+   "_sure": "medium"
+  },
+  "the-beyonder": {
+   "base": 84,
+   "_was": "base: 93",
+   "_evidence": "https://en.wikipedia.org/wiki/Beyonder: later issues (Fantastic Four #319, Annual #23 and #27) put him significantly below the Living Tribunal, Eternity and the Celestials, and Defenders: Beyond #3 below the Phoenix. Base 93 sat above Eternity 91 and Phoenix 89; 84 puts him one under the Celestials. Peak 96 stays for the 1985 version. ANCHOR CHANGE.",
+   "_sure": "medium"
+  },
+  "knull": {
+   "peak": 86,
+   "peakForm": "King in All",
+   "whyPeak": "Killed Hela, took back his darkness and joined it with stolen light powers in one body.",
+   "_was": "peak: 81; peakForm: None; whyPeak: None",
+   "_evidence": "https://screenrant.com/king-black-ultimate-form-knull/ (16 Sep 2026) on Defenders of Light and Dark #3: a union of light and darkness in one being; https://en.wikipedia.org/wiki/Queen_in_Black confirms he killed Hela and became the King in All, then lost to Venomworld. Base 81 stays. ANCHOR CHANGE.",
+   "_sure": "high"
+  },
+  "hela": {
+   "peak": 79,
+   "peakForm": "Queen in Black",
+   "whyPeak": "Drained the caged Knull's powers and led his symbiote army to invade Earth.",
+   "_was": "peak: 71; peakForm: None; whyPeak: None",
+   "_evidence": "https://en.wikipedia.org/wiki/Queen_in_Black: she jailed Knull, took his powers and title and invaded Earth. Kept under Knull 81 because he was already weak and later killed her. Same kind of peak as Venom, King in Black. ANCHOR CHANGE.",
+   "_sure": "high"
+  },
+  "venom": {
+   "whyPeak": "Took over the whole symbiote hive after killing Knull with a borrowed cosmic power.",
+   "_was": "whyPeak: Beat Knull, the god of the symbiotes, and became king of the whole hive.",
+   "_evidence": "https://en.wikipedia.org/wiki/Knull_(character): Eddie claimed the Enigma Force, becoming Captain Universe, to beat Knull, and only then became King in Black. The old text credits the wrong form.",
+   "_sure": "high"
+  },
+  "hulk": {
+   "base": 66,
+   "_was": "base: 62",
+   "_evidence": "http://hero-envy.blogspot.com/2011/09/hulk-vs-thor.html logs 45 fights with Thor, Hulk 3 wins, Thor 2, nearly all others draws, so an 8 point gap is wrong; http://hero-envy.blogspot.com/2012/01/hulk-vs-hercules.html has Hulk 3 to 1 over Hercules, who was tied with him at 62. ANCHOR CHANGE.",
+   "_sure": "high"
+  },
+  "namor": {
+   "base": 55,
+   "peak": 55,
+   "_was": "base: 52; peak: 52",
+   "_evidence": "http://hero-envy.blogspot.com/2012/02/hulk-vs-sub-mariner.html logs 50 fights with the Hulk, 4 wins each. Raised only 3 points because many were near water and one win was a team effort. ANCHOR CHANGE.",
+   "_sure": "medium"
+  },
+  "captain-america": {
+   "base": 27,
+   "peak": 27,
+   "_was": "base: 23; peak: 23",
+   "_evidence": "http://hero-envy.blogspot.com/2013/02/captain-america-vs-wolverine.html logs 13 fights, Cap 3 wins, Wolverine 1; https://en.wikipedia.org/wiki/Avengers_vs._X-Men has him beating Gambit (30); https://en.wikipedia.org/wiki/Contest_of_Champions_II has him beating Black Panther (26). At 23 he also sat below Winter Soldier 25. ANCHOR CHANGE.",
+   "_sure": "high"
+  },
+  "spider-man": {
+   "peak": 44,
+   "peakForm": "Nothing held back",
+   "whyPeak": "Knocked out Firelord, a former herald of Galactus, with nothing but his fists.",
+   "_was": "peak: 58; peakForm: Captain Universe; whyPeak: Filled with the Captain Universe cosmic power, he punched the gray Hulk into orbit.",
+   "_evidence": "Captain Universe is a power anyone can be lent, and it has its own entry at 70, so the rules exclude it. Own best feat: https://whatculture.com/comics/10-most-powerful-beings-spider-man-has-defeated and https://comicbook.com/comics/list/5-fights-spider-man-definitely-should-not-have-won/ (Amazing Spider-Man #270). ANCHOR CHANGE.",
+   "_sure": "high"
+  },
+  "iron-man": {
+   "peak": 62,
+   "peakForm": "Whole suit in one punch",
+   "whyPeak": "Poured all the power in his armor into one punch and knocked the Hulk out cold.",
+   "_was": "peak: 64; peakForm: Iron God; whyPeak: Took in the Power Cosmic to defeat Korvac, then had to give godhood up.",
+   "_evidence": "Iron God was the Power Cosmic, taken and given up within one story, so the rules exclude it. Own best feat: https://gizmodo.com/12-heroes-and-villains-who-kicked-the-hulks-green-ass-1543871751 (Iron Man #132). ANCHOR CHANGE.",
+   "_sure": "medium"
+  },
+  "shuma-gorath": {
+   "base": 81,
+   "peak": 88,
+   "_was": "base: 87; peak: 91",
+   "_evidence": "https://en.wikipedia.org/wiki/Shuma-Gorath: beaten by Doctor Strange in Marvel Premiere #10 and even in its own dimension in Strange Tales #15, by Blue Marvel and Monica Rambeau in 2013. It ruled about a hundred universes, the same class as Dormammu 81/88, not above Galactus and the Celestials on a usual day.",
+   "_sure": "high"
+  },
+  "thane": {
+   "peak": 57,
+   "peakForm": null,
+   "whyPeak": null,
+   "_was": "peak: 79; peakForm: Host of the Phoenix; whyPeak: Beat and humiliated his weakened father Thanos while carrying the Phoenix Force.",
+   "_evidence": "The peak is a borrowed Phoenix Force. https://multiverseofcolor.com/2017/04/thanos-versus-thoenix/ came up in search for Thanos #6 (2017), and a reader review of the next volume says he lost the Phoenix there. Remove the peak.",
+   "_sure": "medium"
+  },
+  "grandmaster": {
+   "peak": 70,
+   "peakForm": null,
+   "whyPeak": null,
+   "_was": "peak: 82; peakForm: Power of Death; whyPeak: Stole Death's own power and turned it on his fellow Elders.",
+   "_evidence": "The peak is Death's power, stolen and lost inside one issue: https://www.supermegamonkey.net/chronocomic/entries/avengers_annual_16.shtml (search summary). Borrowed power, so the rules exclude it. Remove the peak.",
+   "_sure": "medium"
+  },
+  "red-hulk": {
+   "peak": 67,
+   "peakForm": "Burning at full heat",
+   "whyPeak": "Dragged Thor into space and beat him down with his own hammer.",
+   "_was": "peak: 71; peakForm: Cosmic Red Hulk; whyPeak: Drained the Silver Surfer's Power Cosmic before Galactus took it back.",
+   "_evidence": "The old peak was the Silver Surfer's power, which Galactus took back, so the rules exclude it. Own feat: https://looper.com/88983/superheroes-defeated-thor (Hulk #5, 2008).",
+   "_sure": "high"
+  },
+  "mimic": {
+   "peak": 40,
+   "peakForm": null,
+   "whyPeak": null,
+   "_was": "peak: 54; peakForm: Stored power set; whyPeak: As an Exile he carried copied powers like optic blasts, claws and ice together.",
+   "_evidence": "The Exiles Mimic is a different man from Earth-12: https://www.writeups.org/mimic-exiles-marvel-comics/ (search summary). This entry is Earth-616. Remove the peak.",
+   "_sure": "high"
+  },
+  "maker": {
+   "peak": 60,
+   "_was": "peak: 79",
+   "_evidence": "His deed is reshaping one Earth, which is tier 5 to 6 in DATA.md, while 79 means a whole galaxy. He was beaten at the end of Ultimate Endgame: https://en.wikipedia.org/wiki/Ultimate_Endgame (search summary).",
+   "_sure": "medium"
+  },
+  "angela": {
+   "base": 63,
+   "peak": 63,
+   "_was": "base: 55; peak: 55",
+   "_evidence": "https://looper.com/88983/superheroes-defeated-thor: beat Thor unconscious in Original Sin; https://en.wikipedia.org/wiki/Hela_(character): bested Hela and took her crown. 55 was 15 and 16 points under the two people she beat. Now level with Ares and just over Hercules.",
+   "_sure": "high"
+  },
+  "ulik": {
+   "base": 54,
+   "peak": 54,
+   "_was": "base: 47; peak: 47",
+   "_evidence": "http://hero-envy.blogspot.com/2011/07/thor-vs-ulik.html logs 27 fights with Thor, 16 lost and 2 won. He loses, but he is a standing rival of a 70, so he belongs near Absorbing Man and Abomination, not with Klaw.",
+   "_sure": "medium"
+  },
+  "malekith": {
+   "base": 55,
+   "peak": 55,
+   "_was": "base: 47; peak: 47",
+   "_evidence": "https://en.wikipedia.org/wiki/Malekith_the_Accursed (search summary): cut off Thor's arm in combat in Thor #1 (2014) and led the War of the Realms. 47 put him under Karnilla, Baldr and Tyr.",
+   "_sure": "medium"
+  },
+  "speed": {
+   "base": 36,
+   "peak": 36,
+   "_was": "base: 41; peak: 41",
+   "_evidence": "https://comicvine.gamespot.com/wd/4005-40518/ (search summary) only confirms he passes the speed of sound. Two authors scored the same power 5 points apart, with the rookie above Quicksilver 36.",
+   "_sure": "medium"
+  },
+  "iron-lad": {
+   "base": 48,
+   "peak": 48,
+   "_was": "base: 42; peak: 42",
+   "_evidence": "https://en.wikipedia.org/wiki/Iron_Lad (search summary): he wears neuro-kinetic armor given to him by Kang, who is 61 in another author's slice. 19 points between a man and his younger self in the same kind of suit is too wide.",
+   "_sure": "medium"
+  },
+  "scarlet-centurion": {
+   "base": 50,
+   "peak": 50,
+   "_was": "base: 43; peak: 43",
+   "_evidence": "Same man as Kang (61) and Immortus (69), scored by a different author. His own why, tricking the Avengers into beating Earth's heroes, does not fit 43. Judgement by comparison, no fight result found.",
+   "_sure": "medium"
+  }
+ }
+}

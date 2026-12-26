@@ -1,0 +1,95 @@
+{
+ "characters": {
+  "logos": {
+   "why": "Took the dead Living Tribunal's place and wiped out every surviving Celestial but one.",
+   "_was": "Took the dead Living Tribunal's place and killed almost all of the reborn Celestials.",
+   "_evidence": "https://en.wikipedia.org/wiki/Celestial_(comics) Logos locates the surviving Celestials and destroys all except the One Above All; they were not reborn ones",
+   "_sure": "high"
+  },
+  "phoenix-force": {
+   "why": "With Jean Grey, hunted the god Enigma through time and left him trapped forever in the act of dying.",
+   "_was": "Chased the machine god Enigma through all of time and killed him in every moment at once.",
+   "_evidence": "https://comicbook.com/comics/news/marvel-x-men-krakoa-era-ending-explained-fall-x Jean uses the Phoenix with all mutants; Enigma does not die, he is trapped dying",
+   "_sure": "high"
+  },
+  "abraxas": {
+   "why": "Went from reality to reality killing each one's Galactus, then sent one giant severed head to Earth.",
+   "_was": "Went from reality to reality killing each one's Galactus and kept one head as a message.",
+   "_evidence": "https://comicvine.gamespot.com/abraxas/4005-18246/ (search summary) killed another Galactus and sent the head to Earth-616 as a warning; https://nickperon.com/fantastic-four-2000s/fantastic-four-annual-2001 head lands in New York. 'Kept' was wrong",
+   "_sure": "medium"
+  },
+  "mimic": {
+   "whyPeak": "As an Exile he carried copied powers like optic blasts, claws and steel skin together.",
+   "_was": "As an Exile he carried copied powers like optic blasts, claws and ice together.",
+   "_evidence": "https://en.wikipedia.org/wiki/Mimic_(Marvel_Comics) Exiles Mimic mostly keeps Wolverine, Colossus, Cyclops and Beast; no Iceman, so no ice",
+   "_sure": "high"
+  },
+  "captain-universe": {
+   "why": "Ended the Avengers' fight on Mars: Ex Nihilo gave way to her, and she destroyed the robot Aleph.",
+   "_was": "Walked onto Mars and freed the captured Avengers from Ex Nihilo almost without a fight.",
+   "_evidence": "https://sciencefiction.com/2013/01/27/comic-book-review-avengers-3/ and search summaries: Ex Nihilo yields to her, Aleph attacks and is destroyed; teammates, not she, freed the captives",
+   "_sure": "high"
+  },
+  "enchantress": {
+   "why": "Joined Zemo's Masters of Evil and hypnotized Thor into attacking his own Avengers.",
+   "_was": "Turned Wonder Man loose on the Avengers as part of the Masters of Evil.",
+   "_evidence": "https://www.marvel.com/comics/issue/7321 (search summary) Avengers #7: Enchantress joins Masters of Evil, Thor is turned against the Avengers. Wonder Man was Zemo's agent",
+   "_sure": "medium"
+  },
+  "quicksilver": {
+   "why": "Convinced his sister Wanda to remake the whole world in House of M.",
+   "_was": "Talked his sister into remaking the world, moving faster than anyone could stop.",
+   "_evidence": "https://en.wikipedia.org/wiki/Son_of_M and House of M summaries: Pietro persuaded Wanda; 'faster than anyone could stop' had no support",
+   "_sure": "high"
+  },
+  "betty-ross": {
+   "whyPeak": "As the red gamma bruiser Red She-Hulk, she has brawled with She-Hulk and starred in her own comic.",
+   "_was": "As a red gamma warrior with a huge sword she went blow for blow with She-Hulk.",
+   "_evidence": "https://www.nickperon.com/fall-of-the-hulksworld-war-hulks/fall-of-the-hulks-savage-she-hulks-2 bare-handed fight with She-Hulk; no sword duel found",
+   "_sure": "medium"
+  },
+  "living-laser": {
+   "why": "Became a being of living light who can fly, fire lasers, cast holograms and turn solid.",
+   "_was": "Became living light that could blast, fly through wires and shrug off punches.",
+   "_evidence": "https://en.wikipedia.org/wiki/Living_Laser photon body, solidification; nothing supports travel through wires or shrugging off punches",
+   "_sure": "medium"
+  },
+  "phyla-vell": {
+   "why": "In the Annihilation war she fought to save Moondragon and took the Quantum Bands back from Annihilus.",
+   "_was": "Took up the Quantum Bands and fought through the Annihilation war to free Moondragon.",
+   "_evidence": "https://en.wikipedia.org/wiki/Phyla-Vell Thanos takes Moondragon; Phyla takes the bands from Annihilus in the final battle",
+   "_sure": "high"
+  },
+  "puma": {
+   "whyPeak": "Reached perfect harmony with the universe to face the Beyonder, then lost that power to self-doubt.",
+   "_was": "Focused all his being into a strike at the Beyonder, until doubt broke his power.",
+   "_evidence": "https://en.wikipedia.org/wiki/Puma_(character) reached 'harmonious enlightenment', gained vast mystic powers, lost them to self-doubt; no strike confirmed",
+   "_sure": "medium"
+  },
+  "scream": {
+   "line": "A security guard who volunteered to host one of Venom's offspring in a lab experiment.",
+   "why": "One of five new symbiote guardians, she fought Spider-Man and Venom with living, grasping hair.",
+   "_was": "line: A guard made to host one of Venom's offspring in a lab experiment. | why: Survived a brutal forced bonding and fought Venom with living hair that cuts and grabs.",
+   "_evidence": "https://en.wikipedia.org/wiki/Scream_(character) Diego 'was a volunteer for the Life Foundation', picked from its security force",
+   "_sure": "high"
+  },
+  "banshee": {
+   "why": "Screamed so hard to stop an earthquake machine that he wrecked his sonic powers for a long while.",
+   "_was": "Screamed so hard to stop an earthquake machine that he lost his voice for years.",
+   "_evidence": "https://tombrevoort.com/2024/04/14/bhoc-uncanny-x-men-119/ and search summaries: vocal cords damaged, speech returned soon, sonic power only later",
+   "_sure": "high"
+  },
+  "sage": {
+   "why": "Posed for years as an aide inside the Hellfire Club while secretly spying for Professor X.",
+   "_was": "Spied inside the Hellfire Club for years for Professor X without being caught.",
+   "_evidence": "https://en.wikipedia.org/wiki/Sage_(Marvel_Comics) long-term spy; 'without being caught' unsupported, some accounts say Shaw found out",
+   "_sure": "high"
+  },
+  "beetle": {
+   "why": "Got voted boss of Boomerang's crooked Sinister Six in Superior Foes of Spider-Man.",
+   "_was": "Schemed her way through the Superior Foes of Spider-Man and came out on top.",
+   "_evidence": "https://en.wikipedia.org/wiki/Janice_Lincoln team votes her leader, Boomerang later reclaims it; she ends the series at Doom's mercy, not on top",
+   "_sure": "high"
+  }
+ }
+}

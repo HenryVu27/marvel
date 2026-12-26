@@ -49,8 +49,11 @@ Comics and MCU use the same scale and separate scores. The scores are ours and t
 Marvel's own printed 1 to 7 power grid is used as an outside check, not as the score.
 
 ## Pictures
-No Marvel art, logos, stills or actor photos. Every picture is drawn by our code: a portrait kit takes a short spec
-(skin, hair, mask, eyes, horns, cape, colours) and draws a small comic bust. No chest emblems.
+Changed 2026-12-25 on Henry's word: use the actual superhero images, small, for simple identification.
+Source is the lead picture of each character's Wikipedia article (about 330 px), cropped to the face, credited on `/credits`.
+Where there is none, our portrait kit draws a small comic bust from a short spec (skin, hair, mask, eyes, horns, cape,
+colours), no chest emblems. Share images and videos always use the drawings, and `DRAWN=1` rebuilds the site without any
+downloaded picture. This rests on a fair use argument, not a licence.
 
 ## Look
 Comic-like, its own art direction, light by default. Four-colour print on warm paper: black ink, cyan, magenta,

@@ -6,12 +6,12 @@
     "node": ">=22.12"
   },
   "scripts": {
-    "validate": "node tools/validate.mjs",
-    "data": "node tools/build-data.mjs",
+    "data": "node tools/validate.mjs && node tools/build-data.mjs",
     "art": "node tools/build-art.mjs",
+    "og": "node tools/build-og.mjs",
     "dev": "astro dev --port 4410",
-    "build": "node tools/build-data.mjs && node tools/build-art.mjs && astro build",
-    "preview": "astro preview --port 4410"
+    "build": "node tools/build-data.mjs && node tools/build-art.mjs && node tools/build-og.mjs && astro build",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@fontsource-variable/anybody": "^6.0.0",

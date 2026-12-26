@@ -1,0 +1,709 @@
+{
+ "characters": {},
+ "screen": {
+  "mcu-jarvis": {
+   "actor": "Paul Bettany",
+   "_was": {
+    "actor": "Paul Bettany, Kerry Condon"
+   },
+   "_evidence": "Kerry Condon voices FRIDAY, a different AI (viewer knowledge)",
+   "_sure": "high"
+  },
+  "mcu-volstagg": {
+   "actor": "Ray Stevenson",
+   "_was": {
+    "actor": "Ray Stevenson, Tadanobu Asano, Zachary Levi, Josh Dallas"
+   },
+   "_evidence": "The other names listed play Hogun (Asano) and Fandral (Dallas, Levi), viewer knowledge",
+   "_sure": "high"
+  },
+  "mcu-loki": {
+   "why": "Opened a portal over New York and led an alien army through it.",
+   "_was": {
+    "why": "Stabbed Thanos's target list by fooling Thor with illusions and throwing knives."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film) Chitauri invasion",
+   "_sure": "high"
+  },
+  "mcu-pepper-potts": {
+   "why": "Overloaded the factory's giant arc reactor and finished off Obadiah Stane.",
+   "_was": {
+    "why": "Overloaded Tony's arc reactor to blow Obadiah Stane off the roof."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+   "_sure": "high"
+  },
+  "mcu-iron-monger": {
+   "why": "Fought Tony in a giant armored suit on top of the Stark Industries building.",
+   "_was": {
+    "why": "Threw a car full of people at Tony while wearing a giant suit."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film) no car throw in the summary",
+   "_sure": "high"
+  },
+  "mcu-vision": {
+   "why": "Lifted Thor's hammer with ease, moments after coming to life.",
+   "_was": {
+    "why": "Sliced a huge Ultron apart with a beam from the stone in his forehead."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron",
+   "_sure": "high"
+  },
+  "mcu-scarlet-witch": {
+   "why": "Lifted Thanos off the ground and crushed his armor until he ordered his ship to open fire.",
+   "_was": {
+    "why": "Nearly crushed Thanos with her power while holding back his whole weapon."
+   },
+   "_evidence": "viewer knowledge; plot summary opened did not cover the scene",
+   "_sure": "medium"
+  },
+  "mcu-black-panther": {
+   "why": "Chased the Winter Soldier on foot through a highway tunnel, keeping pace with cars.",
+   "_was": {
+    "why": "Ran down a speeding car on foot and ripped out its wheels."
+   },
+   "_evidence": "viewer knowledge; plot summary opened did not cover the scene ; the old line mixes up the Busan chase",
+   "_sure": "medium"
+  },
+  "mcu-falcon": {
+   "why": "Dodged the guns of giant helicarriers to help plant the chips that brought them down.",
+   "_was": {
+    "why": "Dodged the guns of three giant helicarriers to plant the chips that brought them down."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier Rogers places the last chip",
+   "_sure": "high"
+  },
+  "mcu-maria-hill": {
+   "why": "Took the controls and turned Hydra's three helicarriers on each other.",
+   "_was": {
+    "why": "Fired back at Winter Soldier's strike team while helping take down three helicarriers."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+   "_sure": "high"
+  },
+  "mcu-arnim-zola": {
+   "why": "Survived death as a computer mind and kept Captain America talking while a missile closed in.",
+   "_was": {
+    "why": "Survived death as a computer mind and called a missile down on Captain America."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier",
+   "_sure": "medium"
+  },
+  "mcu-yellowjacket": {
+   "why": "Attacked Scott Lang in a shrinking battle suit and took his daughter hostage.",
+   "_was": {
+    "why": "Shrank inside a meeting room and blasted holes with stinger arms."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Ant-Man_(film)",
+   "_sure": "high"
+  },
+  "mcu-hank-pym": {
+   "why": "Came to the rescue with ants that had turned super smart in the Quantum Realm.",
+   "_was": {
+    "why": "Shrank a whole building to the size of a suitcase and drove off with another."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp:_Quantumania",
+   "_sure": "high"
+  },
+  "mcu-grandmaster": {
+   "why": "Rules the planet Sakaar and makes captives fight to the death in his arena.",
+   "_was": {
+    "why": "Melted a disappointing gladiator boss with a touch of his staff."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Thor:_Ragnarok ruler of Sakaar, Contest of Champions",
+   "_sure": "medium"
+  },
+  "mcu-nebula": {
+   "why": "Blew up Gamora's ship and left Gamora floating helpless in space.",
+   "_was": {
+    "why": "Pulled a flying ship down with a cable and her own strength."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)",
+   "_sure": "high"
+  },
+  "mcu-black-dwarf": {
+   "why": "Landed in New York to seize the Time Stone, swinging a giant chain hammer.",
+   "_was": {
+    "why": "Knocked War Machine and Iron Man around New York with a chain hammer."
+   },
+   "_evidence": "viewer knowledge; plot summary opened did not cover the scene ; War Machine is not in that fight",
+   "_sure": "medium"
+  },
+  "mcu-moon-knight": {
+   "why": "Came back from the dead and, with Layla, beat Harrow and sealed away a goddess.",
+   "_was": {
+    "why": "Took repeated fatal blows, healed and fought Harrow's giant ally's master."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)",
+   "_sure": "high"
+  },
+  "mcu-professor-x-fox": {
+   "why": "Froze every visitor in a museum at once with his mind.",
+   "_was": {
+    "why": "Froze every person in a plaza at once with his mind."
+   },
+   "_evidence": "viewer knowledge; plot summary opened did not cover the scene (X2, not a plaza)",
+   "_sure": "medium"
+  },
+  "mcu-jean-grey-fox": {
+   "whyPeak": "Disintegrated Professor X, then soldiers by the dozen on Alcatraz Island.",
+   "_was": {
+    "whyPeak": "Disintegrated soldiers, Professor X and her friends on Alcatraz."
+   },
+   "_evidence": "viewer knowledge; plot summary opened did not cover the scene ; Professor X does not die on Alcatraz",
+   "_sure": "medium"
+  },
+  "mcu-rogue-fox": {
+   "why": "Soaked up Magneto's power and nearly died driving his mutation machine.",
+   "_was": {
+    "why": "Drained Magneto's power and nearly died running his machine."
+   },
+   "_evidence": "viewer knowledge; plot summary opened did not cover the scene",
+   "_sure": "medium"
+  },
+  "mcu-colossus-fox": {
+   "why": "Turned to steel and slugged it out with Juggernaut outside a children's home.",
+   "_was": {
+    "why": "Turned to steel and threw Juggernaut around a mansion lawn."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Deadpool_2",
+   "_sure": "high"
+  },
+  "mcu-vanessa-fox": {
+   "why": "Broke out of a sealed glass tank and ran a sword through the man torturing Wade.",
+   "_was": {
+    "why": "Fought off Deadpool's torturer from inside a locked pod and kept loving him."
+   },
+   "_evidence": "web search summaries of Deadpool (2016); sources disagree on who kills Ajax",
+   "_sure": "medium"
+  },
+  "mcu-mary-jane-raimi": {
+   "why": "Dropped a cinder block on Venom's head to help Peter.",
+   "_was": {
+    "why": "Swung a cinder block into Doctor Octopus's fight to help Peter."
+   },
+   "_evidence": "https://tvtropes.org/pmwiki/pmwiki.php/FIlm/SpiderMan3 (search result): the block hits Venom, not Doctor Octopus",
+   "_sure": "high"
+  },
+  "mcu-gwen-stacy-webb": {
+   "why": "Worked the power station with Peter to overload Electro until he burst.",
+   "_was": {
+    "why": "Cooked the antidote and powered the grid that beat Electro."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_2",
+   "_sure": "high"
+  },
+  "mcu-jigsaw": {
+   "why": "Fought the Punisher at a carousel and came out with a ruined face.",
+   "_was": {
+    "why": "Fought the Punisher to a brutal draw on a carousel."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/The_Punisher_season_1",
+   "_sure": "high"
+  },
+  "mcu-thing": {
+   "why": "Dive-bombed Galactus to break Reed free of the planet eater's grip.",
+   "_was": {
+    "why": "Swung a construction crane at Galactus."
+   },
+   "_evidence": "web search summary of The Fantastic Four: First Steps ; no source mentions a crane",
+   "_sure": "medium"
+  },
+  "mcu-invisible-woman": {
+   "whyPeak": "Used all her strength to drive the planet eater Galactus back to the mouth of a portal.",
+   "_was": {
+    "whyPeak": "Shoved the planet eater Galactus into a portal to the far side of space."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/The_Fantastic_Four:_First_Steps Shalla-Bal makes the final push",
+   "_sure": "high"
+  },
+  "mcu-doctor-strange": {
+   "peakForm": "With the Time Stone",
+   "_was": {
+    "peakForm": "Dreamwalking and the Time Stone"
+   },
+   "_evidence": "whyPeak is about the Time Stone; dreamwalking is unrelated",
+   "_sure": "high"
+  },
+  "mcu-thor": {
+   "spoilerPeak": true,
+   "_was": {
+    "spoilerPeak": null
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Avengers:_Doomsday Thor gets the Odinforce late in the film: the peak is the spoiler",
+   "_sure": "high"
+  },
+  "mcu-haazareth-witches": {
+   "why": "Three witches of Latveria whose shared magic can hold a body still and reach into a mind.",
+   "_was": {
+    "why": "Froze Sue Storm mid-attack and got inside the heads of heroes to stop them."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Avengers:_Doomsday old line reveals a fight from the film",
+   "_sure": "high"
+  },
+  "mcu-james-rogers": {
+   "why": "The young son of Steve Rogers and Peggy Carter.",
+   "_was": {
+    "why": "The young son of Steve Rogers and Peggy Carter, taken by Doom for his ritual."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Avengers:_Doomsday old line gives away his death",
+   "_sure": "high"
+  },
+  "mcu-gorr": {
+   "base": 62,
+   "peak": 62,
+   "_was": {
+    "base": 52,
+    "peak": 52
+   },
+   "_evidence": "Order 1: Gorr 52 under Thor 63, but Gorr overpowers Thor and allies and falls only when the sword breaks",
+   "_sure": "high"
+  },
+  "mcu-surtur": {
+   "base": 55,
+   "peak": 70,
+   "peakForm": "Eternal Flame",
+   "why": "Ruled a realm of fire demons until Thor beat him and carried off his crown.",
+   "whyPeak": "Grew bigger than the city and destroyed Asgard with one sword stroke.",
+   "_was": {
+    "base": 70,
+    "peak": 70,
+    "peakForm": null,
+    "why": "Grew bigger than the city and destroyed Asgard with one sword stroke.",
+    "whyPeak": null
+   },
+   "_evidence": "Order 2: Surtur 70 over Thor 63, who beats him easily in the opening of Ragnarok; 70 belongs to the reborn giant",
+   "_sure": "medium"
+  },
+  "mcu-kurse": {
+   "base": 52,
+   "peak": 52,
+   "_was": {
+    "base": 42,
+    "peak": 42
+   },
+   "_evidence": "Order 3: Kurse 42 under Thor 63, yet batters Thor and is only stopped by Loki's grenade",
+   "_sure": "high"
+  },
+  "mcu-blade": {
+   "base": 36,
+   "peak": 36,
+   "_was": {
+    "base": 29,
+    "peak": 29
+   },
+   "_evidence": "Order 4: Blade 29 beats Deacon Frost 38 and Dracula 36",
+   "_sure": "medium"
+  },
+  "mcu-shang-chi": {
+   "base": 45,
+   "peak": 45,
+   "_was": {
+    "base": 42,
+    "peak": 42
+   },
+   "_evidence": "Order 5: Shang-Chi 42 under the Mandarin 44, whom he matches and whose ten rings he takes",
+   "_sure": "medium"
+  },
+  "mcu-ronan": {
+   "base": 35,
+   "peak": 57,
+   "peakForm": "Power Stone",
+   "why": "A Kree warlord who commands a war fleet and crushes his enemies with a hammer.",
+   "whyPeak": "With the Power Stone, set out to wipe a planet clean with one touch of his hammer.",
+   "_was": {
+    "base": 57,
+    "peak": 57,
+    "peakForm": null,
+    "why": "With the Power Stone, set out to wipe a planet clean with one touch of his hammer.",
+    "whyPeak": null
+   },
+   "_evidence": "Order 6: 57 is stone power; without it he is under Captain Marvel era Kree officers and well under Thanos 55",
+   "_sure": "medium"
+  },
+  "mcu-cable-fox": {
+   "base": 34,
+   "peak": 34,
+   "_was": {
+    "base": 24,
+    "peak": 24
+   },
+   "_evidence": "Order 7: Cable 24 under Deadpool 36, whom he beats or matches in the prison and convoy fights",
+   "_sure": "medium"
+  },
+  "mcu-kingpin": {
+   "base": 17,
+   "peak": 17,
+   "_was": {
+    "base": 20,
+    "peak": 20
+   },
+   "_evidence": "Order 8: Kingpin 20 over Daredevil 18, who beats him at the end of Daredevil seasons 1 and 3",
+   "_sure": "medium"
+  }
+ },
+ "titles": {
+  "howard-the-duck": {
+   "rt": 14,
+   "_was": {
+    "rt": 13
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "daredevil-2003": {
+   "rt": 42,
+   "_was": {
+    "rt": 43
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "hulk": {
+   "rt": 63,
+   "_was": {
+    "rt": 62
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "the-punisher-2004": {
+   "rt": 30,
+   "_was": {
+    "rt": 29
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "blade-trinity": {
+   "rt": 24,
+   "_was": {
+    "rt": 25
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "x-men-the-last-stand": {
+   "rt": 56,
+   "_was": {
+    "rt": 57
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "spider-man-3": {
+   "rt": 62,
+   "_was": {
+    "rt": 63,
+    "box": 895.0
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed ; https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications (Box Office Mojo now shows 887.5)",
+   "_sure": "medium",
+   "box": 890.9
+  },
+  "the-incredible-hulk": {
+   "rt": 68,
+   "_was": {
+    "rt": 67
+   },
+   "_evidence": "https://editorial.rottentomatoes.com/guide/every-marvel-movie-by-release-date-in-order/ critics percent as listed",
+   "_sure": "high"
+  },
+  "x-men-first-class": {
+   "rt": 86,
+   "_was": {
+    "rt": 87
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "ghost-rider-spirit-of-vengeance": {
+   "rt": 18,
+   "_was": {
+    "rt": 19
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "the-amazing-spider-man": {
+   "rt": 71,
+   "_was": {
+    "rt": 72
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "the-amazing-spider-man-2": {
+   "rt": 50,
+   "_was": {
+    "rt": 51
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "guardians-of-the-galaxy": {
+   "rt": 91,
+   "_was": {
+    "rt": 92
+   },
+   "_evidence": "https://editorial.rottentomatoes.com/guide/every-marvel-movie-by-release-date-in-order/ critics percent as listed",
+   "_sure": "high"
+  },
+  "avengers-age-of-ultron": {
+   "rt": 75,
+   "_was": {
+    "rt": 76
+   },
+   "_evidence": "https://editorial.rottentomatoes.com/guide/every-marvel-movie-by-release-date-in-order/ critics percent as listed",
+   "_sure": "high"
+  },
+  "logan": {
+   "rt": 93,
+   "_was": {
+    "rt": 94
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "deadpool-2": {
+   "rt": 83,
+   "_was": {
+    "rt": 84
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "venom": {
+   "rt": 31,
+   "_was": {
+    "rt": 30
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "venom-let-there-be-carnage": {
+   "rt": 58,
+   "_was": {
+    "rt": 57
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "eternals": {
+   "rt": 48,
+   "_was": {
+    "rt": 47
+   },
+   "_evidence": "https://editorial.rottentomatoes.com/guide/every-marvel-movie-by-release-date-in-order/ critics percent as listed",
+   "_sure": "high"
+  },
+  "black-panther-wakanda-forever": {
+   "rt": 84,
+   "_was": {
+    "rt": 83
+   },
+   "_evidence": "https://editorial.rottentomatoes.com/guide/every-marvel-movie-by-release-date-in-order/ critics percent as listed",
+   "_sure": "high"
+  },
+  "the-marvels": {
+   "rt": 63,
+   "_was": {
+    "rt": 62
+   },
+   "_evidence": "https://editorial.rottentomatoes.com/guide/every-marvel-movie-by-release-date-in-order/ critics percent as listed",
+   "_sure": "high"
+  },
+  "madame-web": {
+   "rt": 10,
+   "_was": {
+    "rt": 11
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "deadpool-and-wolverine": {
+   "rt": 77,
+   "_was": {
+    "rt": 78
+   },
+   "_evidence": "https://editorial.rottentomatoes.com/guide/every-marvel-movie-by-release-date-in-order/ critics percent as listed",
+   "_sure": "high"
+  },
+  "venom-the-last-dance": {
+   "rt": 40,
+   "_was": {
+    "rt": 41
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_films_based_on_Marvel_Comics_publications critics percent as listed",
+   "_sure": "high"
+  },
+  "the-falcon-and-the-winter-soldier": {
+   "rt": 85,
+   "_was": {
+    "rt": 84
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios) critics percent as listed",
+   "_sure": "high"
+  },
+  "secret-invasion": {
+   "rt": 53,
+   "_was": {
+    "rt": 52
+   },
+   "_evidence": "https://www.rottentomatoes.com/tv/secret_invasion critics percent as listed",
+   "_sure": "high"
+  },
+  "echo": {
+   "rt": 71,
+   "_was": {
+    "rt": 70
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios) critics percent as listed",
+   "_sure": "high"
+  },
+  "agatha-all-along": {
+   "rt": 84,
+   "_was": {
+    "rt": 83
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios) critics percent as listed",
+   "_sure": "high"
+  },
+  "daredevil-born-again-season-2": {
+   "rt": 87,
+   "_was": {
+    "rt": 91
+   },
+   "_evidence": "https://www.rottentomatoes.com/tv/daredevil_born_again/s02 critics percent as listed",
+   "_sure": "high"
+  },
+  "x-men-97-season-2": {
+   "rt": 98,
+   "_was": {
+    "rt": 100
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/X-Men_%2797 critics percent as listed",
+   "_sure": "high"
+  },
+  "i-am-groot": {
+   "rt": 89,
+   "_was": {
+    "rt": 91
+   },
+   "_evidence": "https://www.rottentomatoes.com/tv/i_am_groot critics percent as listed",
+   "_sure": "high"
+  },
+  "werewolf-by-night": {
+   "rt": 90,
+   "_was": {
+    "rt": 89
+   },
+   "_evidence": "https://www.rottentomatoes.com/m/werewolf_by_night critics percent as listed",
+   "_sure": "high"
+  },
+  "the-guardians-of-the-galaxy-holiday-special": {
+   "rt": 95,
+   "_was": {
+    "rt": 93
+   },
+   "_evidence": "https://www.rottentomatoes.com/m/the_guardians_of_the_galaxy_holiday_special critics percent as listed",
+   "_sure": "high"
+  },
+  "agent-carter": {
+   "rt": 87,
+   "_was": {
+    "rt": 96
+   },
+   "_evidence": "https://www.rottentomatoes.com/tv/marvel_s_agent_carter critics percent as listed",
+   "_sure": "high"
+  },
+  "luke-cage-season-2": {
+   "rt": 86,
+   "_was": {
+    "rt": 85
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television) critics percent as listed",
+   "_sure": "high"
+  },
+  "iron-fist-season-2": {
+   "rt": 56,
+   "_was": {
+    "rt": 55
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television) critics percent as listed",
+   "_sure": "high"
+  },
+  "the-punisher": {
+   "rt": 68,
+   "_was": {
+    "rt": 67
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television) critics percent as listed",
+   "_sure": "high"
+  },
+  "runaways": {
+   "rt": 85,
+   "_was": {
+    "rt": 86
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Television) critics percent as listed",
+   "_sure": "high"
+  },
+  "what-if": {
+   "rt": 89,
+   "_was": {
+    "rt": 93
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_television_series_(Marvel_Studios) and https://www.rottentomatoes.com/tv/what_if_/s01 (search result) 89 for season 1; the season article says 94",
+   "_sure": "medium"
+  },
+  "avengers-endgame": {
+   "box": 2942.8,
+   "_was": {
+    "box": 2799.0
+   },
+   "_evidence": "https://www.boxofficemojo.com/title/tt4154796/ all releases incl. Sep 2026 re-release",
+   "_sure": "high"
+  },
+  "black-panther": {
+   "box": 1349.9,
+   "_was": {
+    "box": 1347.0
+   },
+   "_evidence": "https://www.boxofficemojo.com/title/tt1825683/",
+   "_sure": "high"
+  },
+  "spider-man-no-way-home": {
+   "box": 1921.4,
+   "_was": {
+    "box": 1952.2
+   },
+   "_evidence": "https://www.boxofficemojo.com/title/tt10872600/",
+   "_sure": "high"
+  },
+  "spider-man-into-the-spider-verse": {
+   "box": 394.9,
+   "_was": {
+    "box": 384.0
+   },
+   "_evidence": "https://www.boxofficemojo.com/title/tt4633694/ all releases",
+   "_sure": "high"
+  },
+  "spider-man-brand-new-day": {
+   "box": 2541.1,
+   "_was": {
+    "box": 2542.0
+   },
+   "_evidence": "https://www.boxofficemojo.com/title/tt22084616/",
+   "_sure": "high"
+  },
+  "spider-man-far-from-home": {
+   "box": 1132.7,
+   "_was": {
+    "box": 1132.0
+   },
+   "_evidence": "https://www.boxofficemojo.com/title/tt6320628/",
+   "_sure": "high"
+  }
+ }
+}

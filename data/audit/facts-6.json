@@ -1,0 +1,46 @@
+{
+ "characters": {
+  "morg": {
+   "why": "Killed Nova, the herald he replaced, blasting her in the back just when he seemed beaten.",
+   "_was": "Cut down with his axe the very people he once served as executioner.",
+   "_evidence": "https://en.wikipedia.org/wiki/Morg : Morg killed Nova, blasting her in the back when thought beaten; nothing supports him cutting down with an axe the people he served.",
+   "_sure": "high"
+  },
+  "cosmic-cube-kubik": {
+   "why": "Attacked the Beyonder and destroyed his mortal body, though the cosmic brawl went on.",
+   "_was": "Went at the Beyonder one on one and nearly crushed him.",
+   "_evidence": "http://www.nickperon.com/fantastic-four-1980s/fantastic-four-319 : Kubik destroys the Beyonder's mortal body; Beyonder reforms and the fight ends in a stalemate.",
+   "_sure": "high"
+  },
+  "patriot": {
+   "why": "Led the Young Avengers before he had real powers; his grandfather's blood gave him them later.",
+   "_was": "Led the first Young Avengers after his grandfather's blood gave him real powers.",
+   "_evidence": "https://en.wikipedia.org/wiki/Patriot_(Marvel_Comics) : he led without powers (earlier using a drug); the transfusion that gave powers came later.",
+   "_sure": "high"
+  },
+  "throg": {
+   "why": "Already stuck as a frog, he lifted a sliver of Mjolnir and gained a tiny hammer and thunder.",
+   "_was": "Lifted a sliver of Mjolnir and became a frog with his own hammer and thunder.",
+   "_evidence": "https://www.marvel.com/articles/comics/the-frog-as-worthy-as-thor (read via search result only): Walterson had already been turned into a frog before lifting the sliver.",
+   "_sure": "high"
+  },
+  "power-princess": {
+   "why": "Left her hidden island as its envoy and fought in World War II, years before the Squadron.",
+   "_was": "Has fought on the front line of the Squadron for her world since World War II.",
+   "_evidence": "https://en.wikipedia.org/wiki/Power_Princess : in World War II she was in the Golden Agency; the Squadron came later.",
+   "_sure": "high"
+  },
+  "polaris": {
+   "why": "Charged up by the X-Men, she used magnetism to hurl the living island Krakoa into space.",
+   "_was": "Her breakdown once threatened to wreck the magnetic field of the whole planet.",
+   "_evidence": "Giant-Size X-Men #1 (search results, AIPT and Wikipedia wording): Polaris, boosted by teammates, launches Krakoa into space. No source found for a breakdown threatening Earth's magnetic field.",
+   "_sure": "high"
+  },
+  "moonstone": {
+   "whyPeak": "On Counter-Earth she absorbed a second moonstone and gained far wider control of gravity.",
+   "_was": "Holding more of the gem gave her far greater force and nearly drove her mad.",
+   "_evidence": "https://en.wikipedia.org/wiki/Karla_Sofen : second stone taken on Counter-Earth gave gravity control; no effect on her mind is described.",
+   "_sure": "high"
+  }
+ }
+}

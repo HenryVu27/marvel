@@ -1,0 +1,10 @@
+{
+  // Static site on Cloudflare Workers assets, same setup as eukleos. No server code.
+  // Before the first deploy: buy the domain, set SITE.url in src/site.mjs, add "routes" with the domain here.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kapow-atlas",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./dist", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page" },
+  "workers_dev": false,
+  "preview_urls": false
+}

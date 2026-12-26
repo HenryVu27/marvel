@@ -1,0 +1,88 @@
+{
+ "characters": {
+  "beyonders": {
+   "why": "Three of them together killed the Living Tribunal, and their race wiped out nearly every Celestial.",
+   "_was": "Three of them killed the Living Tribunal, then the race wiped out nearly every Celestial.",
+   "_evidence": "https://en.wikipedia.org/wiki/Beyonders says three members together killed the Tribunal and nearly all Celestials died; no \"then\" order",
+   "_sure": "high"
+  },
+  "shuma-gorath": {
+   "why": "Began to emerge through the Ancient One's mind, and Strange had to end his master's life to stop it.",
+   "_was": "Tried to reach Earth through the Ancient One's mind, so Strange had to end it.",
+   "_evidence": "https://www.marvel.com/comics/issue/10196/read (not opened, search summary): Strange kills the Ancient One; old 'end it' hid this",
+   "_sure": "medium"
+  },
+  "grandmaster": {
+   "whyPeak": "Stole Death's own powers, then forced the Avengers into a deadly game with all creation at stake.",
+   "_was": "Stole Death's own power and turned it on his fellow Elders.",
+   "_evidence": "https://en.wikipedia.org/wiki/Grandmaster_(Marvel_Comics) says he used the power against the Avengers; no attack on fellow Elders",
+   "_sure": "high"
+  },
+  "vulcan": {
+   "why": "Killed the Shi'ar emperor, took the throne for himself and led the empire into war with the Kree.",
+   "_was": "Fought the Imperial Guard, took out Gladiator's eye and seized the Shi'ar throne.",
+   "_evidence": "https://en.wikipedia.org/wiki/Vulcan_(Marvel_Comics): Gladiator struck out Vulcan's eye, not the reverse; Vulcan killed D'Ken and ruled",
+   "_sure": "high"
+  },
+  "stardust": {
+   "why": "Hunted Beta Ray Bill's people for Galactus and fought Bill when he stood in the way.",
+   "_was": "Fought Beta Ray Bill's hammer while helping Galactus hunt Bill's people.",
+   "_evidence": "https://comicvine.gamespot.com/stardust/4005-7491/ (search summary): Stardust clashed with Bill over the Korbinites; old line said she fought his hammer",
+   "_sure": "medium"
+  },
+  "count-nefaria": {
+   "why": "Battered the Avengers with three villains' powers at once, and stopped Thor's hammer with one hand.",
+   "_was": "Thrashed the Avengers, Thor among them, after gaining the powers of three villains at once.",
+   "_evidence": "https://nickperon.com/avengers-1970s/avengers-166 Nefaria stops Mjolnir bare-handed; avengers-165: Thor arrives only at the end, not thrashed with the team",
+   "_sure": "high"
+  },
+  "hala-the-accuser": {
+   "why": "Went after Gamora on Spartax and got the upper hand on the Guardians before they rallied to beat her.",
+   "_was": "Took on the Guardians of the Galaxy alone and had them running from her on Spartax.",
+   "_evidence": "https://en.wikipedia.org/wiki/Hala_the_Accuser: her weapon gave her the upper hand, then the Guardians defeated her; no one is said to run",
+   "_sure": "high"
+  },
+  "mandarin": {
+   "why": "Took Iron Man or Tony Stark captive three times in their early clashes, armed with ten alien rings.",
+   "_was": "Used his ten rings to beat Iron Man in one clash after another.",
+   "_evidence": "https://en.wikipedia.org/wiki/Mandarin_(character): captured Iron Man or Stark three times without killing him; did not repeatedly beat him",
+   "_sure": "high"
+  },
+  "supergiant": {
+   "why": "Seized Black Bolt's mind and used him to arm the heroes' doomsday bombs hidden in Wakanda.",
+   "_was": "Seized Black Bolt's mind and made him set off hidden bombs in Wakanda.",
+   "_evidence": "https://en.wikipedia.org/wiki/Infinity_(comic_book): the bomb was teleported away and set off by Maximus, not in Wakanda",
+   "_sure": "medium"
+  },
+  "awesome-android": {
+   "why": "Copies one power at a time from anyone it touches, and was built to take on the Fantastic Four.",
+   "_was": "Stood up to the whole Fantastic Four by copying their own powers.",
+   "_evidence": "https://en.wikipedia.org/wiki/Awesome_Android: mimics one ability at a time by touch; debut lost to the Fantastic Four, copying their powers there unconfirmed",
+   "_sure": "high"
+  },
+  "jennifer-kale": {
+   "why": "As a young witch she opened a portal with her grandfather's spellbook and the Man-Thing saved her.",
+   "_was": "Called up the Man-Thing and Howard the Duck through a spell gone sideways.",
+   "_evidence": "https://www.comics.org/issue/25729/ (Fear #11; page not opened): search summaries say her spell let in a demon and Man-Thing stopped it; nothing shows a spell of hers bringing Howard",
+   "_sure": "medium"
+  },
+  "terminatrix": {
+   "why": "Disguised herself as Kang and secretly ran his empire while he lay in stasis.",
+   "_was": "Wore Kang's armor and ran his empire while he lay frozen, and nobody could tell.",
+   "_evidence": "https://nickperon.com/avengers-limited-series-1990s/avengers-the-terminatrix-objective-1 (search summary): posed as Kang while he was in stasis; armor claim and \"nobody could tell\" unsupported",
+   "_sure": "medium"
+  },
+  "doctor-spectrum": {
+   "first": {
+    "issue": "Avengers #85",
+    "year": 1971
+   },
+   "_was": {
+    "issue": "Avengers #69",
+    "year": 1969
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Doctor_Spectrum: Avengers #69 is Kinji Obatu; the Joe Ledger version debuts in #85",
+   "_sure": "medium"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+---
+// Short addresses for each place we post, so visits can be told apart. Same page as the home map, canonical address /.
+import Home from './index.astro'; export const getStaticPaths = () => ['r', 'yt', 'tt', 'ig', 'x', 'hn'].map((ch) => ({ params: { ch } }));
+---
+<Home />

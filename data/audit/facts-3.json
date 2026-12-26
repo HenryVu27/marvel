@@ -1,0 +1,154 @@
+{
+ "characters": {
+  "the-first-firmament": {
+   "whyPeak": "Held Eternity in chains until Eternity broke free and called up past multiverses to chain it.",
+   "_was": {
+    "whyPeak": "Held Eternity and most of the multiverse inside its own body until the older universes chained it.",
+    "peakForm": "With Eternity locked inside it"
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Ultimates_(2015) says Eternity was freed from the Firmament, then past multiverses chained it; nothing about holding them inside its body | https://en.wikipedia.org/wiki/Ultimates_(2015): Eternity was held captive, not locked inside the Firmament",
+   "_sure": "high",
+   "peakForm": "With Eternity in chains"
+  },
+  "enigma": {
+   "why": "Absorbed the four Sinister clones' bids for godhood, then darted through time to meddle with X-Men history.",
+   "_was": {
+    "why": "Swallowed the four Sinister clones' own tries at godhood and rewrote X-Men history at will."
+   },
+   "_evidence": "https://comicbook.com/comics/news/marvels-x-men-villain-enigma-explained-dominion-ai-nathaniel-essex/ and Rise of the Powers of X coverage: Enigma tweaks past events and is countered; no rewriting at will",
+   "_sure": "medium"
+  },
+  "mikaboshi": {
+   "whyPeak": "Consumed nearly all of reality in the Chaos War until a god-powered Hercules sealed him away.",
+   "_was": {
+    "whyPeak": "Swallowed Eternity's realm piece by piece in the Chaos War, threatening all reality."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Amatsu-Mikaboshi_(character) and marvelcodex.com/chaos_war: consumed nearly all reality, Hercules sealed him off; Eternity being swallowed not found",
+   "_sure": "medium"
+  },
+  "hoggoth": {
+   "why": "Called Strange to a 5,000 year war with the other Vishanti; Strange said no and lost their magic.",
+   "_was": {
+    "why": "Called in Strange's debts for a 5,000 year war, then cut him off for saying no."
+   },
+   "_evidence": "https://comicbookclublive.com/2025/11/18/a-brief-history-of-sorcerer-supreme-marvel-comics/ and related: the Vishanti (not Hoggoth alone) asked, Strange declined and lost their power; no \"debts\" found",
+   "_sure": "medium"
+  },
+  "the-builders": {
+   "first": {
+    "issue": "Avengers #2",
+    "year": 2013
+   },
+   "_was": {
+    "first": {
+     "issue": "Infinity #1",
+     "year": 2013
+    }
+   },
+   "_evidence": "https://www.keycollectorcomics.com/character/builders,9701/ (search summary: first appearance Avengers #2, released Dec 2012); moa.omnimulti.com says Avengers v5 #2, Feb 2013. Infinity #1 is later",
+   "_sure": "medium"
+  },
+  "midgard-serpent": {
+   "why": "Fought an armored Thor and left his curse-brittle body pulped inside the suit, but Thor killed it.",
+   "_was": {
+    "why": "Crushed nearly every bone in an armored Thor's body before the thunder god finally brought it down."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Midgard_Serpent_(Marvel_Comics): Hela's curse made the bones brittle, Thor kills the serpent and his body is pulped",
+   "_sure": "high"
+  },
+  "silk": {
+   "why": "Survived years locked in a bunker, then came out even faster than Spider-Man.",
+   "_was": {
+    "why": "Survived over a decade locked in a bunker, then came out faster than Spider-Man."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Silk_(character) says seven years, marvel pages about ten, gamesradar.com/silk-origins-powers-history-explained thirteen; \"over a decade\" is not settled",
+   "_sure": "medium"
+  },
+  "khonshu": {
+   "whyPeak": "Took the Avengers' powers and seized New York, until Moon Knight turned the Phoenix against him.",
+   "_was": {
+    "whyPeak": "Had Moon Knight seize the Phoenix and other great powers in a bid to rule the world."
+   },
+   "_evidence": "https://www.gamesradar.com/au/khonshu-moon-knight-marvel : Age of Khonshu, the Phoenix was used against Khonshu to undo the conquest of New York",
+   "_sure": "high"
+  },
+  "steel-serpent": {
+   "first": {
+    "issue": "Iron Fist #1",
+    "year": 1975
+   },
+   "_was": {
+    "first": {
+     "issue": "Deadly Hands of Kung Fu #10",
+     "year": 1975
+    }
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Steel_Serpent : Davos debuts in Iron Fist #1; Deadly Hands of Kung Fu #10 has an earlier, unnamed Steel Serpent",
+   "_sure": "medium"
+  },
+  "doop": {
+   "why": "Battled Thor to a standstill.",
+   "_was": {
+    "why": "Fought Wolverine hard enough to leave him badly beaten."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Doop_(character) says he battles Thor to a standstill; Wolverine/Doop #2 brawl leaves both exhausted, not Wolverine badly beaten (uncannyxmen.net/comics/issue/wolverine-doop-2)",
+   "_sure": "high"
+  },
+  "nova-prime": {
+   "why": "The Worldmind picked Rael for the new Nova Corps, and Rael stayed when most recruits were sent home.",
+   "_was": {
+    "why": "Joined the Nova Corps with no training and went straight into the War of Kings."
+   },
+   "_evidence": "https://comicvine.gamespot.com/irani-rael/29-58625/ : recruited by the Worldmind, among the few who stayed after War of Kings; \"no training\" not found",
+   "_sure": "medium"
+  },
+  "tempus": {
+   "whyPeak": "Went back in time and stopped Matthew Malloy, a world-threatening mutant, from ever being born.",
+   "_was": {
+    "whyPeak": "Built a time-sealed refuge and sent whole groups across decades."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Tempus_(comics): uses time travel to remove Matthew Malloy by preventing his parents meeting; no time-sealed refuge found",
+   "_sure": "high"
+  },
+  "snowbird": {
+   "whyPeak": "Became Neooqtoq, deadliest of the Great Beasts, while fighting Skrull gods, and lost all reason.",
+   "_was": {
+    "whyPeak": "Took the form of a giant white Wendigo, at the risk of losing her own mind."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Snowbird_(character): mind loss happened as Neooqtoq; Wendigo form is not described as giant, white or mind-taking",
+   "_sure": "high"
+  },
+  "maker": {
+   "why": "Built a Dome where 1,000 years passed in minutes, and the City inside it spread into Europe.",
+   "_was": {
+    "why": "Built a sealed city where a thousand years passed in days, then beat Europe's armies with it."
+   },
+   "_evidence": "https://marvel.com/characters/mister-fantastic-ultimate (search summary: 1,000 years in five minutes); The City expanded into European countries; \"thousand years in days\" and \"beat Europe's armies\" not confirmed",
+   "_sure": "medium"
+  },
+  "solo": {
+   "why": "On his debut, teleported into an embassy in West Germany and killed the terrorists inside.",
+   "_was": {
+    "why": "Teleported into the middle of ULTIMATUM terrorists and fought them alongside Spider-Man."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Solo_(Marvel_Comics): that is the debut; ULTIMATUM came later and not with Spider-Man",
+   "_sure": "high"
+  },
+  "lockheed": {
+   "why": "Saved Kitty Pryde from the alien Brood in his very first appearance.",
+   "_was": {
+    "why": "Set the Brood Queen ablaze to save Kitty Pryde."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Lockheed_(comics): saves Kitty from the Brood in UXM #166; the Brood Queen was turned to crystal by the Acanti soul, not burned",
+   "_sure": "high"
+  },
+  "big-wheel": {
+   "why": "Drove a giant armed wheel straight up the side of a building to run down his blackmailer.",
+   "_was": {
+    "why": "Drove a giant armed wheel up the side of a skyscraper to chase his blackmailer."
+   },
+   "_evidence": "https://spiderfan.org/review/comics/spiderman_amazing/183.html : the wheel climbs a building wall; a waterfront warehouse, not a skyscraper",
+   "_sure": "medium"
+  }
+ }
+}

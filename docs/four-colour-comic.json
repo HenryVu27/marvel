@@ -1,0 +1,3 @@
+{ "name": "four-colour-comic", "spec": "docs/DESIGN.md", "dark": false,
+  "fonts": { "allowed": ["Bowlby One", "Balsamiq Sans"], "required": ["Bowlby One", "Balsamiq Sans"] },
+  "type": { "max_sizes": 16 }, "radius": { "max": 0, "circles": true }, "shadows": false, "color": { "max_hues": 12 }, "measure": { "max_px": 760 }, "tap_min": 44 }

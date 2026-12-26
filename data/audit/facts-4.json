@@ -1,0 +1,52 @@
+{
+ "characters": {
+  "longshot": {
+   "why": "Led a slave revolt against Mojo, the TV tyrant who ruled his world and made him perform.",
+   "_was": "Led a slave uprising against Mojo, the TV tyrant who created him as a performer.",
+   "_evidence": "https://en.wikipedia.org/wiki/Longshot_(Marvel_Comics) says Longshot was engineered by the geneticist Arize, not created by Mojo, and led a slave rebellion against Mojo.",
+   "_sure": "high"
+  },
+  "rachel-summers": {
+   "why": "Escaped a future ruled by mutant-hunting robots when the Phoenix Force pulled her back in time.",
+   "_was": "Escaped a future run by mutant-hunting robots by sending her mind back in time.",
+   "_evidence": "https://en.wikipedia.org/wiki/Rachel_Summers says the Phoenix Force rips her from her timeline and sends her body back. The mind sent back in Days of Future Past was Kate Pryde's.",
+   "_sure": "high"
+  },
+  "karnilla": {
+   "why": "Slipped a ring on Hela's finger mid-ceremony and became co-ruling queen of Hel.",
+   "_was": "Claimed rule over Hel after Hela fell, commanding its dead as its self-declared queen.",
+   "_evidence": "https://comicbook.com/marvel/news/thor-hela-marries-karnilla-marvel/ (Thor #4, 2018): Karnilla married Hela and co-rules Hel. No source found for her claiming Hel after Hela fell.",
+   "_sure": "high"
+  },
+  "black-tarantula": {
+   "why": "Was cut down by Bullseye's playing card in a prison riot, yet lived to walk out of Ryker's.",
+   "_was": "Charged the assassin Bullseye in prison and healed from wounds that should have killed him.",
+   "_evidence": "https://en.wikipedia.org/wiki/Black_Tarantula: stabbed in the chest with a card by Bullseye in a Ryker's riot, later released. https://manwithoutfear.com/issuesIIinfo.cgi?issue=86 reads it as a kill. Nothing says he charged Bullseye.",
+   "_sure": "high"
+  },
+  "krakoa": {
+   "why": "Trapped the original X-Men to feed on them, until a new team's attack blasted it into space.",
+   "_was": "Swallowed the original X-Men whole as food before a new team blasted it into space.",
+   "_evidence": "Search results on Giant-Size X-Men #1 (TV Tropes recap, Comic Vine, Wikipedia mirror): captured the team and fed on them, rescuers found them weakened; not swallowed whole.",
+   "_sure": "high"
+  },
+  "sphinx": {
+   "why": "Lost a magic duel to Moses, then found immortality and wandered the Earth for thousands of years.",
+   "_was": "Lost to Moses, then lived five thousand years waiting for a way to finally win.",
+   "_evidence": "https://en.wikipedia.org/wiki/Sphinx_(Marvel_Comics): defeated by Moses, then grew bored of immortal life and sought a way to die. No source for waiting to 'finally win'.",
+   "_sure": "high"
+  },
+  "satannish": {
+   "why": "Came out of captivity during the Secret Invasion and destroyed the Skrulls who had invaded Avalon.",
+   "_was": "Claimed the soul of cult leader Asmodeus after Strange beat him.",
+   "_evidence": "https://en.wikipedia.org/wiki/Satannish: freed in Secret Invasion and destroyed the Skrull forces in Avalon. marvel.com snippet ties the claim on Asmodeus to a later failure against the Defenders, not to losing to Strange.",
+   "_sure": "medium"
+  },
+  "abigail-brand": {
+   "why": "Ran S.W.O.R.D., Earth's space agency, for Krakoa while secretly working for its enemy Orchis.",
+   "_was": "Ran Earth's space defense agency and secretly betrayed Krakoa while sitting among its leaders.",
+   "_evidence": "https://bleedingcool.com/comics/abigail-brand-explains-her-entire-plan-in-x-men-red-10-spoilers/ and search summaries of X-Men Red: she spied on Krakoa for Orchis. No source that she sat among Krakoa's leaders.",
+   "_sure": "medium"
+  }
+ }
+}

@@ -1,0 +1,4 @@
+---
+import { tint } from '../lib/db.mjs'; const { b, p } = Astro.props;
+---
+<div class="bar" role="img" aria-label={p > b ? `${b} of 100, up to ${p}` : `${b} of 100`} style={`--b:${b};--p:${p};--tier:${tint(b)}`}><i></i><u></u></div>

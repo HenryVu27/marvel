@@ -1,0 +1,896 @@
+{
+ "titles": {
+  "spider-man-the-animated-series": {
+   "world": "earth-92131"
+  },
+  "howard-the-duck": {
+   "rt": 14
+  },
+  "daredevil-2003": {
+   "rt": 42
+  },
+  "hulk": {
+   "rt": 63
+  },
+  "the-punisher-2004": {
+   "rt": 30
+  },
+  "blade-trinity": {
+   "rt": 24
+  },
+  "x-men-the-last-stand": {
+   "rt": 56
+  },
+  "spider-man-3": {
+   "rt": 62,
+   "box": 890.9
+  },
+  "the-incredible-hulk": {
+   "rt": 68
+  },
+  "x-men-first-class": {
+   "rt": 86
+  },
+  "ghost-rider-spirit-of-vengeance": {
+   "rt": 18
+  },
+  "the-amazing-spider-man": {
+   "rt": 71
+  },
+  "the-amazing-spider-man-2": {
+   "rt": 50
+  },
+  "guardians-of-the-galaxy": {
+   "rt": 91
+  },
+  "avengers-age-of-ultron": {
+   "rt": 75
+  },
+  "logan": {
+   "rt": 93
+  },
+  "deadpool-2": {
+   "rt": 83
+  },
+  "venom": {
+   "rt": 31
+  },
+  "venom-let-there-be-carnage": {
+   "rt": 58
+  },
+  "eternals": {
+   "rt": 48
+  },
+  "black-panther-wakanda-forever": {
+   "rt": 84
+  },
+  "the-marvels": {
+   "rt": 63
+  },
+  "madame-web": {
+   "rt": 10
+  },
+  "deadpool-and-wolverine": {
+   "rt": 77
+  },
+  "venom-the-last-dance": {
+   "rt": 40
+  },
+  "the-falcon-and-the-winter-soldier": {
+   "rt": 85
+  },
+  "secret-invasion": {
+   "rt": 53
+  },
+  "echo": {
+   "rt": 71
+  },
+  "agatha-all-along": {
+   "rt": 84
+  },
+  "daredevil-born-again-season-2": {
+   "rt": 87
+  },
+  "x-men-97-season-2": {
+   "rt": 98
+  },
+  "i-am-groot": {
+   "rt": 89
+  },
+  "werewolf-by-night": {
+   "rt": 90
+  },
+  "the-guardians-of-the-galaxy-holiday-special": {
+   "rt": 95
+  },
+  "agent-carter": {
+   "rt": 87
+  },
+  "luke-cage-season-2": {
+   "rt": 86
+  },
+  "iron-fist-season-2": {
+   "rt": 56
+  },
+  "the-punisher": {
+   "rt": 68
+  },
+  "runaways": {
+   "rt": 85
+  },
+  "what-if": {
+   "rt": 89
+  },
+  "avengers-endgame": {
+   "box": 2942.8
+  },
+  "black-panther": {
+   "box": 1349.9
+  },
+  "spider-man-no-way-home": {
+   "box": 1921.4
+  },
+  "spider-man-into-the-spider-verse": {
+   "box": 394.9
+  },
+  "spider-man-brand-new-day": {
+   "box": 2541.1,
+   "hidden": [
+    "mcu-jean-grey"
+   ]
+  },
+  "spider-man-far-from-home": {
+   "box": 1132.7
+  },
+  "avengers-doomsday": {
+   "hidden": [
+    "mcu-hulk",
+    "mcu-scarlet-witch",
+    "mcu-captain-marvel",
+    "mcu-spider-man",
+    "mcu-doctor-strange",
+    "mcu-wong",
+    "mcu-peggy-carter",
+    "mcu-ms-marvel",
+    "mcu-kate-bishop",
+    "mcu-wolverine-fox",
+    "mcu-sentinels-fox",
+    "mcu-spider-man-raimi",
+    "mcu-stature",
+    "mcu-namora",
+    "mcu-deadpool",
+    "mcu-franklin-richards",
+    "mcu-herbie",
+    "mcu-haazareth-witches",
+    "mcu-james-rogers"
+   ]
+  },
+  "visionquest": {
+   "hidden": [
+    "mcu-doctor-doom",
+    "mcu-scarlet-witch"
+   ]
+  },
+  "the-fantastic-four-first-steps": {
+   "hidden": [
+    "mcu-doctor-doom"
+   ]
+  }
+ },
+ "places": {
+  "living-tribunal-court": {
+   "name": "Seat of the Living Tribunal"
+  }
+ },
+ "groups": {
+  "cosmic-gods": null
+ },
+ "universes": {
+  "earth-58732": {
+   "name": "Punisher films",
+   "number": "58732",
+   "line": "Two hard-boiled Punisher films, 2004 and 2008.",
+   "twist": "No other heroes anywhere",
+   "from": {
+    "title": "The Punisher",
+    "year": 2004
+   },
+   "status": "unknown",
+   "medium": "screen",
+   "fame": 1,
+   "color": "#5a5a66",
+   "accent": "#17120f",
+   "wiki": "The Punisher (2004 film)"
+  },
+  "earth-14123": {
+   "name": "Big Hero 6",
+   "number": "14123",
+   "line": "San Fransokyo, home of Hiro and Baymax.",
+   "twist": "Nurse robots and no Avengers",
+   "from": {
+    "title": "Big Hero 6",
+    "year": 2014
+   },
+   "status": "alive",
+   "medium": "animation",
+   "fame": 3,
+   "color": "#f4433c",
+   "accent": "#ffffff",
+   "wiki": "Big Hero 6 (film)"
+  },
+  "battleworld-doomsday": {
+   "spoiler": true
+  },
+  "earth-1438": {
+   "spoiler": true
+  },
+  "earth-1127": {
+   "spoiler": true
+  },
+  "earth-828": {
+   "line": "The retro 1960s home of the newest Fantastic Four.",
+   "status": "alive"
+  },
+  "earth-10005": {
+   "line": "The long running X-Men films, plus Deadpool.",
+   "status": "alive"
+  },
+  "earth-616": {
+   "color": "#2b3fb0",
+   "accent": "#5a94f5"
+  },
+  "earth-199999": {
+   "color": "#d81f3c",
+   "accent": "#8f0f2e"
+  }
+ },
+ "screen": {
+  "mcu-james-rogers": {
+   "spoiler": true,
+   "why": "The young son of Steve Rogers and Peggy Carter."
+  },
+  "mcu-doctor-doom": {
+   "spoilerPeak": true
+  },
+  "mcu-jarvis": {
+   "actor": "Paul Bettany"
+  },
+  "mcu-volstagg": {
+   "actor": "Ray Stevenson"
+  },
+  "mcu-loki": {
+   "why": "Opened a portal over New York and led an alien army through it."
+  },
+  "mcu-pepper-potts": {
+   "why": "Overloaded the factory's giant arc reactor and finished off Obadiah Stane."
+  },
+  "mcu-iron-monger": {
+   "why": "Fought Tony in a giant armored suit on top of the Stark Industries building."
+  },
+  "mcu-vision": {
+   "why": "Lifted Thor's hammer with ease, moments after coming to life."
+  },
+  "mcu-scarlet-witch": {
+   "why": "Lifted Thanos off the ground and crushed his armor until he ordered his ship to open fire."
+  },
+  "mcu-black-panther": {
+   "why": "Chased the Winter Soldier on foot through a highway tunnel, keeping pace with cars."
+  },
+  "mcu-falcon": {
+   "why": "Dodged the guns of giant helicarriers to help plant the chips that brought them down."
+  },
+  "mcu-maria-hill": {
+   "why": "Took the controls and turned Hydra's three helicarriers on each other."
+  },
+  "mcu-arnim-zola": {
+   "why": "Survived death as a computer mind and kept Captain America talking while a missile closed in."
+  },
+  "mcu-yellowjacket": {
+   "why": "Attacked Scott Lang in a shrinking battle suit and took his daughter hostage."
+  },
+  "mcu-hank-pym": {
+   "why": "Came to the rescue with ants that had turned super smart in the Quantum Realm."
+  },
+  "mcu-grandmaster": {
+   "why": "Rules the planet Sakaar and makes captives fight to the death in his arena."
+  },
+  "mcu-nebula": {
+   "why": "Blew up Gamora's ship and left Gamora floating helpless in space."
+  },
+  "mcu-black-dwarf": {
+   "why": "Landed in New York to seize the Time Stone, swinging a giant chain hammer."
+  },
+  "mcu-moon-knight": {
+   "why": "Came back from the dead and, with Layla, beat Harrow and sealed away a goddess."
+  },
+  "mcu-professor-x-fox": {
+   "why": "Froze every visitor in a museum at once with his mind."
+  },
+  "mcu-jean-grey-fox": {
+   "whyPeak": "Disintegrated Professor X, then soldiers by the dozen on Alcatraz Island."
+  },
+  "mcu-rogue-fox": {
+   "why": "Soaked up Magneto's power and nearly died driving his mutation machine."
+  },
+  "mcu-colossus-fox": {
+   "why": "Turned to steel and slugged it out with Juggernaut outside a children's home."
+  },
+  "mcu-vanessa-fox": {
+   "why": "Broke out of a sealed glass tank and ran a sword through the man torturing Wade."
+  },
+  "mcu-mary-jane-raimi": {
+   "why": "Dropped a cinder block on Venom's head to help Peter."
+  },
+  "mcu-gwen-stacy-webb": {
+   "why": "Worked the power station with Peter to overload Electro until he burst."
+  },
+  "mcu-jigsaw": {
+   "why": "Fought the Punisher at a carousel and came out with a ruined face."
+  },
+  "mcu-thing": {
+   "why": "Dive-bombed Galactus to break Reed free of the planet eater's grip."
+  },
+  "mcu-invisible-woman": {
+   "whyPeak": "Used all her strength to drive the planet eater Galactus back to the mouth of a portal."
+  },
+  "mcu-doctor-strange": {
+   "peakForm": "With the Time Stone"
+  },
+  "mcu-thor": {
+   "spoilerPeak": true
+  },
+  "mcu-haazareth-witches": {
+   "why": "Three witches of Latveria whose shared magic can hold a body still and reach into a mind."
+  },
+  "mcu-gorr": {
+   "base": 62,
+   "peak": 62
+  },
+  "mcu-surtur": {
+   "base": 55,
+   "peak": 70,
+   "peakForm": "Eternal Flame",
+   "why": "Ruled a realm of fire demons until Thor beat him and carried off his crown.",
+   "whyPeak": "Grew bigger than the city and destroyed Asgard with one sword stroke."
+  },
+  "mcu-kurse": {
+   "base": 52,
+   "peak": 52
+  },
+  "mcu-blade": {
+   "base": 36,
+   "peak": 36
+  },
+  "mcu-shang-chi": {
+   "base": 45,
+   "peak": 45
+  },
+  "mcu-ronan": {
+   "base": 35,
+   "peak": 57,
+   "peakForm": "Power Stone",
+   "why": "A Kree warlord who commands a war fleet and crushes his enemies with a hammer.",
+   "whyPeak": "With the Power Stone, set out to wipe a planet clean with one touch of his hammer."
+  },
+  "mcu-cable-fox": {
+   "base": 34,
+   "peak": 34
+  },
+  "mcu-kingpin": {
+   "base": 17,
+   "peak": 17
+  },
+  "mcu-thanos": {
+   "base": 64
+  },
+  "mcu-hela": {
+   "base": 65,
+   "peak": 65
+  },
+  "mcu-hulk": {
+   "base": 54
+  }
+ },
+ "characters": {
+  "black-widow": {
+   "why": "Led the Avengers for a stretch of the 1990s with no flight, armor or godlike strength to lean on."
+  },
+  "kingpin": {
+   "why": "Learned Daredevil's name and used it to take his money, career and home, piece by piece."
+  },
+  "deadpool": {
+   "why": "Wolverine cut off his head; a friend set it back on his shoulders and he healed and carried on."
+  },
+  "jean-grey": {
+   "why": "Flew a damaged space shuttle home through lethal radiation, risking her life to save her friends."
+  },
+  "loki": {
+   "whyPeak": "Rewrote a fated story and lived through the death of the whole Multiverse in Secret Wars."
+  },
+  "green-goblin": {
+   "whyPeak": "Merged with Carnage and went after everyone Peter loved; Flash Thompson died helping stop him."
+  },
+  "human-torch": {
+   "whyPeak": "Releases all his stored heat in one nova blast that leaves him spent."
+  },
+  "iron-fist": {
+   "why": "Won his power by defeating the dragon Shou-Lao and plunging his hands into its molten heart."
+  },
+  "star-lord": {
+   "whyPeak": "Came back from a long exile as Master of the Sun, channelling solar power through his element gun."
+  },
+  "drax": {
+   "whyPeak": "His first body could fly and fire blasts of cosmic energy while he hunted Thanos."
+  },
+  "red-skull": {
+   "first": {
+    "issue": "Captain America Comics #1",
+    "year": 1941
+   }
+  },
+  "dormammu": {
+   "whyPeak": "Merged with Ego the Living Planet and led an army of Mindless Ones to invade the galaxy."
+  },
+  "the-beyonder": {
+   "why": "Cleared away a galaxy to build a battle planet, then dragged heroes and villains there to fight.",
+   "base": 84
+  },
+  "franklin-richards": {
+   "line": "Reed and Sue's son, born with the power to create whole worlds."
+  },
+  "the-leader": {
+   "whyPeak": "Used gamma's hellish Green Door to seize control of the Hulk from inside (Immortal Hulk)."
+  },
+  "electro": {
+   "whyPeak": "Became a living thunderbolt that crossed the city in seconds through wires and appliances."
+  },
+  "the-first-firmament": {
+   "whyPeak": "Held Eternity in chains until Eternity broke free and called up past multiverses to chain it.",
+   "peakForm": "With Eternity in chains"
+  },
+  "enigma": {
+   "why": "Absorbed the four Sinister clones' bids for godhood, then darted through time to meddle with X-Men history."
+  },
+  "mikaboshi": {
+   "whyPeak": "Consumed nearly all of reality in the Chaos War until a god-powered Hercules sealed him away."
+  },
+  "hoggoth": {
+   "why": "Called Strange to a 5,000 year war with the other Vishanti; Strange said no and lost their magic."
+  },
+  "the-builders": {
+   "first": {
+    "issue": "Avengers #2",
+    "year": 2013
+   }
+  },
+  "midgard-serpent": {
+   "why": "Fought an armored Thor and left his curse-brittle body pulped inside the suit, but Thor killed it."
+  },
+  "silk": {
+   "why": "Survived years locked in a bunker, then came out even faster than Spider-Man."
+  },
+  "khonshu": {
+   "whyPeak": "Took the Avengers' powers and seized New York, until Moon Knight turned the Phoenix against him."
+  },
+  "steel-serpent": {
+   "first": {
+    "issue": "Iron Fist #1",
+    "year": 1975
+   }
+  },
+  "doop": {
+   "why": "Battled Thor to a standstill."
+  },
+  "nova-prime": {
+   "why": "The Worldmind picked Rael for the new Nova Corps, and Rael stayed when most recruits were sent home."
+  },
+  "tempus": {
+   "whyPeak": "Went back in time and stopped Matthew Malloy, a world-threatening mutant, from ever being born."
+  },
+  "snowbird": {
+   "whyPeak": "Became Neooqtoq, deadliest of the Great Beasts, while fighting Skrull gods, and lost all reason."
+  },
+  "maker": {
+   "why": "Built a Dome where 1,000 years passed in minutes, and the City inside it spread into Europe.",
+   "peak": 60
+  },
+  "solo": {
+   "why": "On his debut, teleported into an embassy in West Germany and killed the terrorists inside."
+  },
+  "lockheed": {
+   "why": "Saved Kitty Pryde from the alien Brood in his very first appearance."
+  },
+  "big-wheel": {
+   "why": "Drove a giant armed wheel straight up the side of a building to run down his blackmailer."
+  },
+  "longshot": {
+   "why": "Led a slave revolt against Mojo, the TV tyrant who ruled his world and made him perform."
+  },
+  "rachel-summers": {
+   "why": "Escaped a future ruled by mutant-hunting robots when the Phoenix Force pulled her back in time."
+  },
+  "karnilla": {
+   "why": "Slipped a ring on Hela's finger mid-ceremony and became co-ruling queen of Hel."
+  },
+  "black-tarantula": {
+   "why": "Was cut down by Bullseye's playing card in a prison riot, yet lived to walk out of Ryker's."
+  },
+  "krakoa": {
+   "why": "Trapped the original X-Men to feed on them, until a new team's attack blasted it into space."
+  },
+  "sphinx": {
+   "why": "Lost a magic duel to Moses, then found immortality and wandered the Earth for thousands of years."
+  },
+  "satannish": {
+   "why": "Came out of captivity during the Secret Invasion and destroyed the Skrulls who had invaded Avalon."
+  },
+  "abigail-brand": {
+   "why": "Ran S.W.O.R.D., Earth's space agency, for Krakoa while secretly working for its enemy Orchis."
+  },
+  "beyonders": {
+   "why": "Three of them together killed the Living Tribunal, and their race wiped out nearly every Celestial."
+  },
+  "shuma-gorath": {
+   "why": "Began to emerge through the Ancient One's mind, and Strange had to end his master's life to stop it.",
+   "base": 81,
+   "peak": 88
+  },
+  "grandmaster": {
+   "whyPeak": null,
+   "peak": 70,
+   "peakForm": null
+  },
+  "vulcan": {
+   "why": "Killed the Shi'ar emperor, took the throne for himself and led the empire into war with the Kree."
+  },
+  "stardust": {
+   "why": "Hunted Beta Ray Bill's people for Galactus and fought Bill when he stood in the way."
+  },
+  "count-nefaria": {
+   "why": "Battered the Avengers with three villains' powers at once, and stopped Thor's hammer with one hand."
+  },
+  "hala-the-accuser": {
+   "why": "Went after Gamora on Spartax and got the upper hand on the Guardians before they rallied to beat her."
+  },
+  "mandarin": {
+   "why": "Beat and captured Iron Man more than once, armed with ten alien rings."
+  },
+  "supergiant": {
+   "why": "Seized Black Bolt's mind and used him to arm the heroes' doomsday bombs hidden in Wakanda."
+  },
+  "awesome-android": {
+   "why": "Copies one power at a time from anyone it touches, and was built to take on the Fantastic Four."
+  },
+  "jennifer-kale": {
+   "why": "As a young witch she opened a portal with her grandfather's spellbook and the Man-Thing saved her."
+  },
+  "terminatrix": {
+   "why": "Disguised herself as Kang and secretly ran his empire while he lay in stasis."
+  },
+  "doctor-spectrum": {
+   "first": {
+    "issue": "Avengers #85",
+    "year": 1971
+   }
+  },
+  "morg": {
+   "why": "Killed Nova, the herald he replaced, blasting her in the back just when he seemed beaten."
+  },
+  "cosmic-cube-kubik": {
+   "why": "Attacked the Beyonder and destroyed his mortal body, though the cosmic brawl went on."
+  },
+  "patriot": {
+   "why": "Led the Young Avengers before he had real powers; his grandfather's blood gave him them later."
+  },
+  "throg": {
+   "why": "Already stuck as a frog, he lifted a sliver of Mjolnir and gained a tiny hammer and thunder."
+  },
+  "power-princess": {
+   "why": "Left her hidden island as its envoy and fought in World War II, years before the Squadron."
+  },
+  "polaris": {
+   "why": "Charged up by the X-Men, she used magnetism to hurl the living island Krakoa into space."
+  },
+  "moonstone": {
+   "whyPeak": "On Counter-Earth she absorbed a second moonstone and gained far wider control of gravity."
+  },
+  "logos": {
+   "why": "Took the dead Living Tribunal's place and wiped out every surviving Celestial but one."
+  },
+  "phoenix-force": {
+   "why": "With Jean Grey, hunted the god Enigma through time and left him trapped forever in the act of dying.",
+   "peak": 93,
+   "peakForm": "Full power in the White Hot Room",
+   "whyPeak": "Outclassed even the Beyonder when he faced it inside its own realm in Defenders: Beyond."
+  },
+  "abraxas": {
+   "why": "Went from reality to reality killing each one's Galactus, then sent one giant severed head to Earth."
+  },
+  "mimic": {
+   "whyPeak": null,
+   "peak": 40,
+   "peakForm": null
+  },
+  "captain-universe": {
+   "why": "Ended the Avengers' fight on Mars: Ex Nihilo gave way to her, and she destroyed the robot Aleph."
+  },
+  "enchantress": {
+   "why": "Joined Zemo's Masters of Evil and hypnotized Thor into attacking his own Avengers."
+  },
+  "quicksilver": {
+   "why": "Convinced his sister Wanda to remake the whole world in House of M."
+  },
+  "betty-ross": {
+   "whyPeak": "As the red gamma bruiser Red She-Hulk, she has brawled with She-Hulk and starred in her own comic."
+  },
+  "living-laser": {
+   "why": "Became a being of living light who can fly, fire lasers, cast holograms and turn solid."
+  },
+  "phyla-vell": {
+   "why": "In the Annihilation war she fought to save Moondragon and took the Quantum Bands back from Annihilus."
+  },
+  "puma": {
+   "whyPeak": "Reached perfect harmony with the universe to face the Beyonder, then lost that power to self-doubt."
+  },
+  "scream": {
+   "line": "A security guard who volunteered to host one of Venom's offspring in a lab experiment.",
+   "why": "One of five new symbiote guardians, she fought Spider-Man and Venom with living, grasping hair."
+  },
+  "banshee": {
+   "why": "Screamed so hard to stop an earthquake machine that he wrecked his sonic powers for a long while."
+  },
+  "sage": {
+   "why": "Posed for years as an aide inside the Hellfire Club while secretly spying for Professor X."
+  },
+  "beetle": {
+   "why": "Got voted boss of Boomerang's crooked Sinister Six in Superior Foes of Spider-Man."
+  },
+  "knull": {
+   "peak": 86,
+   "peakForm": "King in All",
+   "whyPeak": "Killed Hela, took back his darkness and joined it with stolen light powers in one body."
+  },
+  "hela": {
+   "peak": 79,
+   "peakForm": "Queen in Black",
+   "whyPeak": "Drained the caged Knull's powers and led his symbiote army to invade Earth."
+  },
+  "venom": {
+   "whyPeak": "Took over the whole symbiote hive after killing Knull with a borrowed cosmic power."
+  },
+  "hulk": {
+   "base": 66
+  },
+  "namor": {
+   "base": 55,
+   "peak": 55,
+   "why": "Has fought the Hulk about even for decades and sent the ocean against New York."
+  },
+  "captain-america": {
+   "base": 27,
+   "peak": 27
+  },
+  "spider-man": {
+   "peak": 44,
+   "peakForm": "Nothing held back",
+   "whyPeak": "Knocked out Firelord, a former herald of Galactus, with nothing but his fists."
+  },
+  "iron-man": {
+   "peak": 62,
+   "peakForm": "Whole suit in one punch",
+   "whyPeak": "Poured all the power in his armor into one punch and knocked the Hulk out cold."
+  },
+  "thane": {
+   "peak": 57,
+   "peakForm": null,
+   "whyPeak": null
+  },
+  "red-hulk": {
+   "peak": 67,
+   "peakForm": "Burning at full heat",
+   "whyPeak": "Dragged Thor into space and beat him down with his own hammer."
+  },
+  "angela": {
+   "base": 63,
+   "peak": 63
+  },
+  "ulik": {
+   "base": 54,
+   "peak": 54
+  },
+  "malekith": {
+   "base": 55,
+   "peak": 55
+  },
+  "speed": {
+   "base": 36,
+   "peak": 36
+  },
+  "iron-lad": {
+   "base": 48,
+   "peak": 48
+  },
+  "scarlet-centurion": {
+   "base": 50,
+   "peak": 50
+  },
+  "thor": {
+   "why": "Killed the Midgard Serpent, big enough to circle the Earth, though the fight crushed his body."
+  },
+  "cyclops": {
+   "peak": 78,
+   "peakForm": "Dark Phoenix",
+   "whyPeak": "Took the whole Phoenix Force for himself in Avengers vs. X-Men and killed Professor X."
+  },
+  "emma-frost": {
+   "peak": 72,
+   "peakForm": "Phoenix Five",
+   "whyPeak": "Carried a fifth of the Phoenix Force in Avengers vs. X-Men, until Cyclops took it from her."
+  },
+  "cypher": {
+   "peak": 15,
+   "peakForm": null,
+   "whyPeak": null
+  },
+  "blue-marvel": {
+   "name": "Blue Marvel",
+   "real": "Adam Brashear",
+   "side": "hero",
+   "origin": "mutate",
+   "home": "new-york-city",
+   "world": "earth-616",
+   "groups": [],
+   "base": 64,
+   "peak": 64,
+   "why": "Beat the runaway Anti-Man, a being of antimatter, and later faced Sentry head on.",
+   "line": "A scientist turned living antimatter reactor, asked to retire in 1962 because he is Black.",
+   "powers": [
+    "Antimatter energy",
+    "Flight",
+    "Strength",
+    "Genius"
+   ],
+   "grid": [
+    6,
+    6,
+    5,
+    6,
+    6,
+    4
+   ],
+   "gridSource": "estimate",
+   "first": {
+    "issue": "Adam: Legend of the Blue Marvel #1",
+    "year": 2008
+   },
+   "wiki": "Blue Marvel",
+   "look": {
+    "body": "human",
+    "build": "broad",
+    "skin": "#5a3a28",
+    "hair": "crop",
+    "hairColor": "#1a1210",
+    "mask": "none",
+    "eyes": "plain",
+    "eyeColor": "#17120f",
+    "suit": "#1c3f9e",
+    "trim": "#e8e8ee",
+    "cape": null,
+    "extras": [
+     "beard"
+    ],
+    "extraColor": "#1a1210"
+   },
+   "rivals": [
+    "sentry"
+   ]
+  },
+  "thunderstrike": {
+   "name": "Thunderstrike",
+   "real": "Eric Masterson",
+   "side": "hero",
+   "origin": "magic",
+   "home": "new-york-city",
+   "world": "earth-616",
+   "groups": [
+    "avengers"
+   ],
+   "base": 56,
+   "peak": 56,
+   "why": "An architect who stood in for Thor, then fought on with an enchanted mace of his own.",
+   "line": "A single father who carried the power of Thor and earned his own name.",
+   "powers": [
+    "Enchanted mace",
+    "Flight",
+    "Strength"
+   ],
+   "grid": [
+    2,
+    6,
+    4,
+    6,
+    5,
+    4
+   ],
+   "gridSource": "estimate",
+   "first": {
+    "issue": "Thor #391",
+    "year": 1988
+   },
+   "wiki": "Eric Masterson",
+   "look": {
+    "body": "human",
+    "build": "broad",
+    "skin": "#e8b48c",
+    "hair": "ponytail",
+    "hairColor": "#c98a3a",
+    "mask": "none",
+    "eyes": "plain",
+    "eyeColor": "#17120f",
+    "suit": "#2b2b33",
+    "trim": "#d8a531",
+    "cape": null,
+    "extras": [
+     "beard"
+    ],
+    "extraColor": "#c98a3a"
+   },
+   "rivals": [
+    "thor"
+   ]
+  },
+  "gilgamesh": {
+   "name": "Gilgamesh",
+   "real": "The Forgotten One",
+   "side": "hero",
+   "origin": "eternal",
+   "home": "olympia",
+   "world": "earth-616",
+   "groups": [
+    "eternals",
+    "avengers"
+   ],
+   "base": 58,
+   "peak": 58,
+   "why": "An Eternal so strong that people took his deeds for those of Gilgamesh and Hercules.",
+   "line": "An outcast Eternal remembered in myth under other people's names.",
+   "powers": [
+    "Strength",
+    "Flight",
+    "Eternal life"
+   ],
+   "grid": [
+    3,
+    7,
+    4,
+    6,
+    4,
+    5
+   ],
+   "gridSource": "estimate",
+   "first": {
+    "issue": "Eternals #13",
+    "year": 1977
+   },
+   "wiki": "Gilgamesh (comics)",
+   "look": {
+    "body": "human",
+    "build": "broad",
+    "skin": "#d9a27a",
+    "hair": "long",
+    "hairColor": "#1a1210",
+    "mask": "none",
+    "eyes": "plain",
+    "eyeColor": "#17120f",
+    "suit": "#7a3b1e",
+    "trim": "#d8a531",
+    "cape": null,
+    "extras": [
+     "beard"
+    ],
+    "extraColor": "#1a1210"
+   },
+   "rivals": []
+  }
+ }
+}

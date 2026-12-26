@@ -1,0 +1,68 @@
+{
+ "characters": {
+  "black-widow": {
+   "why": "Led the Avengers for a stretch of the 1990s with no flight, armor or godlike strength to lean on.",
+   "_was": {
+    "why": "Led the Avengers in the 1990s without a single superpower to fall back on."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Black_Widow_(Natasha_Romanova) : led the Avengers after Avengers #343 (1992), and Red Room biochemical modification improved her physical abilities, so 'without a single superpower' is wrong",
+   "_sure": "high"
+  },
+  "kingpin": {
+   "why": "Learned Daredevil's name and used it to take his money, career and home, piece by piece.",
+   "_was": {
+    "why": "Learned Daredevil's name and took his life apart piece by piece without throwing a punch."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Born_Again_(comics) : Kingpin ruins Matt's finances, career and home, but then brutally beats him in his office, so 'without throwing a punch' is wrong",
+   "_sure": "high"
+  },
+  "deadpool": {
+   "why": "Wolverine cut off his head; a friend set it back on his shoulders and he healed and carried on.",
+   "_was": {
+    "why": "Has been reduced to a severed head and still grew back, joking the whole time."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Cable_%26_Deadpool : Wolverine decapitates him, Bob puts the head back; no source found for a body regrown from a severed head",
+   "_sure": "high"
+  },
+  "jean-grey": {
+   "why": "Flew a damaged space shuttle home through lethal radiation, risking her life to save her friends.",
+   "_was": {
+    "why": "Shielded a falling space shuttle from deadly radiation with her mind to save her friends."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Jean_Grey : she pilots the damaged shuttle and takes fatal radiation; the article has no mention of shielding the whole shuttle",
+   "_sure": "medium"
+  },
+  "loki": {
+   "whyPeak": "Rewrote a fated story and lived through the death of the whole Multiverse in Secret Wars.",
+   "_was": {
+    "whyPeak": "Stepped outside the story as the multiverse ended and came back alive."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Loki_(Marvel_Comics) : Loki survives the final incursion and rewrites their own destiny; nothing says Loki stepped outside the story and 'came back alive'",
+   "_sure": "medium"
+  },
+  "green-goblin": {
+   "whyPeak": "Merged with Carnage and went after everyone Peter loved; Flash Thompson died helping stop him.",
+   "_was": {
+    "whyPeak": "Merged with Carnage and grew so deadly that Peter offered to quit being Spider-Man."
+   },
+   "_evidence": "https://www.cbr.com/spider-man-green-goblin-fight-red-goblin-debut/ : search coverage of Amazing Spider-Man #798-800: Osborn makes the quit offer to Peter, not Peter to Osborn; Flash dies in #800",
+   "_sure": "medium"
+  },
+  "human-torch": {
+   "whyPeak": "Releases all his stored heat in one nova blast that leaves him spent.",
+   "_was": {
+    "whyPeak": "Flares as hot as a small star for one spent-everything burst."
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Human_Torch : comics search results describe a nova burst releasing stored energy, then needing rest; no source found for 'hot as a small star'",
+   "_sure": "medium"
+  },
+  "iron-fist": {
+   "why": "Won his power by defeating the dragon Shou-Lao and plunging his hands into its molten heart.",
+   "_was": {
+    "why": "Won his power by striking the dragon Shou-Lao and plunging his hands into its molten heart."
+   },
+   "_evidence": "https://wikipedia.com/wiki/Shao_Lao : Danny fights Shou-Lao until the dragon dies, then plunges his fists into its molten heart; he did not merely strike it",
+   "_sure": "high"
+  }
+ }
+}

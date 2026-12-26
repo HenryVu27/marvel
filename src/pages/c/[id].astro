@@ -1,0 +1,4 @@
+---
+import Person from '../../components/Person.astro'; import { db } from '../../lib/db.mjs'; export const getStaticPaths = () => db.characters.map((o) => ({ params: { id: o.id }, props: { o } }));
+---
+<Person o={Astro.props.o} />

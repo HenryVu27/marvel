@@ -1,0 +1,8 @@
+---
+import Base from '../../layouts/Base.astro'; import { FIGHTS, slug, who, V, shown, tint } from '../../lib/db.mjs';
+---
+<Base here="/versus" title="Who would win? Pick any two Marvel characters" desc="Choose two characters, comics or movies, and see who wins and by how much." image="/og/versus.png" theme="#f04e98"><main class="arena"><h1 class="sr">Who would win</h1>
+<form class="corner" id="corner" autocomplete="off">{['a', 'b'].map((k, i) => <div class="find in"><input id={'in-' + k} type="search" placeholder={i ? 'Second fighter' : 'First fighter'} aria-label={i ? 'Second fighter' : 'First fighter'} role="combobox" aria-expanded="false" aria-controls={'l-' + k} aria-autocomplete="list" spellcheck="false" /><ul id={'l-' + k} role="listbox" aria-label="Fighters" hidden></ul></div>)}<button class="btn" type="button" id="dice">Surprise me</button></form>
+<div id="ring" data-v={V} data-fights={JSON.stringify(FIGHTS)}></div><div class="again"><button class="btn" type="button" id="share">Share this fight</button></div>
+<section class="band" style="background:#fff;border-top:var(--line)"><div class="wrap"><h2>Big arguments</h2><ul class="bouts">{FIGHTS.slice(0, 60).map(([a, b]) => { const A = shown(who(a)), B = shown(who(b)); return <li><a href={`/versus/${slug(a, b)}`}><span style={`--t:${tint(A.base)}`}><img src={`/p/${a}.webp?v=${V}`} alt="" width="58" height="58" loading="lazy" /></span><b>{A.name} vs {B.name}</b><span style={`--t:${tint(B.base)}`}><img src={`/p/${b}.webp?v=${V}`} alt="" width="58" height="58" loading="lazy" /></span></a></li>; })}</ul></div></section></main></Base>
+<script>import '../../scripts/versus.js'; import '../../scripts/share.js';</script>

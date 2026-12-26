@@ -1,0 +1,58 @@
+{
+ "characters": {
+  "star-lord": {
+   "whyPeak": "Came back from a long exile as Master of the Sun, channelling solar power through his element gun.",
+   "_was": "Came back from a long exile able to channel elemental power without his gun.",
+   "_evidence": "https://en.wikipedia.org/wiki/Star-Lord says as Master of the Sun he powers the Element Gun himself; no source shows him doing without the gun.",
+   "_sure": "medium"
+  },
+  "drax": {
+   "whyPeak": "His first body could fly and fire blasts of cosmic energy while he hunted Thanos.",
+   "_was": "His first, bigger body flew and fired cosmic blasts while hunting Thanos.",
+   "_evidence": "https://en.wikipedia.org/wiki/Drax_the_Destroyer lists flight and cosmic energy blasts for the original body; 'bigger' is not supported.",
+   "_sure": "medium"
+  },
+  "red-skull": {
+   "first": {
+    "issue": "Captain America Comics #1",
+    "year": 1941
+   },
+   "_was": {
+    "issue": "Captain America Comics #7",
+    "year": 1941
+   },
+   "_evidence": "https://en.wikipedia.org/wiki/Red_Skull says Marvel has since revealed Johann Shmidt's first appearance was Captain America Comics #1, not #7.",
+   "_sure": "medium"
+  },
+  "dormammu": {
+   "whyPeak": "Merged with Ego the Living Planet and led an army of Mindless Ones to invade the galaxy.",
+   "_was": "Challenged Eternity and shook the universe before the battle was broken off.",
+   "_evidence": "https://www.marvel.com/articles/comics/last-annihilation-history-dormammu-guardians-of-the-galaxy-16 describes The Last Annihilation (2021). The old 'battle was broken off' is wrong for Strange Tales #146, where Dormammu is defeated.",
+   "_sure": "high"
+  },
+  "the-beyonder": {
+   "why": "Cleared away a galaxy to build a battle planet, then dragged heroes and villains there to fight.",
+   "_was": "Wiped out a galaxy on a whim just to prove he could, then kidnapped heroes to watch them fight.",
+   "_evidence": "https://comicvine.gamespot.com/secret-wars/39-40978/ plot summary of Secret Wars #1: a galaxy is destroyed and Battleworld assembled. The 'just to prove he could' motive is unsupported.",
+   "_sure": "medium"
+  },
+  "franklin-richards": {
+   "line": "Reed and Sue's son, born with the power to create whole worlds.",
+   "_was": "Reed and Sue's son, a mutant who can create whole worlds.",
+   "_evidence": "https://comicbookherald.com/krakin-krakoa-121-omega-level-retcon-dan-slotts-franklin-richards-isnt-a-mutant: Fantastic Four #26 (2020) revealed he was never a mutant.",
+   "_sure": "high"
+  },
+  "the-leader": {
+   "whyPeak": "Used gamma's hellish Green Door to seize control of the Hulk from inside (Immortal Hulk).",
+   "_was": "Invaded Hulk's mind through gamma's hellish doorway and stole his strength (Immortal Hulk).",
+   "_evidence": "https://en.wikipedia.org/wiki/Leader_(character) says he uses the Green Door to take over the Hulk; no source found for him stealing Hulk's strength.",
+   "_sure": "medium"
+  },
+  "electro": {
+   "whyPeak": "Became a living thunderbolt that crossed the city in seconds through wires and appliances.",
+   "_was": "Overloaded into pure electricity, hard to touch and able to drain a city grid.",
+   "_evidence": "https://them0vieblog.com/2014/04/07/the-amazing-spider-man-the-gauntlet-electro-power-to-the-people-reviewretrospective/ and https://en.wikipedia.org/wiki/Electro_(Marvel_Comics) on The Gauntlet. 'Drain a city grid' as this form is unsupported.",
+   "_sure": "medium"
+  }
+ }
+}

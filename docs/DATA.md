@@ -70,7 +70,8 @@ Colours are hex and should match the best-known costume. Our kit draws it, so on
 ## The score
 `base` = how the character is usually shown. `peak` = strongest form that is truly theirs in main continuity, not a
 one-page joke, a What If, or a borrowed relic everyone else could also pick up (Infinity Gauntlet, Heart of the
-Universe do not count for a peak, except Thanos, whose story it is: say so in peakForm).
+Universe do not count for a peak, except Thanos, whose story it is: say so in peakForm). Borrowed power counts only when
+the character carried it through a whole story under a name of its own: the Phoenix hosts, God Emperor Doom, King in Black.
 
 | Tier | Score | Name | What it can affect at normal strength |
 |---|---|---|---|
@@ -91,16 +92,16 @@ counts for half a tier, not a whole one. Mind control and reality warping count 
 
 ### Anchors: these are fixed, score everyone else against them
 Comics base/peak: aunt-may 3, mary-jane 6, nick-fury 15, hawkeye 17, punisher 16, black-widow 17, daredevil 20,
-shang-chi 25/38, black-panther 26/45, captain-america 23, wolverine 29, spider-man 33/58 (Captain Universe), luke-cage 31, beast 27,
-venom 37/72 (King in Black), cyclops 41, iceman 48/62, she-hulk 50, colossus 40, thing 46, iron-man 47/64, namor 52,
+shang-chi 25/38, black-panther 26/45, captain-america 27, wolverine 29, spider-man 33/44 (nothing held back), luke-cage 31, beast 27,
+venom 37/72 (King in Black), cyclops 41/78 (Dark Phoenix), iceman 48/62, she-hulk 50, colossus 40, thing 46, iron-man 47/62, namor 55,
 storm 56/68, magneto 60/67, vision 55, professor-x 56/68 (Onslaught is separate), doctor-doom 57/93 (God Emperor), captain-marvel 63/70,
-hulk 62/75 (Worldbreaker, Immortal), thor 70/85, hercules 62, loki 58/82, doctor-strange 66/82, scarlet-witch 66/88,
-jean-grey 58/89 (Phoenix), gladiator 67, silver-surfer 73, thanos 72/92 (Infinity Gauntlet), odin 79, sentry 72/80 (The Void), hela 71,
-dormammu 81, mephisto 77, surtur 78, galactus 84, franklin-richards 78/93, knull 81, celestials 85, phoenix-force 89, eternity 91,
-the-beyonder 93/96, molecule-man 72/94, living-tribunal 97, the-one-above-all 100.
+hulk 66/75 (Worldbreaker, Immortal), thor 70/85, hercules 62, loki 58/82, doctor-strange 66/82, scarlet-witch 66/88,
+jean-grey 58/89 (Phoenix), gladiator 67, silver-surfer 73, thanos 72/92 (Infinity Gauntlet), odin 79, sentry 72/80 (The Void), hela 71/79 (Queen in Black),
+dormammu 81, mephisto 77, surtur 78, galactus 84, franklin-richards 78/93, knull 81/86, celestials 85, phoenix-force 89/93, eternity 91,
+the-beyonder 84/96, molecule-man 72/94, living-tribunal 97, the-one-above-all 100.
 MCU scale is the same table. MCU anchors base: black-widow 16, hawkeye 16, captain-america 24, black-panther 26,
-spider-man 32, winter-soldier 24, ant-man 28, iron-man 45, vision 52, hulk 48, thor 63, captain-marvel 62,
-doctor-strange 58, scarlet-witch 64 (peak 80 with the Darkhold), thanos 55 (peak 84 with six stones), hela 62, ego 66, dormammu 80,
+spider-man 32, winter-soldier 24, ant-man 28, iron-man 45, vision 52, hulk 54, thor 63, captain-marvel 62,
+doctor-strange 58, scarlet-witch 64 (peak 80 with the Darkhold), thanos 64 (peak 84 with six stones), hela 65, ego 66, dormammu 80,
 arishem 82, loki 33 (peak 90 at the end of Loki season 2), he-who-remains 62.
 If you believe an anchor is wrong, keep it and say so in your final report with evidence.
 

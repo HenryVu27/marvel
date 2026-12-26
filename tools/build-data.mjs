@@ -6,6 +6,8 @@ const read = (f) => JSON.parse(fs.readFileSync(f)); const kinds = {};
 for (const f of fs.readdirSync(P).filter((f) => f.endsWith('.json')).sort()) (kinds[f.split('.')[0]] ??= []).push(...read(path.join(P, f)));
 const fix = fs.existsSync(path.join(root, 'data/overrides.json')) ? read(path.join(root, 'data/overrides.json')) : {};
 for (const k in fix) for (const id in fix[k]) { const o = (kinds[k] ||= []).find((o) => o.id === id); if (fix[k][id] === null) kinds[k] = kinds[k].filter((o) => o.id !== id); else if (o) Object.assign(o, fix[k][id]); else kinds[k].push({ id, ...fix[k][id] }); }
+for (const [g, out] of Object.entries({ 'x-men': ['apocalypse', 'exodus', 'legion'] })) for (const c of kinds.characters) if (out.includes(c.id)) c.groups = c.groups.filter((x) => x !== g);
+for (const id of ['blue-marvel', 'america-chavez', 'monica-rambeau', 'black-panther', 'captain-marvel']) kinds.characters.find((c) => c.id === id)?.groups.push('ultimates-616');
 const { characters = [], places = [], universes = [], groups = [], relics = [], events = [], titles = [], screen = [] } = kinds;
 const by = (a) => new Map(a.map((o) => [o.id, o])); const C = by(characters), PL = by(places), U = by(universes), G = by(groups), T = by(titles), S = by(screen);
 const fameF = path.join(root, 'data/fame.json'), fame = fs.existsSync(fameF) ? read(fameF) : {};
@@ -20,38 +22,55 @@ for (const c of characters) c.screen = screen.filter((s) => s.comic === c.id).ma
 const kids = new Map(); const add = (p, n) => kids.set(p, [...(kids.get(p) || []), n]);
 for (const p of places) add(p.parent === 'root' || (!PL.has(p.parent) && !U.has(p.parent)) ? 'root' : p.parent, p.id);
 for (const c of characters) add(c.home, 'c:' + c.id);
-const count = (id) => (kids.get(id) || []).reduce((n, k) => n + (k.startsWith('c:') ? 1 : count(k)), 0);
+// film worlds: the MCU gets four rooms, worked out from where the comics version lives; other film worlds hold their people directly
+const top = (id) => { let p = PL.get(id), last = id; while (p) { if (['earth', 'ten-realms', 'yggdrasil', 'asgard'].includes(p.id)) return p.id === 'earth' ? 'earth' : 'asgard'; last = p.parent; if (p.kind === 'galaxy' || p.kind === 'planet' || p.kind === 'station') return 'space'; p = PL.get(p.parent); } return last === 'earth-616' || last === 'root' ? 'beyond' : 'earth'; };
+const ROOMS = [['mcu-earth', 'Earth on screen', 'planet', '#39b8f0', '#1f7a4a', 'city', 'Everyone the films keep on the ground.'], ['mcu-asgard', 'Asgard on screen', 'realm', '#ffd400', '#c9862a', 'throne', 'Gods, giants and one very tired bridge.'], ['mcu-space', 'Space on screen', 'galaxy', '#7a4be0', '#f04e98', 'ring', 'Guardians, Kree and people who own ships.'], ['mcu-beyond', 'Magic and beyond', 'realm', '#1f9e8f', '#ffd400', 'crystal', 'Sorcerers, time cops and gods of stories.']];
+for (const [id, name, kind, color, accent, motif, line] of ROOMS) { const o = { id, name, kind, parent: 'earth-199999', color, accent, motif, line, groups: [], people: [], screenRoom: true }; places.push(o); PL.set(id, o); add('earth-199999', id); }
+for (const s of screen) { if (s.spoiler) continue; const w = U.has(s.world) ? s.world : 'earth-199999'; s.home = w !== 'earth-199999' ? w : 'mcu-' + (s.comic ? top(C.get(s.comic).home) : 'earth'); add(s.home, 's:' + s.id); }
+const isP = (k) => k[1] === ':'; const count = (id) => (kids.get(id) || []).reduce((n, k) => n + (isP(k) ? 1 : count(k)), 0);
 let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 const nodes = []; const tokenR = (c) => 9 + 5 * Math.min(1, c.fame) + (c.base >= 70 ? 1.5 : 0);
 // lay(id): children positions in local units where the node itself has radius 100
 function lay(id, extra = []) {
-  const items = [...(kids.get(id) || []).map((k) => k.startsWith('c:') ? { k, r: tokenR(C.get(k.slice(2))), c: 1 } : { k, r: Math.min(96, 17 + 6.2 * Math.sqrt(count(k))) }), ...extra];
+  const items = [...(kids.get(id) || []).map((k) => isP(k) ? { k, r: tokenR(k[0] === 'c' ? C.get(k.slice(2)) : { fame: C.get(S.get(k.slice(2)).comic)?.fame || 0, base: S.get(k.slice(2)).base }), c: 1 } : { k, r: Math.min(96, 17 + 6.2 * Math.sqrt(count(k))) }), ...extra];
   if (!items.length) return [];
   items.sort((a, b) => (a.c || 0) - (b.c || 0) || b.r - a.r);
   const pad = 2.4; const g = items.map((i) => ({ ...i, r: i.r + pad })); packSiblings(g); const e = packEnclose(g);
-  const room = Math.max(e.r * 1.1, 26), up = e.r * 0.13; const k = 100 / (room + up);
+  const room = Math.max(e.r * 1.05, 24), up = e.r * 0.1; const k = 100 / (room + up);
   return g.map((i) => ({ k: i.k, x: (i.x - e.x) * k, y: (i.y - e.y + up * 0.8) * k, r: (i.r - pad) * k }));
 }
 const T_ = { p: 0, c: 1, u: 2, root: 3 };
-function emit(key, parent, x, y, r) { const i = nodes.length; const isC = key.startsWith('c:');
-  if (isC) { nodes.push([key.slice(2), T_.c, parent, +x.toFixed(2), +y.toFixed(2), +r.toFixed(2)]); return; }
+function emit(key, parent, x, y, r) { const i = nodes.length; const isC = isP(key);
+  if (isC) { nodes.push([key.slice(2), key[0] === 's' ? 4 : T_.c, parent, +x.toFixed(2), +y.toFixed(2), +r.toFixed(2)]); return; }
   nodes.push([key, U.has(key) ? T_.u : T_.p, parent, +x.toFixed(2), +y.toFixed(2), +r.toFixed(2)]); for (const k of lay(key)) emit(k.k, i, k.x, k.y, k.r); }
+// A universe wears one face and one colour family: comics blue, films red, animation green, games orange.
+const FACE = { 'earth-616': 'spider-man', 'earth-199999': 'mcu-iron-man', 'earth-1610': 'maker', 'earth-6160': 'iron-lad', 'earth-295': 'apocalypse', 'earth-811': 'sentinels', 'earth-712': 'squadron-supreme-hyperion', 'earth-2149': 'simon-garth', 'earth-928': 'spider-man-2099', 'earth-691': 'starhawk', 'earth-982': 'arana', 'earth-1602': 'black-widow', 'earth-9997': 'machine-man', 'earth-58163': 'scarlet-witch', 'earth-807128': 'wolverine', 'battleworld-2015': 'doctor-doom', 'counter-earth': 'high-evolutionary', 'earth-4935': 'cable', 'earth-1191': 'bishop', 'earth-31916': 'squadron-supreme-hyperion', 'earth-2301': 'iron-man', 'earth-200111': 'punisher', 'earth-20051': 'hulk', 'earth-1298': 'havok', 'earth-148611': 'star-brand', 'earth-7642': 'watcher-uatu', 'earth-833': 'captain-britain', 'earth-82111': 'peggy-carter', 'earth-838': 'mcu-professor-x-fox', 'earth-617': 'mcu-doctor-strange', 'earth-89521': 'mcu-scarlet-witch', 'earth-15866': 'thing', 'earth-701306': 'daredevil', 'earth-121347': 'ghost-rider', 'earth-400005': 'hulk', 'earth-400083': 'hulk', 'earth-42': 'prowler', 'earth-92131': 'gambit', 'earth-8096': 'ultron', 'earth-12041': 'spider-man', 'earth-26496': 'spider-man', 'earth-11052': 'x-23', 'earth-6799': 'spider-man', 'earth-1048': 'miles-morales', 'earth-30847': 'magneto', 'earth-6109': 'captain-america', 'marvel-rivals': 'doctor-doom', 'earth-9200': 'hulk', 'battlerealm': 'collector', 'earth-58732': 'punisher', 'earth-9602': 'wolverine', 'earth-8101': 'man-ape', 'earth-21798': 'squadron-supreme-hyperion', 'earth-1218': '', 'earth-121698': 'mcu-human-torch-f4-2005', 'earth-9591': 'phil-coulson' };
+const FAM = { comics: ['#3aa0f0', '#5a78f0', '#38bdf8', '#7a8cff', '#2f86d6', '#6cc3ff'], screen: ['#f4433c', '#f0567a', '#e8362f', '#ff6f61', '#d9304f'], animation: ['#35c08a', '#58cf6a', '#1fae8a', '#8bd450'], game: ['#ff8a1a', '#ffa62e', '#ff7043'] };
+universes.forEach((u, i) => { if (!['earth-616', 'earth-199999'].includes(u.id)) { const f = FAM[u.medium]; u.color = f[(i * 7) % f.length]; u.accent = '#17120f'; } const f = FACE[u.id] || u.people[0] || screen.find((s) => s.world === u.id)?.id; u.face = C.has(f) || S.has(f) ? f : null; });
 nodes.push(['root', T_.root, -1, 0, 0, 100]);
-{ // everything: universes in a cluster with the main one in the middle, the places outside existence around it
-  const us = universes.map((u) => ({ k: u.id, r: u.id === 'earth-616' ? 330 : u.id === 'earth-199999' ? 150 : 26 + 11 * (u.fame || 1) + 3 * Math.sqrt(count(u.id)) }));
-  us.sort((a, b) => b.r - a.r); const g = us.map((u) => ({ ...u, r: u.r + 9 })); if (g.length) { packSiblings(g); const cx = g[0].x, cy = g[0].y;
-    const R = Math.max(...g.map((u) => Math.hypot(u.x - cx, u.y - cy) + u.r)); const outer = (kids.get('root') || []); const rest = outer.filter((o) => !['outside-everything', 'below-place'].includes(o));
-    const all = g.map((u) => ({ k: u.k, x: u.x - cx, y: u.y - cy, r: u.r - 9 })); const rr = (id) => 52 + 11 * Math.sqrt(count(id));
-    if (PL.has('outside-everything')) all.push({ k: 'outside-everything', x: 0, y: -R - 190, r: 120 }); if (PL.has('below-place')) all.push({ k: 'below-place', x: 0, y: R + 130, r: 80 });
-    rest.sort((a, b) => count(b) - count(a)); rest.forEach((o, i) => { const side = i % 2 ? 1 : -1, n = Math.floor(i / 2), a = -Math.PI / 2 + side * (0.36 + n * 0.3); const q = R + 40 + rr(o); all.push({ k: o, x: Math.cos(a) * q, y: Math.sin(a) * q, r: rr(o) }); });
-    const M = Math.max(...all.map((o) => Math.hypot(o.x, o.y) + o.r)); for (const o of all) emit(o.k, 0, (o.x / M) * 100, (o.y / M) * 100, (o.r / M) * 100); } }
+// Everything: comics around the main universe on one side, screens around the films on the other, the places outside it all on the rim.
+function everything(tall) {
+  const put = [], free = (x, y, r) => put.every((o) => Math.hypot(o.x - x, o.y - y) > o.r + r + 9); const S_ = (x, y) => tall ? [y, x] : [x, y]; const ax = tall ? 0.8 : 1.3;
+  const near = (k, r, x0, y0, sx = ax, ok = () => true) => { for (let i = 0; i < 9000; i++) { const a = i * 2.399963, d = 5.2 * Math.sqrt(i), x = x0 + Math.cos(a) * d * sx, y = y0 + (Math.sin(a) * d) / sx; if (free(x, y, r) && ok(x, y)) { put.push({ k, x, y, r }); return; } } };
+  const A = { comics: S_(-330, 0), screen: S_(400, -30), animation: S_(520, 200), game: S_(60, 330) }; if (tall) { A.game = [330, -40]; A.animation = [-180, 560]; }
+  put.push({ k: 'earth-616', x: A.comics[0], y: A.comics[1], r: 300 }, { k: 'earth-199999', x: A.screen[0], y: A.screen[1], r: 230 });
+  const rest = universes.filter((u) => !['earth-616', 'earth-199999'].includes(u.id) && !u.spoiler).map((u) => ({ u, r: 30 + 9 * u.fame + 2.5 * Math.sqrt(count(u.id)) })).sort((a, b) => b.r - a.r);
+  for (const { u, r } of rest) near(u.id, r, ...A[u.medium]);
+  const outer = kids.get('root') || [], rr = (id) => 50 + 9 * Math.sqrt(count(id)); let x0 = Math.min(...put.map((o) => o.x - o.r)), x1 = Math.max(...put.map((o) => o.x + o.r)), y0 = Math.min(...put.map((o) => o.y - o.r)), y1 = Math.max(...put.map((o) => o.y + o.r)); const mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+  const rim = outer.filter((o) => !['outside-everything', 'below-place'].includes(o)).sort((a, b) => count(b) - count(a)); const push = (k, r, a) => { for (let q = 0.5; q < 3; q += 0.01) { const x = mx + (Math.cos(a) * (x1 - x0) * q) / 2, y = my + (Math.sin(a) * (y1 - y0) * q) / 2; if (free(x, y, r + 12)) { put.push({ k, x, y, r }); return; } } };
+  if (outer.includes('outside-everything')) push('outside-everything', 105, -Math.PI / 2); if (outer.includes('below-place')) push('below-place', 62, Math.PI / 2 + 0.1);
+  const ang = tall ? [-2.2, -0.95, 2.2, 0.95, -2.75, -0.4, 2.75, 0.4] : [-2.35, -0.8, 2.35, 0.8, -1.95, -1.2, 1.95, 1.15, 2.7, 0.45]; rim.forEach((k, i) => push(k, rr(k), ang[i % ang.length]));
+  x0 = Math.min(...put.map((o) => o.x - o.r)); x1 = Math.max(...put.map((o) => o.x + o.r)); y0 = Math.min(...put.map((o) => o.y - o.r)); y1 = Math.max(...put.map((o) => o.y + o.r)); const M = Math.max(x1 - x0, y1 - y0) / 200; for (const o of put) { o.x = (o.x - (x0 + x1) / 2) / M; o.y = (o.y - (y0 + y1) / 2) / M; o.r /= M; }
+  return { put, box: [(x1 - x0) / M / 2, (y1 - y0) / M / 2] }; }
+const wide = everything(false), tall = everything(true); for (const o of wide.put) emit(o.k, 0, o.x, o.y, o.r);
 
 const db = { characters, places, universes, groups, relics, events, titles, screen };
 const sid = (o) => ({ id: o.id, n: o.name });
-const slim = { nodes,
+const seen = new Set(nodes.map((n) => n[0]));
+const slim = { nodes, box: wide.box, tall: Object.fromEntries(tall.put.map((o) => [o.k, [+o.x.toFixed(2), +o.y.toFixed(2), +o.r.toFixed(2)]])), tallBox: tall.box, face: Object.fromEntries(universes.map((u) => [u.id, u.face])),
   c: Object.fromEntries(characters.map((c) => [c.id, [c.name, c.base, c.peak, c.side[0] === 'a' ? 'x' : c.side[0], c.line, c.why, c.real || '', c.peakForm || '', c.whyPeak || '', c.look.suit, c.origin, c.world]])),
-  s: Object.fromEntries(screen.map((s) => [s.id, [s.name, s.base, s.peak, s.fateSpoiler ? '' : s.fate, s.why, s.peakForm || '', s.whyPeak || '', s.comic || '', s.actor, s.world]])),
-  p: Object.fromEntries([...places, ...universes].map((p) => [p.id, [p.name, p.kind || 'universe', p.color, p.accent, p.motif || '', p.line, p.number || '']])),
+  s: Object.fromEntries(screen.filter((s) => !s.spoiler).map((s) => [s.id, [s.name, s.base, s.spoilerPeak ? s.base : s.peak, s.fateSpoiler ? '' : s.fate, s.why, s.spoilerPeak ? '' : s.peakForm || '', s.spoilerPeak ? '' : s.whyPeak || '', s.comic || '', s.actor, s.world]])),
+  p: Object.fromEntries([...places, ...universes].filter((p) => !p.spoiler).map((p) => [p.id, [p.name, p.kind || 'universe', p.color, p.accent, p.motif || '', p.line, p.number || '']])),
   g: groups.map((g) => [g.id, g.name]), t: titles.map((t) => [t.id, t.title]) };
 fs.mkdirSync(path.join(root, 'src/data'), { recursive: true }); fs.writeFileSync(path.join(root, 'src/data/db.json'), JSON.stringify(db));
 fs.writeFileSync(path.join(root, 'public/atlas.json'), JSON.stringify(slim));

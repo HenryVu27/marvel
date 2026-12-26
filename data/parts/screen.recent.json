@@ -1,0 +1,1021 @@
+[
+ {
+  "id": "mcu-doctor-doom",
+  "comic": "doctor-doom",
+  "name": "Doctor Doom",
+  "actor": "Robert Downey Jr.",
+  "base": 76,
+  "peak": 93,
+  "peakForm": "God Emperor of Battleworld",
+  "why": "Stopped a swing of Thor's axe Stormbreaker with two fingers.",
+  "whyPeak": "Took the heart of the World Tree and forged two universes into one world that he rules.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps",
+   "visionquest",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#c9a18a",
+   "hair": "none",
+   "mask": "faceplate",
+   "eyes": "glow",
+   "suit": "#4a4f57",
+   "trim": "#8b929c",
+   "cape": "#1f5a36",
+   "extras": [
+    "hoodup"
+   ],
+   "maskColor": "#b9c0c9",
+   "maskTrim": "#5d636d",
+   "extraColor": "#1f5a36",
+   "eyeColor": "#7dffb0"
+  }
+ },
+ {
+  "id": "mcu-mister-fantastic",
+  "comic": "mister-fantastic",
+  "name": "Mister Fantastic",
+  "actor": "Pedro Pascal",
+  "base": 24,
+  "peak": 24,
+  "why": "Designed a network of bridges to teleport the whole Earth out of Galactus's path.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a47e",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#1f5fa8",
+   "trim": "#f2f4f7",
+   "cape": null,
+   "extras": [
+    "moustache",
+    "stubble"
+   ],
+   "hairColor": "#3a2a20",
+   "extraColor": "#4a3a30"
+  }
+ },
+ {
+  "id": "mcu-invisible-woman",
+  "comic": "invisible-woman",
+  "name": "Invisible Woman",
+  "actor": "Vanessa Kirby",
+  "base": 52,
+  "peak": 64,
+  "peakForm": "Full strength push",
+  "why": "Held back Galactus with her force fields soon after giving birth.",
+  "whyPeak": "Shoved the planet eater Galactus into a portal to the far side of space.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c9ac",
+   "hair": "bob",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a6cb4",
+   "trim": "#ffffff",
+   "cape": null,
+   "extras": [],
+   "hairColor": "#e3c178"
+  }
+ },
+ {
+  "id": "mcu-human-torch",
+  "comic": "human-torch",
+  "name": "Human Torch",
+  "actor": "Joseph Quinn",
+  "base": 40,
+  "peak": 40,
+  "why": "Outflew a faster than light chase through space and fought the Silver Surfer.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#eab892",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#174f8f",
+   "trim": "#e8eef5",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "hairColor": "#6b4a2e",
+   "extraColor": "#ff8a1e"
+  }
+ },
+ {
+  "id": "mcu-thing",
+  "comic": "thing",
+  "name": "The Thing",
+  "actor": "Ebon Moss-Bachrach",
+  "base": 39,
+  "peak": 39,
+  "why": "Swung a construction crane at Galactus.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "rock",
+   "build": "giant",
+   "skin": "#c4672f",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#1b4c86",
+   "trim": "#f2f4f7",
+   "cape": null,
+   "extras": [
+    "cracks"
+   ],
+   "extraColor": "#7a3a18",
+   "eyeColor": "#7fc4ff"
+  }
+ },
+ {
+  "id": "mcu-franklin-richards",
+  "comic": "franklin-richards",
+  "name": "Franklin Richards",
+  "actor": "Freddie Morrison",
+  "base": 30,
+  "peak": 68,
+  "peakForm": "Newborn miracle",
+  "why": "A baby whose hidden power was enough for Galactus to want him as his replacement.",
+  "whyPeak": "Brought his mother back to life with a touch.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f3cdb4",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#dfe9f5",
+   "trim": "#2a6cb4",
+   "cape": null,
+   "extras": [],
+   "hairColor": "#d8b36a"
+  }
+ },
+ {
+  "id": "mcu-herbie",
+  "comic": null,
+  "name": "H.E.R.B.I.E.",
+  "actor": "Matthew Wood (voice)",
+  "base": 5,
+  "peak": 5,
+  "why": "Helps the family run their home, lab and baby care.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps",
+   "avengers-doomsday"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "robot",
+   "build": "slim",
+   "skin": "#d8d2c2",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#2a6cb4",
+   "trim": "#e0802c",
+   "cape": null,
+   "extras": [],
+   "eyeColor": "#7fe3ff"
+  }
+ },
+ {
+  "id": "mcu-galactus",
+  "comic": "galactus",
+  "name": "Galactus",
+  "actor": "Ralph Ineson",
+  "base": 83,
+  "peak": 83,
+  "why": "Eats whole planets and walked through New York taller than its towers.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#8a7fa8",
+   "hair": "none",
+   "mask": "helmet",
+   "eyes": "glow",
+   "suit": "#3b2f6e",
+   "trim": "#8f6fd6",
+   "cape": null,
+   "extras": [
+    "antlers"
+   ],
+   "maskColor": "#35295f",
+   "maskTrim": "#a98be8",
+   "extraColor": "#6b52b8",
+   "eyeColor": "#ffd9a0"
+  }
+ },
+ {
+  "id": "mcu-shalla-bal",
+  "comic": "shalla-bal",
+  "name": "Silver Surfer",
+  "actor": "Julia Garner",
+  "base": 68,
+  "peak": 68,
+  "why": "Surfed faster than light while chasing the family's ship past a black hole.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c9d1da",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "suit": "#aeb8c4",
+   "trim": "#eef3f8",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-mole-man",
+  "comic": "mole-man",
+  "name": "Mole Man",
+  "actor": "Paul Walter Hauser",
+  "base": 8,
+  "peak": 8,
+  "why": "Rules an underground nation and sheltered New Yorkers there from Galactus.",
+  "world": "earth-828",
+  "titles": [
+   "the-fantastic-four-first-steps"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b492",
+   "hair": "curly",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#6b5a3e",
+   "trim": "#3f3424",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "hairColor": "#5a3d26",
+   "extraColor": "#3f3424"
+  }
+ },
+ {
+  "id": "mcu-sentry",
+  "comic": "sentry",
+  "name": "Sentry",
+  "actor": "Lewis Pullman",
+  "base": 74,
+  "peak": 82,
+  "peakForm": "The Void",
+  "why": "Beat the whole Thunderbolts team alone and tore off Bucky's metal arm.",
+  "whyPeak": "As his dark side, he swallowed much of New York and trapped people in their worst memories.",
+  "world": "earth-199999",
+  "titles": [
+   "thunderbolts",
+   "avengers-doomsday"
+  ],
+  "fate": "unknown",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#efc3a2",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#d9a92b",
+   "trim": "#1d2e5a",
+   "cape": "#1b2a55",
+   "extras": [],
+   "hairColor": "#e6c35c",
+   "eyeColor": "#ffe27a"
+  }
+ },
+ {
+  "id": "mcu-haazareth-witches",
+  "comic": null,
+  "name": "Haazareth Witches",
+  "actor": "Josie Pocock, Katya Hazel Boirand, Kendal Olivia Barrett",
+  "base": 56,
+  "peak": 56,
+  "why": "Froze Sue Storm mid-attack and got inside the heads of heroes to stop them.",
+  "world": "earth-199999",
+  "titles": [
+   "avengers-doomsday"
+  ],
+  "fate": "unknown",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9d3c6",
+   "hair": "long",
+   "mask": "hood",
+   "eyes": "glow",
+   "suit": "#2b1740",
+   "trim": "#3fd1a0",
+   "cape": null,
+   "extras": [],
+   "hairColor": "#111018",
+   "maskColor": "#2b1740",
+   "maskTrim": "#8d5bd1",
+   "eyeColor": "#c69bff"
+  }
+ },
+ {
+  "id": "mcu-james-rogers",
+  "comic": null,
+  "name": "James Rogers",
+  "actor": "Wesley Holloway",
+  "base": 2,
+  "peak": 2,
+  "why": "The young son of Steve Rogers and Peggy Carter, taken by Doom for his ritual.",
+  "world": "earth-828",
+  "titles": [
+   "avengers-doomsday"
+  ],
+  "fate": "dead",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c4a0",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4d6b8a",
+   "trim": "#e8e0cc",
+   "cape": null,
+   "extras": [],
+   "hairColor": "#a06c38"
+  }
+ },
+ {
+  "id": "mcu-ruth-bat-seraph",
+  "comic": null,
+  "name": "Ruth Bat-Seraph",
+  "actor": "Shira Haas",
+  "base": 18,
+  "peak": 18,
+  "why": "A former Black Widow who goes hand to hand beside soldiers twice her size.",
+  "world": "earth-199999",
+  "titles": [
+   "captain-america-brave-new-world"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9b996",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#22252b",
+   "trim": "#7a828c",
+   "cape": null,
+   "extras": [],
+   "hairColor": "#2a1c14"
+  }
+ },
+ {
+  "id": "mcu-sidewinder",
+  "comic": null,
+  "name": "Sidewinder",
+  "actor": "Giancarlo Esposito",
+  "base": 15,
+  "peak": 15,
+  "why": "Ran a hit squad that came close to killing Captain America.",
+  "world": "earth-199999",
+  "titles": [
+   "captain-america-brave-new-world"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#a66f4c",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2e3a2c",
+   "trim": "#8a8f6a",
+   "cape": null,
+   "extras": [
+    "goatee"
+   ],
+   "hairColor": "#3b3b3b",
+   "extraColor": "#6f6f6f"
+  }
+ },
+ {
+  "id": "mcu-muse",
+  "comic": null,
+  "name": "Muse",
+  "actor": "Hunter Doohan",
+  "base": 14,
+  "peak": 14,
+  "why": "A masked killer who painted city murals with his victims' blood.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil-born-again"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e6bfa3",
+   "hair": "none",
+   "mask": "full",
+   "eyes": "none",
+   "suit": "#d8d6d0",
+   "trim": "#8f1d1d",
+   "cape": null,
+   "extras": [
+    "hoodup"
+   ],
+   "maskColor": "#f4f2ee",
+   "maskTrim": "#111111",
+   "extraColor": "#c9c6bd"
+  }
+ },
+ {
+  "id": "mcu-white-tiger",
+  "comic": "white-tiger",
+  "name": "White Tiger",
+  "actor": "Kamar de los Reyes",
+  "base": 19,
+  "peak": 19,
+  "why": "A street vigilante whose amulet let him fight off attackers, until he was shot.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil-born-again"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#b98260",
+   "hair": "none",
+   "mask": "cowl",
+   "eyes": "slit",
+   "suit": "#eeeae2",
+   "trim": "#1c1c1c",
+   "cape": null,
+   "extras": [
+    "gem",
+    "catears"
+   ],
+   "maskColor": "#eeeae2",
+   "maskTrim": "#222222",
+   "extraColor": "#4fe08a",
+   "eyeColor": "#f2c230"
+  }
+ },
+ {
+  "id": "mcu-mr-charles",
+  "comic": null,
+  "name": "Mr. Charles",
+  "actor": "Matthew Lillard",
+  "base": 7,
+  "peak": 7,
+  "why": "A government fixer who bargains with Fisk and recruits killers like Bullseye.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil-born-again-season-2"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b995",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2c3440",
+   "trim": "#a8b0bc",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "hairColor": "#8a6a48",
+   "extraColor": "#7a6048"
+  }
+ },
+ {
+  "id": "mcu-ma-gnucci",
+  "comic": null,
+  "name": "Ma Gnucci",
+  "actor": "Judith Light",
+  "base": 5,
+  "peak": 5,
+  "why": "A crime boss who put a bounty on the Punisher and sent a neighbourhood after him.",
+  "world": "earth-199999",
+  "titles": [
+   "the-punisher-one-last-kill"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e7bfa6",
+   "hair": "bob",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a1f2e",
+   "trim": "#b08d57",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "hairColor": "#c9c4bd",
+   "extraColor": "#2a2a2a"
+  }
+ },
+ {
+  "id": "mcu-hood",
+  "comic": null,
+  "name": "The Hood",
+  "actor": "Anthony Ramos",
+  "base": 33,
+  "peak": 33,
+  "why": "His cursed cloak let him turn invisible, shrug off bullets and take over a man's body.",
+  "world": "earth-199999",
+  "titles": [
+   "ironheart"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#c58a66",
+   "hair": "short",
+   "mask": "hood",
+   "eyes": "plain",
+   "suit": "#2a2226",
+   "trim": "#8a1c24",
+   "cape": "#8a1622",
+   "extras": [
+    "stubble"
+   ],
+   "hairColor": "#1d1410",
+   "maskColor": "#9b1b26",
+   "maskTrim": "#d0a04a",
+   "extraColor": "#2a1a14"
+  }
+ },
+ {
+  "id": "mcu-mephisto",
+  "comic": "mephisto",
+  "name": "Mephisto",
+  "actor": "Sacha Baron Cohen",
+  "base": 76,
+  "peak": 76,
+  "why": "A devil who trades power for souls and can bring back the dead on request.",
+  "world": "earth-199999",
+  "titles": [
+   "ironheart"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a184",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#5a0f16",
+   "trim": "#e0b04a",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "flames"
+   ],
+   "hairColor": "#2a1612",
+   "extraColor": "#c8321e",
+   "eyeColor": "#ff5a2a"
+  }
+ },
+ {
+  "id": "mcu-zelma-stanton",
+  "comic": null,
+  "name": "Zelma Stanton",
+  "actor": "Regan Aliyah",
+  "base": 22,
+  "peak": 22,
+  "why": "A young sorcery student who helps rebuild Riri's armor with magic.",
+  "world": "earth-199999",
+  "titles": [
+   "ironheart"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#8a5a3e",
+   "hair": "braid",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3d5c4a",
+   "trim": "#d9a441",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "hairColor": "#17100c",
+   "extraColor": "#d9a441"
+  }
+ },
+ {
+  "id": "mcu-wonder-man",
+  "comic": "wonder-man",
+  "name": "Wonder Man",
+  "actor": "Yahya Abdul-Mateen II",
+  "base": 42,
+  "peak": 48,
+  "peakForm": "Full ionic blast",
+  "why": "Smashed out of a government prison and flew off carrying his friend.",
+  "whyPeak": "Lost control and wrecked an entire film set with one burst of ionic energy.",
+  "world": "earth-199999",
+  "titles": [
+   "wonder-man"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#7a4a30",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#8f1f2b",
+   "trim": "#d8a23a",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "hairColor": "#15100d",
+   "extraColor": "#2a1a12"
+  }
+ },
+ {
+  "id": "mcu-doorman",
+  "comic": null,
+  "name": "Doorman",
+  "actor": "Byron Bowers",
+  "base": 21,
+  "peak": 21,
+  "why": "His body is a doorway: people can walk through him to the other side of a wall.",
+  "world": "earth-199999",
+  "titles": [
+   "wonder-man"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#6e4330",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#151515",
+   "trim": "#6d52c9",
+   "cape": null,
+   "extras": [
+    "goatee"
+   ],
+   "hairColor": "#100b08",
+   "extraColor": "#100b08"
+  }
+ },
+ {
+  "id": "mcu-jean-grey",
+  "comic": "jean-grey",
+  "name": "Jean Grey",
+  "actor": "Sadie Sink",
+  "base": 57,
+  "peak": 66,
+  "peakForm": "Powers unleashed",
+  "why": "Took control of Bruce Banner's mind and set the Hulk loose.",
+  "whyPeak": "Froze every person within a kilometre with her mind.",
+  "world": "earth-199999",
+  "titles": [
+   "spider-man-brand-new-day"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2c9b0",
+   "hair": "long",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2f4a38",
+   "trim": "#c9a23c",
+   "cape": null,
+   "extras": [],
+   "hairColor": "#a9461f",
+   "eyeColor": "#3f9b5a"
+  }
+ },
+ {
+  "id": "mcu-tombstone",
+  "comic": "tombstone",
+  "name": "Tombstone",
+  "actor": "Marvin Jones III",
+  "base": 27,
+  "peak": 27,
+  "why": "One of the New York crime bosses Spider-Man has to take on in Brand New Day.",
+  "world": "earth-199999",
+  "titles": [
+   "spider-man-brand-new-day"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d9d6d0",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "white",
+   "suit": "#2a2a30",
+   "trim": "#8b1e2d",
+   "cape": null,
+   "extras": [
+    "fangs"
+   ],
+   "hairColor": "#f1efea",
+   "extraColor": "#eeeeee"
+  }
+ },
+ {
+  "id": "mcu-boomerang",
+  "comic": "boomerang",
+  "name": "Boomerang",
+  "actor": "Aidan Kennedy",
+  "base": 13,
+  "peak": 13,
+  "why": "A small time crook who fights with trick boomerangs.",
+  "world": "earth-199999",
+  "titles": [
+   "spider-man-brand-new-day"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e3ae8a",
+   "hair": "short",
+   "mask": "domino",
+   "eyes": "plain",
+   "suit": "#1f4e6b",
+   "trim": "#e8c33a",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "hairColor": "#6a4526",
+   "maskColor": "#163247",
+   "extraColor": "#6a4526"
+  }
+ },
+ {
+  "id": "mcu-bill-metzger",
+  "comic": null,
+  "name": "Bill Metzger",
+  "actor": "Tramell Tillman",
+  "base": 6,
+  "peak": 6,
+  "why": "Heads the agency that polices powers and secretly experiments on people who have them.",
+  "world": "earth-199999",
+  "titles": [
+   "spider-man-brand-new-day"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#7b4c33",
+   "hair": "crop",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#24303f",
+   "trim": "#c9ced6",
+   "cape": null,
+   "extras": [
+    "glasses",
+    "moustache"
+   ],
+   "hairColor": "#161110",
+   "extraColor": "#161110"
+  }
+ },
+ {
+  "id": "mcu-jocasta",
+  "comic": "jocasta",
+  "name": "Jocasta",
+  "actor": "T'Nia Miller",
+  "base": 34,
+  "peak": 34,
+  "why": "A machine built to serve Virgil Horton who turned on him and was destroyed for it.",
+  "world": "earth-199999",
+  "titles": [
+   "visionquest"
+  ],
+  "fate": "dead",
+  "fateSpoiler": true,
+  "look": {
+   "body": "robot",
+   "build": "slim",
+   "skin": "#c3c9d4",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#8d97a8",
+   "trim": "#e05a6a",
+   "cape": null,
+   "extras": [],
+   "eyeColor": "#ff6a7a"
+  }
+ },
+ {
+  "id": "mcu-paladin",
+  "comic": "paladin",
+  "name": "Paladin",
+  "actor": "Todd Stashwick",
+  "base": 21,
+  "peak": 21,
+  "why": "Pierced Vision's vibranium body with adamantium bullets and nearly killed him.",
+  "world": "earth-199999",
+  "titles": [
+   "visionquest"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d9a27e",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#33363d",
+   "trim": "#7b2f8f",
+   "cape": null,
+   "extras": [
+    "stubble",
+    "earpiece"
+   ],
+   "hairColor": "#6b5848",
+   "extraColor": "#444444"
+  }
+ },
+ {
+  "id": "mcu-virgil-horton",
+  "comic": null,
+  "name": "Virgil Horton",
+  "actor": "James Spader",
+  "base": 9,
+  "peak": 9,
+  "why": "The secret client who rebuilt Vision so he could move his own mind into the body.",
+  "world": "earth-199999",
+  "titles": [
+   "visionquest"
+  ],
+  "fate": "dead",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e5bb9d",
+   "hair": "slick",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a4038",
+   "trim": "#b9a27a",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "hairColor": "#8d8d8d",
+   "extraColor": "#333333"
+  }
+ },
+ {
+  "id": "mcu-ironheart",
+  "comic": "ironheart",
+  "name": "Ironheart",
+  "actor": "Dominique Thorne",
+  "base": 38,
+  "peak": 42,
+  "peakForm": "Magic fused armor",
+  "why": "Flew her own armor against the Hood's magic and took the cloak off his back.",
+  "whyPeak": "Rebuilt her suit with sorcery and used it to beat the Hood.",
+  "world": "earth-199999",
+  "titles": [
+   "black-panther-wakanda-forever",
+   "ironheart",
+   "marvel-zombies"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#8a5638",
+   "hair": "braid",
+   "mask": "none",
+   "eyes": "glow",
+   "suit": "#7a1f2b",
+   "trim": "#e0b24a",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "hairColor": "#17100c",
+   "extraColor": "#7fe3ff",
+   "eyeColor": "#bfeeff"
+  }
+ },
+ {
+  "id": "mcu-joaquin-torres",
+  "comic": null,
+  "name": "Falcon (Joaquin Torres)",
+  "actor": "Danny Ramirez",
+  "base": 19,
+  "peak": 19,
+  "why": "Flew into a missile fight between two navies and was badly hurt.",
+  "world": "earth-199999",
+  "titles": [
+   "the-falcon-and-the-winter-soldier",
+   "captain-america-brave-new-world",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c68c66",
+   "hair": "short",
+   "mask": "none",
+   "eyes": "goggles",
+   "suit": "#7d1f28",
+   "trim": "#d9d9d9",
+   "cape": null,
+   "extras": [],
+   "hairColor": "#1d1410",
+   "eyeColor": "#e8462f"
+  }
+ }
+]

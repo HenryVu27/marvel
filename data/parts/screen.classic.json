@@ -128,7 +128,7 @@
   "base": 48,
   "peak": 60,
   "peakForm": "Gamma gauntlet",
-  "why": "Punched a flying Chitauri warship hard enough to drop it.",
+  "why": "Punched a giant flying Chitauri beast and stopped it dead.",
   "whyPeak": "Wore the Infinity Gauntlet and brought back half of all life.",
   "world": "earth-199999",
   "titles": [
@@ -301,7 +301,7 @@
    "cape": null,
    "extras": [
     "stubble",
-    "star"
+    "stars"
    ],
    "extraColor": "#c0262c"
   }
@@ -314,7 +314,7 @@
   "base": 19,
   "peak": 34,
   "peakForm": "Vibranium wing suit",
-  "why": "Flew between three crashing helicarriers to dodge their guns and cut a fighter jet's path.",
+  "why": "Dodged the guns of three giant helicarriers to plant the chips that brought them down.",
   "whyPeak": "Fought Red Hulk in the new wings and talked the monster down.",
   "world": "earth-199999",
   "titles": [
@@ -602,7 +602,7 @@
    "trim": "#b3202a",
    "cape": null,
    "extras": [
-    "star"
+    "stars"
    ],
    "extraColor": "#ffd23f"
   }
@@ -753,9 +753,10 @@
    "trim": "#6b4a2a",
    "cape": "#a11d25",
    "extras": [
-    "goatee"
+    "goatee",
+    "gem"
    ],
-   "extraColor": "#2a2024,gem"
+   "extraColor": "#2a2024"
   }
  },
  {
@@ -765,7 +766,7 @@
   "actor": "Benedict Wong",
   "base": 46,
   "peak": 46,
-  "why": "Dropped a building-sized opponent by opening portals mid-fight as Sorcerer Supreme.",
+  "why": "Beat the Abomination in a cage fight by opening portals so his punches hit himself.",
   "world": "earth-199999",
   "titles": [
    "doctor-strange",
@@ -1014,10 +1015,8 @@
   "name": "Peggy Carter",
   "actor": "Hayley Atwell",
   "base": 14,
-  "peak": 34,
-  "peakForm": "Captain Carter",
+  "peak": 14,
   "why": "Shot at Steve to test his new shield and punched out a mouthy recruit.",
-  "whyPeak": "As a super soldier variant, wrestled a giant tentacled beast back through a portal.",
   "world": "earth-199999",
   "titles": [
    "captain-america-the-first-avenger",
@@ -1025,8 +1024,6 @@
    "avengers-age-of-ultron",
    "ant-man",
    "avengers-endgame",
-   "what-if",
-   "doctor-strange-in-the-multiverse-of-madness",
    "avengers-doomsday"
   ],
   "fate": "varies",
@@ -1196,43 +1193,6 @@
   }
  },
  {
-  "id": "mcu-thunderbolt-ross",
-  "comic": "red-hulk",
-  "name": "General Ross",
-  "actor": "William Hurt, Harrison Ford from 2025",
-  "base": 7,
-  "peak": 56,
-  "peakForm": "Red Hulk",
-  "why": "Sent a whole army after the Hulk and kept hunting him for years.",
-  "whyPeak": "As Red Hulk, smashed the White House and battered Captain America.",
-  "world": "earth-199999",
-  "titles": [
-   "the-incredible-hulk",
-   "captain-america-civil-war",
-   "avengers-infinity-war",
-   "avengers-endgame",
-   "black-widow",
-   "captain-america-brave-new-world"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "broad",
-   "skin": "#dba784",
-   "hair": "short",
-   "hairColor": "#cfcfcf",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#4a5038",
-   "trim": "#c2b280",
-   "cape": null,
-   "extras": [
-    "moustache"
-   ],
-   "extraColor": "#cfcfcf"
-  }
- },
- {
   "id": "mcu-whiplash",
   "comic": "whiplash",
   "name": "Whiplash",
@@ -1257,9 +1217,10 @@
    "trim": "#9fe8ff",
    "cape": null,
    "extras": [
-    "goatee"
+    "goatee",
+    "gem"
    ],
-   "extraColor": "#2a1f18,gem"
+   "extraColor": "#2a1f18"
   }
  },
  {
@@ -1449,9 +1410,10 @@
    "trim": "#e3b341",
    "cape": "#8a1c22",
    "extras": [
-    "eyepatch"
+    "eyepatch",
+    "fullbeard"
    ],
-   "extraColor": "#e3b341,fullbeard"
+   "extraColor": "#e3b341"
   }
  },
  {
@@ -1622,7 +1584,7 @@
   "peak": 62,
   "peakForm": "Mighty Thor",
   "why": "Tracked the wormhole that dropped Thor in the desert.",
-  "whyPeak": "Wielded the rebuilt hammer and chained Gorr long enough to turn the fight.",
+  "whyPeak": "Smashed the god-killing sword with her rebuilt hammer while dying of cancer.",
   "world": "earth-199999",
   "titles": [
    "thor",
@@ -1933,9 +1895,10 @@
    "trim": "#c25b2a",
    "cape": null,
    "extras": [
-    "fullbeard"
+    "fullbeard",
+    "circuit"
    ],
-   "extraColor": "#8a7a6a,circuit"
+   "extraColor": "#8a7a6a"
   }
  },
  {
@@ -1998,9 +1961,10 @@
    "trim": "#a8332f",
    "cape": null,
    "extras": [
-    "goatee"
+    "goatee",
+    "glasses"
    ],
-   "extraColor": "#d0d0d0,glasses"
+   "extraColor": "#d0d0d0"
   }
  },
  {
@@ -2060,38 +2024,6 @@
    "eyeColor": "#ff3b30",
    "suit": "#d9dde0",
    "trim": "#5a6068",
-   "cape": null,
-   "extras": []
-  }
- },
- {
-  "id": "mcu-cassie-lang",
-  "comic": "stature",
-  "name": "Cassie Lang",
-  "actor": "Kathryn Newton and others",
-  "base": 22,
-  "peak": 22,
-  "why": "Grew giant and knocked down Kang's war machines in the Quantum Realm.",
-  "world": "earth-199999",
-  "titles": [
-   "ant-man",
-   "ant-man-and-the-wasp",
-   "avengers-endgame",
-   "ant-man-and-the-wasp-quantumania",
-   "avengers-doomsday"
-  ],
-  "fate": "unknown",
-  "fateSpoiler": true,
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#f0c7a8",
-   "hair": "long",
-   "hairColor": "#8a5a30",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#7a2a3a",
-   "trim": "#c9ccd4",
    "cape": null,
    "extras": []
   }
@@ -2244,38 +2176,10 @@
    "trim": "#ff6a1a",
    "cape": null,
    "extras": [
-    "horns"
+    "horns",
+    "flames"
    ],
-   "extraColor": "#ff7a1a,flames"
-  }
- },
- {
-  "id": "mcu-skurge",
-  "comic": "executioner",
-  "name": "Skurge",
-  "actor": "Karl Urban",
-  "base": 19,
-  "peak": 19,
-  "why": "Held the bridge alone with two machine guns so the refugees could leave.",
-  "world": "earth-199999",
-  "titles": [
-   "thor-ragnarok"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "human",
-   "build": "broad",
-   "skin": "#e0ac86",
-   "hair": "none",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#2a2d33",
-   "trim": "#6a6f78",
-   "cape": null,
-   "extras": [
-    "goatee"
-   ],
-   "extraColor": "#4a3524,chinlines"
+   "extraColor": "#ff7a1a"
   }
  },
  {
@@ -2798,9 +2702,10 @@
    "trim": "#d97a2a",
    "cape": null,
    "extras": [
-    "pointedears"
+    "pointedears",
+    "collar"
    ],
-   "extraColor": "#b07a3a,collar"
+   "extraColor": "#b07a3a"
   }
  },
  {
@@ -2986,9 +2891,10 @@
    "trim": "#c9a227",
    "cape": null,
    "extras": [
-    "tusks"
+    "tusks",
+    "spikes"
    ],
-   "extraColor": "#e8e0d0,spikes"
+   "extraColor": "#e8e0d0"
   }
  },
  {
@@ -3048,9 +2954,10 @@
    "trim": "#8a7a9a",
    "cape": null,
    "extras": [
-    "pointedears"
+    "pointedears",
+    "chinlines"
    ],
-   "extraColor": "#7aa05a,chinlines"
+   "extraColor": "#7aa05a"
   }
  },
  {
@@ -3171,7 +3078,10 @@
    "trim": "#1f2a6a",
    "cape": "#a81c2a",
    "extras": []
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-dar-benn",
@@ -3227,66 +3137,10 @@
    "trim": "#f0d0a0",
    "cape": null,
    "extras": [
-    "pointedears"
+    "pointedears",
+    "tentacles"
    ],
-   "extraColor": "#d9822a,tentacles"
-  }
- },
- {
-  "id": "mcu-quantumania-kang",
-  "comic": "kang",
-  "name": "Kang the Conqueror",
-  "actor": "Jonathan Majors",
-  "base": 55,
-  "peak": 55,
-  "why": "Beat Ant-Man bloody and ripped soldiers apart with energy blasts.",
-  "world": "earth-199999",
-  "titles": [
-   "ant-man-and-the-wasp-quantumania"
-  ],
-  "fate": "unknown",
-  "look": {
-   "body": "human",
-   "build": "broad",
-   "skin": "#6b4430",
-   "hair": "crop",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "glow",
-   "eyeColor": "#6fd8ff",
-   "suit": "#2a5a3a",
-   "trim": "#7a4a9a",
-   "cape": "#4a2a6a",
-   "extras": [
-    "scar"
-   ],
-   "extraColor": "#8fd0ff"
-  }
- },
- {
-  "id": "mcu-modok",
-  "comic": "m-o-d-o-k",
-  "name": "M.O.D.O.K.",
-  "actor": "Corey Stoll",
-  "base": 30,
-  "peak": 30,
-  "why": "Hunted rebels as a flying head in a weapon chair.",
-  "world": "earth-199999",
-  "titles": [
-   "ant-man-and-the-wasp-quantumania"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "bighead",
-   "build": "broad",
-   "skin": "#e8b996",
-   "hair": "none",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#4a4f58",
-   "trim": "#c9a227",
-   "cape": null,
-   "extras": []
+   "extraColor": "#d9822a"
   }
  },
  {
@@ -3467,14 +3321,15 @@
    "trim": "#b3202a",
    "cape": null,
    "extras": [
-    "star"
+    "stars",
+    "headband"
    ],
-   "extraColor": "#f0f0f0,headband"
+   "extraColor": "#f0f0f0"
   }
  },
  {
   "id": "mcu-gargantos",
-  "comic": "shuma-gorath",
+  "comic": null,
   "name": "Gargantos",
   "actor": "no actor, a creature",
   "base": 34,
@@ -3529,41 +3384,6 @@
    "trim": "#e8e8ec",
    "cape": null,
    "extras": []
-  }
- },
- {
-  "id": "mcu-mbaku",
-  "comic": "man-ape",
-  "name": "M'Baku",
-  "actor": "Winston Duke",
-  "base": 24,
-  "peak": 24,
-  "why": "Smashed into the final battle and tore through Thanos's soldiers with a war club.",
-  "world": "earth-199999",
-  "titles": [
-   "black-panther",
-   "avengers-infinity-war",
-   "avengers-endgame",
-   "black-panther-wakanda-forever",
-   "avengers-doomsday"
-  ],
-  "fate": "alive",
-  "fateSpoiler": true,
-  "look": {
-   "body": "human",
-   "build": "giant",
-   "skin": "#4a2a1c",
-   "hair": "short",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#6a4a30",
-   "trim": "#c9a227",
-   "cape": null,
-   "extras": [
-    "fullbeard"
-   ],
-   "extraColor": "#141414,fur"
   }
  },
  {
@@ -3716,9 +3536,10 @@
    "trim": "#d9a520",
    "cape": null,
    "extras": [
-    "collar"
+    "collar",
+    "scar"
    ],
-   "extraColor": "#d9a520,scar"
+   "extraColor": "#d9a520"
   }
  },
  {
@@ -3748,10 +3569,14 @@
    "trim": "#d9a520",
    "cape": "#1f6a5a",
    "extras": [
-    "pointedears"
+    "pointedears",
+    "collar"
    ],
-   "extraColor": "#b57a54,collar"
-  }
+   "extraColor": "#b57a54"
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-everett-ross",
@@ -3784,39 +3609,6 @@
   }
  },
  {
-  "id": "mcu-val",
-  "comic": null,
-  "name": "Valentina",
-  "actor": "Julia Louis-Dreyfus",
-  "base": 5,
-  "peak": 5,
-  "why": "Quietly recruited a team of damaged fighters to do her dirty work.",
-  "world": "earth-199999",
-  "titles": [
-   "the-falcon-and-the-winter-soldier",
-   "black-widow",
-   "black-panther-wakanda-forever",
-   "thunderbolts"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#e8b996",
-   "hair": "bob",
-   "hairColor": "#2a1a2a",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#4a1a5a",
-   "trim": "#c9a227",
-   "cape": null,
-   "extras": [
-    "glasses"
-   ],
-   "extraColor": "#3a2a3a"
-  }
- },
- {
   "id": "mcu-yelena-belova",
   "comic": "yelena-belova",
   "name": "Yelena Belova",
@@ -3845,7 +3637,10 @@
    "trim": "#c9a227",
    "cape": null,
    "extras": []
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-red-guardian",
@@ -3875,9 +3670,10 @@
    "trim": "#e8e8ec",
    "cape": null,
    "extras": [
-    "fullbeard"
+    "fullbeard",
+    "stars"
    ],
-   "extraColor": "#6a5a4a,star"
+   "extraColor": "#6a5a4a"
   }
  },
  {
@@ -3965,41 +3761,6 @@
     "glasses"
    ],
    "extraColor": "#6a6a6a"
-  }
- },
- {
-  "id": "mcu-us-agent",
-  "comic": null,
-  "name": "U.S. Agent",
-  "actor": "Wyatt Russell",
-  "base": 24,
-  "peak": 24,
-  "why": "Killed a man with the shield in front of a crowd.",
-  "world": "earth-199999",
-  "titles": [
-   "the-falcon-and-the-winter-soldier",
-   "thunderbolts",
-   "avengers-doomsday"
-  ],
-  "fate": "alive",
-  "fateSpoiler": true,
-  "look": {
-   "body": "human",
-   "build": "broad",
-   "skin": "#e8b996",
-   "hair": "short",
-   "hairColor": "#8a6a3a",
-   "mask": "cowl",
-   "maskColor": "#6a1a1a",
-   "maskTrim": "#141414",
-   "eyes": "plain",
-   "suit": "#1a2030",
-   "trim": "#8a1c22",
-   "cape": null,
-   "extras": [
-    "stubble"
-   ],
-   "extraColor": "#8a6a3a"
   }
  },
  {
@@ -4135,7 +3896,7 @@
    "loki-season-2",
    "avengers-doomsday"
   ],
-  "fate": "dead",
+  "fate": "unknown",
   "fateSpoiler": true,
   "look": {
    "body": "human",
@@ -4152,11 +3913,14 @@
     "moustache"
    ],
    "extraColor": "#c8c8c8"
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-he-who-remains",
-  "comic": "immortus",
+  "comic": null,
   "name": "He Who Remains",
   "actor": "Jonathan Majors",
   "base": 62,
@@ -4180,38 +3944,6 @@
    "trim": "#2a6a5a",
    "cape": "#4a2a6a",
    "extras": []
-  }
- },
- {
-  "id": "mcu-ravonna",
-  "comic": "terminatrix",
-  "name": "Ravonna Renslayer",
-  "actor": "Gugu Mbatha-Raw",
-  "base": 12,
-  "peak": 12,
-  "why": "Ran the court of the time police and pruned people without mercy.",
-  "world": "earth-199999",
-  "titles": [
-   "loki",
-   "loki-season-2",
-   "ant-man-and-the-wasp-quantumania"
-  ],
-  "fate": "unknown",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#6b4430",
-   "hair": "bun",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#4a3a2a",
-   "trim": "#d9a520",
-   "cape": null,
-   "extras": [
-    "collar"
-   ],
-   "extraColor": "#d9a520"
   }
  },
  {
@@ -4360,7 +4092,10 @@
     "circuit"
    ],
    "extraColor": "#ffb347"
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-katy",
@@ -4387,36 +4122,6 @@
    "trim": "#e8e8ec",
    "cape": null,
    "extras": []
-  }
- },
- {
-  "id": "mcu-wenwu",
-  "comic": "mandarin",
-  "name": "Wenwu",
-  "actor": "Tony Leung",
-  "base": 44,
-  "peak": 44,
-  "why": "Used the Ten Rings to conquer armies for a thousand years.",
-  "world": "earth-199999",
-  "titles": [
-   "shang-chi-and-the-legend-of-the-ten-rings"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "human",
-   "build": "normal",
-   "skin": "#d9a57c",
-   "hair": "slick",
-   "hairColor": "#2a2a2a",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#2a2a30",
-   "trim": "#8a6a2a",
-   "cape": null,
-   "extras": [
-    "goatee"
-   ],
-   "extraColor": "#4a4a4a,circuit"
   }
  },
  {
@@ -4617,9 +4322,10 @@
    "trim": "#e3b341",
    "cape": null,
    "extras": [
-    "goatee"
+    "goatee",
+    "circuit"
    ],
-   "extraColor": "#141414,circuit"
+   "extraColor": "#141414"
   }
  },
  {
@@ -4732,36 +4438,6 @@
   }
  },
  {
-  "id": "mcu-dane-whitman",
-  "comic": "black-knight",
-  "name": "Dane Whitman",
-  "actor": "Kit Harington",
-  "base": 4,
-  "peak": 4,
-  "why": "Stood by Sersi and reached for a cursed family sword.",
-  "world": "earth-199999",
-  "titles": [
-   "eternals"
-  ],
-  "fate": "unknown",
-  "look": {
-   "body": "human",
-   "build": "normal",
-   "skin": "#e8b996",
-   "hair": "curly",
-   "hairColor": "#2a1a14",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#4a4a52",
-   "trim": "#8d98a3",
-   "cape": null,
-   "extras": [
-    "stubble"
-   ],
-   "extraColor": "#2a1a14"
-  }
- },
- {
   "id": "mcu-arishem",
   "comic": "arishem",
   "name": "Arishem",
@@ -4848,36 +4524,6 @@
   }
  },
  {
-  "id": "mcu-harrow",
-  "comic": null,
-  "name": "Arthur Harrow",
-  "actor": "Ethan Hawke",
-  "base": 33,
-  "peak": 33,
-  "why": "Judged and killed people with a touch of his scale-headed cane.",
-  "world": "earth-199999",
-  "titles": [
-   "moon-knight"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#e0ac86",
-   "hair": "long",
-   "hairColor": "#a89878",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#5a4a3a",
-   "trim": "#c9a227",
-   "cape": null,
-   "extras": [
-    "goatee"
-   ],
-   "extraColor": "#a89878"
-  }
- },
- {
   "id": "mcu-khonshu",
   "comic": "khonshu",
   "name": "Khonshu",
@@ -4929,9 +4575,10 @@
    "trim": "#d9a520",
    "cape": null,
    "extras": [
-    "crown"
+    "crown",
+    "fangs"
    ],
-   "extraColor": "#d9a520,fangs"
+   "extraColor": "#d9a520"
   }
  },
  {
@@ -4960,9 +4607,10 @@
    "trim": "#6a6a6a",
    "cape": null,
    "extras": [
-    "cracks"
+    "cracks",
+    "scar"
    ],
-   "extraColor": "#141414,scar"
+   "extraColor": "#141414"
   }
  },
  {
@@ -4972,7 +4620,7 @@
   "actor": "Russell Crowe",
   "base": 60,
   "peak": 60,
-  "why": "Ran Thor's own chest through with his thunderbolt after shrugging it off.",
+  "why": "Blew Korg to pieces with one throw of his thunderbolt.",
   "world": "earth-199999",
   "titles": [
    "thor-love-and-thunder"
@@ -5000,9 +4648,9 @@
   "comic": "hercules",
   "name": "Hercules",
   "actor": "Brett Goldstein",
-  "base": 52,
-  "peak": 52,
-  "why": "Was sent by Zeus to hunt Thor down.",
+  "base": 46,
+  "peak": 46,
+  "why": "Named Zeus's champion and sent after Thor. No fight of his has been shown yet.",
   "world": "earth-199999",
   "titles": [
    "thor-love-and-thunder"
@@ -5032,7 +4680,7 @@
   "actor": "India Rose Hemsworth",
   "base": 30,
   "peak": 30,
-  "why": "Blasted monsters with her eyes while swinging her father's axe.",
+  "why": "Blasted monsters with her eyes while swinging the axe Stormbreaker.",
   "world": "earth-199999",
   "titles": [
    "thor-love-and-thunder"
@@ -5133,9 +4781,10 @@
    "trim": "#8a6a4a",
    "cape": null,
    "extras": [
-    "fangs"
+    "fangs",
+    "pointedears"
    ],
-   "extraColor": "#f0f0e0,pointedears"
+   "extraColor": "#f0f0e0"
   }
  },
  {
@@ -5257,7 +4906,10 @@
    "trim": "#141418",
    "cape": null,
    "extras": []
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-gravik",
@@ -5285,9 +4937,10 @@
    "trim": "#7aa05a",
    "cape": null,
    "extras": [
-    "pointedears"
+    "pointedears",
+    "chinlines"
    ],
-   "extraColor": "#7aa05a,chinlines"
+   "extraColor": "#7aa05a"
   }
  },
  {
@@ -5344,97 +4997,6 @@
    "suit": "#2a1a3a",
    "trim": "#5a2a7a",
    "cape": "#2a1a3a",
-   "extras": []
-  }
- },
- {
-  "id": "mcu-billy-maximoff",
-  "comic": "wiccan",
-  "name": "Billy Maximoff",
-  "actor": "Joe Locke",
-  "base": 52,
-  "peak": 52,
-  "why": "Created a whole deadly road of trials without knowing he did it.",
-  "world": "earth-199999",
-  "titles": [
-   "wandavision",
-   "agatha-all-along",
-   "doctor-strange-in-the-multiverse-of-madness"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#efc3a4",
-   "hair": "curly",
-   "hairColor": "#1a120e",
-   "mask": "none",
-   "eyes": "glow",
-   "eyeColor": "#6fd8ff",
-   "suit": "#1f1f2a",
-   "trim": "#2a6ac8",
-   "cape": "#b3202a",
-   "extras": [
-    "crown"
-   ],
-   "extraColor": "#c0262c"
-  }
- },
- {
-  "id": "mcu-rio-vidal",
-  "comic": "death",
-  "name": "Death (Rio Vidal)",
-  "actor": "Aubrey Plaza",
-  "base": 75,
-  "peak": 75,
-  "why": "Is Death herself and came to collect what Agatha owed.",
-  "world": "earth-199999",
-  "titles": [
-   "agatha-all-along"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#c08a68",
-   "hair": "long",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "glow",
-   "eyeColor": "#4ade80",
-   "suit": "#1a2a1a",
-   "trim": "#3a7a4a",
-   "cape": "#141418",
-   "extras": [
-    "crown"
-   ],
-   "extraColor": "#8a9a6a"
-  }
- },
- {
-  "id": "mcu-jen-kale",
-  "comic": "jennifer-kale",
-  "name": "Jennifer Kale",
-  "actor": "Sasheer Zamata",
-  "base": 30,
-  "peak": 30,
-  "why": "Broke a century-old binding and floated off with her power back.",
-  "world": "earth-199999",
-  "titles": [
-   "agatha-all-along"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "normal",
-   "skin": "#5a3a28",
-   "hair": "bun",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#2a5a8a",
-   "trim": "#e3b341",
-   "cape": null,
    "extras": []
   }
  },
@@ -5527,36 +5089,6 @@
   }
  },
  {
-  "id": "mcu-mj",
-  "comic": "mary-jane",
-  "name": "MJ",
-  "actor": "Zendaya",
-  "base": 5,
-  "peak": 5,
-  "why": "Caught a falling villain's weapon trick and figured out Peter's secret on her own.",
-  "world": "earth-199999",
-  "titles": [
-   "spider-man-homecoming",
-   "spider-man-far-from-home",
-   "spider-man-no-way-home",
-   "spider-man-brand-new-day"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#a87050",
-   "hair": "curly",
-   "hairColor": "#2a140a",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#4a3a4a",
-   "trim": "#c9a227",
-   "cape": null,
-   "extras": []
-  }
- },
- {
   "id": "mcu-ned-leeds",
   "comic": null,
   "name": "Ned Leeds",
@@ -5619,36 +5151,10 @@
    "trim": "#c2b280",
    "cape": null,
    "extras": [
-    "fur"
+    "fur",
+    "headwings"
    ],
-   "extraColor": "#e8e0d0,headwings"
-  }
- },
- {
-  "id": "mcu-shocker",
-  "comic": "shocker",
-  "name": "Shocker",
-  "actor": "Bokeem Woodbine",
-  "base": 17,
-  "peak": 17,
-  "why": "Punched a car flying with a vibration gauntlet.",
-  "world": "earth-199999",
-  "titles": [
-   "spider-man-homecoming"
-  ],
-  "fate": "unknown",
-  "look": {
-   "body": "human",
-   "build": "broad",
-   "skin": "#6b4430",
-   "hair": "crop",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#8a6a2a",
-   "trim": "#d9a520",
-   "cape": null,
-   "extras": []
+   "extraColor": "#e8e0d0"
   }
  },
  {
@@ -5658,7 +5164,7 @@
   "actor": "Michael Mando",
   "base": 28,
   "peak": 28,
-  "why": "Escaped custody in a stinger suit and fought the city's police head on.",
+  "why": "Broke back into a government lockup in his armored tail suit before Peter knocked him out.",
   "world": "earth-199999",
   "titles": [
    "spider-man-homecoming",
@@ -5678,9 +5184,10 @@
    "trim": "#5a8a3a",
    "cape": null,
    "extras": [
-    "scar"
+    "scar",
+    "spikes"
    ],
-   "extraColor": "#8a3a2a,spikes"
+   "extraColor": "#8a3a2a"
   }
  },
  {
@@ -5744,38 +5251,6 @@
   }
  },
  {
-  "id": "mcu-deadpool",
-  "comic": "deadpool",
-  "name": "Deadpool",
-  "actor": "Ryan Reynolds",
-  "base": 36,
-  "peak": 36,
-  "why": "Cut down a bus full of thugs with swords and healed from every hit.",
-  "world": "earth-10005",
-  "titles": [
-   "deadpool",
-   "deadpool-2",
-   "deadpool-and-wolverine",
-   "avengers-doomsday"
-  ],
-  "fate": "alive",
-  "fateSpoiler": true,
-  "look": {
-   "body": "human",
-   "build": "normal",
-   "skin": "#c8786a",
-   "hair": "none",
-   "mask": "full",
-   "maskColor": "#b3202a",
-   "maskTrim": "#141414",
-   "eyes": "white",
-   "suit": "#b3202a",
-   "trim": "#141414",
-   "cape": null,
-   "extras": []
-  }
- },
- {
   "id": "mcu-wolverine-fox",
   "comic": "wolverine",
   "name": "Wolverine",
@@ -5819,180 +5294,6 @@
   }
  },
  {
-  "id": "mcu-x-23",
-  "comic": "x-23",
-  "name": "X-23",
-  "actor": "Dafne Keen",
-  "base": 25,
-  "peak": 25,
-  "why": "Cut through a squad of armed mercenaries as a child with claws in hands and feet.",
-  "world": "earth-10005",
-  "titles": [
-   "logan",
-   "deadpool-and-wolverine"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#d2a679",
-   "hair": "long",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#2a2a30",
-   "trim": "#5a6a7a",
-   "cape": null,
-   "extras": []
-  }
- },
- {
-  "id": "mcu-cassandra-nova",
-  "comic": "cassandra-nova",
-  "name": "Cassandra Nova",
-  "actor": "Emma Corrin",
-  "base": 62,
-  "peak": 62,
-  "why": "Reached into people's heads with her fingers and nearly unmade every timeline.",
-  "world": "earth-10005",
-  "titles": [
-   "deadpool-and-wolverine"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#f0c7a8",
-   "hair": "none",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#3a2a3a",
-   "trim": "#6a3a5a",
-   "cape": "#3a2a3a",
-   "extras": []
-  }
- },
- {
-  "id": "mcu-paradox",
-  "comic": null,
-  "name": "Mr. Paradox",
-  "actor": "Matthew Macfadyen",
-  "base": 5,
-  "peak": 5,
-  "why": "Built a machine to kill off a dying universe early.",
-  "world": "earth-199999",
-  "titles": [
-   "deadpool-and-wolverine"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "normal",
-   "skin": "#e8b996",
-   "hair": "slick",
-   "hairColor": "#2a1a14",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#3a3a40",
-   "trim": "#c25b2a",
-   "cape": null,
-   "extras": [
-    "glasses"
-   ],
-   "extraColor": "#2a2a2a"
-  }
- },
- {
-  "id": "mcu-logan-johnny",
-  "comic": "human-torch",
-  "name": "Human Torch",
-  "actor": "Chris Evans",
-  "base": 33,
-  "peak": 33,
-  "why": "Lit up and flew at his captors in the Void before being killed for insulting one.",
-  "world": "earth-10005",
-  "titles": [
-   "deadpool-and-wolverine"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "energy",
-   "build": "normal",
-   "skin": "#ff7a1a",
-   "hair": "none",
-   "mask": "none",
-   "eyes": "glow",
-   "eyeColor": "#ffffa0",
-   "suit": "#e8641a",
-   "trim": "#ffd23f",
-   "cape": null,
-   "extras": [
-    "flames"
-   ],
-   "extraColor": "#ffb020"
-  }
- },
- {
-  "id": "mcu-pyro",
-  "comic": "pyro",
-  "name": "Pyro",
-  "actor": "Aaron Stanford",
-  "base": 27,
-  "peak": 27,
-  "why": "Turned a lighter flame into a wall of fire against police cars.",
-  "world": "earth-10005",
-  "titles": [
-   "x2",
-   "x-men-the-last-stand",
-   "deadpool-and-wolverine"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#e8b996",
-   "hair": "spiky",
-   "hairColor": "#8a5a30",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#3a2a24",
-   "trim": "#c25b2a",
-   "cape": null,
-   "extras": [
-    "flames"
-   ],
-   "extraColor": "#ff8a2a"
-  }
- },
- {
-  "id": "mcu-nicepool-dogpool",
-  "comic": null,
-  "name": "Dogpool",
-  "actor": "Peggy the dog",
-  "base": 4,
-  "peak": 4,
-  "why": "Survived the Void and shares Deadpool's healing.",
-  "world": "earth-10005",
-  "titles": [
-   "deadpool-and-wolverine"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "beast",
-   "build": "slim",
-   "skin": "#d8b8a8",
-   "hair": "none",
-   "mask": "full",
-   "maskColor": "#b3202a",
-   "maskTrim": "#141414",
-   "eyes": "bigwhite",
-   "suit": "#b3202a",
-   "trim": "#141414",
-   "cape": null,
-   "extras": []
-  }
- },
- {
   "id": "mcu-professor-x-fox",
   "comic": "professor-x",
   "name": "Professor X",
@@ -6031,7 +5332,10 @@
    "trim": "#d9a520",
    "cape": null,
    "extras": []
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-magneto-fox",
@@ -6070,7 +5374,10 @@
    "trim": "#3a1a4a",
    "cape": "#3a1a4a",
    "extras": []
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-cyclops-fox",
@@ -6109,7 +5416,10 @@
    "trim": "#d9a520",
    "cape": null,
    "extras": []
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-jean-grey-fox",
@@ -6213,9 +5523,10 @@
    "trim": "#d9a520",
    "cape": null,
    "extras": [
-    "fur"
+    "fur",
+    "glasses"
    ],
-   "extraColor": "#1a3a8a,glasses"
+   "extraColor": "#1a3a8a"
   }
  },
  {
@@ -6288,7 +5599,10 @@
     "scales"
    ],
    "extraColor": "#1a3a8a"
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-nightcrawler-fox",
@@ -6455,7 +5769,10 @@
     "stubble"
    ],
    "extraColor": "#4a2a1a"
-  }
+  },
+  "unsure": [
+   "fate"
+  ]
  },
  {
   "id": "mcu-sabretooth-fox",
@@ -6484,9 +5801,10 @@
    "trim": "#2a1a12",
    "cape": null,
    "extras": [
-    "fangs"
+    "fangs",
+    "fur"
    ],
-   "extraColor": "#f0f0e0,fur"
+   "extraColor": "#f0f0e0"
   }
  },
  {
@@ -6515,39 +5833,6 @@
    "trim": "#6a7a4a",
    "cape": null,
    "extras": []
-  }
- },
- {
-  "id": "mcu-stryker",
-  "comic": null,
-  "name": "William Stryker",
-  "actor": "Brian Cox and others",
-  "base": 5,
-  "peak": 5,
-  "why": "Used a drugged mutant to turn Professor X into a weapon.",
-  "world": "earth-10005",
-  "titles": [
-   "x2",
-   "x-men-origins-wolverine",
-   "x-men-days-of-future-past",
-   "x-men-apocalypse"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "human",
-   "build": "broad",
-   "skin": "#e0ac86",
-   "hair": "short",
-   "hairColor": "#c8c8c8",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#4a5a3a",
-   "trim": "#c2b280",
-   "cape": null,
-   "extras": [
-    "glasses"
-   ],
-   "extraColor": "#4a4a4a,fullbeard"
   }
  },
  {
@@ -6731,36 +6016,6 @@
   }
  },
  {
-  "id": "mcu-trask",
-  "comic": null,
-  "name": "Bolivar Trask",
-  "actor": "Peter Dinklage",
-  "base": 4,
-  "peak": 4,
-  "why": "Built the robot hunters that doomed the future.",
-  "world": "earth-10005",
-  "titles": [
-   "x-men-days-of-future-past"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#e0ac86",
-   "hair": "long",
-   "hairColor": "#5a3a20",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#6a5a3a",
-   "trim": "#c25b2a",
-   "cape": null,
-   "extras": [
-    "moustache"
-   ],
-   "extraColor": "#5a3a20,glasses"
-  }
- },
- {
   "id": "mcu-sentinels-fox",
   "comic": "sentinels",
   "name": "Sentinels",
@@ -6816,9 +6071,10 @@
    "trim": "#8d98a3",
    "cape": null,
    "extras": [
-    "scar"
+    "scar",
+    "circuit"
    ],
-   "extraColor": "#8a3a2a,circuit"
+   "extraColor": "#8a3a2a"
   }
  },
  {
@@ -6852,35 +6108,6 @@
   }
  },
  {
-  "id": "mcu-negasonic",
-  "comic": "negasonic-teenage-warhead",
-  "name": "Negasonic Teenage Warhead",
-  "actor": "Brianna Hildebrand",
-  "base": 34,
-  "peak": 34,
-  "why": "Blew herself up like a bomb and launched a huge wreck into the air.",
-  "world": "earth-10005",
-  "titles": [
-   "deadpool",
-   "deadpool-2",
-   "deadpool-and-wolverine"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#f0c7a8",
-   "hair": "crop",
-   "hairColor": "#3a2a1a",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#1f2a3a",
-   "trim": "#d9a520",
-   "cape": null,
-   "extras": []
-  }
- },
- {
   "id": "mcu-vanessa-fox",
   "comic": null,
   "name": "Vanessa",
@@ -6907,38 +6134,6 @@
    "trim": "#c9a227",
    "cape": null,
    "extras": []
-  }
- },
- {
-  "id": "mcu-dopinder",
-  "comic": null,
-  "name": "Dopinder",
-  "actor": "Karan Soni",
-  "base": 3,
-  "peak": 3,
-  "why": "Drove a cab into a villain's henchman to prove himself.",
-  "world": "earth-10005",
-  "titles": [
-   "deadpool",
-   "deadpool-2",
-   "deadpool-and-wolverine"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#a87050",
-   "hair": "short",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#d9a520",
-   "trim": "#3a3a40",
-   "cape": null,
-   "extras": [
-    "moustache"
-   ],
-   "extraColor": "#141414"
   }
  },
  {
@@ -7198,38 +6393,6 @@
   }
  },
  {
-  "id": "mcu-jameson-raimi",
-  "comic": "j-jonah-jameson",
-  "name": "J. Jonah Jameson",
-  "actor": "J.K. Simmons",
-  "base": 4,
-  "peak": 4,
-  "why": "Refused to give up his photographer to the Goblin with a hand on his throat.",
-  "world": "earth-96283",
-  "titles": [
-   "spider-man",
-   "spider-man-2",
-   "spider-man-3"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "broad",
-   "skin": "#e0ac86",
-   "hair": "crop",
-   "hairColor": "#3a3a3a",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#7a7a6a",
-   "trim": "#a81c22",
-   "cape": null,
-   "extras": [
-    "moustache"
-   ],
-   "extraColor": "#2a2a2a"
-  }
- },
- {
   "id": "mcu-spider-man-webb",
   "comic": "spider-man",
   "name": "Spider-Man",
@@ -7318,9 +6481,10 @@
    "trim": "#4a3a2a",
    "cape": null,
    "extras": [
-    "scales"
+    "scales",
+    "fangs"
    ],
-   "extraColor": "#3a5a2a,fangs"
+   "extraColor": "#3a5a2a"
   }
  },
  {
@@ -7352,37 +6516,6 @@
     "lightning"
    ],
    "extraColor": "#9fe8ff"
-  }
- },
- {
-  "id": "mcu-goblin-webb",
-  "comic": "green-goblin",
-  "name": "Harry Osborn Goblin",
-  "actor": "Dane DeHaan",
-  "base": 30,
-  "peak": 30,
-  "why": "Flew a glider into the clock tower and caused Gwen's fall.",
-  "world": "earth-120703",
-  "titles": [
-   "the-amazing-spider-man-2"
-  ],
-  "fate": "unknown",
-  "look": {
-   "body": "beast",
-   "build": "slim",
-   "skin": "#a8b890",
-   "hair": "spiky",
-   "hairColor": "#a89050",
-   "mask": "none",
-   "eyes": "slit",
-   "eyeColor": "#ffd23f",
-   "suit": "#3a5a3a",
-   "trim": "#6a2a7a",
-   "cape": null,
-   "extras": [
-    "pointedears"
-   ],
-   "extraColor": "#a8b890"
   }
  },
  {
@@ -7443,9 +6576,10 @@
    "trim": "#2a2a3a",
    "cape": null,
    "extras": [
-    "fangs"
+    "fangs",
+    "tentacles"
    ],
-   "extraColor": "#f4f4e8,tentacles"
+   "extraColor": "#f4f4e8"
   }
  },
  {
@@ -7474,9 +6608,10 @@
    "trim": "#141414",
    "cape": null,
    "extras": [
-    "fangs"
+    "fangs",
+    "tentacles"
    ],
-   "extraColor": "#f4f4e8,tentacles"
+   "extraColor": "#f4f4e8"
   }
  },
  {
@@ -7503,9 +6638,10 @@
    "trim": "#3a3f46",
    "cape": null,
    "extras": [
-    "fangs"
+    "fangs",
+    "spikes"
    ],
-   "extraColor": "#f4f4e8,spikes"
+   "extraColor": "#f4f4e8"
   }
  },
  {
@@ -7537,98 +6673,6 @@
   }
  },
  {
-  "id": "mcu-she-venom-sony",
-  "comic": null,
-  "name": "Anne Weying",
-  "actor": "Michelle Williams",
-  "base": 4,
-  "peak": 30,
-  "peakForm": "She-Venom",
-  "why": "Wore the symbiote herself to carry it back to Eddie.",
-  "whyPeak": "Bit off a mercenary's head while bonded to the symbiote.",
-  "world": "earth-688",
-  "titles": [
-   "venom",
-   "venom-let-there-be-carnage"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "slim",
-   "skin": "#efc3a4",
-   "hair": "bob",
-   "hairColor": "#d8b86a",
-   "mask": "none",
-   "eyes": "plain",
-   "suit": "#3a4a6a",
-   "trim": "#e8e8ec",
-   "cape": null,
-   "extras": []
-  }
- },
- {
-  "id": "mcu-morbius",
-  "comic": "morbius",
-  "name": "Morbius",
-  "actor": "Jared Leto",
-  "base": 29,
-  "peak": 29,
-  "why": "Tore through a ship full of mercenaries in the dark.",
-  "world": "earth-688",
-  "titles": [
-   "morbius"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "beast",
-   "build": "slim",
-   "skin": "#d8d0c8",
-   "hair": "long",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "glow",
-   "eyeColor": "#ff5a1a",
-   "suit": "#1a1a24",
-   "trim": "#6a2a2a",
-   "cape": null,
-   "extras": [
-    "fangs"
-   ],
-   "extraColor": "#f0f0e0"
-  }
- },
- {
-  "id": "mcu-milo-morbius",
-  "comic": null,
-  "name": "Milo",
-  "actor": "Matt Smith",
-  "base": 29,
-  "peak": 29,
-  "why": "Threw police around a subway station.",
-  "world": "earth-688",
-  "titles": [
-   "morbius"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "beast",
-   "build": "slim",
-   "skin": "#d8d0c8",
-   "hair": "slick",
-   "hairColor": "#2a1a14",
-   "mask": "none",
-   "eyes": "glow",
-   "eyeColor": "#ff2a2a",
-   "suit": "#6a1a2a",
-   "trim": "#c9a227",
-   "cape": null,
-   "extras": [
-    "fangs"
-   ],
-   "extraColor": "#f0f0e0"
-  }
- },
- {
   "id": "mcu-madame-web-sony",
   "comic": "madame-web",
   "name": "Madame Web",
@@ -7652,35 +6696,6 @@
    "eyes": "white",
    "suit": "#a81c22",
    "trim": "#141414",
-   "cape": null,
-   "extras": []
-  }
- },
- {
-  "id": "mcu-ezekiel-sims",
-  "comic": null,
-  "name": "Ezekiel Sims",
-  "actor": "Tahar Rahim",
-  "base": 27,
-  "peak": 27,
-  "why": "Climbed walls and hunted three teenagers with a poisonous touch.",
-  "world": "earth-688",
-  "titles": [
-   "madame-web"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "human",
-   "build": "normal",
-   "skin": "#b57a54",
-   "hair": "short",
-   "hairColor": "#141414",
-   "mask": "full",
-   "maskColor": "#141414",
-   "maskTrim": "#5a1a1a",
-   "eyes": "white",
-   "suit": "#141414",
-   "trim": "#5a1a1a",
    "cape": null,
    "extras": []
   }
@@ -7711,9 +6726,10 @@
    "trim": "#2a1a12",
    "cape": null,
    "extras": [
-    "fur"
+    "fur",
+    "beard"
    ],
-   "extraColor": "#a87a3a,beard"
+   "extraColor": "#a87a3a"
   }
  },
  {
@@ -7723,7 +6739,7 @@
   "actor": "Alessandro Nivola",
   "base": 34,
   "peak": 34,
-  "why": "Turned his skin to armor and charged through a herd fight.",
+  "why": "Turned his skin to armor and fought Kraven in the middle of a stampede.",
   "world": "earth-688",
   "titles": [
    "kraven-the-hunter"
@@ -7895,38 +6911,8 @@
    "trim": "#5a4a3a",
    "cape": null,
    "extras": [
-    "fangs"
-   ],
-   "extraColor": "#f0f0e0,scar"
-  }
- },
- {
-  "id": "mcu-drake-blade",
-  "comic": "dracula",
-  "name": "Drake (Dracula)",
-  "actor": "Dominic Purcell",
-  "base": 36,
-  "peak": 36,
-  "why": "Shrugged off wounds as the first vampire and took on Blade at full strength.",
-  "world": "earth-26320",
-  "titles": [
-   "blade-trinity"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "beast",
-   "build": "giant",
-   "skin": "#d9a57c",
-   "hair": "crop",
-   "hairColor": "#141414",
-   "mask": "none",
-   "eyes": "slit",
-   "eyeColor": "#ff2a2a",
-   "suit": "#2a1a14",
-   "trim": "#8a6a3a",
-   "cape": null,
-   "extras": [
-    "fangs"
+    "fangs",
+    "scar"
    ],
    "extraColor": "#f0f0e0"
   }
@@ -8095,7 +7081,7 @@
   "actor": "Nicolas Cage (voice)",
   "base": 24,
   "peak": 24,
-  "why": "Punched out Tombstone's gang in black and white.",
+  "why": "Brawled with Kingpin's heavies in the collider fight, in black and white.",
   "world": "earth-90214",
   "titles": [
    "spider-man-into-the-spider-verse"
@@ -8238,35 +7224,6 @@
   }
  },
  {
-  "id": "mcu-spider-woman-jessica-drew-spider-verse",
-  "comic": "spider-woman",
-  "name": "Jessica Drew",
-  "actor": "Issa Rae (voice)",
-  "base": 33,
-  "peak": 33,
-  "why": "Chased villains on a motorcycle while pregnant.",
-  "world": "earth-928b",
-  "titles": [
-   "spider-man-across-the-spider-verse"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "human",
-   "build": "broad",
-   "skin": "#6b4430",
-   "hair": "afro",
-   "hairColor": "#1a120e",
-   "mask": "visor",
-   "maskColor": "#c8202b",
-   "eyes": "goggles",
-   "eyeColor": "#ffb020",
-   "suit": "#c8202b",
-   "trim": "#f0f0f0",
-   "cape": null,
-   "extras": []
-  }
- },
- {
   "id": "mcu-the-spot-spider-verse",
   "comic": "the-spot",
   "name": "The Spot",
@@ -8318,66 +7275,6 @@
    "suit": "#0e0e12",
    "trim": "#e8e8ec",
    "cape": null,
-   "extras": []
-  }
- },
- {
-  "id": "mcu-aaron-davis-spider-verse",
-  "comic": "prowler",
-  "name": "Prowler",
-  "actor": "Mahershala Ali (voice)",
-  "base": 17,
-  "peak": 17,
-  "why": "Chased Spider-Man through a house with clawed gauntlets.",
-  "world": "earth-1610b",
-  "titles": [
-   "spider-man-into-the-spider-verse"
-  ],
-  "fate": "dead",
-  "look": {
-   "body": "robot",
-   "build": "broad",
-   "skin": "#6b4430",
-   "hair": "crop",
-   "hairColor": "#141414",
-   "mask": "full",
-   "maskColor": "#4a2a6a",
-   "maskTrim": "#3aff8a",
-   "eyes": "glow",
-   "eyeColor": "#3aff8a",
-   "suit": "#2a1a3a",
-   "trim": "#4a2a6a",
-   "cape": "#4a2a6a",
-   "extras": []
-  }
- },
- {
-  "id": "mcu-prowler-miles-earth42",
-  "comic": null,
-  "name": "Prowler Miles",
-  "actor": "Jharrel Jerome (voice)",
-  "base": 23,
-  "peak": 23,
-  "why": "Knocked out Miles and chained him to a punching bag.",
-  "world": "earth-1610b",
-  "titles": [
-   "spider-man-across-the-spider-verse"
-  ],
-  "fate": "alive",
-  "look": {
-   "body": "robot",
-   "build": "slim",
-   "skin": "#8a5a40",
-   "hair": "braid",
-   "hairColor": "#141414",
-   "mask": "full",
-   "maskColor": "#4a2a6a",
-   "maskTrim": "#3aff8a",
-   "eyes": "glow",
-   "eyeColor": "#3aff8a",
-   "suit": "#2a1a3a",
-   "trim": "#3aff8a",
-   "cape": "#4a2a6a",
    "extras": []
   }
  },
@@ -8440,7 +7337,1957 @@
   }
  },
  {
-  "id": "mcu-doc-ock-spider-verse",
+  "id": "mcu-daredevil",
+  "comic": "daredevil",
+  "name": "Daredevil",
+  "actor": "Charlie Cox",
+  "base": 18,
+  "peak": 18,
+  "why": "Fought through a hallway of thugs while barely able to stand.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "the-defenders",
+   "spider-man-no-way-home",
+   "she-hulk-attorney-at-law",
+   "echo",
+   "daredevil-born-again",
+   "daredevil-born-again-season-2"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "short",
+   "hairColor": "#4a2a1a",
+   "mask": "cowl",
+   "maskColor": "#7a1018",
+   "maskTrim": "#2a0a0a",
+   "eyes": "plain",
+   "eyeColor": "#c0262c",
+   "suit": "#7a1018",
+   "trim": "#2a0a0a",
+   "cape": null,
+   "extras": [
+    "horns",
+    "stubble"
+   ],
+   "extraColor": "#7a1018"
+  }
+ },
+ {
+  "id": "mcu-kingpin",
+  "comic": "kingpin",
+  "name": "Kingpin",
+  "actor": "Vincent D'Onofrio",
+  "base": 20,
+  "peak": 20,
+  "why": "Crushed a man's head with a car door.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "hawkeye",
+   "echo",
+   "daredevil-born-again",
+   "daredevil-born-again-season-2"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#e8b996",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#e8e8ec",
+   "trim": "#2a2a30",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-punisher",
+  "comic": "punisher",
+  "name": "Punisher",
+  "actor": "Jon Bernthal",
+  "base": 17,
+  "peak": 17,
+  "why": "Killed a whole gang of inmates alone in a prison block.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "the-punisher",
+   "daredevil-born-again",
+   "daredevil-born-again-season-2",
+   "spider-man-brand-new-day"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d9a57c",
+   "hair": "crop",
+   "hairColor": "#2a1a14",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#141418",
+   "trim": "#e8e8ec",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#2a1a14"
+  }
+ },
+ {
+  "id": "mcu-elektra",
+  "comic": "elektra",
+  "name": "Elektra",
+  "actor": "Elodie Yung",
+  "base": 19,
+  "peak": 19,
+  "why": "Cut down Hand ninjas with twin sai and nearly took over their war.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "the-defenders"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d9a57c",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "halfmask",
+   "maskColor": "#a81c22",
+   "eyes": "plain",
+   "suit": "#a81c22",
+   "trim": "#141418",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-foggy-nelson",
+  "comic": "foggy-nelson",
+  "name": "Foggy Nelson",
+  "actor": "Elden Henson",
+  "base": 3,
+  "peak": 3,
+  "why": "Took on Fisk in court and got the case that freed his friends.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "the-defenders",
+   "daredevil-born-again"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b996",
+   "hair": "long",
+   "hairColor": "#b0885a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a3a4a",
+   "trim": "#8a1c22",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-karen-page",
+  "comic": "karen-page",
+  "name": "Karen Page",
+  "actor": "Deborah Ann Woll",
+  "base": 5,
+  "peak": 5,
+  "why": "Grabbed a gun and shot Fisk's right hand man to get free.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "the-defenders",
+   "the-punisher",
+   "daredevil-born-again",
+   "daredevil-born-again-season-2"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2cdb0",
+   "hair": "long",
+   "hairColor": "#e8cc8a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a5a7a",
+   "trim": "#e8e8ec",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-claire-temple",
+  "comic": null,
+  "name": "Claire Temple",
+  "actor": "Rosario Dawson",
+  "base": 6,
+  "peak": 6,
+  "why": "Patched up four heroes and held her own against a ninja.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "jessica-jones",
+   "luke-cage",
+   "iron-fist",
+   "the-defenders"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#b57a54",
+   "hair": "long",
+   "hairColor": "#2a140a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a7a7a",
+   "trim": "#e8e8ec",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-stick",
+  "comic": "stick",
+  "name": "Stick",
+  "actor": "Scott Glenn",
+  "base": 17,
+  "peak": 17,
+  "why": "Trained Matt as a child and fought ninjas blind and old.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "the-defenders"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d9a57c",
+   "hair": "short",
+   "hairColor": "#b8b8b8",
+   "mask": "none",
+   "eyes": "none",
+   "suit": "#4a4238",
+   "trim": "#6a5a4a",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#b8b8b8"
+  }
+ },
+ {
+  "id": "mcu-madame-gao",
+  "comic": null,
+  "name": "Madame Gao",
+  "actor": "Wai Ching Ho",
+  "base": 22,
+  "peak": 22,
+  "why": "Sent Matt flying across a warehouse with one palm strike.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "iron-fist",
+   "the-defenders"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0b08a",
+   "hair": "bun",
+   "hairColor": "#9a9a9a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a2a3a",
+   "trim": "#8a1c22",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-wesley",
+  "comic": null,
+  "name": "James Wesley",
+  "actor": "Toby Leonard Moore",
+  "base": 4,
+  "peak": 4,
+  "why": "Kidnapped Karen and was shot with his own gun.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8b996",
+   "hair": "slick",
+   "hairColor": "#4a2a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a30",
+   "trim": "#7a7a82",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#2a2a2a"
+  }
+ },
+ {
+  "id": "mcu-ben-urich",
+  "comic": null,
+  "name": "Ben Urich",
+  "actor": "Vondie Curtis-Hall",
+  "base": 3,
+  "peak": 3,
+  "why": "Dug up Fisk's secret past and refused to drop it.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#5a3a28",
+   "hair": "short",
+   "hairColor": "#8a8a8a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#6a5a4a",
+   "trim": "#c2b280",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#3a2a1a"
+  }
+ },
+ {
+  "id": "mcu-bullseye",
+  "comic": "bullseye",
+  "name": "Bullseye",
+  "actor": "Wilson Bethel",
+  "base": 18,
+  "peak": 18,
+  "why": "Killed people by flicking office supplies at them with perfect aim.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil",
+   "daredevil-born-again",
+   "daredevil-born-again-season-2"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "short",
+   "hairColor": "#6a4a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#1a2a4a",
+   "trim": "#c9ccd4",
+   "cape": null,
+   "extras": [
+    "scar"
+   ],
+   "extraColor": "#8a3a2a"
+  }
+ },
+ {
+  "id": "mcu-nobu",
+  "comic": null,
+  "name": "Nobu",
+  "actor": "Peter Shinkoda",
+  "base": 18,
+  "peak": 18,
+  "why": "Cut Daredevil to ribbons with a bladed chain.",
+  "world": "earth-199999",
+  "titles": [
+   "daredevil"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0b08a",
+   "hair": "short",
+   "hairColor": "#141414",
+   "mask": "hood",
+   "maskColor": "#a81c22",
+   "eyes": "plain",
+   "suit": "#a81c22",
+   "trim": "#141418",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-jigsaw",
+  "comic": "jigsaw",
+  "name": "Jigsaw",
+  "actor": "Ben Barnes",
+  "base": 14,
+  "peak": 14,
+  "why": "Fought the Punisher to a brutal draw on a carousel.",
+  "world": "earth-199999",
+  "titles": [
+   "the-punisher"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "slick",
+   "hairColor": "#2a1a14",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a30",
+   "trim": "#8a8a92",
+   "cape": null,
+   "extras": [
+    "scar"
+   ],
+   "extraColor": "#a8504a"
+  }
+ },
+ {
+  "id": "mcu-microchip",
+  "comic": "microchip",
+  "name": "Micro",
+  "actor": "Ebon Moss-Bachrach",
+  "base": 4,
+  "peak": 4,
+  "why": "Faked his death and ran surveillance for the Punisher from a bunker.",
+  "world": "earth-199999",
+  "titles": [
+   "the-punisher"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8b996",
+   "hair": "curly",
+   "hairColor": "#6a4a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a5a4a",
+   "trim": "#a89878",
+   "cape": null,
+   "extras": [
+    "beard",
+    "glasses"
+   ],
+   "extraColor": "#6a4a2a"
+  }
+ },
+ {
+  "id": "mcu-jessica-jones",
+  "comic": "jessica-jones",
+  "name": "Jessica Jones",
+  "actor": "Krysten Ritter",
+  "base": 27,
+  "peak": 27,
+  "why": "Stopped a moving car from driving off by holding its back end.",
+  "world": "earth-199999",
+  "titles": [
+   "jessica-jones",
+   "the-defenders",
+   "daredevil-born-again-season-2"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2dccb",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a3040",
+   "trim": "#4a5a7a",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-trish-walker",
+  "comic": null,
+  "name": "Trish Walker",
+  "actor": "Rachael Taylor",
+  "base": 17,
+  "peak": 17,
+  "why": "Gained enhanced reflexes and started hunting killers in a mask.",
+  "world": "earth-199999",
+  "titles": [
+   "jessica-jones",
+   "the-defenders"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2cdb0",
+   "hair": "bob",
+   "hairColor": "#e8cc7a",
+   "mask": "domino",
+   "maskColor": "#2a2a30",
+   "eyes": "plain",
+   "suit": "#2a2a30",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-jeri-hogarth",
+  "comic": null,
+  "name": "Jeri Hogarth",
+  "actor": "Carrie-Anne Moss",
+  "base": 3,
+  "peak": 3,
+  "why": "Beat hard legal cases by playing dirtier than the other side.",
+  "world": "earth-199999",
+  "titles": [
+   "jessica-jones",
+   "the-defenders",
+   "iron-fist"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c7a8",
+   "hair": "slick",
+   "hairColor": "#b8a070",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a3a",
+   "trim": "#c9ccd4",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-malcolm-ducasse",
+  "comic": null,
+  "name": "Malcolm Ducasse",
+  "actor": "Eka Darville",
+  "base": 6,
+  "peak": 6,
+  "why": "Broke free of Kilgrave's control and became a working investigator.",
+  "world": "earth-199999",
+  "titles": [
+   "jessica-jones",
+   "the-defenders"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#6b4430",
+   "hair": "curly",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#6a4a3a",
+   "trim": "#c2b280",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-luke-cage",
+  "comic": "luke-cage",
+  "name": "Luke Cage",
+  "actor": "Mike Colter",
+  "base": 33,
+  "peak": 33,
+  "why": "Walked through a hail of gunfire that never broke his skin.",
+  "world": "earth-199999",
+  "titles": [
+   "jessica-jones",
+   "luke-cage",
+   "the-defenders",
+   "daredevil-born-again-season-2"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#5a3a28",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#e8c020",
+   "trim": "#3a2a1a",
+   "cape": null,
+   "extras": [
+    "goatee"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "mcu-cottonmouth",
+  "comic": "cottonmouth",
+  "name": "Cottonmouth",
+  "actor": "Mahershala Ali",
+  "base": 5,
+  "peak": 5,
+  "why": "Fired a rocket into a restaurant to kill Luke Cage.",
+  "world": "earth-199999",
+  "titles": [
+   "luke-cage"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "short",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a2a6a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": [
+    "goatee"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "mcu-mariah-dillard",
+  "comic": "mariah-dillard",
+  "name": "Mariah Dillard",
+  "actor": "Alfre Woodard",
+  "base": 4,
+  "peak": 4,
+  "why": "Beat her own cousin to death and took over his empire.",
+  "world": "earth-199999",
+  "titles": [
+   "luke-cage"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#7a4a30",
+   "hair": "short",
+   "hairColor": "#2a140a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#a81c5a",
+   "trim": "#e3b341",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-shades",
+  "comic": "shades",
+  "name": "Shades",
+  "actor": "Theo Rossi",
+  "base": 9,
+  "peak": 9,
+  "why": "Schemed his way through every Harlem war without taking off his glasses.",
+  "world": "earth-199999",
+  "titles": [
+   "luke-cage"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c8946e",
+   "hair": "slick",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "goggles",
+   "eyeColor": "#6a4a2a",
+   "suit": "#3a3a40",
+   "trim": "#8d98a3",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "glasses"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "mcu-diamondback",
+  "comic": "diamondback",
+  "name": "Diamondback",
+  "actor": "Erik LaRay Harvey",
+  "base": 27,
+  "peak": 27,
+  "why": "Wounded Luke Cage with special shrapnel bullets and fought him in a powered suit.",
+  "world": "earth-199999",
+  "titles": [
+   "luke-cage"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "none",
+   "mask": "visor",
+   "maskColor": "#8a8a92",
+   "eyes": "goggles",
+   "eyeColor": "#ff3b30",
+   "suit": "#3a3a40",
+   "trim": "#8d98a3",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-bushmaster",
+  "comic": null,
+  "name": "Bushmaster",
+  "actor": "Mustafa Shakir",
+  "base": 28,
+  "peak": 28,
+  "why": "Used an island herb to beat Luke Cage hand to hand on a bridge.",
+  "world": "earth-199999",
+  "titles": [
+   "luke-cage"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "braid",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a5a3a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": [
+    "beard"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "mcu-misty-knight",
+  "comic": "misty-knight",
+  "name": "Misty Knight",
+  "actor": "Simone Missick",
+  "base": 12,
+  "peak": 12,
+  "why": "Lost an arm and came back fighting with a bionic one.",
+  "world": "earth-199999",
+  "titles": [
+   "luke-cage",
+   "the-defenders",
+   "iron-fist"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#5a3a28",
+   "hair": "afro",
+   "hairColor": "#2a140a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#7a2a2a",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "circuit"
+   ],
+   "extraColor": "#d9a520"
+  }
+ },
+ {
+  "id": "mcu-iron-fist",
+  "comic": "iron-fist",
+  "name": "Iron Fist",
+  "actor": "Finn Jones",
+  "base": 27,
+  "peak": 27,
+  "why": "Punched a metal door clean open with a glowing fist.",
+  "world": "earth-199999",
+  "titles": [
+   "iron-fist",
+   "the-defenders",
+   "luke-cage"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8b996",
+   "hair": "curly",
+   "hairColor": "#c8a060",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a6a3a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": [
+    "stubble",
+    "flames"
+   ],
+   "extraColor": "#b08a50"
+  }
+ },
+ {
+  "id": "mcu-colleen-wing",
+  "comic": "colleen-wing",
+  "name": "Colleen Wing",
+  "actor": "Jessica Henwick",
+  "base": 22,
+  "peak": 22,
+  "why": "Claimed the glowing fist herself and cut down a hired squad.",
+  "world": "earth-199999",
+  "titles": [
+   "iron-fist",
+   "the-defenders",
+   "luke-cage"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0b08a",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a3a",
+   "trim": "#8a1c22",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-ward-meachum",
+  "comic": null,
+  "name": "Ward Meachum",
+  "actor": "Tom Pelphrey",
+  "base": 5,
+  "peak": 5,
+  "why": "Stabbed his own tyrant father to death, more than once.",
+  "world": "earth-199999",
+  "titles": [
+   "iron-fist"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "slick",
+   "hairColor": "#6a4a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a3a5a",
+   "trim": "#9aa4b0",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#6a4a2a"
+  }
+ },
+ {
+  "id": "mcu-alexandra",
+  "comic": null,
+  "name": "Alexandra Reid",
+  "actor": "Sigourney Weaver",
+  "base": 8,
+  "peak": 8,
+  "why": "Led the Hand for centuries until Elektra ran her through.",
+  "world": "earth-199999",
+  "titles": [
+   "the-defenders"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc3a4",
+   "hair": "bob",
+   "hairColor": "#8a7a6a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#e8e8ec",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-howard-stark",
+  "comic": "howard-stark",
+  "name": "Howard Stark",
+  "actor": "Dominic Cooper, John Slattery",
+  "base": 6,
+  "peak": 6,
+  "why": "Built Captain America's shield and hid a new element for his son.",
+  "world": "earth-199999",
+  "titles": [
+   "captain-america-the-first-avenger",
+   "iron-man-2",
+   "captain-america-the-winter-soldier",
+   "ant-man",
+   "avengers-endgame",
+   "what-if"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "slick",
+   "hairColor": "#2b1d16",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a3a2a",
+   "trim": "#8a1c22",
+   "cape": null,
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#2b1d16"
+  }
+ },
+ {
+  "id": "mcu-aldrich-killian",
+  "comic": null,
+  "name": "Aldrich Killian",
+  "actor": "Guy Pearce",
+  "base": 34,
+  "peak": 34,
+  "why": "Breathed fire and melted through Iron Man's armor.",
+  "world": "earth-199999",
+  "titles": [
+   "iron-man-3"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "slick",
+   "hairColor": "#b8905a",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff7a1a",
+   "suit": "#2a2a30",
+   "trim": "#ff7a1a",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ff8a2a"
+  }
+ },
+ {
+  "id": "mcu-trevor-slattery",
+  "comic": null,
+  "name": "Trevor Slattery",
+  "actor": "Ben Kingsley",
+  "base": 2,
+  "peak": 2,
+  "why": "Played a fake terrorist leader so well the world believed it.",
+  "world": "earth-199999",
+  "titles": [
+   "iron-man-3",
+   "shang-chi-and-the-legend-of-the-ten-rings",
+   "wonder-man"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a57c",
+   "hair": "long",
+   "hairColor": "#4a3a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#6a5a2a",
+   "trim": "#a81c22",
+   "cape": null,
+   "extras": [
+    "fullbeard",
+    "glasses"
+   ],
+   "extraColor": "#4a3a2a"
+  }
+ },
+ {
+  "id": "mcu-malekith",
+  "comic": "malekith",
+  "name": "Malekith",
+  "actor": "Christopher Eccleston",
+  "base": 60,
+  "peak": 60,
+  "why": "Took in the Reality Stone and tried to plunge the universe into darkness.",
+  "world": "earth-199999",
+  "titles": [
+   "thor-the-dark-world"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d8d8e0",
+   "hair": "long",
+   "hairColor": "#f0f0f0",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#6fd8ff",
+   "suit": "#1a1a24",
+   "trim": "#4a4a5a",
+   "cape": null,
+   "extras": [
+    "pointedears"
+   ],
+   "extraColor": "#d8d8e0"
+  }
+ },
+ {
+  "id": "mcu-kurse",
+  "comic": "kurse",
+  "name": "Kurse",
+  "actor": "Adewale Akinnuoye-Agbaje",
+  "base": 42,
+  "peak": 42,
+  "why": "Beat Thor down and shrugged off his hammer.",
+  "world": "earth-199999",
+  "titles": [
+   "thor-the-dark-world"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#2a2a30",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff3b30",
+   "suit": "#1a1a1a",
+   "trim": "#6a2a2a",
+   "cape": null,
+   "extras": [
+    "horns",
+    "spikes"
+   ],
+   "extraColor": "#4a4a4a"
+  }
+ },
+ {
+  "id": "mcu-skaar",
+  "comic": "skaar",
+  "name": "Skaar",
+  "actor": "Wil Deusner",
+  "base": 30,
+  "peak": 30,
+  "why": "Arrived from Sakaar as the son Hulk had not mentioned.",
+  "world": "earth-199999",
+  "titles": [
+   "she-hulk-attorney-at-law"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#8a9a6a",
+   "hair": "short",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#6a4a2a",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-jimmy-woo",
+  "comic": "jimmy-woo",
+  "name": "Jimmy Woo",
+  "actor": "Randall Park",
+  "base": 5,
+  "peak": 5,
+  "why": "Performed a card trick and helped crack the Westview mystery.",
+  "world": "earth-199999",
+  "titles": [
+   "ant-man-and-the-wasp",
+   "wandavision",
+   "ant-man-and-the-wasp-quantumania"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d9a57c",
+   "hair": "short",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a3a",
+   "trim": "#a81c22",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-attuma",
+  "comic": "attuma",
+  "name": "Attuma",
+  "actor": "Alex Livinalli",
+  "base": 33,
+  "peak": 33,
+  "why": "Led warriors who overpowered Wakandans at sea and on land.",
+  "world": "earth-199999",
+  "titles": [
+   "black-panther-wakanda-forever"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#4a7ac8",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#8a9a8a",
+   "maskTrim": "#d9a520",
+   "eyes": "plain",
+   "suit": "#3a5a5a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-uncle-ben-webb",
+  "comic": "uncle-ben",
+  "name": "Uncle Ben",
+  "actor": "Martin Sheen",
+  "base": 3,
+  "peak": 3,
+  "why": "Tried to stop an armed thief on the street and was shot.",
+  "world": "earth-120703",
+  "titles": [
+   "the-amazing-spider-man"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e0ac86",
+   "hair": "short",
+   "hairColor": "#a8a8a8",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a5a7a",
+   "trim": "#c2b280",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-uncle-ben-raimi",
+  "comic": "uncle-ben",
+  "name": "Uncle Ben",
+  "actor": "Cliff Robertson",
+  "base": 3,
+  "peak": 3,
+  "why": "Told Peter that great power comes with great responsibility.",
+  "world": "earth-96283",
+  "titles": [
+   "spider-man",
+   "spider-man-3"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b996",
+   "hair": "short",
+   "hairColor": "#d8d8d8",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#6a4a3a",
+   "trim": "#c2b280",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-u-s-agent",
+  "comic": null,
+  "name": "U.S. Agent",
+  "actor": "Wyatt Russell",
+  "base": 24,
+  "peak": 24,
+  "why": "Killed a man with the shield in front of a crowd.",
+  "world": "earth-199999",
+  "titles": [
+   "the-falcon-and-the-winter-soldier",
+   "thunderbolts",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b996",
+   "hair": "short",
+   "hairColor": "#8a6a3a",
+   "mask": "cowl",
+   "maskColor": "#6a1a1a",
+   "maskTrim": "#141414",
+   "eyes": "plain",
+   "suit": "#1a2030",
+   "trim": "#8a1c22",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#8a6a3a"
+  }
+ },
+ {
+  "id": "mcu-m-o-d-o-k",
+  "comic": "m-o-d-o-k",
+  "name": "M.O.D.O.K.",
+  "actor": "Corey Stoll",
+  "base": 30,
+  "peak": 30,
+  "why": "Hunted rebels as a flying head in a weapon chair.",
+  "world": "earth-199999",
+  "titles": [
+   "ant-man-and-the-wasp-quantumania"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "bighead",
+   "build": "broad",
+   "skin": "#e8b996",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a4f58",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-jennifer-kale",
+  "comic": "jennifer-kale",
+  "name": "Jennifer Kale",
+  "actor": "Sasheer Zamata",
+  "base": 30,
+  "peak": 30,
+  "why": "Broke a century-old binding and floated off with her power back.",
+  "world": "earth-199999",
+  "titles": [
+   "agatha-all-along"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#5a3a28",
+   "hair": "bun",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a5a8a",
+   "trim": "#e3b341",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-man-ape",
+  "comic": "man-ape",
+  "name": "M'Baku",
+  "actor": "Winston Duke",
+  "base": 24,
+  "peak": 24,
+  "why": "Smashed into the final battle and tore through Thanos's soldiers with a war club.",
+  "world": "earth-199999",
+  "titles": [
+   "black-panther",
+   "avengers-infinity-war",
+   "avengers-endgame",
+   "black-panther-wakanda-forever",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#4a2a1c",
+   "hair": "short",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#6a4a30",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "fullbeard",
+    "fur"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "mcu-stature",
+  "comic": "stature",
+  "name": "Cassie Lang",
+  "actor": "Kathryn Newton and others",
+  "base": 22,
+  "peak": 22,
+  "why": "Grew giant and knocked down Kang's war machines in the Quantum Realm.",
+  "world": "earth-199999",
+  "titles": [
+   "ant-man",
+   "ant-man-and-the-wasp",
+   "avengers-endgame",
+   "ant-man-and-the-wasp-quantumania",
+   "avengers-doomsday"
+  ],
+  "fate": "unknown",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c7a8",
+   "hair": "long",
+   "hairColor": "#8a5a30",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#7a2a3a",
+   "trim": "#c9ccd4",
+   "cape": null,
+   "extras": []
+  },
+  "unsure": [
+   "fate"
+  ]
+ },
+ {
+  "id": "mcu-wiccan",
+  "comic": "wiccan",
+  "name": "Billy Maximoff",
+  "actor": "Joe Locke",
+  "base": 52,
+  "peak": 52,
+  "why": "Created a whole deadly road of trials without knowing he did it.",
+  "world": "earth-199999",
+  "titles": [
+   "wandavision",
+   "agatha-all-along",
+   "doctor-strange-in-the-multiverse-of-madness"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc3a4",
+   "hair": "curly",
+   "hairColor": "#1a120e",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#6fd8ff",
+   "suit": "#1f1f2a",
+   "trim": "#2a6ac8",
+   "cape": "#b3202a",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#c0262c"
+  }
+ },
+ {
+  "id": "mcu-speed",
+  "comic": "speed",
+  "name": "Tommy Maximoff",
+  "actor": "Jett Klyne and others",
+  "base": 20,
+  "peak": 20,
+  "why": "Ran at super speed as a child born inside his mother's spell.",
+  "world": "earth-199999",
+  "titles": [
+   "wandavision",
+   "doctor-strange-in-the-multiverse-of-madness"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc3a4",
+   "hair": "short",
+   "hairColor": "#b0885a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a8a5a",
+   "trim": "#c9ccd4",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-death",
+  "comic": "death",
+  "name": "Death (Rio Vidal)",
+  "actor": "Aubrey Plaza",
+  "base": 75,
+  "peak": 75,
+  "why": "Is Death herself and came to collect what Agatha owed.",
+  "world": "earth-199999",
+  "titles": [
+   "agatha-all-along"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#c08a68",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#4ade80",
+   "suit": "#1a2a1a",
+   "trim": "#3a7a4a",
+   "cape": "#141418",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#8a9a6a"
+  }
+ },
+ {
+  "id": "mcu-starfox",
+  "comic": "starfox",
+  "name": "Eros",
+  "actor": "Harry Styles",
+  "base": 24,
+  "peak": 24,
+  "why": "Teleported in to offer the Eternals help finding their friends.",
+  "world": "earth-199999",
+  "titles": [
+   "eternals"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc3a4",
+   "hair": "short",
+   "hairColor": "#6a4a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a4a7a",
+   "trim": "#e3b341",
+   "cape": "#1a2a4a",
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-pip-the-troll",
+  "comic": "pip-the-troll",
+  "name": "Pip the Troll",
+  "actor": "Patton Oswalt (voice)",
+  "base": 12,
+  "peak": 12,
+  "why": "Arrived with Eros through a teleport to announce him.",
+  "world": "earth-199999",
+  "titles": [
+   "eternals"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#d8a070",
+   "hair": "mohawk",
+   "hairColor": "#b0522a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#5a7a3a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "beard"
+   ],
+   "extraColor": "#d8a070"
+  }
+ },
+ {
+  "id": "mcu-purple-man",
+  "comic": "purple-man",
+  "name": "Kilgrave",
+  "actor": "David Tennant",
+  "base": 26,
+  "peak": 26,
+  "why": "Ordered people to kill themselves or others and they instantly did.",
+  "world": "earth-199999",
+  "titles": [
+   "jessica-jones"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0cdb0",
+   "hair": "slick",
+   "hairColor": "#4a2a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#5a1a6a",
+   "trim": "#8a3aaa",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-steel-serpent",
+  "comic": "steel-serpent",
+  "name": "Davos",
+  "actor": "Sacha Dhawan",
+  "base": 26,
+  "peak": 26,
+  "why": "Stole the Iron Fist and killed with it across the city.",
+  "world": "earth-199999",
+  "titles": [
+   "iron-fist"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#a87050",
+   "hair": "short",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a30",
+   "trim": "#a81c22",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "flames"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "mcu-mandarin",
+  "comic": "mandarin",
+  "name": "Wenwu",
+  "actor": "Tony Leung",
+  "base": 44,
+  "peak": 44,
+  "why": "Used the Ten Rings to conquer armies for a thousand years.",
+  "world": "earth-199999",
+  "titles": [
+   "shang-chi-and-the-legend-of-the-ten-rings"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9a57c",
+   "hair": "slick",
+   "hairColor": "#2a2a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a30",
+   "trim": "#8a6a2a",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "circuit"
+   ],
+   "extraColor": "#4a4a4a"
+  }
+ },
+ {
+  "id": "mcu-red-hulk",
+  "comic": "red-hulk",
+  "name": "General Ross",
+  "actor": "William Hurt, Harrison Ford from 2025",
+  "base": 7,
+  "peak": 56,
+  "peakForm": "Red Hulk",
+  "why": "Sent a whole army after the Hulk and kept hunting him for years.",
+  "whyPeak": "As Red Hulk, smashed the White House and battered Captain America.",
+  "world": "earth-199999",
+  "titles": [
+   "the-incredible-hulk",
+   "captain-america-civil-war",
+   "avengers-infinity-war",
+   "avengers-endgame",
+   "black-widow",
+   "captain-america-brave-new-world"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#dba784",
+   "hair": "short",
+   "hairColor": "#cfcfcf",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a5038",
+   "trim": "#c2b280",
+   "cape": null,
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#cfcfcf"
+  }
+ },
+ {
+  "id": "mcu-terminatrix",
+  "comic": "terminatrix",
+  "name": "Ravonna Renslayer",
+  "actor": "Gugu Mbatha-Raw",
+  "base": 12,
+  "peak": 12,
+  "why": "Ran the court of the time police and pruned people without mercy.",
+  "world": "earth-199999",
+  "titles": [
+   "loki",
+   "loki-season-2",
+   "ant-man-and-the-wasp-quantumania"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#6b4430",
+   "hair": "bun",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a3a2a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#d9a520"
+  }
+ },
+ {
+  "id": "mcu-black-knight",
+  "comic": "black-knight",
+  "name": "Dane Whitman",
+  "actor": "Kit Harington",
+  "base": 4,
+  "peak": 4,
+  "why": "Stood by Sersi and reached for a cursed family sword.",
+  "world": "earth-199999",
+  "titles": [
+   "eternals"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "curly",
+   "hairColor": "#2a1a14",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a4a52",
+   "trim": "#8d98a3",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#2a1a14"
+  }
+ },
+ {
+  "id": "mcu-kang",
+  "comic": "kang",
+  "name": "Kang the Conqueror",
+  "actor": "Jonathan Majors",
+  "base": 55,
+  "peak": 55,
+  "why": "Beat Ant-Man bloody and ripped soldiers apart with energy blasts.",
+  "world": "earth-199999",
+  "titles": [
+   "ant-man-and-the-wasp-quantumania"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "crop",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#6fd8ff",
+   "suit": "#2a5a3a",
+   "trim": "#7a4a9a",
+   "cape": "#4a2a6a",
+   "extras": [
+    "scar"
+   ],
+   "extraColor": "#8fd0ff"
+  }
+ },
+ {
+  "id": "mcu-executioner",
+  "comic": "executioner",
+  "name": "Skurge",
+  "actor": "Karl Urban",
+  "base": 19,
+  "peak": 19,
+  "why": "Held the bridge alone with two machine guns so the refugees could leave.",
+  "world": "earth-199999",
+  "titles": [
+   "thor-ragnarok"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e0ac86",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2d33",
+   "trim": "#6a6f78",
+   "cape": null,
+   "extras": [
+    "goatee",
+    "chinlines"
+   ],
+   "extraColor": "#4a3524"
+  }
+ },
+ {
+  "id": "mcu-mary-jane",
+  "comic": "mary-jane",
+  "name": "MJ",
+  "actor": "Zendaya",
+  "base": 5,
+  "peak": 5,
+  "why": "Worked out that Peter is Spider-Man and swung a mace at an attacking drone.",
+  "world": "earth-199999",
+  "titles": [
+   "spider-man-homecoming",
+   "spider-man-far-from-home",
+   "spider-man-no-way-home",
+   "spider-man-brand-new-day"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#a87050",
+   "hair": "curly",
+   "hairColor": "#2a140a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a3a4a",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-harry-osborn-webb",
+  "comic": "harry-osborn",
+  "name": "Harry Osborn Goblin",
+  "actor": "Dane DeHaan",
+  "base": 30,
+  "peak": 30,
+  "why": "Flew a glider into the clock tower and caused Gwen's fall.",
+  "world": "earth-120703",
+  "titles": [
+   "the-amazing-spider-man-2"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#a8b890",
+   "hair": "spiky",
+   "hairColor": "#a89050",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffd23f",
+   "suit": "#3a5a3a",
+   "trim": "#6a2a7a",
+   "cape": null,
+   "extras": [
+    "pointedears"
+   ],
+   "extraColor": "#a8b890"
+  }
+ },
+ {
+  "id": "mcu-j-jonah-jameson-raimi",
+  "comic": "j-jonah-jameson",
+  "name": "J. Jonah Jameson",
+  "actor": "J.K. Simmons",
+  "base": 4,
+  "peak": 4,
+  "why": "Refused to give up his photographer to the Goblin with a hand on his throat.",
+  "world": "earth-96283",
+  "titles": [
+   "spider-man",
+   "spider-man-2",
+   "spider-man-3"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e0ac86",
+   "hair": "crop",
+   "hairColor": "#3a3a3a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#7a7a6a",
+   "trim": "#a81c22",
+   "cape": null,
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#2a2a2a"
+  }
+ },
+ {
+  "id": "mcu-prowler-spider-verse",
+  "comic": "prowler",
+  "name": "Prowler",
+  "actor": "Mahershala Ali (voice)",
+  "base": 17,
+  "peak": 17,
+  "why": "Chased Spider-Man through a house with clawed gauntlets.",
+  "world": "earth-1610b",
+  "titles": [
+   "spider-man-into-the-spider-verse"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "crop",
+   "hairColor": "#141414",
+   "mask": "full",
+   "maskColor": "#4a2a6a",
+   "maskTrim": "#3aff8a",
+   "eyes": "glow",
+   "eyeColor": "#3aff8a",
+   "suit": "#2a1a3a",
+   "trim": "#4a2a6a",
+   "cape": "#4a2a6a",
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-prowler-miles-spider-verse",
+  "comic": null,
+  "name": "Prowler Miles",
+  "actor": "Jharrel Jerome (voice)",
+  "base": 23,
+  "peak": 23,
+  "why": "Knocked out Miles and chained him to a punching bag.",
+  "world": "earth-1610b",
+  "titles": [
+   "spider-man-across-the-spider-verse"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "robot",
+   "build": "slim",
+   "skin": "#8a5a40",
+   "hair": "braid",
+   "hairColor": "#141414",
+   "mask": "full",
+   "maskColor": "#4a2a6a",
+   "maskTrim": "#3aff8a",
+   "eyes": "glow",
+   "eyeColor": "#3aff8a",
+   "suit": "#2a1a3a",
+   "trim": "#3aff8a",
+   "cape": "#4a2a6a",
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-spider-woman-spider-verse",
+  "comic": "spider-woman",
+  "name": "Jessica Drew",
+  "actor": "Issa Rae (voice)",
+  "base": 33,
+  "peak": 33,
+  "why": "Chased villains on a motorcycle while pregnant.",
+  "world": "earth-928b",
+  "titles": [
+   "spider-man-across-the-spider-verse"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "afro",
+   "hairColor": "#1a120e",
+   "mask": "visor",
+   "maskColor": "#c8202b",
+   "eyes": "goggles",
+   "eyeColor": "#ffb020",
+   "suit": "#c8202b",
+   "trim": "#f0f0f0",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-doctor-octopus-spider-verse",
   "comic": "doctor-octopus",
   "name": "Doc Ock (Liv)",
   "actor": "Kathryn Hahn (voice)",
@@ -8468,6 +9315,1240 @@
     "tentacles"
    ],
    "extraColor": "#c060a0"
+  }
+ },
+ {
+  "id": "mcu-anne-weying-sony",
+  "comic": null,
+  "name": "Anne Weying",
+  "actor": "Michelle Williams",
+  "base": 4,
+  "peak": 30,
+  "peakForm": "She-Venom",
+  "why": "Wore the symbiote herself to carry it back to Eddie.",
+  "whyPeak": "Bit off a mercenary's head while bonded to the symbiote.",
+  "world": "earth-688",
+  "titles": [
+   "venom",
+   "venom-let-there-be-carnage"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc3a4",
+   "hair": "bob",
+   "hairColor": "#d8b86a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a4a6a",
+   "trim": "#e8e8ec",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-human-torch-f4-2005",
+  "comic": "human-torch",
+  "name": "Human Torch",
+  "actor": "Chris Evans",
+  "base": 33,
+  "peak": 33,
+  "why": "Lit up and flew at his captors in the Void before being killed for insulting one.",
+  "world": "earth-121698",
+  "titles": [
+   "deadpool-and-wolverine"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#ff7a1a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffa0",
+   "suit": "#e8641a",
+   "trim": "#ffd23f",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ffb020"
+  }
+ },
+ {
+  "id": "mcu-dracula-blade",
+  "comic": "dracula",
+  "name": "Drake (Dracula)",
+  "actor": "Dominic Purcell",
+  "base": 36,
+  "peak": 36,
+  "why": "Shrugged off wounds as the first vampire and took on Blade at full strength.",
+  "world": "earth-26320",
+  "titles": [
+   "blade-trinity"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#d9a57c",
+   "hair": "crop",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ff2a2a",
+   "suit": "#2a1a14",
+   "trim": "#8a6a3a",
+   "cape": null,
+   "extras": [
+    "fangs"
+   ],
+   "extraColor": "#f0f0e0"
+  }
+ },
+ {
+  "id": "mcu-shocker",
+  "comic": "shocker",
+  "name": "Shocker",
+  "actor": "Bokeem Woodbine",
+  "base": 17,
+  "peak": 17,
+  "why": "Punched a car flying with a vibration gauntlet.",
+  "world": "earth-199999",
+  "titles": [
+   "spider-man-homecoming"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "crop",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#8a6a2a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-captain-carter",
+  "comic": null,
+  "name": "Captain Carter",
+  "actor": "Hayley Atwell",
+  "base": 34,
+  "peak": 34,
+  "why": "As a super soldier variant, wrestled a giant tentacled beast back through a portal.",
+  "world": "earth-199999",
+  "titles": [
+   "what-if",
+   "doctor-strange-in-the-multiverse-of-madness"
+  ],
+  "fate": "varies",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#efc3a4",
+   "hair": "curly",
+   "hairColor": "#4a2a1c",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#1f3a6e",
+   "trim": "#b3202a",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-watcher-uatu",
+  "comic": "watcher-uatu",
+  "name": "The Watcher",
+  "actor": "Jeffrey Wright (voice)",
+  "base": 92,
+  "peak": 92,
+  "why": "Held his own against an Ultron who had all six stones, across many universes.",
+  "world": "earth-199999",
+  "titles": [
+   "what-if"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "bighead",
+   "build": "broad",
+   "skin": "#d0d8f0",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#2a3a8a",
+   "trim": "#9fb0ff",
+   "cape": "#1a1a4a",
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-mister-fantastic-838",
+  "comic": "mister-fantastic",
+  "name": "Mister Fantastic (838)",
+  "actor": "John Krasinski",
+  "base": 34,
+  "peak": 34,
+  "why": "Stretched and reasoned with the Scarlet Witch until she shredded him.",
+  "world": "earth-199999",
+  "titles": [
+   "doctor-strange-in-the-multiverse-of-madness"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8b996",
+   "hair": "short",
+   "hairColor": "#4a2a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#1f4a9a",
+   "trim": "#f0f0f0",
+   "cape": null,
+   "extras": [
+    "stubble"
+   ],
+   "extraColor": "#4a2a1a"
+  }
+ },
+ {
+  "id": "mcu-black-bolt-838",
+  "comic": "black-bolt",
+  "name": "Black Bolt (838)",
+  "actor": "Anson Mount",
+  "base": 58,
+  "peak": 58,
+  "why": "Could end a life with a whisper, until his mouth was sealed away.",
+  "world": "earth-199999",
+  "titles": [
+   "doctor-strange-in-the-multiverse-of-madness"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#d9a57c",
+   "hair": "short",
+   "hairColor": "#2a1a14",
+   "mask": "cowl",
+   "maskColor": "#1a1a2a",
+   "maskTrim": "#c9ccd4",
+   "eyes": "plain",
+   "suit": "#1a1a2a",
+   "trim": "#c9ccd4",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-namora",
+  "comic": null,
+  "name": "Namora",
+  "actor": "Mabel Cadena",
+  "base": 28,
+  "peak": 28,
+  "why": "Led Talokan warriors and killed a guard during the raid to take Shuri.",
+  "world": "earth-199999",
+  "titles": [
+   "black-panther-wakanda-forever",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#4a8ac8",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a6a5a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-ying-nan",
+  "comic": null,
+  "name": "Ying Nan",
+  "actor": "Michelle Yeoh",
+  "base": 23,
+  "peak": 23,
+  "why": "Taught Shang-Chi the flowing style that let him face his father.",
+  "world": "earth-199999",
+  "titles": [
+   "shang-chi-and-the-legend-of-the-ten-rings"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0b08a",
+   "hair": "bun",
+   "hairColor": "#2a2a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a6a4a",
+   "trim": "#e8e8ec",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-kro",
+  "comic": "kro",
+  "name": "Kro",
+  "actor": "Bill Skarsgard (voice)",
+  "base": 44,
+  "peak": 44,
+  "why": "Absorbed an Eternal's powers and learned to talk and heal.",
+  "world": "earth-199999",
+  "titles": [
+   "eternals"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#6a5a5a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff8a2a",
+   "suit": "#4a3a3a",
+   "trim": "#8a6a5a",
+   "cape": null,
+   "extras": [
+    "tentacles"
+   ],
+   "extraColor": "#8a6a5a"
+  }
+ },
+ {
+  "id": "mcu-gwen-stacy-raimi",
+  "comic": "gwen-stacy",
+  "name": "Gwen Stacy",
+  "actor": "Bryce Dallas Howard",
+  "base": 4,
+  "peak": 4,
+  "why": "Was caught mid-fall by Spider-Man from a wrecked office tower.",
+  "world": "earth-96283",
+  "titles": [
+   "spider-man-3"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2cdb0",
+   "hair": "long",
+   "hairColor": "#f0e0a0",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#5a2a4a",
+   "trim": "#e8e8ec",
+   "cape": null,
+   "extras": [
+    "headband"
+   ],
+   "extraColor": "#2a2a2a"
+  }
+ },
+ {
+  "id": "mcu-shriek-sony",
+  "comic": null,
+  "name": "Shriek",
+  "actor": "Naomie Harris",
+  "base": 34,
+  "peak": 34,
+  "why": "Blew out walls and people with a scream.",
+  "world": "earth-688",
+  "titles": [
+   "venom-let-there-be-carnage"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#6b4430",
+   "hair": "wild",
+   "hairColor": "#8a3a2a",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#2a2a30",
+   "trim": "#8a1c22",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-banshee-fox",
+  "comic": "banshee",
+  "name": "Banshee",
+  "actor": "Caleb Landry Jones",
+  "base": 28,
+  "peak": 28,
+  "why": "Flew on his own scream and used it as sonar to find a submarine.",
+  "world": "earth-10005",
+  "titles": [
+   "x-men-first-class"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0cdb0",
+   "hair": "short",
+   "hairColor": "#a8502a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#d9a520",
+   "trim": "#2a3a6a",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-havok-fox",
+  "comic": "havok",
+  "name": "Havok",
+  "actor": "Lucas Till",
+  "base": 34,
+  "peak": 34,
+  "why": "Cut statues in half with rings of red energy.",
+  "world": "earth-10005",
+  "titles": [
+   "x-men-first-class",
+   "x-men-days-of-future-past",
+   "x-men-apocalypse"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "short",
+   "hairColor": "#c8a060",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#d9a520",
+   "trim": "#2a3a6a",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-angel-fox",
+  "comic": "angel",
+  "name": "Angel",
+  "actor": "Ben Foster, Ben Hardy when young",
+  "base": 23,
+  "peak": 23,
+  "why": "Flew his father off a rooftop fall on his own wings.",
+  "world": "earth-10005",
+  "titles": [
+   "x-men-the-last-stand",
+   "x-men-apocalypse"
+  ],
+  "fate": "varies",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc3a4",
+   "hair": "curly",
+   "hairColor": "#d8b86a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a3a40",
+   "trim": "#8d98a3",
+   "cape": null,
+   "extras": [
+    "headwings"
+   ],
+   "extraColor": "#f4f4f4"
+  }
+ },
+ {
+  "id": "mcu-psylocke-fox",
+  "comic": "psylocke",
+  "name": "Psylocke",
+  "actor": "Olivia Munn",
+  "base": 29,
+  "peak": 29,
+  "why": "Sliced a car in half with a psychic blade.",
+  "world": "earth-10005",
+  "titles": [
+   "x-men-apocalypse"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0b08a",
+   "hair": "long",
+   "hairColor": "#2a1a4a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a1a6a",
+   "trim": "#c73bff",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-bishop-fox",
+  "comic": "bishop",
+  "name": "Bishop",
+  "actor": "Omar Sy",
+  "base": 30,
+  "peak": 30,
+  "why": "Absorbed energy blasts and fired them back at Sentinels.",
+  "world": "earth-10005",
+  "titles": [
+   "x-men-days-of-future-past"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#6b4430",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a30",
+   "trim": "#8a1c22",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-silver-samurai-fox",
+  "comic": "silver-samurai",
+  "name": "Silver Samurai",
+  "actor": "Hal Yamanouchi",
+  "base": 31,
+  "peak": 31,
+  "why": "Cut off Wolverine's metal claws with a heated sword.",
+  "world": "earth-10005",
+  "titles": [
+   "the-wolverine"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#c8c8d0",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#c9ccd4",
+   "maskTrim": "#8a8a92",
+   "eyes": "glow",
+   "eyeColor": "#ff5a1a",
+   "suit": "#c9ccd4",
+   "trim": "#8a8a92",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-viper-fox",
+  "comic": "madame-hydra",
+  "name": "Viper",
+  "actor": "Svetlana Khodchenkova",
+  "base": 20,
+  "peak": 20,
+  "why": "Poisoned Logan and switched off his healing.",
+  "world": "earth-10005",
+  "titles": [
+   "the-wolverine"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#efc3a4",
+   "hair": "long",
+   "hairColor": "#e8cc7a",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#7ac04a",
+   "suit": "#2a6a3a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": [
+    "scales"
+   ],
+   "extraColor": "#2a6a3a"
+  }
+ },
+ {
+  "id": "mcu-ajax-fox",
+  "comic": null,
+  "name": "Ajax",
+  "actor": "Ed Skrein",
+  "base": 26,
+  "peak": 26,
+  "why": "Fought Deadpool to a standstill while feeling no pain.",
+  "world": "earth-10005",
+  "titles": [
+   "deadpool"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e8b996",
+   "hair": "slick",
+   "hairColor": "#b8905a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a3a40",
+   "trim": "#6a6a70",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-firefist-fox",
+  "comic": null,
+  "name": "Firefist",
+  "actor": "Julian Dennison",
+  "base": 30,
+  "peak": 30,
+  "why": "Blasted a school yard with fire from his hands.",
+  "world": "earth-10005",
+  "titles": [
+   "deadpool-2"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#c8946e",
+   "hair": "short",
+   "hairColor": "#2a1a14",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#8a8a7a",
+   "trim": "#d9812a",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ff8a2a"
+  }
+ },
+ {
+  "id": "mcu-magik-fox",
+  "comic": "magik",
+  "name": "Magik",
+  "actor": "Anya Taylor-Joy",
+  "base": 42,
+  "peak": 42,
+  "why": "Fought a giant demon bear with a soul sword and a small dragon.",
+  "world": "earth-10005",
+  "titles": [
+   "the-new-mutants"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2dccb",
+   "hair": "long",
+   "hairColor": "#f0e0a0",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#9fe8ff",
+   "suit": "#2a2a30",
+   "trim": "#8d98a3",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-mirage-fox",
+  "comic": "mirage",
+  "name": "Mirage",
+  "actor": "Blu Hunt",
+  "base": 40,
+  "peak": 40,
+  "why": "Calmed a giant bear made from her own fear.",
+  "world": "earth-10005",
+  "titles": [
+   "the-new-mutants"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#b57a54",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a3a44",
+   "trim": "#d9812a",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-wolfsbane-fox",
+  "comic": "wolfsbane",
+  "name": "Wolfsbane",
+  "actor": "Maisie Williams",
+  "base": 24,
+  "peak": 24,
+  "why": "Turned into a wolf to fight the things hunting her friends.",
+  "world": "earth-10005",
+  "titles": [
+   "the-new-mutants"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#e8b996",
+   "hair": "short",
+   "hairColor": "#8a3a2a",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffd23f",
+   "suit": "#3a3a44",
+   "trim": "#8a8a92",
+   "cape": null,
+   "extras": [
+    "pointedears"
+   ],
+   "extraColor": "#8a5a3a"
+  }
+ },
+ {
+  "id": "mcu-cannonball-fox",
+  "comic": "cannonball",
+  "name": "Cannonball",
+  "actor": "Charlie Heaton",
+  "base": 27,
+  "peak": 27,
+  "why": "Blasted through the air like a rocket, mostly into walls.",
+  "world": "earth-10005",
+  "titles": [
+   "the-new-mutants"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8b996",
+   "hair": "short",
+   "hairColor": "#8a5a30",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a3a44",
+   "trim": "#c25b2a",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-sunspot-fox",
+  "comic": "sunspot",
+  "name": "Sunspot",
+  "actor": "Henry Zaga, Adan Canto earlier",
+  "base": 29,
+  "peak": 29,
+  "why": "Burst into solar fire hot enough to fight the demon bear.",
+  "world": "earth-10005",
+  "titles": [
+   "the-new-mutants",
+   "x-men-days-of-future-past"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#ff8a1a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#1a1a1a",
+   "trim": "#ff8a1a",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ffb020"
+  }
+ },
+ {
+  "id": "mcu-milo-morbius-sony",
+  "comic": null,
+  "name": "Milo",
+  "actor": "Matt Smith",
+  "base": 29,
+  "peak": 29,
+  "why": "Threw police around a subway station.",
+  "world": "earth-688",
+  "titles": [
+   "morbius"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#d8d0c8",
+   "hair": "slick",
+   "hairColor": "#2a1a14",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff2a2a",
+   "suit": "#6a1a2a",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "fangs"
+   ],
+   "extraColor": "#f0f0e0"
+  }
+ },
+ {
+  "id": "mcu-trask-fox",
+  "comic": null,
+  "name": "Bolivar Trask",
+  "actor": "Peter Dinklage",
+  "base": 4,
+  "peak": 4,
+  "why": "Built the robot hunters that doomed the future.",
+  "world": "earth-10005",
+  "titles": [
+   "x-men-days-of-future-past"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0ac86",
+   "hair": "long",
+   "hairColor": "#5a3a20",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#6a5a3a",
+   "trim": "#c25b2a",
+   "cape": null,
+   "extras": [
+    "moustache",
+    "glasses"
+   ],
+   "extraColor": "#5a3a20"
+  }
+ },
+ {
+  "id": "mcu-dopinder-fox",
+  "comic": null,
+  "name": "Dopinder",
+  "actor": "Karan Soni",
+  "base": 3,
+  "peak": 3,
+  "why": "Drove a cab into a villain's henchman to prove himself.",
+  "world": "earth-10005",
+  "titles": [
+   "deadpool",
+   "deadpool-2",
+   "deadpool-and-wolverine"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#a87050",
+   "hair": "short",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#d9a520",
+   "trim": "#3a3a40",
+   "cape": null,
+   "extras": [
+    "moustache"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "mcu-elektra-fox",
+  "comic": "elektra",
+  "name": "Elektra",
+  "actor": "Jennifer Garner",
+  "base": 19,
+  "peak": 19,
+  "why": "Fought off Hand assassins with twin sai and later joined the raid on Cassandra's fortress.",
+  "world": "earth-701306",
+  "titles": [
+   "deadpool-and-wolverine",
+   "daredevil-2003",
+   "elektra"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d9a57c",
+   "hair": "long",
+   "hairColor": "#4a2a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#a81c22",
+   "trim": "#2a2a30",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-deadpool",
+  "comic": "deadpool",
+  "name": "Deadpool",
+  "actor": "Ryan Reynolds",
+  "base": 36,
+  "peak": 36,
+  "why": "Cut down a bus full of thugs with swords and healed from every hit.",
+  "world": "earth-10005",
+  "titles": [
+   "deadpool",
+   "deadpool-2",
+   "deadpool-and-wolverine",
+   "avengers-doomsday"
+  ],
+  "fate": "alive",
+  "fateSpoiler": true,
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#c8786a",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#b3202a",
+   "maskTrim": "#141414",
+   "eyes": "white",
+   "suit": "#b3202a",
+   "trim": "#141414",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-cassandra-nova",
+  "comic": "cassandra-nova",
+  "name": "Cassandra Nova",
+  "actor": "Emma Corrin",
+  "base": 62,
+  "peak": 62,
+  "why": "Reached into people's heads with her fingers and nearly unmade every timeline.",
+  "world": "earth-10005",
+  "titles": [
+   "deadpool-and-wolverine"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c7a8",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a2a3a",
+   "trim": "#6a3a5a",
+   "cape": "#3a2a3a",
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-ezekiel-sims",
+  "comic": null,
+  "name": "Ezekiel Sims",
+  "actor": "Tahar Rahim",
+  "base": 27,
+  "peak": 27,
+  "why": "Climbed walls and hunted three teenagers with a poisonous touch.",
+  "world": "earth-688",
+  "titles": [
+   "madame-web"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#b57a54",
+   "hair": "short",
+   "hairColor": "#141414",
+   "mask": "full",
+   "maskColor": "#141414",
+   "maskTrim": "#5a1a1a",
+   "eyes": "white",
+   "suit": "#141414",
+   "trim": "#5a1a1a",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-harrow",
+  "comic": null,
+  "name": "Arthur Harrow",
+  "actor": "Ethan Hawke",
+  "base": 33,
+  "peak": 33,
+  "why": "Judged and killed people with a touch of his scale-headed cane.",
+  "world": "earth-199999",
+  "titles": [
+   "moon-knight"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e0ac86",
+   "hair": "long",
+   "hairColor": "#a89878",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#5a4a3a",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "goatee"
+   ],
+   "extraColor": "#a89878"
+  }
+ },
+ {
+  "id": "mcu-morbius",
+  "comic": "morbius",
+  "name": "Morbius",
+  "actor": "Jared Leto",
+  "base": 29,
+  "peak": 29,
+  "why": "Tore through a ship full of mercenaries in the dark.",
+  "world": "earth-688",
+  "titles": [
+   "morbius"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "beast",
+   "build": "slim",
+   "skin": "#d8d0c8",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff5a1a",
+   "suit": "#1a1a24",
+   "trim": "#6a2a2a",
+   "cape": null,
+   "extras": [
+    "fangs"
+   ],
+   "extraColor": "#f0f0e0"
+  }
+ },
+ {
+  "id": "mcu-negasonic-teenage-warhead",
+  "comic": "negasonic-teenage-warhead",
+  "name": "Negasonic Teenage Warhead",
+  "actor": "Brianna Hildebrand",
+  "base": 34,
+  "peak": 34,
+  "why": "Blew herself up like a bomb and launched a huge wreck into the air.",
+  "world": "earth-10005",
+  "titles": [
+   "deadpool",
+   "deadpool-2",
+   "deadpool-and-wolverine"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0c7a8",
+   "hair": "crop",
+   "hairColor": "#3a2a1a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#1f2a3a",
+   "trim": "#d9a520",
+   "cape": null,
+   "extras": []
+  }
+ },
+ {
+  "id": "mcu-paradox",
+  "comic": null,
+  "name": "Mr. Paradox",
+  "actor": "Matthew Macfadyen",
+  "base": 5,
+  "peak": 5,
+  "why": "Built a machine to kill off a dying universe early.",
+  "world": "earth-199999",
+  "titles": [
+   "deadpool-and-wolverine"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#e8b996",
+   "hair": "slick",
+   "hairColor": "#2a1a14",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a3a40",
+   "trim": "#c25b2a",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#2a2a2a"
+  }
+ },
+ {
+  "id": "mcu-pyro",
+  "comic": "pyro",
+  "name": "Pyro",
+  "actor": "Aaron Stanford",
+  "base": 27,
+  "peak": 27,
+  "why": "Turned a lighter flame into a wall of fire against police cars.",
+  "world": "earth-10005",
+  "titles": [
+   "x2",
+   "x-men-the-last-stand",
+   "deadpool-and-wolverine"
+  ],
+  "fate": "unknown",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8b996",
+   "hair": "spiky",
+   "hairColor": "#8a5a30",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#3a2a24",
+   "trim": "#c25b2a",
+   "cape": null,
+   "extras": [
+    "flames"
+   ],
+   "extraColor": "#ff8a2a"
+  }
+ },
+ {
+  "id": "mcu-stryker",
+  "comic": null,
+  "name": "William Stryker",
+  "actor": "Brian Cox and others",
+  "base": 5,
+  "peak": 5,
+  "why": "Used a drugged mutant to turn Professor X into a weapon.",
+  "world": "earth-10005",
+  "titles": [
+   "x2",
+   "x-men-origins-wolverine",
+   "x-men-days-of-future-past",
+   "x-men-apocalypse"
+  ],
+  "fate": "dead",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e0ac86",
+   "hair": "short",
+   "hairColor": "#c8c8c8",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a5a3a",
+   "trim": "#c2b280",
+   "cape": null,
+   "extras": [
+    "glasses",
+    "fullbeard"
+   ],
+   "extraColor": "#4a4a4a"
+  }
+ },
+ {
+  "id": "mcu-val",
+  "comic": null,
+  "name": "Valentina",
+  "actor": "Julia Louis-Dreyfus",
+  "base": 5,
+  "peak": 5,
+  "why": "Quietly recruited a team of damaged fighters to do her dirty work.",
+  "world": "earth-199999",
+  "titles": [
+   "the-falcon-and-the-winter-soldier",
+   "black-widow",
+   "black-panther-wakanda-forever",
+   "thunderbolts"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e8b996",
+   "hair": "bob",
+   "hairColor": "#2a1a2a",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#4a1a5a",
+   "trim": "#c9a227",
+   "cape": null,
+   "extras": [
+    "glasses"
+   ],
+   "extraColor": "#3a2a3a"
+  }
+ },
+ {
+  "id": "mcu-x-23",
+  "comic": "x-23",
+  "name": "X-23",
+  "actor": "Dafne Keen",
+  "base": 25,
+  "peak": 25,
+  "why": "Cut through a squad of armed mercenaries as a child with claws in hands and feet.",
+  "world": "earth-10005",
+  "titles": [
+   "logan",
+   "deadpool-and-wolverine"
+  ],
+  "fate": "alive",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#d2a679",
+   "hair": "long",
+   "hairColor": "#141414",
+   "mask": "none",
+   "eyes": "plain",
+   "suit": "#2a2a30",
+   "trim": "#5a6a7a",
+   "cape": null,
+   "extras": []
   }
  }
 ]

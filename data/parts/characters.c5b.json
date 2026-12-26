@@ -1,0 +1,3285 @@
+[
+ {
+  "id": "exitar",
+  "name": "Exitar the Exterminator",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "celestial-host"
+  ],
+  "base": 84,
+  "peak": 84,
+  "why": "Thor threw everything he had at him and could not stop him cleansing a judged planet.",
+  "line": "The Celestial who is sent for when a planet fails its test.",
+  "powers": [
+   "Planet cleansing",
+   "Matter control"
+  ],
+  "grid": [
+   6,
+   7,
+   5,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Thor #387",
+   "year": 1988
+  },
+  "rivals": [
+   "thor",
+   "arishem",
+   "celestials"
+  ],
+  "wiki": "Celestial (comics)",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#3e4f8f",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#3e4f8f",
+   "maskTrim": "#c9ced8",
+   "eyes": "single",
+   "eyeColor": "#ff4a3a",
+   "suit": "#2a3768",
+   "trim": "#c9ced8",
+   "cape": null,
+   "extras": [
+    "horns",
+    "circuit"
+   ],
+   "extraColor": "#c9ced8"
+  }
+ },
+ {
+  "id": "tiamut",
+  "name": "Tiamut the Dreaming Celestial",
+  "side": "neutral",
+  "origin": "cosmic",
+  "home": "san-francisco",
+  "world": "earth-616",
+  "groups": [
+   "celestial-host"
+  ],
+  "base": 83,
+  "peak": 83,
+  "why": "Turned on the other Celestials and had to be sealed under a mountain for ages.",
+  "line": "The outcast Celestial who slept inside the Earth, then woke and stood over a city.",
+  "powers": [
+   "Matter control",
+   "Planet judgment",
+   "Telepathy"
+  ],
+  "grid": [
+   7,
+   7,
+   5,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Eternals #18",
+   "year": 1977
+  },
+  "rivals": [
+   "celestials",
+   "eternity",
+   "ikaris"
+  ],
+  "wiki": "Tiamut",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#17171c",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#17171c",
+   "maskTrim": "#d7a931",
+   "eyes": "slit",
+   "eyeColor": "#ffd257",
+   "suit": "#0e0e12",
+   "trim": "#d7a931",
+   "cape": null,
+   "extras": [
+    "cracks",
+    "collar"
+   ],
+   "extraColor": "#d7a931"
+  }
+ },
+ {
+  "id": "the-progenitor",
+  "name": "The Progenitor",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "celestial-host"
+  ],
+  "base": 82,
+  "peak": 82,
+  "why": "Judged everyone on Earth in one day, failed them and tore the planet apart, then undid it.",
+  "line": "A dead Celestial the Avengers lived inside, until it woke up and put Earth on trial.",
+  "powers": [
+   "Planet judgment",
+   "Resurrection",
+   "Matter control"
+  ],
+  "weak": "Can be argued out of a verdict",
+  "grid": [
+   7,
+   7,
+   4,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #5",
+   "year": 2018
+  },
+  "rivals": [
+   "ajak",
+   "sersi",
+   "captain-america"
+  ],
+  "wiki": "Celestial (comics)",
+  "look": {
+   "body": "titan",
+   "build": "giant",
+   "skin": "#c9c3b4",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#e3ddcc",
+   "maskTrim": "#a0342f",
+   "eyes": "glow",
+   "eyeColor": "#ff7a3a",
+   "suit": "#7b2a2a",
+   "trim": "#e3ddcc",
+   "cape": null,
+   "extras": [
+    "cracks",
+    "crown"
+   ],
+   "extraColor": "#a0342f"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "eternity",
+  "name": "Eternity",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 91,
+  "peak": 91,
+  "why": "Beat Dormammu, the ruler of the Dark Dimension, in a straight duel.",
+  "line": "The living sum of everything that exists, shaped like a man full of stars.",
+  "powers": [
+   "Reality control",
+   "Time",
+   "Cosmic awareness"
+  ],
+  "weak": "Hurt when reality is hurt",
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #138",
+   "year": 1965
+  },
+  "rivals": [
+   "the-first-firmament",
+   "oblivion",
+   "dormammu"
+  ],
+  "wiki": "Eternity (Marvel Comics)",
+  "look": {
+   "body": "energy",
+   "build": "giant",
+   "skin": "#10133d",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#10133d",
+   "trim": "#3aa0a8",
+   "cape": "#1f5c4a",
+   "extras": [
+    "stars",
+    "collar"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "infinity",
+  "name": "Infinity",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 90,
+  "peak": 90,
+  "why": "Joined with Eternity and shut down the Magus at the end of the Infinity War.",
+  "line": "Eternity's twin: he is all of time, she is all of space.",
+  "powers": [
+   "Space control",
+   "Reality control"
+  ],
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Quasar #24",
+   "year": 1991
+  },
+  "rivals": [
+   "oblivion",
+   "the-first-firmament",
+   "magus"
+  ],
+  "wiki": "Eternity (Marvel Comics)",
+  "look": {
+   "body": "energy",
+   "build": "giant",
+   "skin": "#3b1d5e",
+   "hair": "long",
+   "hairColor": "#b98cff",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#2a1147",
+   "trim": "#ff9ed8",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#ffd6f2"
+  }
+ },
+ {
+  "id": "death",
+  "name": "Death",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 87,
+  "peak": 87,
+  "why": "When the Beyonder erased her, nothing in the universe could die until she was replaced.",
+  "line": "Death in person: sometimes a hooded skeleton, sometimes the woman Thanos loves.",
+  "powers": [
+   "Ends life",
+   "Raises dead",
+   "Shapeshifting"
+  ],
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain Marvel #26",
+   "year": 1973
+  },
+  "rivals": [
+   "thanos",
+   "eternity",
+   "the-beyonder"
+  ],
+  "wiki": "Death (Marvel Comics)",
+  "look": {
+   "body": "skull",
+   "build": "slim",
+   "skin": "#efe9dc",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#3a1d52",
+   "maskTrim": "#1c0d2b",
+   "eyes": "none",
+   "eyeColor": "#000000",
+   "suit": "#3a1d52",
+   "trim": "#1c0d2b",
+   "cape": "#26123a",
+   "extras": []
+  }
+ },
+ {
+  "id": "oblivion",
+  "name": "Oblivion",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "the-far-shore",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 92,
+  "peak": 92,
+  "why": "His agent Maelstrom came close to collapsing the whole universe on his orders.",
+  "line": "The nothing that was there before everything and waits for it to finish.",
+  "powers": [
+   "Nonexistence",
+   "Void power"
+  ],
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iceman #1",
+   "year": 1984
+  },
+  "rivals": [
+   "eternity",
+   "quasar",
+   "living-tribunal"
+  ],
+  "wiki": "List of Marvel Comics characters: O#Oblivion",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#2a2438",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#15101f",
+   "maskTrim": "#4b3f66",
+   "eyes": "none",
+   "eyeColor": "#000000",
+   "suit": "#15101f",
+   "trim": "#4b3f66",
+   "cape": "#0c0813",
+   "extras": [
+    "smoke"
+   ],
+   "extraColor": "#4b3f66"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "master-order",
+  "name": "Master Order",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "living-tribunal-court",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 86,
+  "peak": 91,
+  "peakForm": "Side by side with Lord Chaos",
+  "why": "Stood with the cosmic powers against Thanos when he wore the Infinity Gauntlet.",
+  "whyPeak": "Teamed up with Chaos and killed the Living Tribunal to take over its court.",
+  "line": "A giant calm floating head who wants everything planned, fixed and in its place.",
+  "powers": [
+   "Cosmic law",
+   "Fate steering"
+  ],
+  "weak": "Never far from Chaos",
+  "grid": [
+   7,
+   6,
+   7,
+   7,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Two-in-One Annual #2",
+   "year": 1977
+  },
+  "rivals": [
+   "lord-chaos",
+   "living-tribunal",
+   "thanos"
+  ],
+  "wiki": "Master Order",
+  "look": {
+   "body": "bighead",
+   "build": "giant",
+   "skin": "#e6c3a5",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#2d4f8a",
+   "trim": "#dfe8f5",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#dfe8f5"
+  }
+ },
+ {
+  "id": "lord-chaos",
+  "name": "Lord Chaos",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "living-tribunal-court",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 86,
+  "peak": 91,
+  "peakForm": "Side by side with Master Order",
+  "why": "Helped arrange the events that let Spider-Man free Adam Warlock and stop Thanos.",
+  "whyPeak": "Teamed up with Order and killed the Living Tribunal to take over its court.",
+  "line": "A twisted floating head who wants nothing ever to be settled.",
+  "powers": [
+   "Cosmic chaos",
+   "Fate steering"
+  ],
+  "weak": "Never far from Order",
+  "grid": [
+   6,
+   6,
+   7,
+   7,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Two-in-One Annual #2",
+   "year": 1977
+  },
+  "rivals": [
+   "master-order",
+   "living-tribunal",
+   "thanos"
+  ],
+  "wiki": "Lord Chaos (Marvel Comics)",
+  "look": {
+   "body": "bighead",
+   "build": "giant",
+   "skin": "#8a5a7d",
+   "hair": "wild",
+   "hairColor": "#3a1f38",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffdf3a",
+   "suit": "#5a2347",
+   "trim": "#d9672b",
+   "cape": null,
+   "extras": [
+    "fangs",
+    "scar"
+   ],
+   "extraColor": "#3a1f38"
+  }
+ },
+ {
+  "id": "living-tribunal",
+  "name": "The Living Tribunal",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "living-tribunal-court",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 97,
+  "peak": 97,
+  "why": "Ruled that the Infinity Gems could no longer work together, and for years they did not.",
+  "line": "Three-faced judge who keeps every universe in balance and answers only to the top.",
+  "powers": [
+   "Cosmic judgment",
+   "Reality control"
+  ],
+  "weak": "All three faces must agree",
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Strange Tales #157",
+   "year": 1967
+  },
+  "rivals": [
+   "beyonders",
+   "logos",
+   "master-order"
+  ],
+  "wiki": "Living Tribunal",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#e0b04a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#d99a2b",
+   "trim": "#7a4a12",
+   "cape": null,
+   "extras": [
+    "collar",
+    "halo",
+    "facepaint"
+   ],
+   "extraColor": "#7a4a12"
+  }
+ },
+ {
+  "id": "the-one-above-all",
+  "name": "The One Above All",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "outside-everything",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 100,
+  "peak": 100,
+  "why": "Told the Living Tribunal what to do, and later handed the empty job to Adam Warlock.",
+  "line": "The creator of all of it: every world, every god and every story in Marvel.",
+  "powers": [
+   "Creation",
+   "Omnipotence"
+  ],
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #511",
+   "year": 2004
+  },
+  "rivals": [
+   "the-one-below-all"
+  ],
+  "wiki": "List of Marvel Comics characters: O#One-Above-All",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#fff4cf",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#f7dc8a",
+   "trim": "#ffffff",
+   "cape": null,
+   "extras": [
+    "halo",
+    "beard"
+   ],
+   "extraColor": "#ffd34d"
+  }
+ },
+ {
+  "id": "the-one-below-all",
+  "name": "The One Below All",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "below-place",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 99,
+  "peak": 99,
+  "why": "Wore the Hulk like a glove, killed the universe with him, then started on the next one.",
+  "line": "The rage under all creation, and the other face of the One Above All.",
+  "powers": [
+   "Possession",
+   "Gamma source",
+   "Destruction"
+  ],
+  "weak": "Needs a body to act through",
+  "grid": [
+   6,
+   7,
+   7,
+   7,
+   7,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Immortal Hulk #5",
+   "year": 2018
+  },
+  "rivals": [
+   "hulk",
+   "the-one-above-all",
+   "the-leader"
+  ],
+  "wiki": "List of Marvel Comics characters: O#One Below All",
+  "look": {
+   "body": "energy",
+   "build": "giant",
+   "skin": "#0d1a0f",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#6dff3a",
+   "suit": "#07100a",
+   "trim": "#3fbf2b",
+   "cape": null,
+   "extras": [
+    "cracks",
+    "smoke",
+    "fangs"
+   ],
+   "extraColor": "#6dff3a"
+  }
+ },
+ {
+  "id": "phoenix-force",
+  "name": "The Phoenix Force",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "the-white-hot-room",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 89,
+  "peak": 89,
+  "why": "Chased the machine god Enigma through all of time and killed him in every moment at once.",
+  "line": "Fire bird of life and rebirth that borrows a body, most often Jean Grey's.",
+  "powers": [
+   "Cosmic fire",
+   "Rebirth",
+   "Time reach"
+  ],
+  "weak": "Hosts lose control of it",
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "X-Men #101",
+   "year": 1976
+  },
+  "rivals": [
+   "enigma",
+   "galactus",
+   "jean-grey"
+  ],
+  "wiki": "Phoenix Force (comics)",
+  "look": {
+   "body": "energy",
+   "build": "broad",
+   "skin": "#ff8a1f",
+   "hair": "wild",
+   "hairColor": "#ffd23f",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#fff6c2",
+   "suit": "#e2401b",
+   "trim": "#ffd23f",
+   "cape": null,
+   "extras": [
+    "flames",
+    "headwings"
+   ],
+   "extraColor": "#ffd23f"
+  }
+ },
+ {
+  "id": "the-beyonder",
+  "name": "The Beyonder",
+  "side": "neutral",
+  "origin": "cosmic",
+  "home": "the-beyond",
+  "world": "earth-616",
+  "groups": [
+   "beyonders-race"
+  ],
+  "base": 93,
+  "peak": 96,
+  "peakForm": "The Secret Wars II version",
+  "why": "Wiped out a galaxy on a whim just to prove he could, then kidnapped heroes to watch them fight.",
+  "whyPeak": "Erased Death from the universe, then had to make a new one when nothing could end.",
+  "line": "All-powerful outsider with a perm who came to Earth to learn what wanting feels like.",
+  "powers": [
+   "Reality warping",
+   "Creation",
+   "Teleportation"
+  ],
+  "weak": "Curiosity, and the Molecule Man",
+  "grid": [
+   4,
+   7,
+   7,
+   7,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Secret Wars #1",
+   "year": 1984
+  },
+  "rivals": [
+   "molecule-man",
+   "doctor-doom",
+   "phoenix-force"
+  ],
+  "wiki": "Beyonder",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#f0c9a0",
+   "hair": "curly",
+   "hairColor": "#1b1310",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2b2b2b",
+   "suit": "#f4f4f4",
+   "trim": "#c9d3e6",
+   "cape": null,
+   "extras": [
+    "collar"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "beyonders",
+  "name": "The Beyonders",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "the-beyond",
+  "world": "earth-616",
+  "groups": [
+   "beyonders-race"
+  ],
+  "base": 98,
+  "peak": 98,
+  "why": "Three of them killed the Living Tribunal, then the race wiped out nearly every Celestial.",
+  "line": "The race from outside the multiverse that tried to end all of it as an experiment.",
+  "powers": [
+   "Reality warping",
+   "Multiverse killing"
+  ],
+  "weak": "They only move forward in time",
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Two-in-One #63",
+   "year": 1980
+  },
+  "rivals": [
+   "living-tribunal",
+   "doctor-doom",
+   "molecule-man"
+  ],
+  "wiki": "Beyonders",
+  "look": {
+   "body": "energy",
+   "build": "broad",
+   "skin": "#f3efe2",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#e9e2cc",
+   "maskTrim": "#b9a468",
+   "eyes": "none",
+   "eyeColor": "#ffffff",
+   "suit": "#e9e2cc",
+   "trim": "#b9a468",
+   "cape": null,
+   "extras": [
+    "collar",
+    "cracks"
+   ],
+   "extraColor": "#fff3b0"
+  }
+ },
+ {
+  "id": "never-queen",
+  "name": "The Never Queen",
+  "side": "neutral",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 86,
+  "peak": 86,
+  "why": "Turned one surviving good Celestial into many to help heal the broken multiverse.",
+  "line": "Everything that could still happen, in the shape of a queen who once loved Eternity.",
+  "powers": [
+   "Possible futures",
+   "Reality weaving"
+  ],
+  "weak": "Can be cut off from her heart",
+  "grid": [
+   7,
+   6,
+   7,
+   6,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Silver Surfer #2",
+   "year": 2014
+  },
+  "rivals": [
+   "silver-surfer",
+   "eternity",
+   "logos"
+  ],
+  "wiki": "List of Marvel Comics characters: N#Never Queen",
+  "look": {
+   "body": "energy",
+   "build": "slim",
+   "skin": "#5fd0c8",
+   "hair": "flow",
+   "hairColor": "#e9fbff",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#1f4f7a",
+   "trim": "#f7a8d8",
+   "cape": null,
+   "extras": [
+    "crown",
+    "stars"
+   ],
+   "extraColor": "#ffffff"
+  },
+  "unsure": [
+   "first",
+   "wiki"
+  ]
+ },
+ {
+  "id": "in-betweener",
+  "name": "The In-Betweener",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "living-tribunal-court",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 82,
+  "peak": 82,
+  "why": "Fought Galactus to a standstill until a black hole swallowed them both.",
+  "line": "Half black, half white go-between built to keep Order and Chaos even.",
+  "powers": [
+   "Balance",
+   "Reality warping"
+  ],
+  "weak": "Made by Order and Chaos, ruled by them",
+  "grid": [
+   6,
+   6,
+   6,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Warlock #9",
+   "year": 1975
+  },
+  "rivals": [
+   "galactus",
+   "master-order",
+   "lord-chaos"
+  ],
+  "wiki": "In-Betweener",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#f4f4f4",
+   "hair": "none",
+   "mask": "halfmask",
+   "maskColor": "#111111",
+   "maskTrim": "#f4f4f4",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#f4f4f4",
+   "trim": "#111111",
+   "cape": null,
+   "extras": [
+    "facepaint"
+   ],
+   "extraColor": "#111111"
+  }
+ },
+ {
+  "id": "kronos-titan",
+  "name": "Kronos",
+  "side": "neutral",
+  "origin": "eternal",
+  "home": "titan",
+  "world": "earth-616",
+  "groups": [
+   "titans-eternals",
+   "eternals"
+  ],
+  "base": 77,
+  "peak": 77,
+  "why": "Made Drax the Destroyer out of a dead man's spirit to hunt his own grandson, Thanos.",
+  "line": "Thanos's grandfather, blown up in his own lab and spread out through time.",
+  "powers": [
+   "Time sense",
+   "Creates champions"
+  ],
+  "weak": "No body of his own",
+  "grid": [
+   7,
+   4,
+   7,
+   7,
+   7,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #55",
+   "year": 1973
+  },
+  "rivals": [
+   "thanos",
+   "drax",
+   "mentor"
+  ],
+  "wiki": "Kronos (comics)",
+  "look": {
+   "body": "energy",
+   "build": "giant",
+   "skin": "#7fb4ff",
+   "hair": "flow",
+   "hairColor": "#e8f3ff",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#2f5fb3",
+   "trim": "#bfe0ff",
+   "cape": null,
+   "extras": [
+    "beard",
+    "stars"
+   ],
+   "extraColor": "#e8f3ff"
+  }
+ },
+ {
+  "id": "mentor",
+  "name": "Mentor",
+  "real": "A'Lars",
+  "side": "hero",
+  "origin": "eternal",
+  "home": "titan",
+  "world": "earth-616",
+  "groups": [
+   "titans-eternals",
+   "eternals"
+  ],
+  "base": 36,
+  "peak": 36,
+  "why": "Rebuilt the dead moon Titan into a paradise and built ISAAC, the computer that runs it.",
+  "line": "Ruler of Titan, father of Starfox and of his great regret, Thanos.",
+  "powers": [
+   "Super genius",
+   "Long life",
+   "Strength"
+  ],
+  "weak": "Could not stop his own son",
+  "grid": [
+   6,
+   3,
+   2,
+   4,
+   3,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Iron Man #55",
+   "year": 1973
+  },
+  "rivals": [
+   "thanos",
+   "starfox",
+   "kronos-titan"
+  ],
+  "wiki": "Mentor (A'lars)",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#efcfae",
+   "hair": "long",
+   "hairColor": "#e9e4da",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a5a8a",
+   "suit": "#2f5aa8",
+   "trim": "#e6c24a",
+   "cape": "#8a1f2f",
+   "extras": [
+    "beard",
+    "headband"
+   ],
+   "extraColor": "#e6c24a"
+  }
+ },
+ {
+  "id": "epoch",
+  "name": "Epoch",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "milky-way",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-gods"
+  ],
+  "base": 74,
+  "peak": 74,
+  "why": "Grew out of the murdered Eon and took over the job of guarding the Quantum Bands.",
+  "line": "The child of Eon, a one-eyed cosmic guardian still growing into the role.",
+  "powers": [
+   "Cosmic awareness",
+   "Grants power"
+  ],
+  "grid": [
+   6,
+   2,
+   2,
+   6,
+   6,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Quasar #27",
+   "year": 1991
+  },
+  "rivals": [
+   "quasar",
+   "eon",
+   "oblivion"
+  ],
+  "wiki": "List of Marvel Comics characters: E#Epoch",
+  "look": {
+   "body": "beast",
+   "build": "broad",
+   "skin": "#c48ad1",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "single",
+   "eyeColor": "#5ad1ff",
+   "suit": "#8a4fa0",
+   "trim": "#f0c2f5",
+   "cape": null,
+   "extras": [
+    "tentacles",
+    "antennae"
+   ],
+   "extraColor": "#f0c2f5"
+  }
+ },
+ {
+  "id": "eon",
+  "name": "Eon",
+  "side": "force",
+  "origin": "cosmic",
+  "home": "milky-way",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-gods"
+  ],
+  "base": 76,
+  "peak": 76,
+  "why": "Gave Mar-Vell the sense to feel everything in the universe at once.",
+  "line": "Rooted, one-eyed child of Eternity who picks the universe's official protectors.",
+  "powers": [
+   "Cosmic awareness",
+   "Grants power"
+  ],
+  "weak": "Cannot move from the spot",
+  "grid": [
+   7,
+   2,
+   1,
+   6,
+   7,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain Marvel #28",
+   "year": 1973
+  },
+  "rivals": [
+   "thanos",
+   "mar-vell",
+   "quasar"
+  ],
+  "wiki": "List of Marvel Comics characters: E#Eon",
+  "look": {
+   "body": "beast",
+   "build": "giant",
+   "skin": "#8a7a3f",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "single",
+   "eyeColor": "#ff9a2e",
+   "suit": "#5c5a2b",
+   "trim": "#a8a04f",
+   "cape": null,
+   "extras": [
+    "tentacles",
+    "horns"
+   ],
+   "extraColor": "#5c5a2b"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "logos",
+  "name": "Logos",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "living-tribunal-court",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 94,
+  "peak": 94,
+  "why": "Took the dead Living Tribunal's place and killed almost all of the reborn Celestials.",
+  "line": "Order, Chaos and the In-Betweener fused into one judge with no mercy.",
+  "powers": [
+   "Cosmic law",
+   "Reality warping"
+  ],
+  "weak": "Splits back into its parts",
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Ultimates 2 #3",
+   "year": 2017
+  },
+  "rivals": [
+   "living-tribunal",
+   "galactus",
+   "black-panther"
+  ],
+  "wiki": "Master Order",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#d8d8e0",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#f2f2f2",
+   "maskTrim": "#141414",
+   "eyes": "glow",
+   "eyeColor": "#ffe26b",
+   "suit": "#1c1c24",
+   "trim": "#e8c547",
+   "cape": null,
+   "extras": [
+    "crown",
+    "facepaint"
+   ],
+   "extraColor": "#141414"
+  }
+ },
+ {
+  "id": "the-first-firmament",
+  "name": "The First Firmament",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "the-far-shore",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 95,
+  "peak": 96,
+  "peakForm": "With Eternity locked inside it",
+  "why": "Put Eternity in chains and came close to folding the whole multiverse back into itself.",
+  "whyPeak": "Held Eternity and most of the multiverse inside its own body until the older universes chained it.",
+  "line": "The very first universe, still alive, and furious that others came after it.",
+  "powers": [
+   "Reality warping",
+   "Creates gods"
+  ],
+  "weak": "Alone against every later universe",
+  "grid": [
+   7,
+   7,
+   7,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Ultimates 2 #5",
+   "year": 2017
+  },
+  "rivals": [
+   "eternity",
+   "galactus",
+   "logos"
+  ],
+  "wiki": "Celestial (comics)",
+  "look": {
+   "body": "energy",
+   "build": "giant",
+   "skin": "#1a0b2e",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#ffcf5a",
+   "suit": "#12061f",
+   "trim": "#c78a2a",
+   "cape": null,
+   "extras": [
+    "stars",
+    "crown",
+    "cracks"
+   ],
+   "extraColor": "#ffcf5a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "enigma",
+  "name": "Enigma",
+  "side": "villain",
+  "origin": "machine",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [],
+  "base": 88,
+  "peak": 88,
+  "why": "Swallowed the four Sinister clones' own tries at godhood and rewrote X-Men history at will.",
+  "line": "Nathaniel Essex as a machine god who climbed outside time, back when mutants had Krakoa.",
+  "powers": [
+   "Time editing",
+   "Omniscience",
+   "Machine mind"
+  ],
+  "weak": "Blind spots, and the Phoenix",
+  "grid": [
+   7,
+   6,
+   7,
+   7,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Rise of the Powers of X #1",
+   "year": 2024
+  },
+  "rivals": [
+   "phoenix-force",
+   "mister-sinister",
+   "professor-x"
+  ],
+  "wiki": "Mister Sinister",
+  "look": {
+   "body": "energy",
+   "build": "normal",
+   "skin": "#e9e4f2",
+   "hair": "slick",
+   "hairColor": "#120d1c",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff2b4a",
+   "suit": "#120d1c",
+   "trim": "#d4af37",
+   "cape": "#5a0f1e",
+   "extras": [
+    "gem",
+    "halo",
+    "circuit"
+   ],
+   "extraColor": "#ff2b4a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "griever-at-the-end-of-all-things",
+  "name": "The Griever",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "the-far-shore",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 85,
+  "peak": 85,
+  "why": "Killed the Molecule Man and tore down the new universes Franklin Richards had made.",
+  "line": "The one who turns the lights off when a universe is done.",
+  "powers": [
+   "Entropy",
+   "Universe killing"
+  ],
+  "weak": "Bound to her job at the end of time",
+  "grid": [
+   5,
+   7,
+   6,
+   7,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #2",
+   "year": 2018
+  },
+  "rivals": [
+   "mister-fantastic",
+   "franklin-richards",
+   "molecule-man"
+  ],
+  "wiki": "List of Marvel Comics characters: G#Griever at the End of All Things",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#7d8794",
+   "hair": "long",
+   "hairColor": "#dfe5ea",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#a7f0ff",
+   "suit": "#23272e",
+   "trim": "#8b6fc2",
+   "cape": "#15181d",
+   "extras": [
+    "antlers",
+    "cracks"
+   ],
+   "extraColor": "#c8d0d8"
+  }
+ },
+ {
+  "id": "sise-neg",
+  "name": "Sise-Neg",
+  "side": "villain",
+  "origin": "human",
+  "home": "limbo-temporal",
+  "world": "earth-616",
+  "groups": [],
+  "base": 66,
+  "peak": 93,
+  "peakForm": "Genesis",
+  "why": "Walked back through history draining all the magic from each age as he passed.",
+  "whyPeak": "Reached the dawn of time with all magic in his hands and remade the universe as it was.",
+  "line": "A 31st century wizard whose name is Genesis spelled backward, for a good reason.",
+  "powers": [
+   "Magic drain",
+   "Time travel"
+  ],
+  "weak": "Needs all of history to feed on",
+  "grid": [
+   5,
+   2,
+   3,
+   3,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Marvel Premiere #13",
+   "year": 1974
+  },
+  "rivals": [
+   "doctor-strange",
+   "baron-mordo",
+   "shuma-gorath"
+  ],
+  "wiki": "List of Marvel Comics characters: S#Sise-Neg",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d9b48f",
+   "hair": "slick",
+   "hairColor": "#2b2b33",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#c77dff",
+   "suit": "#5b2a86",
+   "trim": "#f0c040",
+   "cape": "#2c1145",
+   "extras": [
+    "collar",
+    "goatee"
+   ],
+   "extraColor": "#f0c040"
+  }
+ },
+ {
+  "id": "protege",
+  "name": "Protege",
+  "side": "villain",
+  "origin": "human",
+  "home": "earth-691",
+  "world": "earth-691",
+  "groups": [],
+  "base": 78,
+  "peak": 95,
+  "peakForm": "After copying the Living Tribunal",
+  "why": "Picks up any power he sees used, which got him crowned living god of a galactic church.",
+  "whyPeak": "Matched the Living Tribunal's power, and it took a Celestial and a verdict to put him away.",
+  "line": "A spoiled child god from the 31st century who can copy anyone he looks at.",
+  "powers": [
+   "Power copying"
+  ],
+  "weak": "Cannot copy gadgets",
+  "grid": [
+   3,
+   6,
+   5,
+   6,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Guardians of the Galaxy #15",
+   "year": 1991
+  },
+  "rivals": [
+   "living-tribunal",
+   "major-victory",
+   "celestials"
+  ],
+  "wiki": "List of Marvel Comics characters: P#Protege",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f1c9a5",
+   "hair": "bob",
+   "hairColor": "#f2d16b",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffe680",
+   "suit": "#f7f2e4",
+   "trim": "#d9a521",
+   "cape": "#7a2fa0",
+   "extras": [
+    "crown"
+   ],
+   "extraColor": "#d9a521"
+  }
+ },
+ {
+  "id": "tyrant",
+  "name": "Tyrant",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-gods"
+  ],
+  "base": 80,
+  "peak": 80,
+  "why": "Captured Silver Surfer, Gladiator and Beta Ray Bill, then made Galactus back down.",
+  "line": "The first thing Galactus ever made to serve him, and his worst mistake.",
+  "powers": [
+   "Cosmic energy",
+   "Robot army",
+   "Energy drain"
+  ],
+  "grid": [
+   6,
+   7,
+   5,
+   7,
+   7,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Silver Surfer #81",
+   "year": 1993
+  },
+  "rivals": [
+   "galactus",
+   "silver-surfer",
+   "morg"
+  ],
+  "wiki": "Galactus",
+  "look": {
+   "body": "robot",
+   "build": "giant",
+   "skin": "#9fb0bd",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#4a5f7a",
+   "maskTrim": "#c7a13d",
+   "eyes": "glow",
+   "eyeColor": "#ff4b2e",
+   "suit": "#34465e",
+   "trim": "#c7a13d",
+   "cape": null,
+   "extras": [
+    "spikes",
+    "chinlines"
+   ],
+   "extraColor": "#c7a13d"
+  }
+ },
+ {
+  "id": "abraxas",
+  "name": "Abraxas",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 87,
+  "peak": 87,
+  "why": "Went from reality to reality killing each one's Galactus and kept one head as a message.",
+  "line": "The end of all realities given a body, held back only while Galactus lives.",
+  "powers": [
+   "Reality destruction",
+   "Dimension travel"
+  ],
+  "weak": "The Ultimate Nullifier",
+  "grid": [
+   5,
+   7,
+   7,
+   7,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four Annual 2001",
+   "year": 2001
+  },
+  "rivals": [
+   "galactus",
+   "mister-fantastic",
+   "franklin-richards"
+  ],
+  "wiki": "Abraxas (comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#b9b3c9",
+   "hair": "long",
+   "hairColor": "#ece8f5",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff5a3c",
+   "suit": "#3b2f4f",
+   "trim": "#c9a24a",
+   "cape": "#5b1f2f",
+   "extras": [
+    "cracks"
+   ],
+   "extraColor": "#ff5a3c"
+  }
+ },
+ {
+  "id": "aegis",
+  "name": "Aegis, Lady of All Sorrows",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-gods"
+  ],
+  "base": 80,
+  "peak": 80,
+  "why": "Stood with Tenebrous and beat Galactus and the Silver Surfer at the same time.",
+  "line": "A goddess older than most stars who fought Galactus long before people existed.",
+  "powers": [
+   "Cosmic energy",
+   "Immortality"
+  ],
+  "grid": [
+   5,
+   7,
+   6,
+   7,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Annihilation: Silver Surfer #3",
+   "year": 2006
+  },
+  "rivals": [
+   "galactus",
+   "silver-surfer",
+   "tenebrous"
+  ],
+  "wiki": "List of Marvel Comics characters: A#Aegis",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#8fb7d9",
+   "hair": "flow",
+   "hairColor": "#2a3b6b",
+   "mask": "helmet",
+   "maskColor": "#d8b25a",
+   "maskTrim": "#2a3b6b",
+   "eyes": "glow",
+   "eyeColor": "#fff2b0",
+   "suit": "#5a3f8c",
+   "trim": "#d8b25a",
+   "cape": null,
+   "extras": [
+    "headwings"
+   ],
+   "extraColor": "#d8b25a"
+  }
+ },
+ {
+  "id": "tenebrous",
+  "name": "Tenebrous",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-gods"
+  ],
+  "base": 81,
+  "peak": 81,
+  "why": "Drained a herald dry, then helped beat Galactus and the Silver Surfer in one fight.",
+  "line": "Living shadow from the first age, locked away by Galactus and holding a grudge.",
+  "powers": [
+   "Living shadow",
+   "Energy drain"
+  ],
+  "grid": [
+   5,
+   7,
+   6,
+   7,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Annihilation: Silver Surfer #3",
+   "year": 2006
+  },
+  "rivals": [
+   "galactus",
+   "silver-surfer",
+   "aegis"
+  ],
+  "wiki": "List of Marvel Comics characters: T#Tenebrous",
+  "look": {
+   "body": "human",
+   "build": "giant",
+   "skin": "#0c0c14",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "slit",
+   "eyeColor": "#b14dff",
+   "suit": "#08080e",
+   "trim": "#3c2a5e",
+   "cape": null,
+   "extras": [
+    "horns",
+    "smoke"
+   ],
+   "extraColor": "#3c2a5e"
+  }
+ },
+ {
+  "id": "knull",
+  "name": "Knull",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "klyntar",
+  "world": "earth-616",
+  "groups": [
+   "symbiotes"
+  ],
+  "base": 81,
+  "peak": 81,
+  "why": "Cut the head off a Celestial and forged the first symbiote sword in its remains.",
+  "line": "God of the dark from before the light, and maker of every symbiote.",
+  "powers": [
+   "Symbiote army",
+   "Living darkness",
+   "Immortality"
+  ],
+  "weak": "Light, and losing his symbiotes",
+  "grid": [
+   5,
+   7,
+   6,
+   7,
+   7,
+   6
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Venom #3",
+   "year": 2018
+  },
+  "rivals": [
+   "venom",
+   "hela",
+   "thanos"
+  ],
+  "wiki": "Knull (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#ece7e6",
+   "hair": "long",
+   "hairColor": "#f6f4f4",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ff2a2a",
+   "suit": "#0b0b0d",
+   "trim": "#c4161c",
+   "cape": "#0b0b0d",
+   "extras": [
+    "fangs",
+    "spikes"
+   ],
+   "extraColor": "#c4161c"
+  }
+ },
+ {
+  "id": "thane",
+  "name": "Thane",
+  "side": "villain",
+  "origin": "inhuman",
+  "home": "titan",
+  "world": "earth-616",
+  "groups": [
+   "black-order",
+   "inhumans"
+  ],
+  "base": 57,
+  "peak": 79,
+  "peakForm": "Host of the Phoenix",
+  "why": "Killed everyone in his hidden city the moment his power woke up.",
+  "whyPeak": "Beat and humiliated his weakened father Thanos while carrying the Phoenix Force.",
+  "line": "Son of Thanos who trained as a healer until his left hand started killing people.",
+  "powers": [
+   "Death touch",
+   "Amber prison"
+  ],
+  "weak": "Wants to outdo his father",
+  "grid": [
+   4,
+   4,
+   3,
+   5,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Avengers #10",
+   "year": 2013
+  },
+  "rivals": [
+   "thanos",
+   "ebony-maw",
+   "starfox"
+  ],
+  "wiki": "List of Marvel Comics characters: T#Thane",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#7b6aa8",
+   "hair": "none",
+   "mask": "hood",
+   "maskColor": "#2b2f3f",
+   "maskTrim": "#d79a2b",
+   "eyes": "glow",
+   "eyeColor": "#ffb13b",
+   "suit": "#2b2f3f",
+   "trim": "#d79a2b",
+   "cape": "#1d2030",
+   "extras": [
+    "chinlines",
+    "collar"
+   ],
+   "extraColor": "#d79a2b"
+  }
+ },
+ {
+  "id": "terminatrix",
+  "name": "Terminatrix",
+  "real": "Ravonna Renslayer",
+  "side": "antihero",
+  "origin": "human",
+  "home": "limbo-temporal",
+  "world": "earth-616",
+  "groups": [
+   "council-of-kangs"
+  ],
+  "base": 38,
+  "peak": 38,
+  "why": "Wore Kang's armor and ran his empire while he lay frozen, and nobody could tell.",
+  "line": "Ravonna Renslayer, the princess Kang loved, who turned out to be his match.",
+  "powers": [
+   "Future weapons",
+   "Disguise",
+   "Time travel"
+  ],
+  "weak": "Loves and hates Kang",
+  "grid": [
+   5,
+   3,
+   3,
+   3,
+   5,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #23",
+   "year": 1965
+  },
+  "rivals": [
+   "kang",
+   "immortus",
+   "doctor-druid"
+  ],
+  "wiki": "Ravonna",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f2d2b8",
+   "hair": "ponytail",
+   "hairColor": "#f1e6b8",
+   "mask": "domino",
+   "maskColor": "#6a2f8f",
+   "maskTrim": "#7fe07a",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#6a2f8f",
+   "trim": "#7fe07a",
+   "cape": null,
+   "extras": [
+    "earpiece",
+    "headband"
+   ],
+   "extraColor": "#7fe07a"
+  }
+ },
+ {
+  "id": "rama-tut",
+  "name": "Rama-Tut",
+  "real": "Nathaniel Richards",
+  "side": "villain",
+  "origin": "human",
+  "home": "limbo-temporal",
+  "world": "earth-616",
+  "groups": [
+   "council-of-kangs"
+  ],
+  "base": 40,
+  "peak": 40,
+  "why": "Captured all of the Fantastic Four in ancient Egypt with one ray gun.",
+  "line": "Kang's first try at ruling: a man from the future playing pharaoh.",
+  "powers": [
+   "Ray gun",
+   "Time ship",
+   "Mind drugs"
+  ],
+  "weak": "Just a man without his machines",
+  "grid": [
+   6,
+   2,
+   2,
+   2,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #19",
+   "year": 1963
+  },
+  "rivals": [
+   "mister-fantastic",
+   "doctor-strange",
+   "apocalypse"
+  ],
+  "wiki": "Kang the Conqueror",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#c99365",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#2f8f5a",
+   "maskTrim": "#e8c33c",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#2f8f5a",
+   "trim": "#e8c33c",
+   "cape": "#e8e0c4",
+   "extras": [
+    "collar",
+    "goatee"
+   ],
+   "extraColor": "#e8c33c"
+  }
+ },
+ {
+  "id": "iron-lad",
+  "name": "Iron Lad",
+  "real": "Nathaniel Richards",
+  "side": "hero",
+  "origin": "human",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [
+   "young-avengers",
+   "council-of-kangs"
+  ],
+  "base": 42,
+  "peak": 42,
+  "why": "Killed Kang, the man he is supposed to become, with a sword.",
+  "line": "Teenage Kang who saw his future, ran away from it and founded the Young Avengers.",
+  "powers": [
+   "Mind armor",
+   "Time travel",
+   "Hacking"
+  ],
+  "weak": "Has to become Kang someday",
+  "grid": [
+   6,
+   5,
+   5,
+   5,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Young Avengers #1",
+   "year": 2005
+  },
+  "rivals": [
+   "kang",
+   "immortus",
+   "vision"
+  ],
+  "wiki": "Iron Lad",
+  "look": {
+   "body": "robot",
+   "build": "slim",
+   "skin": "#f0caa6",
+   "hair": "short",
+   "hairColor": "#6a4526",
+   "mask": "faceplate",
+   "maskColor": "#7d8a96",
+   "maskTrim": "#39c0b4",
+   "eyes": "glow",
+   "eyeColor": "#7bffe9",
+   "suit": "#5c6873",
+   "trim": "#39c0b4",
+   "cape": null,
+   "extras": [
+    "circuit",
+    "earpiece"
+   ],
+   "extraColor": "#7bffe9"
+  }
+ },
+ {
+  "id": "scarlet-centurion",
+  "name": "Scarlet Centurion",
+  "side": "villain",
+  "origin": "human",
+  "home": "limbo-temporal",
+  "world": "earth-616",
+  "groups": [
+   "council-of-kangs"
+  ],
+  "base": 43,
+  "peak": 43,
+  "why": "Tricked the first Avengers into beating nearly every other hero on Earth for him.",
+  "line": "One of Kang's many lives, a time traveler in red who tried to edit the hero age.",
+  "powers": [
+   "Future weapons",
+   "Time travel",
+   "Force field"
+  ],
+  "weak": "His own other selves",
+  "grid": [
+   6,
+   4,
+   3,
+   5,
+   6,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers Annual #2",
+   "year": 1968
+  },
+  "rivals": [
+   "kang",
+   "captain-america",
+   "thor"
+  ],
+  "wiki": "Kang the Conqueror",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#5b86c9",
+   "hair": "none",
+   "mask": "helmet",
+   "maskColor": "#c41f2a",
+   "maskTrim": "#f0c23a",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#c41f2a",
+   "trim": "#f0c23a",
+   "cape": "#7a0f18",
+   "extras": [
+    "chinlines",
+    "crown"
+   ],
+   "extraColor": "#f0c23a"
+  }
+ },
+ {
+  "id": "hyperstorm",
+  "name": "Hyperstorm",
+  "side": "villain",
+  "origin": "mutant",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [],
+  "base": 75,
+  "peak": 75,
+  "why": "Ruled a future Earth, and it took a starving Galactus feeding on him to stop him.",
+  "line": "Tyrant grandson of Reed Richards, Sue Storm, Jean Grey and Cyclops, all in one man.",
+  "powers": [
+   "Hyperspace energy",
+   "Reality warping",
+   "Telepathy"
+  ],
+  "weak": "Needs his link to hyperspace",
+  "grid": [
+   5,
+   5,
+   5,
+   6,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #406",
+   "year": 1995
+  },
+  "rivals": [
+   "mister-fantastic",
+   "doctor-doom",
+   "galactus"
+  ],
+  "wiki": "Franklin Richards (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#eec39a",
+   "hair": "long",
+   "hairColor": "#d9772b",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffd84a",
+   "suit": "#8c1c2b",
+   "trim": "#e0b23c",
+   "cape": "#3c0f1c",
+   "extras": [
+    "stubble",
+    "lightning"
+   ],
+   "extraColor": "#ffd84a"
+  },
+  "unsure": [
+   "world"
+  ]
+ },
+ {
+  "id": "goddess",
+  "name": "The Goddess",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [],
+  "base": 73,
+  "peak": 87,
+  "peakForm": "With the Cosmic Egg",
+  "why": "Turned dozens of Earth's heroes into her loyal army without throwing a punch.",
+  "whyPeak": "Fused thirty Cosmic Cubes into an egg that could have ended all thinking life in one wish.",
+  "line": "Everything good in Adam Warlock, cut loose, and willing to kill for peace.",
+  "powers": [
+   "Mind control",
+   "Cosmic energy",
+   "Teleportation"
+  ],
+  "weak": "Warlock knows how she thinks",
+  "grid": [
+   6,
+   4,
+   6,
+   6,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "The Infinity Crusade #1",
+   "year": 1993
+  },
+  "rivals": [
+   "adam-warlock",
+   "thanos",
+   "moondragon"
+  ],
+  "wiki": "The Infinity Crusade",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0bf4c",
+   "hair": "long",
+   "hairColor": "#fbe7a1",
+   "mask": "hood",
+   "maskColor": "#fdf6ec",
+   "maskTrim": "#e58fb0",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#fdf6ec",
+   "trim": "#e58fb0",
+   "cape": "#fbd7e4",
+   "extras": [
+    "gem"
+   ],
+   "extraColor": "#3fd07a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "entropy",
+  "name": "Entropy",
+  "side": "villain",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-abstracts"
+  ],
+  "base": 83,
+  "peak": 91,
+  "peakForm": "The new Eternity",
+  "why": "Pushed Captain Marvel, Genis-Vell, into killing Eternity and ending the universe.",
+  "whyPeak": "Rebuilt the universe he had just destroyed and took his father's place as Eternity.",
+  "line": "Eternity's bored son, the slow running down of everything.",
+  "powers": [
+   "Decay",
+   "Reality warping"
+  ],
+  "weak": "Gets lonely with nothing left",
+  "grid": [
+   5,
+   6,
+   7,
+   7,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Captain Marvel #2",
+   "year": 2002
+  },
+  "rivals": [
+   "genis-vell",
+   "eternity",
+   "rick-jones"
+  ],
+  "wiki": "Eternity (Marvel Comics)",
+  "look": {
+   "body": "energy",
+   "build": "broad",
+   "skin": "#0f2b2b",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#d6ff6b",
+   "suit": "#0b1c1c",
+   "trim": "#6f8f2f",
+   "cape": null,
+   "extras": [
+    "smoke",
+    "stars"
+   ],
+   "extraColor": "#d6ff6b"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "hala-the-accuser",
+  "name": "Hala the Accuser",
+  "side": "villain",
+  "origin": "alien",
+  "home": "hala",
+  "world": "earth-616",
+  "groups": [
+   "kree"
+  ],
+  "base": 52,
+  "peak": 52,
+  "why": "Took on the Guardians of the Galaxy alone and had them running from her on Spartax.",
+  "line": "The last Accuser of a dead Kree homeworld, out to make Star-Lord's friends pay.",
+  "powers": [
+   "Universal Weapon",
+   "Strength",
+   "Energy blasts"
+  ],
+  "weak": "Lost without her hammer",
+  "grid": [
+   3,
+   5,
+   3,
+   5,
+   6,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Guardians of Knowhere #3",
+   "year": 2015
+  },
+  "rivals": [
+   "gamora",
+   "star-lord",
+   "thing"
+  ],
+  "wiki": "Hala the Accuser",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#4f86c6",
+   "hair": "long",
+   "hairColor": "#101522",
+   "mask": "helmet",
+   "maskColor": "#1d5a3a",
+   "maskTrim": "#c7d43a",
+   "eyes": "glow",
+   "eyeColor": "#e6ff6b",
+   "suit": "#12281d",
+   "trim": "#c7d43a",
+   "cape": "#0f1f17",
+   "extras": [
+    "earpiece"
+   ],
+   "extraColor": "#c7d43a"
+  }
+ },
+ {
+  "id": "xavin",
+  "name": "Xavin",
+  "side": "hero",
+  "origin": "alien",
+  "home": "los-angeles",
+  "world": "earth-616",
+  "groups": [
+   "runaways",
+   "skrulls"
+  ],
+  "base": 46,
+  "peak": 46,
+  "why": "Took Karolina's shape and went to face her angry home world in her place.",
+  "line": "Skrull heir who came to marry Karolina Dean and joined the Runaways to stay with her.",
+  "powers": [
+   "Shapeshifting",
+   "Fire",
+   "Invisibility",
+   "Rock skin"
+  ],
+  "weak": "Uses one power at a time",
+  "grid": [
+   3,
+   5,
+   4,
+   4,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Runaways #7",
+   "year": 2005
+  },
+  "rivals": [
+   "karolina-dean",
+   "super-skrull",
+   "chase-stein"
+  ],
+  "wiki": "Xavin",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#6fb35a",
+   "hair": "braid",
+   "hairColor": "#1c1410",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#3a2a10",
+   "suit": "#5a2d6e",
+   "trim": "#e6a23a",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "chinlines"
+   ],
+   "extraColor": "#4c8a3c"
+  }
+ },
+ {
+  "id": "cosmic-cube-kubik",
+  "name": "Kubik",
+  "side": "neutral",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-gods"
+  ],
+  "base": 78,
+  "peak": 78,
+  "why": "Went at the Beyonder one on one and nearly crushed him.",
+  "line": "A Cosmic Cube that woke up, grew a face and started studying people.",
+  "powers": [
+   "Reality warping",
+   "Teleportation"
+  ],
+  "grid": [
+   7,
+   6,
+   7,
+   6,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #289",
+   "year": 1988
+  },
+  "rivals": [
+   "the-beyonder",
+   "super-adaptoid",
+   "shaper-of-worlds"
+  ],
+  "wiki": "Cosmic Cube",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#a9dcff",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#4fa3e0",
+   "trim": "#ffffff",
+   "cape": null,
+   "extras": [
+    "gem",
+    "facepaint"
+   ],
+   "extraColor": "#ffffff"
+  }
+ },
+ {
+  "id": "shaper-of-worlds",
+  "name": "Shaper of Worlds",
+  "side": "neutral",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-gods"
+  ],
+  "base": 75,
+  "peak": 75,
+  "why": "Built a whole fake world out of one man's dreams and dropped the Hulk into it.",
+  "line": "A Skrull Cosmic Cube that came alive and now makes other beings' dreams real.",
+  "powers": [
+   "Reality warping",
+   "Reads dreams"
+  ],
+  "weak": "Has no dreams of its own",
+  "grid": [
+   7,
+   2,
+   6,
+   6,
+   7,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Incredible Hulk #155",
+   "year": 1972
+  },
+  "rivals": [
+   "hulk",
+   "cosmic-cube-kubik",
+   "the-beyonder"
+  ],
+  "wiki": "Shaper of Worlds",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#7fae62",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#d9d3e6",
+   "maskTrim": "#7a4fa0",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#7a4fa0",
+   "trim": "#d9d3e6",
+   "cape": null,
+   "extras": [
+    "chinlines",
+    "collar",
+    "circuit"
+   ],
+   "extraColor": "#7fae62"
+  }
+ },
+ {
+  "id": "sphinx",
+  "name": "The Sphinx",
+  "real": "Anath-Na Mut",
+  "side": "villain",
+  "origin": "magic",
+  "home": "new-york-city",
+  "world": "earth-616",
+  "groups": [],
+  "base": 64,
+  "peak": 77,
+  "peakForm": "With Xandar's living computers",
+  "why": "Lost to Moses, then lived five thousand years waiting for a way to finally win.",
+  "whyPeak": "Grew so strong that the Fantastic Four had to ask Galactus to take him down.",
+  "line": "Egyptian court wizard kept alive for five thousand years by one glowing stone.",
+  "powers": [
+   "Immortality",
+   "Energy blasts",
+   "Telepathy"
+  ],
+  "weak": "The Ka Stone on his forehead",
+  "grid": [
+   5,
+   5,
+   3,
+   6,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Nova #6",
+   "year": 1977
+  },
+  "rivals": [
+   "nova",
+   "galactus",
+   "mister-fantastic"
+  ],
+  "wiki": "Sphinx (Marvel Comics)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#c98a52",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#1f7a4d",
+   "maskTrim": "#e3b23c",
+   "eyes": "plain",
+   "eyeColor": "#2a1a10",
+   "suit": "#b5321f",
+   "trim": "#e3b23c",
+   "cape": "#1f7a4d",
+   "extras": [
+    "gem",
+    "goatee"
+   ],
+   "extraColor": "#ff3a2a"
+  }
+ },
+ {
+  "id": "nova-prime",
+  "name": "Nova Prime Irani Rael",
+  "side": "hero",
+  "origin": "alien",
+  "home": "xandar",
+  "world": "earth-616",
+  "groups": [
+   "nova-corps"
+  ],
+  "base": 44,
+  "peak": 44,
+  "why": "Joined the Nova Corps with no training and went straight into the War of Kings.",
+  "line": "Rigellian recruit in the comics, better known from film as the head of the Nova Corps.",
+  "powers": [
+   "Nova Force",
+   "Flight",
+   "Strength"
+  ],
+  "weak": "Only a centurion in the comics",
+  "grid": [
+   3,
+   4,
+   5,
+   4,
+   5,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Nova #18",
+   "year": 2008
+  },
+  "rivals": [
+   "nova",
+   "ronan",
+   "worldmind"
+  ],
+  "wiki": "List of Marvel Comics characters: R#Irani Rael",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#d98a5a",
+   "hair": "bun",
+   "hairColor": "#e8e2d6",
+   "mask": "helmet",
+   "maskColor": "#e3b83a",
+   "maskTrim": "#b3262b",
+   "eyes": "plain",
+   "eyeColor": "#2b3a5a",
+   "suit": "#1b2748",
+   "trim": "#e3b83a",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#b3262b"
+  },
+  "unsure": [
+   "why"
+  ]
+ },
+ {
+  "id": "worldmind",
+  "name": "Xandarian Worldmind",
+  "side": "neutral",
+  "origin": "machine",
+  "home": "xandar",
+  "world": "earth-616",
+  "groups": [
+   "nova-corps",
+   "xandarians"
+  ],
+  "base": 61,
+  "peak": 61,
+  "why": "Poured the power of the whole dead Nova Corps into one man, then rebuilt the corps.",
+  "line": "The living computer that holds Xandar's people, its history and the Nova Force.",
+  "powers": [
+   "Nova Force",
+   "Supercomputer",
+   "Mind control"
+  ],
+  "weak": "Needs people to carry its power",
+  "grid": [
+   7,
+   1,
+   1,
+   5,
+   7,
+   1
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #205",
+   "year": 1979
+  },
+  "rivals": [
+   "annihilus",
+   "sphinx",
+   "ultron"
+  ],
+  "wiki": "Nova Corps",
+  "look": {
+   "body": "robot",
+   "build": "broad",
+   "skin": "#24344f",
+   "hair": "none",
+   "mask": "faceplate",
+   "maskColor": "#e0b43c",
+   "maskTrim": "#24344f",
+   "eyes": "glow",
+   "eyeColor": "#6fe3ff",
+   "suit": "#24344f",
+   "trim": "#e0b43c",
+   "cape": null,
+   "extras": [
+    "circuit",
+    "halo"
+   ],
+   "extraColor": "#6fe3ff"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "paibok",
+  "name": "Paibok the Power Skrull",
+  "side": "villain",
+  "origin": "alien",
+  "home": "tarnax-iv",
+  "world": "earth-616",
+  "groups": [
+   "skrulls"
+  ],
+  "base": 53,
+  "peak": 53,
+  "why": "Had himself rebuilt the way the Super-Skrull was, then went after the Fantastic Four.",
+  "line": "Skrull officer rebuilt with a stack of powers to finish off the Fantastic Four.",
+  "powers": [
+   "Shapeshifting",
+   "Electricity",
+   "Ice",
+   "Hypnosis"
+  ],
+  "grid": [
+   3,
+   6,
+   4,
+   5,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #358",
+   "year": 1991
+  },
+  "rivals": [
+   "human-torch",
+   "lyja",
+   "super-skrull"
+  ],
+  "wiki": "Paibok",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#5f9e4a",
+   "hair": "none",
+   "mask": "cowl",
+   "maskColor": "#5b2f86",
+   "maskTrim": "#d6c23a",
+   "eyes": "slit",
+   "eyeColor": "#ffe04a",
+   "suit": "#5b2f86",
+   "trim": "#d6c23a",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "chinlines",
+    "spikes"
+   ],
+   "extraColor": "#d6c23a"
+  }
+ },
+ {
+  "id": "lyja",
+  "name": "Lyja",
+  "side": "antihero",
+  "origin": "alien",
+  "home": "baxter-building",
+  "world": "earth-616",
+  "groups": [
+   "skrulls",
+   "fantastic-four"
+  ],
+  "base": 39,
+  "peak": 39,
+  "why": "Lived beside the Fantastic Four for years as Alicia Masters and nobody noticed.",
+  "line": "Skrull spy who married the Human Torch as part of a mission and fell for him.",
+  "powers": [
+   "Shapeshifting",
+   "Laser blasts",
+   "Flight"
+  ],
+  "weak": "Still in love with Johnny Storm",
+  "grid": [
+   3,
+   2,
+   4,
+   3,
+   5,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Fantastic Four #357",
+   "year": 1991
+  },
+  "rivals": [
+   "human-torch",
+   "paibok",
+   "alicia-masters"
+  ],
+  "wiki": "Lyja",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#74b85c",
+   "hair": "bob",
+   "hairColor": "#7a3320",
+   "mask": "none",
+   "eyes": "plain",
+   "eyeColor": "#2b6b2b",
+   "suit": "#3a63b8",
+   "trim": "#f0f0f0",
+   "cape": null,
+   "extras": [
+    "pointedears",
+    "chinlines"
+   ],
+   "extraColor": "#4f8f3f"
+  }
+ },
+ {
+  "id": "star-brand",
+  "name": "Star Brand",
+  "real": "Kevin Connor",
+  "side": "hero",
+  "origin": "human",
+  "home": "avengers-mansion",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 71,
+  "peak": 71,
+  "why": "Erased his whole college campus by accident the second the power hit him.",
+  "line": "The student nobody noticed, handed a weapon meant to defend a whole planet.",
+  "powers": [
+   "Star energy",
+   "Flight",
+   "Strength"
+  ],
+  "weak": "Almost no training",
+  "grid": [
+   2,
+   7,
+   6,
+   6,
+   7,
+   2
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #7",
+   "year": 2013
+  },
+  "rivals": [
+   "nightmask",
+   "robbie-reyes",
+   "ex-nihilo"
+  ],
+  "wiki": "Star Brand",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#edc4a0",
+   "hair": "short",
+   "hairColor": "#6b4426",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#ffffff",
+   "suit": "#1d1f2b",
+   "trim": "#f5f5f5",
+   "cape": null,
+   "extras": [
+    "hoodup",
+    "stars"
+   ],
+   "extraColor": "#f5f5f5"
+  }
+ },
+ {
+  "id": "nightmask",
+  "name": "Nightmask",
+  "real": "Adam Blackveil",
+  "side": "hero",
+  "origin": "cosmic",
+  "home": "mars-arakko",
+  "world": "earth-616",
+  "groups": [
+   "avengers",
+   "cosmic-builders"
+  ],
+  "base": 59,
+  "peak": 59,
+  "why": "Pulled Star Brand out of a fight with the Avengers and landed them both on Mars.",
+  "line": "A perfect human grown on Mars whose job is to announce the end of an age.",
+  "powers": [
+   "Teleportation",
+   "Machine control",
+   "Cosmic senses"
+  ],
+  "grid": [
+   6,
+   4,
+   6,
+   5,
+   6,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #3",
+   "year": 2013
+  },
+  "rivals": [
+   "star-brand",
+   "ex-nihilo",
+   "iron-man"
+  ],
+  "wiki": "Nightmask",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#caa06a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "white",
+   "eyeColor": "#ffffff",
+   "suit": "#101014",
+   "trim": "#e9e9ef",
+   "cape": null,
+   "extras": [
+    "facepaint",
+    "circuit"
+   ],
+   "extraColor": "#e9e9ef"
+  }
+ },
+ {
+  "id": "ex-nihilo",
+  "name": "Ex Nihilo",
+  "side": "antihero",
+  "origin": "alien",
+  "home": "mars-arakko",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-builders",
+   "avengers"
+  ],
+  "base": 65,
+  "peak": 65,
+  "why": "Turned dead Mars green and fired evolution bombs at Earth from there.",
+  "line": "A golden gardener who grows new life on planets and cannot leave Earth alone.",
+  "powers": [
+   "Creates life",
+   "Terraforming"
+  ],
+  "grid": [
+   5,
+   6,
+   3,
+   6,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Avengers #1",
+   "year": 2012
+  },
+  "rivals": [
+   "captain-universe",
+   "the-builders",
+   "squadron-supreme-hyperion"
+  ],
+  "wiki": "Ex Nihilo (character)",
+  "look": {
+   "body": "human",
+   "build": "broad",
+   "skin": "#e6b52e",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#fff6b0",
+   "suit": "#c98f1b",
+   "trim": "#3a2a10",
+   "cape": null,
+   "extras": [
+    "ramhorns",
+    "facepaint"
+   ],
+   "extraColor": "#3a2a10"
+  }
+ },
+ {
+  "id": "black-swan",
+  "name": "Black Swan",
+  "real": "Yabbat Ummon Tarru",
+  "side": "antihero",
+  "origin": "human",
+  "home": "wakanda",
+  "world": "earth-616",
+  "groups": [
+   "cabal",
+   "black-order"
+  ],
+  "base": 49,
+  "peak": 49,
+  "why": "Got out of her own universe alive when it crashed into another and died.",
+  "line": "Lone princess of a dead Earth who knows why universes are crashing together.",
+  "powers": [
+   "Eye beams",
+   "Telepathy",
+   "World travel"
+  ],
+  "weak": "Faith in the Great Destroyer",
+  "grid": [
+   4,
+   3,
+   3,
+   3,
+   5,
+   5
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "New Avengers #1",
+   "year": 2013
+  },
+  "rivals": [
+   "black-panther",
+   "namor",
+   "doctor-doom"
+  ],
+  "wiki": "Black Swan (comics)",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#f0ebe6",
+   "hair": "long",
+   "hairColor": "#0c0c10",
+   "mask": "none",
+   "eyes": "glow",
+   "eyeColor": "#e8f4ff",
+   "suit": "#0f0f14",
+   "trim": "#f5f5f5",
+   "cape": null,
+   "extras": [
+    "facepaint",
+    "collar"
+   ],
+   "extraColor": "#0f0f14"
+  }
+ },
+ {
+  "id": "maker",
+  "name": "The Maker",
+  "real": "Reed Richards of Earth-1610",
+  "side": "villain",
+  "origin": "human",
+  "home": "earth-1610",
+  "world": "earth-1610",
+  "groups": [
+   "cabal",
+   "council-of-reeds"
+  ],
+  "base": 45,
+  "peak": 79,
+  "peakForm": "Ruler of Earth-6160",
+  "why": "Built a sealed city where a thousand years passed in days, then beat Europe's armies with it.",
+  "whyPeak": "Rewrote a whole Earth's history so that its heroes never got their powers.",
+  "line": "A Reed Richards who gave up on being good and decided to fix every world his way.",
+  "powers": [
+   "Super genius",
+   "Stretching",
+   "City building"
+  ],
+  "weak": "Sure he is the smartest one there",
+  "grid": [
+   7,
+   2,
+   3,
+   4,
+   4,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Ultimate Fantastic Four #1",
+   "year": 2004
+  },
+  "rivals": [
+   "mister-fantastic",
+   "miles-morales",
+   "doctor-doom"
+  ],
+  "wiki": "Ultimate Marvel",
+  "look": {
+   "body": "human",
+   "build": "slim",
+   "skin": "#e9c4a2",
+   "hair": "short",
+   "hairColor": "#5a4632",
+   "mask": "helmet",
+   "maskColor": "#f2f4f7",
+   "maskTrim": "#111318",
+   "eyes": "goggles",
+   "eyeColor": "#7fe0ff",
+   "suit": "#111318",
+   "trim": "#f2f4f7",
+   "cape": null,
+   "extras": [
+    "scar"
+   ],
+   "extraColor": "#b5523b"
+  },
+  "unsure": [
+   "wiki"
+  ]
+ },
+ {
+  "id": "the-builders",
+  "name": "The Builders",
+  "side": "villain",
+  "origin": "alien",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "cosmic-builders"
+  ],
+  "base": 79,
+  "peak": 79,
+  "why": "Their fleet erased the planet Galador on the way to doing the same to Earth.",
+  "line": "One of the oldest races alive, who plant life on worlds and pull up the failures.",
+  "powers": [
+   "Terraforming",
+   "World killers",
+   "Living ships"
+  ],
+  "weak": "The gods and rebels they made",
+  "grid": [
+   7,
+   5,
+   5,
+   6,
+   7,
+   4
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Infinity #1",
+   "year": 2013
+  },
+  "rivals": [
+   "captain-marvel",
+   "thor",
+   "captain-universe"
+  ],
+  "wiki": "Infinity (comic book)",
+  "look": {
+   "body": "bighead",
+   "build": "slim",
+   "skin": "#d9c27a",
+   "hair": "none",
+   "mask": "none",
+   "eyes": "bigwhite",
+   "eyeColor": "#fff9e0",
+   "suit": "#b0893b",
+   "trim": "#f2e6bd",
+   "cape": null,
+   "extras": [
+    "antennae",
+    "collar"
+   ],
+   "extraColor": "#8a672a"
+  },
+  "unsure": [
+   "first"
+  ]
+ },
+ {
+  "id": "captain-universe",
+  "name": "Captain Universe",
+  "side": "hero",
+  "origin": "cosmic",
+  "home": "superflow",
+  "world": "earth-616",
+  "groups": [
+   "avengers"
+  ],
+  "base": 70,
+  "peak": 70,
+  "why": "Walked onto Mars and freed the captured Avengers from Ex Nihilo almost without a fight.",
+  "line": "A cosmic power that picks an ordinary person when things are at their worst.",
+  "powers": [
+   "Energy blasts",
+   "Flight",
+   "Cosmic senses"
+  ],
+  "weak": "The host is only borrowed",
+  "grid": [
+   4,
+   6,
+   6,
+   6,
+   7,
+   3
+  ],
+  "gridSource": "estimate",
+  "first": {
+   "issue": "Micronauts #8",
+   "year": 1979
+  },
+  "rivals": [
+   "ex-nihilo",
+   "the-builders",
+   "knull"
+  ],
+  "wiki": "Captain Universe",
+  "look": {
+   "body": "human",
+   "build": "normal",
+   "skin": "#7a4a2c",
+   "hair": "none",
+   "mask": "full",
+   "maskColor": "#141a4a",
+   "maskTrim": "#ffffff",
+   "eyes": "bigwhite",
+   "eyeColor": "#ffffff",
+   "suit": "#141a4a",
+   "trim": "#ffffff",
+   "cape": null,
+   "extras": [
+    "stars"
+   ],
+   "extraColor": "#ffffff"
+  }
+ }
+]
