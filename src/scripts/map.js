@@ -27,11 +27,11 @@ function fit(n, pad = 1.12) { const side = open() && W > 820 ? 380 : 0, foot = o
 const kMax = () => 7e8; const kMin = () => 0.7 * Math.min(W / (2 * BOX[0]), H / (2 * BOX[1]));
 function clamp() { cam.k = Math.max(kMin(), Math.min(kMax(), cam.k)); cam.x = Math.max(-115, Math.min(115, cam.x)); cam.y = Math.max(-115, Math.min(115, cam.y)); }
 
-const labels = [], big = new Map();
+const labels = [], badges = [], big = new Map();
 function hi(id) { let im = big.get(id); if (!im) { im = new Image(); im.onload = ask; im.src = '/p/' + id + '.webp?v=' + order.v; big.set(id, im); if (big.size > 90) big.delete(big.keys().next().value); } return im.complete && im.naturalWidth ? im : null; }
 let ready = false;
 function draw() { raf = 0; if (!ready) return; cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.globalAlpha = 1; cx.fillStyle = css.getPropertyValue('--sky').trim() || '#ffd400'; cx.fillRect(0, 0, W, H); cx.fillStyle = bg; cx.fillRect(0, 0, W, H);
-  labels.length = 0; for (const n of at.get('root').kids) node(n, 1);
+  labels.length = badges.length = 0; for (const n of at.get('root').kids) node(n, 1);
   labels.sort((a, b) => a.pr - b.pr); const boxes = []; for (const l of labels) tag(l, boxes); crumbs(); }
 function node(n, alpha) { const r = n.r * cam.k; if (r < 1.3) return; const x = (n.x - cam.x) * cam.k + W / 2, y = (n.y - cam.y) * cam.k + H / 2, m = r * 1.2; if (x + m < 0 || x - m > W || y + m < 0 || y - m > H) return;
   isWho(n) ? who(n, x, y, r, alpha) : place(n, x, y, r, alpha); }
@@ -56,13 +56,13 @@ function who(n, x, y, r, alpha) { cx.globalAlpha = alpha; const i = slot.get(n.i
   else if (sheet.complete && sheet.naturalWidth && r > 2.4) cx.drawImage(sheet, (i % cols) * TS, Math.floor(i / cols) * TS, TS, TS, x - r, y - r, r * 2, r * 2);
   else { cx.beginPath(); cx.arc(x, y, r, 0, 7); cx.fillStyle = t.color; cx.fill(); }
   if (sel === n || hot === n) { cx.beginPath(); cx.arc(x, y, r + 3, 0, 7); cx.lineWidth = 4; cx.strokeStyle = sel === n ? '#fff' : INK; cx.stroke(); }
-  if (r > 17) { const s = Math.min(26, r * 0.42); cx.font = `${s}px ${DISPLAY}`; const w = Math.max(s * 1.5, cx.measureText(n.score).width + s * 0.7), bx = x + r * 0.72, by = y - r * 0.72; cx.beginPath(); cx.roundRect(bx - w / 2, by - s * 0.68, w, s * 1.36, s * 0.35); cx.fillStyle = t.color; cx.fill(); cx.lineWidth = Math.max(1.5, s * 0.12); cx.strokeStyle = INK; cx.stroke(); cx.fillStyle = INK; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(n.score, bx, by + s * 0.05);
+  if (r > 17) { const s = Math.min(26, r * 0.42); cx.font = `${s}px ${DISPLAY}`; const w = Math.max(s * 1.5, cx.measureText(n.score).width + s * 0.7), bx = x + r * 0.72, by = y - r * 0.72; cx.beginPath(); cx.roundRect(bx - w / 2, by - s * 0.68, w, s * 1.36, s * 0.35); cx.fillStyle = t.color; cx.fill(); cx.lineWidth = Math.max(1.5, s * 0.12); cx.strokeStyle = INK; cx.stroke(); cx.fillStyle = INK; cx.textAlign = 'center'; cx.textBaseline = 'middle'; cx.fillText(n.score, bx, by + s * 0.05); badges.push([bx - w / 2, by - s * 0.5, bx + w / 2, by + s * 0.5]);
     if (r > 21) labels.push({ n, x, y: y + r + Math.min(13, r * 0.24), s: Math.max(11, Math.min(18, r * 0.27)), pr: 2 - r / 1e5, who: 1, max: r * 2.6 }); }
   cx.globalAlpha = 1; }
 function tag(l, boxes) { cx.font = l.who ? `700 ${l.s}px ${TEXT}` : `${l.s}px ${DISPLAY}`; cx.textAlign = 'center'; cx.textBaseline = 'middle'; let rows = [l.n.name];
   if (cx.measureText(l.n.name).width > l.max && l.n.name.includes(' ')) { const w = l.n.name.split(' '); let best = 1, d = 1e9; for (let i = 1; i < w.length; i++) { const q = Math.abs(w.slice(0, i).join(' ').length - w.slice(i).join(' ').length); if (q < d) { d = q; best = i; } } rows = [w.slice(0, best).join(' '), w.slice(best).join(' ')]; }
   const w = Math.max(...rows.map((q) => cx.measureText(q).width)), h = rows.length * l.s * 1.05; const b = [l.x - w / 2 - 2, l.y - h / 2, l.x + w / 2 + 2, l.y + h / 2]; if (b[2] < 0 || b[0] > W || b[3] < 0 || b[1] > H) return;
-  if (boxes.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1])) return; boxes.push(b);
+  const over = (o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]; if (boxes.some(over) || (l.who && l.n !== sel && badges.some(over))) return; boxes.push(b); // a name never covers someone else's score
   cx.lineJoin = 'round'; cx.lineWidth = l.s * 0.34; cx.strokeStyle = l.who ? '#fff' : INK; cx.fillStyle = l.who ? INK : '#fff'; rows.forEach((q, i) => { const y = l.y + (i - (rows.length - 1) / 2) * l.s * 1.05; cx.strokeText(q, l.x, y); cx.fillText(q, l.x, y); }); }
 
 // where am I: the smallest place that fills the view
