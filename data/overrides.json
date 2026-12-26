@@ -243,6 +243,12 @@
   "earth-199999": {
    "color": "#d81f3c",
    "accent": "#8f0f2e"
+  },
+  "earth-1610": {
+   "face": "miles-morales"
+  },
+  "earth-50101": {
+   "face": "mcu-miles-morales-spider-verse"
   }
  },
  "screen": {
