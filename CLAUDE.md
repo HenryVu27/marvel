@@ -14,6 +14,9 @@ Design style: four-colour-comic (own style, spec in docs/DESIGN.md). Do not mix 
 - `/` is the power ranking (Henry, 2026-12-26: it must be the first page). The map is `/map`. `/power` redirects to `/`.
 - Every character shows power icons: `data/powers.txt` (kinds, icons, lines), `data/screen-powers.txt` (film versions). See docs/DATA.md.
 
+## Search
+- Live at kapowatlas.com since 2026-12-26. Search setup and commands: docs/SEARCH.md. Run `npm run check` before any deploy; deploy with `npm run deploy`.
+
 ## Rules
 - Correct data in `data/overrides.json`, not in `data/parts`. Every `why` must be a deed that really happened. docs/DATA.md has limits.
 - Doomsday spoilers stay behind a click: `spoiler`, `spoilerPeak`, `fateSpoiler` on people and worlds, `hidden` on titles. Share images, titles, descriptions and the sitemap never carry one.
